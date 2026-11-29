@@ -15,6 +15,13 @@ Máy nhà: Windows, user `DUNG`, 20 nhân, 32GB RAM. Ổ: C (hệ thống + app)
 
 **Kết luận công cụ (t203u):** Fxaurum Platform đủ dùng; **không cần ATAS, Sierra, Bookmap, Deepchart**. Riêng CL phải làm `cl_feed` trước khi hủy Sierra.
 
+### Nguồn GEX dự phòng (miễn phí, thêm 29/11 chiều)
+| Nguồn | Nội dung | Cách dùng |
+|---|---|---|
+| **DS GEX** – https://dsgex.ai/main (web "DS Terminal") | Gói free 30 phút/ngày (reset nửa đêm ET). GC + SPX: Net GEX, Gamma Flip 1DTE, Gamma Gravity (điểm hút), biên dự kiến trong ngày, nhãn R/S. Chưa thấy chức năng xuất dữ liệu | Truy cập bằng trình duyệt trên box của Grok (không qua máy nhà). Login lưu trong vault Grok. Dùng trong báo cáo "1" làm nguồn dự phòng, đối chiếu với FlashAlpha |
+| ApexVol – https://apexvol.com/gex/spx | GEX SPX, cập nhật ~30 phút | Chỉ đối chiếu, **không tính điểm** |
+| Barchart | GEX trễ | Chỉ đối chiếu, **không tính điểm** |
+
 ## 2. Hợp đồng đang dùng và roll
 - GC: **GCG7** (đã roll 27/11 18:15). Trạng thái: `C:\GrokWork\roll\gc_active.json`, `gc_roll_status.json`; task `XAU-GcRoll`, `XAU-GcFeed`.
 - ES/NQ: Z6 → **tự roll sang H7 lúc 00:00 ngày 11/12/2026**. Resolver: `C:\GrokWork\roll\idx_active.py`, `es_active.py`, `nq_active.py`. Feed: `roll\es_feed.py` (`XAU-EsFeed`), `roll\nq_feed.py` (`XAU-NqFeed`).

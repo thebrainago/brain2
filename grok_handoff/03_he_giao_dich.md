@@ -63,6 +63,15 @@ Backtest 6 tháng cho tin ⭐/phá mức: KHÔNG CÓ (thiếu lịch sử tườ
 - Unusual volume chỉ báo khi |delta| ≥ 150. zerogex, AurumGamma, squawkflow: chỉ log.
 - Cần ≥2 họ độc lập (họ GLD = WyckFlow/FlowTradePro/FlashAlpha tính là 1).
 
+## Nguồn GEX dự phòng trong báo cáo "1"
+- DS GEX (miễn phí) dùng làm dự phòng / đối chiếu FlashAlpha. Mức GC đổi sang giá CFD như bình thường. ApexVol, Barchart: chỉ đối chiếu, không tính điểm.
+- Snapshot DS GEX lúc đóng cửa thứ Sáu 27/11/2026:
+  - GC: Net GEX +41,26M; Gamma Flip 3656,58; Gamma Gravity 3676,40; biên dự kiến 3619,81–3743,69.
+  - SPX: Net GEX +641,75M; Gamma Flip 7289,06; Gamma Gravity 7280,44; biên dự kiến 7233,01–7356,53.
+
+## Lệnh đầu cơ của anh (ngoài hệ)
+- Anh tự đánh vàng theo bias MUA (kỳ vọng sóng cuối năm/Tết, TP 3.900), DCA lặp vòng. Đây là quyết định riêng, không phải tín hiệu hệ; bot hỗ trợ vùng mua (Put Wall/quét đáy), mốc DCA, báo chạm Call Wall để chốt bớt và báo khi data đảo sang bán.
+
 ## Mẫu tin (bắt buộc)
 - Giá luôn là **giá CFD** (MT5), không dùng giá futures để vào lệnh; không có basis thật → ghi "KHÔNG CÓ giá CFD".
 - Không ngoặc đơn, không chú thích kỹ thuật; **MUA / BÁN** tiếng Việt.

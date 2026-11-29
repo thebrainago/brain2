@@ -1,4 +1,4 @@
-# HANDOFF – Hệ thống giao dịch Vàng + SP500 (chốt khung 29/11/2026, UTC+7)
+# HANDOFF – Hệ thống giao dịch Vàng + SP500 (chốt khung 29/11/2026, cập nhật chiều 29/11, UTC+7)
 
 Bộ tài liệu bàn giao cho phiên chat / AI sau. Viết bằng tiếng Việt. Mọi giờ là **giờ Việt Nam (Asia/Saigon, UTC+7)** nếu không ghi khác. Số liệu chỉ lấy từ kết quả thật; chỗ nào chưa đo ghi **KHÔNG CÓ**.
 

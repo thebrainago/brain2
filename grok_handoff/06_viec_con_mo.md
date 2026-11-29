@@ -1,4 +1,6 @@
-# 06 – Việc còn mở (cập nhật 29/11/2026)
+# 06 – Việc còn mở (cập nhật 29/11/2026 chiều)
+
+> **Máy nhà đã TẮT lúc 12:27 ngày 29/11.** Bản trên máy nhà (`C:\GrokWork\HANDOFF`, `E:\GrokWork\HANDOFF`) là bản trưa 29/11, **cũ hơn git**. Khi bật lại máy: đồng bộ 2 thư mục đó từ git nhánh `grok/handoff-20261129` (thư mục `grok_handoff/`), tải qua box rồi chép sang, **không** git trong `C:\Users\DUNG\brain2` / `E:\brain2_grok`. Bật máy cũng làm pagefile D mới có hiệu lực.
 
 | # | Việc | Hạn / khi nào | Ghi chú |
 |---|---|---|---|
@@ -20,3 +22,7 @@
 | 16 | XSD-18 | đang chờ review | Chi tiết: KHÔNG CÓ trong bộ tài liệu này |
 | 17 | Đổi env key đã lộ (AIBOX_API_KEY, SO_SANH_*) | Anh làm | |
 | 18 | Nối script live sang `storage_root.pick_root` (fallback D/C khi E đầy) | Khi cần | Hiện chỉ có helper |
+| 19 | **Đồng bộ HANDOFF máy nhà từ git** (xem ghi chú đầu file) | Khi máy nhà bật lại | |
+| 20 | Dữ liệu mới còn khai thác được: lệnh bị rút/bị khớp từ Platform recorder; đo SP500 phiên 24/5; COT + dòng tiền ETF vàng GLD + lịch tin vĩ mô làm **bộ lọc bias theo tuần** (không dùng để vào lệnh) | Dần dần | Data đã gần trần trader cá nhân |
+| 21 | Tuỳ chọn tương lai: MenthorQ (GEX gốc options GC) nếu nguồn FlashAlpha GC hỏng | Chỉ khi cần | Anh hiện chỉ dùng nguồn miễn phí |
+| 22 | DS GEX: theo dõi xem có xuất dữ liệu được không; nếu có thì log lại để kiểm định như các nguồn khác | Khi dùng | Free 30 phút/ngày |

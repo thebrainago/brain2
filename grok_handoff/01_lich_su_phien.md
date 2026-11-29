@@ -46,6 +46,12 @@ Nguồn: nhật ký bàn giao cũ `C:\GrokWork\HANDOFF_XAU-System.md`, tên các
 - **t202u:** khung hệ thống tạm chốt; viết bộ tài liệu này.
 - **t203u:** anh hỏi "Platform đã ok rồi đúng không, không cần ATAS / Sierra / Bookmap / Deepchart nữa?" → **Đúng: Fxaurum Platform đủ dùng**, không cần ATAS, Sierra, Bookmap hay Deepchart. **Ngoại lệ: CL** vẫn chỉ có dữ liệu từ Sierra → phải làm `cl_feed` (lấy CL từ gateway) **trước khi hủy Sierra**. Lưu tài liệu trên máy nhà để AI máy nhà đọc được.
 
+- **Chiều 29/11:** máy nhà tắt lúc 12:27 theo yêu cầu anh (t204u).
+- **Quan điểm vàng của anh (t206u–t208u, quyết định riêng của anh, không phải tín hiệu hệ):** kỳ vọng sóng hồi cuối năm / Tết cho toàn thị trường → bias MUA vàng, đánh đầu cơ, TP 3.900, chờ giá hồi rồi DCA mua liên tục, chốt rổ rồi lặp lại. Bot khuyên: giới hạn số lớp DCA (vd. tối đa 4), giãn cách cố định, đặt trước mức lỗ tổng sẽ dừng, chốt từng phần ở các Call Wall, đứng ngoài khi data đảo sang bán.
+- **t205u / t213u – data đã gần trần trader cá nhân:** thứ còn thiếu là bằng chứng chạy thật (forward-test cent 4–8 tuần, chi phí thật Exness, quản trị rủi ro danh mục), không phải thêm data.
+- **t209u–t210u – đánh giá nền tảng:** Sóc Việt / SocSwift (cộng đồng + phần mềm GEX cổ phiếu/SPX 0DTE, không có data vàng; quảng cáo winrate không kiểm chứng được) và Dan Steel (DS GEX, Dan Steel Trading, DS Scalper; chủ yếu SPX/NQ 0DTE, không xuất được lịch sử tín hiệu) → **không đáng mua**.
+- **t211u–t212u:** rà ~13 nguồn GEX tương tự. Đáng thử nếu trả phí: MenthorQ (GEX tính trực tiếp từ options futures GC/ES), quantedOptions (GEX SPX theo phút, có lịch sử), Gexbot (API lịch sử SPX/ES). **Anh chọn chỉ dùng nguồn MIỄN PHÍ.** Đã mở tài khoản DS GEX miễn phí làm nguồn dự phòng (login lưu trong vault Grok).
+
 ## Những lần anh sửa / định chính quan trọng
 | Chủ đề | Định chính |
 |---|---|
@@ -55,4 +61,5 @@ Nguồn: nhật ký bàn giao cũ `C:\GrokWork\HANDOFF_XAU-System.md`, tên các
 | FX | Không đưa FX vào sổ |
 | Sierra | Bỏ; Platform thay thế. CL cần cl_feed trước khi hủy |
 | MBO | Không cần recorder riêng khi Platform đã ghi |
+| Nguồn data trả phí | Chỉ dùng nguồn miễn phí (DS GEX, ApexVol, Barchart); không mua MenthorQ/quantedOptions/Gexbot lúc này |
 | Giá trong tin | Luôn là giá CFD (MT5), không ngoặc, MUA/BÁN tiếng Việt |
