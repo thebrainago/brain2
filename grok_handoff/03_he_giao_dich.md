@@ -76,3 +76,9 @@ Backtest 6 tháng cho tin ⭐/phá mức: KHÔNG CÓ (thiếu lịch sử tườ
 - Giá luôn là **giá CFD** (MT5), không dùng giá futures để vào lệnh; không có basis thật → ghi "KHÔNG CÓ giá CFD".
 - Không ngoặc đơn, không chú thích kỹ thuật; **MUA / BÁN** tiếng Việt.
 - Dòng phá IB: `📐 Phá IB lên lúc HH:MM · IB lo–hi · nghiêng MUA · tham khảo, không tính điểm`; phá xuống thêm "phá xuống yếu hơn"; phá cả 2 phía → "không nghiêng". IB = 9:30–10:30 ET, phá = nến 1' đóng ngoài IB trong 10:30–16:00 ET.
+
+## Bộ lọc vĩ mô / biến động / DCA trong báo cáo "1" (29/11 tối, LOG-ONLY)
+Chi tiết đầy đủ: `07_vi_mo_va_dca.md`. Task `XAU-MacroFilter` ghi `E:\GrokWork\macro_filter\latest.json` và `FOR_REPORT_1.txt`.
+- Dòng thông tin (tham khảo, không tính điểm, không chặn lệnh): vàng theo lãi suất 2 năm 5 phiên lag +1; SPX tuần = clip(DIX + kỳ hạn VIX, −2, +2); cờ GVZ≥25, VIX≥20, VIX đảo kỳ hạn, GEX âm.
+- Kèm bảng DCA/TP đã duyệt: tối đa 5 tầng, một dừng chung. Vàng: GVZ<15 bước 11 TP 16 dừng trừ 53; GVZ 15–25 bước 19 TP 29 dừng trừ 96; GVZ≥25 dùng 0,5×ATR14 và 0,5×EDR sống (khung ~41–58 / 62–87 / 207–292). US500: thấp 23/34/115, vừa 30/45/150, cao 38/57/190 điểm.
+- Ẩn dòng: `C:\GrokWork\macro_filter\MACRO_OFF`. Rollback dòng DCA: `powershell -File C:\GrokWork\macro_filter\rollback_macro_filter.ps1`.

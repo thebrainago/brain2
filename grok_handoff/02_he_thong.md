@@ -60,6 +60,7 @@ Chạy bằng `pythonw.exe` (Python 3.12) hoặc PowerShell ẩn. Trạng thái 
 | XAU-ExpFeed | `exp_feed\exp_feed.py` | Feed thử nghiệm | chạy |
 | XAU-DcaWatch | `common\dca_watch.py` | Theo dõi DCA | chạy |
 | XAU-CotWeekly | `cot\cot_weekly.py` | COT hàng tuần | lịch |
+| XAU-MacroFilter | `macro_filter\macro_filter.py` | Vĩ mô + DCA/TP log-only, 05:30 và 13:00 giờ VN | lịch |
 | XAU-ZoneSnap-*/IdxSnap-*/BtcSnap-* | `*_zone_snapshot.py --session asia/eu/us` | Tóm tắt vùng 3 lần/ngày | lịch |
 | XAU-BtcAlerts-Watch | `btc_alerts\btc_watchdog.py` | BTC (tin đã **tắt**) | chạy |
 | XAU-TelegramSender(-ES/-NQ/-Shadow13-*) | `C:\Users\DUNG\GrokWork\tg_sender*.ps1` | Hàng đợi gửi Telegram | chạy |
@@ -81,6 +82,7 @@ Chạy bằng `pythonw.exe` (Python 3.12) hoặc PowerShell ẩn. Trạng thái 
 | Ưu tiên lưu E→D→C | `C:\GrokWork\common\storage_root.py` (`pick_root`, sàn E15/D10/C15 GB); `fxa_cleanup.py` MIN_FREE_E_GB 30→15 | `C:\GrokWork\backup_20261129_storage_prio\` | `rollback_storage_prio.ps1` trong đó |
 | Pagefile D | 49152 cố định → 4096–16384 MB (hiệu lực sau khởi động lại) | `backup_20261129_storage_prio\pagingfiles_before.txt` | đặt lại giá trị cũ trong registry `Memory Management\PagingFiles` |
 | Nguồn điện | High performance → **Balanced**; AC: không ngủ, không ngủ đông, không tắt ổ | – | `powercfg /setactive SCHEME_MIN` |
+| Bộ lọc vĩ mô + dòng DCA/TP (LOG-ONLY) | Task `XAU-MacroFilter`; dữ liệu `E:\GrokWork\macro_filter\latest.json`. Tắt dòng: `C:\GrokWork\macro_filter\MACRO_OFF`. Dừng job: `...\STOP` | `C:\GrokWork\backup_20261129_pre_macrofilter\` (cả cụm), `backup_20261129_pre_dcaline\` (chỉ dòng DCA) | `C:\GrokWork\macro_filter\rollback_macro_filter.ps1` (trả script về trước dòng DCA) |
 
 ## 6. Ghi sổ lệnh Fxaurum (Platform recorder)
 - Bật `domRecord`; `heatRecord` (ghi tất cả) **tắt**; watchlist **tắt**. Danh sách ghi (`recordSet`): **COMEX.GCG7, CME.ESZ6, CME.ESH7** – gateway tự giữ dữ liệu các mã này, không cần mở bảng.

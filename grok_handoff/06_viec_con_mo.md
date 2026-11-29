@@ -1,9 +1,11 @@
-# 06 – Việc còn mở (cập nhật 29/11/2026 chiều)
+# 06 – Việc còn mở (cập nhật 29/11/2026 tối)
 
-> **Máy nhà đã TẮT lúc 12:27 ngày 29/11.** Bản trên máy nhà (`C:\GrokWork\HANDOFF`, `E:\GrokWork\HANDOFF`) là bản trưa 29/11, **cũ hơn git**. Khi bật lại máy: đồng bộ 2 thư mục đó từ git nhánh `grok/handoff-20261129` (thư mục `grok_handoff/`), tải qua box rồi chép sang, **không** git trong `C:\Users\DUNG\brain2` / `E:\brain2_grok`. Bật máy cũng làm pagefile D mới có hiệu lực.
+> Máy nhà đã bật lại chiều 29/11; HANDOFF C: và E: được đồng bộ rồi bổ sung tối 29/11 (`07_vi_mo_va_dca.md`). Không git trong `C:\Users\DUNG\brain2` / `E:\brain2_grok`.
 
 | # | Việc | Hạn / khi nào | Ghi chú |
 |---|---|---|---|
+| 0 | **Rithmic Market Data từ chối login** lúc 16:09 29/11 (giờ VN), mã **rp=13**, “Please contact the FCM/IB”. Bot chỉ thử một lần rồi dừng. | **Anh kiểm tra tài khoản/gói Fxaurum–Rithmic** | Xong thì đăng nhập lại trong app hoặc bảo bot thử lại. Không tự login khi đang lỗi. Gateway/recorder chưa có data cho đến khi xong. |
+| 0b | Bộ lọc vĩ mô + dòng DCA chỉ **log-only**. Chưa chặn lệnh / chưa cộng điểm. | Log vài tuần, rồi anh duyệt mới gắn thật | `E:\GrokWork\macro_filter\`; tắt dòng: `MACRO_OFF` |
 | 1 | Routine kiểm tra: Telegram v2, sysentry preview, giá CFD, route 2 kênh mới, **Platform recorder ghi đúng GCG7/ESZ6/ESH7** (`recStats` có syms, `written` > 0, không có NQ), dòng phá IB | **Thứ Hai 30/11 07:30** (thị trường mở 06:00) | Ước tính dung lượng FlowDb/ngày từ `recStats` rawB/packedB (hiện KHÔNG CÓ) |
 | 2 | Đo lại SP500 cho phiên **24/5** (sàn chuyển 24/5 từ tháng tới): phiên có lợi thế, khung giờ vào, spread qua đêm, giờ tường/GEX | Tuần 30/11–04/12 | Có thể phải chỉnh u2/u12/up2 (đang chỉ NY) |
 | 3 | Chỉnh ngưỡng engine ES/NQ theo volume gateway (≈63% Sierra với ES, ≈84% với NQ) | Sớm | Engine đã chuyển sang feed gateway 29/11 |
@@ -22,7 +24,7 @@
 | 16 | XSD-18 | đang chờ review | Chi tiết: KHÔNG CÓ trong bộ tài liệu này |
 | 17 | Đổi env key đã lộ (AIBOX_API_KEY, SO_SANH_*) | Anh làm | |
 | 18 | Nối script live sang `storage_root.pick_root` (fallback D/C khi E đầy) | Khi cần | Hiện chỉ có helper |
-| 19 | **Đồng bộ HANDOFF máy nhà từ git** (xem ghi chú đầu file) | Khi máy nhà bật lại | |
+| 19 | Đồng bộ HANDOFF máy nhà từ git | **Đã xong** chiều–tối 29/11 | Cập nhật tiếp khi có commit mới trên `grok/handoff-20261129` |
 | 20 | Dữ liệu mới còn khai thác được: lệnh bị rút/bị khớp từ Platform recorder; đo SP500 phiên 24/5; COT + dòng tiền ETF vàng GLD + lịch tin vĩ mô làm **bộ lọc bias theo tuần** (không dùng để vào lệnh) | Dần dần | Data đã gần trần trader cá nhân |
 | 21 | Tuỳ chọn tương lai: MenthorQ (GEX gốc options GC) nếu nguồn FlashAlpha GC hỏng | Chỉ khi cần | Anh hiện chỉ dùng nguồn miễn phí |
 | 22 | DS GEX: theo dõi xem có xuất dữ liệu được không; nếu có thì log lại để kiểm định như các nguồn khác | Khi dùng | Free 30 phút/ngày |

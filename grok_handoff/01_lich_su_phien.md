@@ -52,6 +52,12 @@ Nguồn: nhật ký bàn giao cũ `C:\GrokWork\HANDOFF_XAU-System.md`, tên các
 - **t209u–t210u – đánh giá nền tảng:** Sóc Việt / SocSwift (cộng đồng + phần mềm GEX cổ phiếu/SPX 0DTE, không có data vàng; quảng cáo winrate không kiểm chứng được) và Dan Steel (DS GEX, Dan Steel Trading, DS Scalper; chủ yếu SPX/NQ 0DTE, không xuất được lịch sử tín hiệu) → **không đáng mua**.
 - **t211u–t212u:** rà ~13 nguồn GEX tương tự. Đáng thử nếu trả phí: MenthorQ (GEX tính trực tiếp từ options futures GC/ES), quantedOptions (GEX SPX theo phút, có lịch sử), Gexbot (API lịch sử SPX/ES). **Anh chọn chỉ dùng nguồn MIỄN PHÍ.** Đã mở tài khoản DS GEX miễn phí làm nguồn dự phòng (login lưu trong vault Grok).
 
+
+- **Chiều–tối 29/11 (máy nhà đã bật lại):** đồng bộ HANDOFF; health check sau reboot. Rithmic Market Data từ chối login lúc 16:09 (rp=13, “Please contact the FCM/IB”) — chỉ thử một lần rồi dừng; anh cần kiểm tra tài khoản/gói Fxaurum.
+- **t215u–t216u HB QuantFlow:** đã tạo tài khoản miễn phí `thebrainago`, không mua (free khóa hết; không GEX/order flow; xem `07_vi_mo_va_dca.md`).
+- **t217u–t218u:** rà nguồn vĩ mô miễn phí rồi backtest (`/workspace/macro_bt`). COT theo quỹ vàng **gây lỗ** OOS — bỏ. Giữ yếu: DGS2 5 phiên cho vàng; DIX>0,45 + VIX contango cho SPX tuần. Chắc nhất: bộ lọc biến động GVZ/VIX/GEX.
+- **t219u–t220u:** gắn XAU-MacroFilter log-only (05:30 và 13:00 giờ VN). Backtest DCA/TP theo biến động thắng khoảng cách cố định; anh duyệt bảng và lưu vào báo cáo “1” / `latest.json`. Chưa chặn lệnh, chưa gắn vào engine.
+
 ## Những lần anh sửa / định chính quan trọng
 | Chủ đề | Định chính |
 |---|---|
@@ -61,5 +67,7 @@ Nguồn: nhật ký bàn giao cũ `C:\GrokWork\HANDOFF_XAU-System.md`, tên các
 | FX | Không đưa FX vào sổ |
 | Sierra | Bỏ; Platform thay thế. CL cần cl_feed trước khi hủy |
 | MBO | Không cần recorder riêng khi Platform đã ghi |
-| Nguồn data trả phí | Chỉ dùng nguồn miễn phí (DS GEX, ApexVol, Barchart); không mua MenthorQ/quantedOptions/Gexbot lúc này |
+| Nguồn data trả phí | Chỉ dùng nguồn miễn phí (DS GEX, ApexVol, Barchart); không mua MenthorQ/quantedOptions/Gexbot; không mua HB QuantFlow |
+| COT vàng | Không đi theo quỹ (OOS lỗ). Fade cực đoan chỉ theo dõi, chưa chấm điểm |
+| DCA đầu cơ vàng | Giãn cách theo chế độ biến động (bảng trong `07_vi_mo_va_dca.md`), tối đa 5 tầng, một dừng chung |
 | Giá trong tin | Luôn là giá CFD (MT5), không ngoặc, MUA/BÁN tiếng Việt |

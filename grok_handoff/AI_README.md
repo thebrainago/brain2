@@ -28,11 +28,13 @@ Bản sao: `E:\GrokWork\HANDOFF\`. Git: `thebrainago/brain2` nhánh `grok/handof
 | Gateway dữ liệu | `ws://127.0.0.1:9001/` (JSON-RPC); dữ liệu `C:\Users\DUNG\AppData\Local\FxaurumRithmic\` (TickDb, BarDb, FlowDb, OptionsDb→E) |
 | Hợp đồng đang dùng | `C:\GrokWork\roll\gc_active.json`; `roll\es_active.py`, `nq_active.py` |
 | Log phá IB | `C:\GrokWork\idx_alerts\ib_events.jsonl` |
+| Bộ lọc vĩ mô / DCA (LOG-ONLY) | `E:\GrokWork\macro_filter\latest.json`, `FOR_REPORT_1.txt`; tắt dòng: `C:\GrokWork\macro_filter\MACRO_OFF` |
+| Chi tiết vĩ mô + bảng DCA | `HANDOFF\07_vi_mo_va_dca.md` |
 | Công cụ RPC recorder | `E:\GrokWork\fxa_rec\fxa_rec_rpc.py` |
 | Helper lưu trữ E→D→C | `C:\GrokWork\common\storage_root.py` |
 | Sao lưu tick Sierra | `E:\GrokWork\sierra_archive_20261129` |
 | Backup thay đổi 29/11 | `C:\GrokWork\backup_20261129_*` (mỗi thư mục có rollback .ps1) |
-| Kill-switch | `C:\GrokWork\watch\EXT_RULES_OFF`, `C:\GrokWork\idx_alerts\IB_OFF`, `E:\GrokWork\mbo_data\STOP` |
+| Kill-switch | `C:\GrokWork\watch\EXT_RULES_OFF`, `C:\GrokWork\idx_alerts\IB_OFF`, `C:\GrokWork\macro_filter\MACRO_OFF`, `E:\GrokWork\mbo_data\STOP` |
 | Nhật ký bàn giao cũ (thời Sierra) | `C:\GrokWork\HANDOFF_XAU-System.md` |
 
 ## 4. Kiểm tra sức khoẻ (chỉ đọc)
