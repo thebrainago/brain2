@@ -1,0 +1,26 @@
+secrets/
+**/tg_config.json
+*.bak_vps
+*.bak_before_vps_mute
+logs/
+feeds/
+data/
+
+# runtime / secrets never commit
+**/tg_route.py
+**/tg_routes.json
+**/tg_sends.jsonl
+*.stub_vps
+*.log
+*.scid
+*.pid
+engine_state.json
+**/engine_state.json
+**/engine_alert_last.txt
+**/of15_state.json
+**/of15_status.json
+**/research_status.json
+engine_alerts.csv
+**/engine_alerts.csv
+**/engine_signals.csv
+**/engine_trades.json

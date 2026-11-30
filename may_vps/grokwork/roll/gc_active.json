@@ -1,0 +1,13 @@
+{
+ "active": "GCG7",
+ "prev": "GCZ6",
+ "scid": "C:\\GrokWork\\feeds\\GCG7.COMEX.scid",
+ "switched_at": "2026-11-27 18:15:21",
+ "reason": "cutoff 27/11 05:00",
+ "vol": {
+  "day": "2026-11-26",
+  "GCZ6": 3991.0,
+  "GCG7": 70917.0
+ },
+ "backup": "C:\\GrokWork\\backup_20261127_181521_gcroll_switch"
+}

@@ -1,0 +1,73 @@
+{
+  "scid": "C:\\GrokWork\\feeds\\GCG7.COMEX.scid",
+  "symbol": "GCG7.COMEX",
+  "price_divisor": 10.0,
+  "tick": 0.1,
+  "bar_minutes": 5,
+  "days_back": 6,
+  "interval_sec": 5,
+  "imb_ratio": 3.0,
+  "imb_min_vol": 10,
+  "stack_levels": 3,
+  "big_trade_min": 20,
+  "abs_vol_mult": 1.8,
+  "abs_delta_frac": 0.15,
+  "level_ticks": 15,
+  "wall_ticks": 30,
+  "sig_window_min": 15,
+  "ib_london": [
+    "14:00",
+    "15:00"
+  ],
+  "ib_ny": [
+    "20:30",
+    "21:30"
+  ],
+  "london_start": "14:00",
+  "ny_start": "20:30",
+  "walls_file": "C:\\GrokWork\\walls.txt",
+  "state_file": "C:\\GrokWork\\shadow_v13\\GC\\engine_state.json",
+  "signals_csv": "C:\\GrokWork\\shadow_v13\\GC\\engine_signals.csv",
+  "levels_file": "C:\\GrokWork\\shadow_v13\\GC\\engine_levels.txt",
+  "alerts_csv": "C:\\GrokWork\\shadow_v13\\GC\\engine_alerts.csv",
+  "alert_min_score": 4,
+  "alert_zone_ticks": 30,
+  "alert_cooldown_min": 20,
+  "ib_london_tz": [
+    "Europe/London",
+    "08:00",
+    "09:00"
+  ],
+  "ib_ny_tz": [
+    "America/New_York",
+    "09:30",
+    "10:30"
+  ],
+  "alert_window": [
+    "14:00",
+    "20:00"
+  ],
+  "sl_buffer_pts": 1,
+  "sl_min_pts": 3,
+  "sl_max_pts": 10,
+  "tp_r": 2,
+  "c_enabled": true,
+  "c_ib_break_min": 60,
+  "tick_data_from": "2026-11-16 13:35:48",
+  "walls_history_dir": "",
+  "cfd_basis_default": 2,
+  "mon_enabled": true,
+  "trades_file": "C:\\GrokWork\\shadow_v13\\GC\\engine_trades.json",
+  "trade_events_csv": "C:\\GrokWork\\shadow_v13\\GC\\engine_trade_events.csv",
+  "mon_time_stop_min": 30,
+  "mon_max_min": 180,
+  "mon_rate_min": 5,
+  "mon_delta_frac": 0.15,
+  "mon_backfill_hours": 3,
+  "mon_push_max_age_sec": 600,
+  "mon_cut_as_warning": true,
+  "add_enabled": true,
+  "add_zone_ticks": 60,
+  "add_max_per_parent": 2,
+  "add_gap_min": 2
+}
