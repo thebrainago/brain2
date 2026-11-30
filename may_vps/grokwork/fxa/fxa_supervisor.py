@@ -11,7 +11,7 @@ except Exception: pass
 DIR = r"C:\GrokWork\fxa"; LOG = DIR + r"\supervisor.log"; ST = DIR + r"\supervisor_state.json"; STOP = DIR + r"\SUPERVISOR_STOP"
 ENG = r"C:\GrokWork\engine_state.json"; FXA = r"C:\GrokWork\fxa_levels.json"
 MBO_ST = r"C:\GrokWork\data\mbo_data\mbo_rec_status.json"; FLOW = r"C:\GrokWork\data\fxa_flow\recent.json"
-TASKS = {"XAU-FxaLevels": r"\fxa\fxa_levels.py", "XAU-FxaFlowWatch": r"\fxa\fxa_flow_watch.py", "XAU-MboRecorder": r"\mbo_recorder\mbo_rec.py"}
+TASKS = {"VPS-FxaLevels": r"\fxa\fxa_levels.py"}
 STOPS = {"XAU-MboRecorder": r"C:\GrokWork\data\mbo_data\STOP"}
 ABSENT_MIN = 3; MAX_PER_H = 4; OPT_MAX = 30; FEED_MAX = 10
 # CME dong cua dac biet (gio VN): le Ta on, Giang sinh, Nam moi
@@ -63,9 +63,13 @@ def procs():
         capture_output=True, text=True, timeout=60, creationflags=0x08000000).stdout
     return [ln.split("|", 1) for ln in out.splitlines() if "|" in ln]
 def running(pl, sub): return any(sub.lower() in (cl or "").lower() for _, cl in pl)
+START = {
+    "VPS-FxaLevels": (r"C:\Program Files\Python312\pythonw.exe", r"C:\GrokWork\fxa\fxa_levels.py", r"C:\GrokWork\fxa"),
+}
 def start_task(name):
-    subprocess.run(["powershell", "-NoProfile", "-Command", "Start-ScheduledTask -TaskName '%s'" % name],
-                   capture_output=True, text=True, timeout=60, creationflags=0x08000000)
+    # Launch pythonw directly (VPS has no XAU-* scheduled tasks). Never starts MBO, AutoOpen, NQ, BTC.
+    exe, script, cwd = START[name]
+    subprocess.Popen([exe, script], cwd=cwd, creationflags=0x08000000)
 
 def ages(t):
     a = {}
@@ -81,14 +85,15 @@ def ages(t):
     except Exception: a["flow"] = 9999
     return a, st.get("opt_last_ok")
 
-LBL = {"options": ("mức options vàng", OPT_MAX), "mbo": ("dữ liệu MBO", FEED_MAX), "flow": ("order-flow FlowWatch", FEED_MAX)}
+LBL = {"options": ("mức options vàng", OPT_MAX)}  # VPS: no MBO/FlowWatch alerts
 
 def send_system(text, dry):
     if dry: print("[DRY system]", text); return True
     try:
         sys.path.insert(0, r"C:\GrokWork\common"); import tg_route
         ok, info = tg_route.send("system", text, kind="system")
-        log("sent system ok=%s" % ok); return ok
+        _info = str(info).replace("\n", " ")[:80]
+        log("sent system ok=%s info=%s" % (ok, _info)); return ok
     except Exception as e:
         log("send_err %s" % type(e).__name__); return False
 

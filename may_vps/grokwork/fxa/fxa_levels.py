@@ -688,6 +688,73 @@ def append_hist(report):
     except Exception as e:
         log("hist_append_fail %s" % e)
 
+
+def _fmt_gex(x):
+    try:
+        x = float(x)
+    except Exception:
+        return ""
+    ax = abs(x)
+    if ax >= 1e9:
+        return "%+.2fB" % (x / 1e9)
+    if ax >= 1e6:
+        return "%+.2fM" % (x / 1e6)
+    if ax >= 1e3:
+        return "%+.2fK" % (x / 1e3)
+    return "%+.0f" % x
+
+def write_walls_txt(report):
+    """Refresh C:\\GrokWork\\walls.txt from the live GC fxa_levels snapshot (VPS).
+    walls.txt on the home PC is a manual OTL/FlashAlpha "1" file and was stale since 20/11;
+    the engine also falls back to fxa_levels.json when walls are older than 36h. Writing
+    this file lets wall_near / scoring use current GEX walls. Source field has no commas.
+    """
+    gc = ((report or {}).get("symbols") or {}).get("GC") or {}
+    if not gc.get("ok") or not gc.get("gex_available"):
+        log("walls_txt skip gc ok=%s gex=%s" % (gc.get("ok"), gc.get("gex_available")))
+        return
+    ts = (report.get("updated_local") or now_iso()).replace("T", " ")
+    if len(ts) > 19:
+        ts = ts[:19]
+    spot = gc.get("spot") or gc.get("front_spot")
+    net = None
+    try:
+        if gc.get("call_wall_gex") is not None and gc.get("put_wall_gex") is not None:
+            net = float(gc["call_wall_gex"]) + float(gc["put_wall_gex"])
+    except Exception:
+        net = None
+    net_s = ("NetGEX %s FXA wall-gex" % _fmt_gex(net)) if net is not None else "NetGEX n/a"
+    hdr = "# FXA Data %s UTC+7 | GC %s | %s | source FXAURUM | gia GC" % (
+        ts, ("%.2f" % float(spot)) if spot is not None else "n/a", net_s
+    )
+    rows = [hdr]
+    def add(typ, price, strength, src):
+        if price is None:
+            return
+        src = str(src).replace(",", " ")
+        rows.append("%s,%s,%s,%s" % (typ, price, strength, src))
+    add("CALLWALL", gc.get("call_wall"), "medium", "FXA call GEX %s" % _fmt_gex(gc.get("call_wall_gex")))
+    add("PUTWALL", gc.get("put_wall"), "medium", "FXA put GEX %s" % _fmt_gex(gc.get("put_wall_gex")))
+    add("MAXPAIN", gc.get("max_pain"), "medium", "FXA max pain")
+    add("GAMMAFLIP", None if gc.get("gamma_flip") is None else round(float(gc["gamma_flip"]), 2), "medium", "FXA gamma flip")
+    text = "\n".join(rows) + "\n"
+    dest = Path(r"C:\GrokWork\walls.txt")
+    hist_dir = Path(r"C:\GrokWork\walls_history")
+    try:
+        hist_dir.mkdir(parents=True, exist_ok=True)
+        tmp = dest.with_suffix(".tmp")
+        tmp.write_text(text, encoding="utf-8")
+        os.replace(tmp, dest)
+        stamp = ts.replace(":", "").replace("-", "").replace(" ", "_")[:13]
+        snap = hist_dir / ("walls_%s.txt" % stamp)
+        if not snap.exists():
+            snap.write_text(text, encoding="utf-8")
+        log("walls_txt wrote cw=%s pw=%s mp=%s flip=%s net=%s" % (
+            gc.get("call_wall"), gc.get("put_wall"), gc.get("max_pain"), gc.get("gamma_flip"), net_s
+        ))
+    except Exception as e:
+        log("walls_txt_fail %s" % e)
+
 def write_report(report):
     text = json.dumps(report, ensure_ascii=False, indent=2, default=str)
     for path in (OUT, OUT_E):
@@ -699,6 +766,7 @@ def write_report(report):
         except Exception as e:
             log("write_fail %s %s" % (path, e))
     append_hist(report)
+    write_walls_txt(report)
 
 async def main():
     set_below_normal()
