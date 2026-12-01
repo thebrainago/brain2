@@ -1,8 +1,57 @@
 {
- "comment": "VPS 01/12/2026. Thanh phan Telegram do tele_watch.ps1 canh (5 phut/lan). enabled=false -> khong bat lai. Thu tu = uu tien bat.",
+ "comment": "VPS 01/12/2026. Thanh phan Telegram do tele_watch.ps1 canh (5 phut/lan). enabled=false -> khong bat lai. Thu tu = uu tien bat. 01/12 10:00: them feed/engine/fxa/shadow (task Boot+Logon chua tung chay vi process duoc bat tay luc cai).",
  "min_free_mb": 300,
  "max_commit_pct": 93,
  "components": [
+  {
+   "name": "gcfeed",
+   "task": "VPS-GcFeed",
+   "script": "C:\\GrokWork\\roll\\gc_feed.py",
+   "enabled": true,
+   "note": "dong co/feed - chi bat lai khi khong co process chay script nay"
+  },
+  {
+   "name": "esfeed",
+   "task": "VPS-EsFeed",
+   "script": "C:\\GrokWork\\roll\\es_feed.py",
+   "enabled": true,
+   "note": "dong co/feed - chi bat lai khi khong co process chay script nay"
+  },
+  {
+   "name": "xauengine",
+   "task": "VPS-XauEngine",
+   "script": "C:\\GrokWork\\engine\\xau_engine.py",
+   "enabled": true,
+   "note": "dong co/feed - chi bat lai khi khong co process chay script nay"
+  },
+  {
+   "name": "idxengine",
+   "task": "VPS-IdxEngine",
+   "script": "C:\\GrokWork\\engine_ES\\idx_engine.py",
+   "enabled": true,
+   "note": "dong co/feed - chi bat lai khi khong co process chay script nay"
+  },
+  {
+   "name": "fxasup",
+   "task": "VPS-FxaSupervisor",
+   "script": "C:\\GrokWork\\fxa\\fxa_supervisor.py",
+   "enabled": true,
+   "note": "dong co/feed - chi bat lai khi khong co process chay script nay"
+  },
+  {
+   "name": "shadow_gc",
+   "task": "VPS-Shadow13-GC",
+   "script": "C:\\GrokWork\\shadow_v13\\GC\\shadow_engine.py",
+   "enabled": true,
+   "note": "dong co/feed - chi bat lai khi khong co process chay script nay"
+  },
+  {
+   "name": "shadow_es",
+   "task": "VPS-Shadow13-ES",
+   "script": "C:\\GrokWork\\shadow_v13\\ES\\shadow_engine.py",
+   "enabled": true,
+   "note": "dong co/feed - chi bat lai khi khong co process chay script nay"
+  },
   {
    "name": "cfd",
    "task": "VPS-CfdQuotes",

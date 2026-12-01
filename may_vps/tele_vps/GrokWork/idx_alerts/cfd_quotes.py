@@ -35,7 +35,12 @@ def log(m):
 def jsave(p, o):
     tmp = p + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f: json.dump(o, f, ensure_ascii=False, indent=1, default=str)
-    os.replace(tmp, p)
+    for _i in range(5):   # VPS 01/12: file dang bi doc (Windows khoa) -> thu lai, tranh PermissionError
+        try:
+            os.replace(tmp, p); break
+        except PermissionError:
+            if _i == 4: raise
+            time.sleep(0.1 * (_i + 1))
 
 def demo_running():
     try:
