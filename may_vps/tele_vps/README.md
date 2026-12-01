@@ -16,6 +16,14 @@ Các phần Telegram của Hệ 29/11 chạy trên VPS demo, chỉnh từ bản 
 - Bản đầy đủ của tin, gồm cả dòng máy cho EA/demo, chỉ ghi vào `C:\GrokWork\common\tg_full.jsonl`.
 - Tin bias trước phiên được gộp vào tin vùng.
 
+### Trình bày (cập nhật 09:00)
+- Các vùng cùng phía cách nhau khoảng 3 giá được gộp thành một dải; SL lấy SL ngoài cùng. Mỗi phía tối đa 2 dòng, tổng tối đa 3 dòng.
+- TP hiển thị là mức đối diện gần nhất cách ít nhất 1 lần SL, hoặc TP1 của engine, lấy mức gần hơn. Nếu không có mức nào trong khoảng 4 lần SL thì hiện mục tiêu 2R. Số gốc của engine vẫn ghi trong tg_full.jsonl.
+- Mức "đứng ngoài" luôn nằm ngoài SL xa nhất của phía ưu tiên.
+- Vùng ưu tiên cách giá quá 25 giá thì không được làm ưu tiên và không hiện.
+- Tin quản lý lệnh của av2 (dời SL, đóng, cảnh báo, hủy) được viết lại thành một dòng tiêu đề và một dòng 👉. Tin "giữ lệnh" chỉ ghi vào file.
+- Dòng 🔎 vĩ mô không ra kênh; macro_filter chỉ ghi log, chạy lúc 05:30 và 13:00 qua task VPS-MacroFilter (`install_macro.ps1`).
+
 ## Thành phần
 | Thư mục | Việc | Task |
 |---|---|---|
@@ -25,6 +33,8 @@ Các phần Telegram của Hệ 29/11 chạy trên VPS demo, chỉnh từ bản 
 | zonewatch, watch | Cảnh báo chạm vùng và tín hiệu bất ngờ cho XAU | VPS-ZoneWatch, VPS-WatchdogXau |
 | idx_alerts/idx_watchdog.py | Cảnh báo cho US500 | VPS-IdxAlerts |
 | alerts_v2 | Tin đổi bias | VPS-Av2Daemon |
-| macro_filter, sysentry | Có sẵn nhưng chưa bật | — |
+| macro_filter | Chỉ ghi log | VPS-MacroFilter |
+| sysentry | Chỉ xem trước, không có đường gửi. Chưa bật: chạy thử chiếm 157 MB, commit lên 89,1%, RAM trống còn 346 MB | — |
+| common/tele_watch.ps1 | 5 phút một lần bật lại thành phần bị tắt, chỉ khi RAM còn trống từ 300 MB và commit không quá 93% | VPS-TeleWatch |
 
 Cài đặt: chạy `tele_deploy.ps1` để chép file, có sao lưu sẵn. `install_tele.ps1 -Only <tên>` đăng ký task chạy khi đăng nhập; mỗi lần gọi chỉ một tên. `install_snap.ps1` đăng ký 6 task tin trước phiên. `tools/patch_vps.py` tạo lại các bản vá từ code máy nhà.

@@ -624,7 +624,8 @@ def fmt_demo(demo, asset, test=False):
         pass
     return lines
 
-def build_message(asset, test=False):
+def build_full(asset, test=False):
+    """Ban day du cu (moc, lenh lon, quet, tuong, demo) - chi ghi file out/, khong gui kenh."""
     nd = 1 if asset == "XAU" else 2
     fut_name = "GCG7" if asset == "XAU" else "ESZ6"
     cfd_name = "XAUUSDm" if asset == "XAU" else "US500m"
@@ -709,6 +710,41 @@ def build_message(asset, test=False):
     text = "\n".join(lines)
     # no parentheses by construction; strip any that slipped in
     text = text.replace("(", "").replace(")", "")
+    return text, demo, bs
+
+def zone_plan(asset):
+    """Ke hoach vung tinh lai luc chay, cung cach tin truoc phien (khong ghi plan.json)."""
+    for p in (os.path.join(BASE, "zone_snapshot"), os.path.join(BASE, "zonewatch"), IDX, COMMON, os.path.join(BASE, "roll")):
+        if p not in sys.path: sys.path.append(p)
+    t = now(); hm = t.hour * 60 + t.minute
+    sess = "asia" if 390 <= hm < 840 else ("eu" if 840 <= hm < 1170 else "us")
+    if asset == "XAU":
+        import zone_snapshot as Z, msgfmt as MZ
+        eng = MZ.jload(MZ.ENGINE_STATE, None)
+        return Z.render(sess, t, eng)[3] if eng else None
+    import idx_zone_snapshot as IZ, idx_msgfmt as MI
+    g_ = IZ.load_cfg(); cfg = IZ.load_sym("ES"); eng = IZ.load_eng(g_, cfg)
+    title = {"asia": "PHIÊN Á", "eu": "PHIÊN ÂU", "us": "PHIÊN MỸ"}[sess]
+    return MI.render_session(cfg, g_, sess, title, t, eng)[3] if eng else None
+
+def build_message(asset, test=False):
+    """01/12 lenh anh: tin ra kenh NGAN - chi vung gia CFD + 1 dong 👉 (common\\short_msg.plan_text).
+    Ban day du ghi out/*_full_*.txt."""
+    full, demo, bs = build_full(asset, test=test)
+    try: write_out(asset, full, "full")
+    except Exception: pass
+    if COMMON not in sys.path: sys.path.insert(0, COMMON)
+    import short_msg as SM
+    try:
+        plan = zone_plan(asset)
+    except Exception:
+        log("zone_plan %s loi %s" % (asset, traceback.format_exc()[-300:])); plan = None
+    if plan:
+        text = SM.plan_text(asset, plan, label="báo cáo sáng")
+    else:
+        text = "📊 %s · báo cáo sáng · %s\nKHÔNG CÓ dữ liệu giá mới\n\n👉 Đứng ngoài, chờ tin vùng phiên tiếp theo" % (SM.NAME[asset], now().strftime("%H:%M"))
+    if test:
+        text = "TIN THỬ\n" + text
     return text, demo, bs
 
 def send_text(symbol, text, dry=False):

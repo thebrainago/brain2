@@ -9,7 +9,7 @@
    "script": "C:\\GrokWork\\idx_alerts\\cfd_quotes.py",
    "status": "C:\\GrokWork\\idx_alerts\\mt5_quotes.json",
    "stale_s": 120,
-   "enabled": false,
+   "enabled": true,
    "fresh_alive_s": 30,
    "note": "binh thuong he_run (he_2911) ghi mt5_quotes.json; script rieng chi chay khi file cu > 30 s"
   },
@@ -19,7 +19,7 @@
    "script": "C:\\GrokWork\\tg_cmd\\tg_cmd.py",
    "status": "C:\\GrokWork\\tg_cmd\\tg_cmd_state.json",
    "stale_s": 900,
-   "enabled": false
+   "enabled": true
   },
   {
    "name": "zonewatch",
@@ -27,7 +27,7 @@
    "script": "C:\\GrokWork\\zonewatch\\zonewatch.py",
    "status": "C:\\GrokWork\\zonewatch\\zonewatch_status.json",
    "stale_s": 600,
-   "enabled": false
+   "enabled": true
   },
   {
    "name": "watchdog",
@@ -35,7 +35,7 @@
    "script": "C:\\GrokWork\\watch\\watchdog.py",
    "status": "C:\\GrokWork\\watch\\status.json",
    "stale_s": 900,
-   "enabled": false
+   "enabled": true
   },
   {
    "name": "idx",
@@ -43,7 +43,7 @@
    "script": "C:\\GrokWork\\idx_alerts\\idx_watchdog.py",
    "status": "C:\\GrokWork\\idx_alerts\\status.json",
    "stale_s": 600,
-   "enabled": false
+   "enabled": true
   },
   {
    "name": "av2",
@@ -51,7 +51,7 @@
    "script": "C:\\GrokWork\\alerts_v2\\av2_daemon.py",
    "status": "C:\\GrokWork\\alerts_v2\\state\\heartbeat.json",
    "stale_s": 600,
-   "enabled": false
+   "enabled": true
   },
   {
    "name": "sysentry",

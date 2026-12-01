@@ -61,39 +61,113 @@ def log_full(sym, family, full, short):
 def no_cfd(sym, hm, what="vùng"):
     return _b("📊 %s · %s\nKHÔNG CÓ giá CFD Exness lúc này\n👉 Đứng ngoài, chưa vào lệnh theo %s" % (NAME[canon(sym)], hm, what))
 
-def _zl(z, b):
-    t = "%s %s %s" % (icon(z["side"]), word(z["side"]), rng(z["lo"] - b, z["hi"] - b))
-    if z.get("sl") is not None: t += " · SL " + r(z["sl"] - b)
-    if z.get("tp") is not None: t += " · TP " + r(z["tp"] - b)
+MERGE_PTS = {"XAU": 3.5, "US500": 3.5}   # gop vung cung phia cach nhau khoang 3 gia
+ENG = {"XAU": r"C:\GrokWork\engine_state.json", "US500": r"C:\GrokWork\engine_ES\engine_state.json"}
+
+def eng_levels(sym):
+    """Muc cau truc trong ngay tu engine (gia futures): cao/thap, VWAP, POC, VAH/VAL hom nay va hom truoc."""
+    e = _j(ENG[canon(sym)]) or {}; out = []
+    for k in ("today", "prior_day"):
+        d = e.get(k) or {}
+        for f in ("high", "low", "poc", "vah", "val", "vwap"):
+            try:
+                if d.get(f) is not None: out.append(float(d[f]))
+            except Exception: pass
+    return out
+FAR_PTS = {"XAU": 25.0, "US500": 25.0}   # vung uu tien xa hon muc nay -> bo uu tien
+TP_MAX_R = 4.0                          # TP xa hon 4 lan SL -> hien muc gan hon
+
+def _risk(g):
+    m = (g["lo"] + g["hi"]) / 2.0
+    if g.get("sl") is None: return None
+    return max(0.5, (g["sl"] - m) if g["side"] == "sell" else (m - g["sl"]))
+
+def near_tp(side, lo, hi, sl, tp, levels, max_r=TP_MAX_R):
+    """TP hien = muc doi dien gan nhat co y nghia (>= 1 lan SL) hoac TP1 engine, lay cai gan hon.
+    Chi trinh bay - so cua engine giu nguyen trong tg_full.jsonl."""
+    m = (lo + hi) / 2.0
+    risk = None if sl is None else max(0.5, (sl - m) if side == "sell" else (m - sl))
+    if risk is None: return tp
+    if side == "sell": c = [x for x in levels if x <= lo - risk]
+    else: c = [x for x in levels if x >= hi + risk]
+    if tp is not None and ((side == "sell" and tp < m) or (side == "buy" and tp > m)): c.append(tp)
+    if not c: return tp
+    best = min(c, key=lambda x: abs(x - m))
+    if abs(best - m) > max_r * risk:   # khong co muc nao trong 4R -> muc tieu 2R
+        best = m - 2 * risk if side == "sell" else m + 2 * risk
+    return best
+
+def groups(plan, b, P, sides=("sell", "buy"), sym="XAU"):
+    """Vung CFD da gop: cung phia, mep cach nhau <= MERGE_PTS -> 1 dai; SL = SL ngoai cung."""
+    mg = MERGE_PTS.get(canon(sym), 3.0); out = []
+    for side in sides:
+        zs = []
+        for z in plan.get("zones") or []:
+            if z.get("side") != side: continue
+            g = dict(side=side, lo=z["lo"] - b, hi=z["hi"] - b, sl=None if z.get("sl") is None else z["sl"] - b,
+                     tp=None if z.get("tp") is None else z["tp"] - b, star=z.get("kind") == "star")
+            mid = (g["lo"] + g["hi"]) / 2.0
+            if not g["star"] and ((side == "buy" and mid >= P) or (side == "sell" and mid <= P)): continue
+            zs.append(g)
+        zs.sort(key=lambda g: g["lo"]); cur = None
+        for g in zs:
+            if cur and g["lo"] - cur["hi"] <= mg:
+                cur["lo"] = min(cur["lo"], g["lo"]); cur["hi"] = max(cur["hi"], g["hi"]); cur["star"] = cur["star"] or g["star"]
+                if g["sl"] is not None:
+                    cur["sl"] = g["sl"] if cur["sl"] is None else (max(cur["sl"], g["sl"]) if side == "sell" else min(cur["sl"], g["sl"]))
+                cur["tps"].append(g["tp"])
+            else:
+                cur = dict(g, tps=[g["tp"]]); out.append(cur)
+    lv = sorted(set([x - b for x in (plan.get("levels") or []) + eng_levels(sym)] + [x["level"] - b for x in (plan.get("breaks") or []) if x.get("level") is not None]
+                    + [(g["lo"] + g["hi"]) / 2.0 for g in out]))
+    for g in out:
+        tps = [t for t in g.pop("tps") if t is not None]
+        if g["side"] == "sell": tps = [t for t in tps if t < g["lo"]]
+        else: tps = [t for t in tps if t > g["hi"]]
+        tp1 = (max(tps) if g["side"] == "sell" else min(tps)) if tps else None
+        opp = [x for x in lv if not (g["lo"] - 0.01 <= x <= g["hi"] + 0.01)]
+        g["tp"] = near_tp(g["side"], g["lo"], g["hi"], g["sl"], tp1, opp)
+    return out
+
+def _zl(g):
+    t = "%s %s %s" % (icon(g["side"]), word(g["side"]), rng(g["lo"], g["hi"]))
+    if g.get("sl") is not None: t += " · SL " + r(g["sl"])
+    if g.get("tp") is not None: t += " · TP " + r(g["tp"])
     return t
 
-def zone_lines(plan, b, P, sides=("sell", "buy"), star=True, max_z=3):
-    """-> (lines, star_zone_cfd|None). Moi vung 1 dong: emoji + MUA/BAN + vung gia CFD + SL/TP. Plan tinh theo futures, tru basis."""
-    zs = plan.get("zones") or []; out = []; st = None
-    s = next((z for z in zs if z.get("kind") == "star"), None) if star else None
-    if s and s.get("side") in sides:
-        st = dict(side=s["side"], lo=s["lo"] - b, hi=s["hi"] - b); out.append(_zl(s, b))
-    c = []
-    for z in zs:
-        if z is s or z.get("side") not in sides: continue
-        m = (z["lo"] + z["hi"]) / 2.0 - b
-        if (z["side"] == "buy" and m < P) or (z["side"] == "sell" and m > P): c.append((abs(m - P), z))
-    c.sort(key=lambda x: x[0])
-    for _, z in c:
-        if len(out) >= max_z: break
-        ln = _zl(z, b)
-        if ln not in out: out.append(ln)
-    return out, st
+def zone_lines(plan, b, P, sides=("sell", "buy"), star=True, max_z=3, sym="XAU"):
+    """-> (lines, nhom_uu_tien|None, tat_ca_nhom). Moi dong 1 vung, toi da 2 dong moi phia, 3 dong tong."""
+    G = groups(plan, b, P, sides, sym)
+    st = next((g for g in G if g["star"]), None) if star else None
+    if st is not None:   # vung sao qua xa gia hien tai -> khong de lam vung uu tien, lay vung gan nhat
+        rk = _risk(st) or 3.0; d = abs((st["lo"] + st["hi"]) / 2.0 - P)
+        if d > max(8 * rk, FAR_PTS.get(canon(sym), 25.0)):
+            st["star"] = False
+            near = sorted(G, key=lambda g: abs((g["lo"] + g["hi"]) / 2.0 - P))
+            st = near[0] if near and abs((near[0]["lo"] + near[0]["hi"]) / 2.0 - P) <= max(8 * (_risk(near[0]) or 3.0), FAR_PTS.get(canon(sym), 25.0)) else None
+    rest = sorted([g for g in G if g is not st], key=lambda g: abs((g["lo"] + g["hi"]) / 2.0 - P))
+    pick = [st] if st else []
+    for g in rest:
+        if len(pick) >= max_z: break
+        if sum(1 for x in pick if x["side"] == g["side"]) >= 2: continue
+        if abs((g["lo"] + g["hi"]) / 2.0 - P) > max(8 * (_risk(g) or 3.0), FAR_PTS.get(canon(sym), 25.0)): continue
+        pick.append(g)
+    return [_zl(g) for g in pick], st, G
 
-def advice(plan, b, st):
+def advice(plan, b, st, G=None):
     if not st: return "👉 Chưa có vùng đẹp, chờ giá về các vùng trên rồi mới tính"
-    brk = plan.get("breaks") or []; w = word(st["side"]).lower(); z = rng(st["lo"], st["hi"])
+    G = G or [st]; brk = plan.get("breaks") or []; w = word(st["side"]).lower(); z = rng(st["lo"], st["hi"])
+    same = [g for g in G if g["side"] == st["side"]]
     if st["side"] == "sell":
-        lv = next((x["level"] for x in brk if x.get("dir") == "long"), None)
-        tail = ("vượt %s thì đứng ngoài" % r(lv - b)) if lv is not None else "giá vượt SL thì đứng ngoài"
+        outer = max([g["sl"] for g in same if g.get("sl") is not None] + [g["hi"] for g in same])
+        lv = [x["level"] - b for x in brk if x.get("dir") == "long" and x.get("level") is not None]
+        inv = max([outer] + [x for x in lv if x > outer])
+        tail = "vượt %s thì đứng ngoài" % r(inv)
     else:
-        lv = next((x["level"] for x in brk if x.get("dir") == "short"), None)
-        tail = ("thủng %s thì đứng ngoài" % r(lv - b)) if lv is not None else "giá thủng SL thì đứng ngoài"
+        outer = min([g["sl"] for g in same if g.get("sl") is not None] + [g["lo"] for g in same])
+        lv = [x["level"] - b for x in brk if x.get("dir") == "short" and x.get("level") is not None]
+        inv = min([outer] + [x for x in lv if x < outer])
+        tail = "thủng %s thì đứng ngoài" % r(inv)
     return "👉 Ưu tiên %s ở %s; %s" % (w, z, tail)
 
 def plan_text(sym, plan, label=None, now=None):
@@ -103,7 +177,7 @@ def plan_text(sym, plan, label=None, now=None):
     if px is None or b is None or not plan: return no_cfd(a, hm)
     lab = label or SESS.get(plan.get("session"), "")
     L = ["📊 %s · %s%s · giá %s" % (NAME[a], (lab + " · ") if lab else "", hm, r(px))]
-    zl, st = zone_lines(plan, b, px); L += zl[:3]; L.append(advice(plan, b, st))
+    zl, st, G = zone_lines(plan, b, px, sym=a); L += zl[:3]; L.append(advice(plan, b, st, G))
     return _b("\n".join(L))
 
 def fresh_plan(sym, max_min=15):
@@ -124,9 +198,9 @@ def flip_text(sym, text, direction):
     L = ["🔄 %s · đổi hướng sang %s · %s · giá %s" % (NAME[a], "GIẢM" if side == "sell" else "TĂNG", hm, r(px))]
     plan = _j(PLAN[a]); st = None
     if plan:
-        zl, st = zone_lines(plan, b, px, sides=(side,)); L += zl[:2]
+        zl, st, _G = zone_lines(plan, b, px, sides=(side,), sym=a); L += zl[:2]
         if not st and zl:
-            m = re.search(NUM + r"(?:–" + NUM + ")?", zl[0].split(" ", 2)[2]); st = dict(z=m.group(0) if m else None)
+            g0 = sorted(_G, key=lambda g: abs((g["lo"] + g["hi"]) / 2.0 - px))[0]; st = dict(lo=g0["lo"], hi=g0["hi"])
     z = (rng(st["lo"], st["hi"]) if st and "lo" in st else (st or {}).get("z"))
     if side == "sell":
         L.append("👉 Ưu tiên BÁN khi giá hồi lên %s; không MUA ngược" % z if z else "👉 Chỉ tìm lệnh BÁN, không MUA ngược")
@@ -138,7 +212,7 @@ def clean(text, max_lines=5):
     out = []
     for ln in str(text or "").splitlines():
         s = ln.strip()
-        if not s or s.startswith("🤖") or re.match(r"^[A-Z_]+\|", s) or s.count("|") >= 2: continue
+        if not s or s.startswith("🤖") or s.startswith("🔎") or re.match(r"^[A-Z_]+\|", s) or s.count("|") >= 2: continue
         if re.match(r"^(Nguồn|Tay:|Gốc |Basis|Bias v2|Lý do|Điểm \d)", s): continue
         if s in ("XAU", "US500", "NAS100"): continue
         s = re.sub(r"^v\d+\.\d+\s*\|\s*", "", s)
@@ -168,11 +242,47 @@ def signal_text(sym, text, family, direction=None):
     L = ["⚡ %s · %s %s · %s%s" % (NAME[a], kind, word(side), hm, (" · giá " + r(px)) if px else "")]
     t = "%s %s %s" % (icon(side), word(side), rng(lo, hi))
     if m_sl: t += " · SL " + r(m_sl.group(1).replace(",", "."))
-    if m_tp: t += " · TP " + r(m_tp.group(1).replace(",", "."))
+    if m_tp:
+        tpv = float(m_tp.group(1).replace(",", "."))
+        try:
+            p_ = fresh_plan(a, 240); _, b_ = quote(a)
+            if p_ and b_ is not None and m_sl:
+                lv = [x - b_ for x in (p_.get("levels") or []) + eng_levels(a)] + [(z["lo"] + z["hi"]) / 2.0 - b_ for z in p_.get("zones") or []]
+                lv = [x for x in lv if not (lo - 0.01 <= x <= hi + 0.01)]
+                tpv = near_tp(side, lo, hi, float(m_sl.group(1).replace(",", ".")), tpv, lv)
+        except Exception: pass
+        t += " · TP " + r(tpv)
     L.append(t)
     L.append("👉 %s quanh %s khi nến M5 xác nhận; sai thì cắt ở SL" % (word(side).capitalize(), rng(lo, hi)) if m_sl
              else "👉 %s quanh %s khi nến M5 xác nhận" % (word(side).capitalize(), rng(lo, hi)))
     return _b("\n".join(L))
+
+def follow_text(sym, text):
+    """Tin quan ly lenh cua av2 (DOI SL / DONG / CANH BAO / GIU / HUY) -> 1 dong tieu de + 👉 viec lam. None = khong gui."""
+    a = canon(sym); hm = dt.datetime.now().strftime("%H:%M"); t = str(text or ""); px, _ = quote(a)
+    side = "BÁN" if re.search(r"\bBÁN\b", t) else ("MUA" if re.search(r"\bMUA\b", t) else "")
+    gp = (" · giá " + r(px)) if px else ""
+    def num(rx):
+        m = re.search(rx, t); return r(m.group(1).replace(",", ".")) if m else None
+    if "DỜI SL" in t:
+        nsl = num(r"SL\s+" + NUM + r"\s*→\s*(" + NUM + ")"); tp = num(r"TP giữ\s+(" + NUM + ")")
+        L = ["🔄 %s · lệnh %s đang lãi · %s%s" % (NAME[a], side, hm, gp),
+             "👉 Dời SL về %s hòa vốn%s; muốn khóa lãi thì chốt một nửa" % (nsl or "giá vào", (", giữ TP " + tp) if tp else "")]
+    elif "chạm TP" in t:
+        L = ["✅ %s · lệnh %s chạm TP %s · %s%s" % (NAME[a], side, num(r"chạm TP\s+(" + NUM + ")") or "", hm, gp), "👉 Chốt lời, đóng lệnh"]
+    elif "chạm SL" in t:
+        L = ["❌ %s · lệnh %s chạm SL %s · %s%s" % (NAME[a], side, num(r"chạm SL\s+(" + NUM + ")") or "", hm, gp), "👉 Đóng lệnh, không vào lại vùng này ngay"]
+    elif "hết thời gian" in t or "cắt sớm" in t:
+        L = ["⏱ %s · lệnh %s hết thời gian chờ · %s%s" % (NAME[a], side, hm, gp), "👉 Chưa lãi thì đóng; đang lãi thì dời SL về hòa vốn"]
+    elif "CẢNH BÁO" in t:
+        L = ["⚠️ %s · lệnh %s: lực ngược chiều · %s%s" % (NAME[a], side, hm, gp),
+             "👉 Giữ SL %s, không vào thêm, có thể chốt một phần" % (num(r"giữ SL\s+(" + NUM + ")") or "cũ")]
+    elif "HỦY" in t:
+        z = num(r"bỏ vùng\s+(" + NUM + ")")
+        L = ["⚪ %s · bỏ vùng %s%s · %s" % (NAME[a], side, (" " + z) if z else "", hm), "👉 Không vào vùng này nữa"]
+    else:
+        return None   # GIU va loai khac: chi ghi file
+    return "\n".join(L)
 
 def shorten(res, orig_text=""):
     """Hook cuoi alert_fmt.render. Khong gui -> giu nguyen. Moi loi -> giu ban cu da lam sach."""
@@ -191,6 +301,13 @@ def shorten(res, orig_text=""):
             p = fresh_plan(sym); new = plan_text(sym, p) if p else clean(full, 5)
         elif fam == "bias_change" or kind == "v2_flip":
             new = flip_text(sym, full, res.get("dir"))
+        elif kind == "v2_follow":
+            new = follow_text(sym, full)
+            if new is None: res["action"] = "block"; res["reason"] = "short_msg: tin giữ lệnh chỉ ghi file"
+        elif kind in ("v2_neutral", "v2_resume"):
+            h = full.splitlines()[0] if full else ""
+            d = None if kind == "v2_neutral" else ("short" if re.search(r"GIẢM|BÁN|🔴", h) else ("long" if re.search(r"TĂNG|MUA|🟢", h) else None))
+            new = flip_text(sym, full, d)
         elif kind == "v2_daily":
             new = clean(full, 40)
         elif fam in ("system", "status"):

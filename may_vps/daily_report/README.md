@@ -39,3 +39,7 @@ Không khởi động thêm tiến trình nếu RAM trống dưới 350 MB hoặ
 ## Gỡ
 
 `Unregister-ScheduledTask -TaskName HE-DailyReport,HE-DailyReport-Watch -Confirm:$false`
+
+
+## 01/12 09:00 — tin ngắn
+Tin ra kênh giờ chỉ gồm vùng giá CFD và một dòng 👉, dựng bằng `C:\GrokWork\common\short_msg.py` (`plan_text`). Kế hoạch vùng được tính lại lúc chạy, giống tin trước phiên, và không ghi plan.json. Bản đầy đủ cũ (mốc, lệnh lớn, quét, tường, demo) chỉ ghi vào `out/*_full_*.txt`.

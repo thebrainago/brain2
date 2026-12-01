@@ -12,7 +12,7 @@ from he_systems import SYSTEMS
 import he_cfd as C
 REF_USD = 100.0
 NGHI_LE = "2026.12.25,2027.01.01,2027.01.18,2027.02.15"   # ngay le My sap toi (gio server Exness = UTC)
-KHOA_GIO_UTC = 19   # = 21:00 gio server XM (Europe/Athens, UTC+2 mua dong) trong research -> Exness GMT+0 la 19
+KHOA_GIO_UTC = 19   # = 21:00 gio server XM = 14:00 gio New York mua dong. EA r5L tu lui 1 gio khi New York dang DST (InpTuanKhoaTheoNY=true) -> luon 14:00 New York
 
 def rnd(v, step, vmin):
     x = round(round(v / step) * step, 8)

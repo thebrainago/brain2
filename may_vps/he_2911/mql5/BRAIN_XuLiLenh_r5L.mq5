@@ -96,6 +96,7 @@ input int             InpGioCamDen    = 2;         // ... den gio nay (cam tu <=
 input double          InpSpreadMaxGia = 0;         // khong mo lenh khi spread > X (GIA); 0 = tat
 input group "R5 KHOA CUOI TUAN (hedge-lock, mac dinh TAT)"
 input int             InpTuanKhoaGio  = 0;         // >0: tu gio server nay thu Sau (va truoc/trong ngay le) -> mo lenh W nguoc chieu = vi the rong cua ro; dong khi het cua so; cam mo ro/nhoi trong cua so
+input bool            InpTuanKhoaTheoNY = true;    // true: InpTuanKhoaGio la gio UTC mua dong; khi New York dang gio mua he (DST My) tu lui 1 gio = cung 14:00 gio New York
 input string          InpNghiLe       = "";        // ngay le (gio server) dang YYYY.MM.DD, cach nhau dau ; (vd 2026.07.03;2026.09.07;2026.11.26)
 input group "LOC CHE DO / TRANH TIN (03/11/2026, mac dinh TAT)"
 input double          InpAdxMin       = 0;         // chi mo ro moi khi ADX14(InpTF) >= X (0 = tat) - loc xu huong
@@ -262,15 +263,40 @@ bool GioCam()
    return d.hour >= InpGioCamTu || d.hour < InpGioCamDen;       // vong qua 0h, vd 23 -> 2
 }
 
+// DST My: tu 2:00 Chu nhat thu 2 thang 3 den 2:00 Chu nhat thu 1 thang 11 gio New York. Gio server Exness = UTC.
+bool NewYorkDST(datetime t)
+{
+   MqlDateTime d; TimeToStruct(t, d);
+   if(d.mon < 3 || d.mon > 11) return false;
+   if(d.mon > 3 && d.mon < 11) return true;
+   MqlDateTime f = d; f.day = 1; f.hour = 0; f.min = 0; f.sec = 0;
+   MqlDateTime w; TimeToStruct(StructToTime(f), w);
+   int sun1 = 1 + (7 - w.day_of_week) % 7;               // Chu nhat dau tien cua thang
+   if(d.mon == 3)
+   {
+      int sun2 = sun1 + 7;                                 // 2:00 EST = 07:00 UTC
+      return (d.day > sun2) || (d.day == sun2 && d.hour >= 7);
+   }
+   return (d.day < sun1) || (d.day == sun1 && d.hour < 6); // thang 11: 2:00 EDT = 06:00 UTC
+}
+
+int GioKhoaTuan()
+{
+   if(InpTuanKhoaGio <= 0) return 0;
+   if(InpTuanKhoaTheoNY && NewYorkDST(TimeCurrent())) return InpTuanKhoaGio - 1;
+   return InpTuanKhoaGio;
+}
+
 bool TrongCuaSoTuan()
 {
    if(InpTuanKhoaGio <= 0) return false;
+   int gk = GioKhoaTuan();
    MqlDateTime d; TimeToStruct(TimeCurrent(), d);
-   if(d.day_of_week == 5 && d.hour >= InpTuanKhoaGio) return true;
+   if(d.day_of_week == 5 && d.hour >= gk) return true;
    if(InpNghiLe != "")
    {
       if(StringFind(InpNghiLe, StringFormat("%04d.%02d.%02d", d.year, d.mon, d.day)) >= 0) return true;
-      if(d.hour >= InpTuanKhoaGio)
+      if(d.hour >= gk)
       {
          MqlDateTime e; TimeToStruct(TimeCurrent() + 86400, e);
          if(StringFind(InpNghiLe, StringFormat("%04d.%02d.%02d", e.year, e.mon, e.day)) >= 0) return true;
