@@ -34,6 +34,13 @@ Các phần Telegram của Hệ 29/11 chạy trên VPS demo, chỉnh từ bản 
    - Lật quá 2 lần trong 4 giờ thì chuyển sang đứng ngoài.
    - Bỏ luật "chop" theo từng 15 giây và luật dải ATR.
 
+### Dòng vĩ mô (09:21)
+Tin kế hoạch phiên, tin trả lời "1" và báo cáo 07:30 có thêm một dòng thông tin, đặt trước dòng 👉:
+- Vàng: `Vĩ mô nghiêng MUA · biên độ cao GVZ 32 · ngày chạy khoảng 73 giá · bước DCA khoảng 36–55`
+- SP500: `Vĩ mô tuần nghiêng BÁN · VIX 24 biên độ cao · bước DCA khoảng 38`
+
+Dòng này đọc `latest.json` do `macro_filter` (bản cuối theo HANDOFF 07) ghi ra. Dữ liệu cũ hơn 36 giờ hoặc có file `MACRO_OFF` thì bỏ dòng. Dòng này không đổi vùng, không chặn tin, không tính điểm.
+
 ## Thành phần
 | Thư mục | Việc | Task |
 |---|---|---|

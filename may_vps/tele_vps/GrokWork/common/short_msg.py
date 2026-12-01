@@ -172,6 +172,52 @@ def advice(plan, b, st, G=None):
     return "👉 Ưu tiên %s ở %s; %s" % (w, z, tail)
 
 AV2_STATE = r"C:\GrokWork\alerts_v2\state"
+MACRO_DIR = r"C:\GrokWork\macro_filter"
+MACRO_MAX_H = 36
+
+def _n(x):
+    return str(int(round(float(x))))
+
+def macro_line(sym):
+    """1 dong vi mo ngan tu macro_filter latest.json (HANDOFF 07): huong vi mo + bien do hom nay + buoc DCA.
+    Chi thong tin - khong doi vung, khong chan gi. Du lieu cu hon 36h / MACRO_OFF / loi -> ''."""
+    try:
+        if os.path.exists(os.path.join(MACRO_DIR, "MACRO_OFF")): return ""
+        d = MACRO_DIR
+        try:
+            with open(os.path.join(MACRO_DIR, "out_dir.txt"), encoding="utf-8-sig") as f: d = f.read().strip() or MACRO_DIR
+        except Exception: pass
+        j = _j(os.path.join(d, "latest.json"))
+        if not j: return ""
+        t = dt.datetime.strptime(str(j.get("fetched_utc7"))[:19], "%Y-%m-%d %H:%M:%S")
+        if (dt.datetime.now() - t).total_seconds() > MACRO_MAX_H * 3600: return ""
+        if canon(sym) == "XAU":
+            sc = j.get("gold_score") or 0
+            lean = "nghiêng MUA" if sc > 0 else ("nghiêng BÁN" if sc < 0 else "trung tính")
+            parts = ["Vĩ mô " + lean]
+            g = j.get("gvz")
+            if g is not None:
+                lab = "cao" if g >= 25 else ("thường" if g >= 15 else "thấp")
+                parts.append("biên độ %s GVZ %s" % (lab, _n(g)))
+            if j.get("edr"): parts.append("ngày chạy khoảng %s giá" % _n(j["edr"]))
+            dg = j.get("dca_gold") or {}
+            if dg.get("step") is not None:
+                a, b = _n(dg["step"]), _n(dg.get("step_hi") or dg["step"])
+                parts.append("bước DCA khoảng %s" % (a if a == b else a + "–" + b))
+        else:
+            sc = j.get("spx_weekly_score") or 0
+            lean = "tuần nghiêng MUA" if sc > 0 else ("tuần nghiêng BÁN" if sc < 0 else "tuần trung tính")
+            parts = ["Vĩ mô " + lean]
+            v = j.get("vix"); fl = j.get("vol_flags") or {}
+            if v is not None:
+                hi = v >= 20 or fl.get("vix_backwardation") or fl.get("gex_negative")
+                lo = v < 15 and not fl.get("vix_backwardation") and not fl.get("gex_negative")
+                parts.append("VIX %s biên độ %s" % (_n(v), "cao" if hi else ("thấp" if lo else "thường")))
+            ds = j.get("dca_spx") or {}
+            if ds.get("step") is not None: parts.append("bước DCA khoảng %s" % _n(ds["step"]))
+        return " · ".join(parts)
+    except Exception:
+        return ""
 
 def bias_word(sym, plan=None):
     """Huong dang giu cua vong bias v2 (cung nguon voi tin doi huong); khong co -> bias cua ke hoach."""
@@ -191,7 +237,10 @@ def plan_text(sym, plan, label=None, now=None):
     lab = label or SESS.get(plan.get("session"), "")
     bw = bias_word(a, plan)
     L = ["📊 %s · %s%s · giá %s%s" % (NAME[a], (lab + " · ") if lab else "", hm, r(px), (" · " + bw) if bw else "")]
-    zl, st, G = zone_lines(plan, b, px, sym=a); L += zl[:3]; L.append(advice(plan, b, st, G))
+    zl, st, G = zone_lines(plan, b, px, sym=a); L += zl[:3]
+    ml = macro_line(a)
+    if ml: L.append(ml)
+    L.append(advice(plan, b, st, G))
     return _b("\n".join(L))
 
 def fresh_plan(sym, max_min=15):
