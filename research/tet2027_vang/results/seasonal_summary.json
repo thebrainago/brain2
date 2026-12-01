@@ -1,0 +1,48 @@
+{
+ "dec1": {
+  "n": 22,
+  "pos": 15,
+  "mean_ret": 3.64,
+  "median_ret": 3.46,
+  "min_ret": -8.64,
+  "max_ret": 18.5,
+  "mean_mae": -3.98,
+  "worst_mae": -12.71,
+  "median_mae": -2.92,
+  "mean_rally": 10.58,
+  "median_rally": 9.1,
+  "t_p": 0.0255,
+  "window_days": 44,
+  "uncond_mean": 2.01,
+  "uncond_pos": 58.6,
+  "binom_p_vs_uncond": 0.3963,
+  "low_month_counts": {
+   "12": 17,
+   "01": 3,
+   "02": 2
+  }
+ },
+ "dec15": {
+  "n": 22,
+  "pos": 15,
+  "mean_ret": 4.04,
+  "median_ret": 5.06,
+  "min_ret": -5.3,
+  "max_ret": 16.54,
+  "mean_mae": -2.68,
+  "worst_mae": -7.33,
+  "median_mae": -2.59,
+  "mean_rally": 9.2,
+  "median_rally": 8.59,
+  "t_p": 0.0037,
+  "window_days": 34,
+  "uncond_mean": 1.55,
+  "uncond_pos": 57.6,
+  "binom_p_vs_uncond": 0.391,
+  "low_month_counts": {
+   "12": 13,
+   "01": 6,
+   "02": 3
+  }
+ }
+}

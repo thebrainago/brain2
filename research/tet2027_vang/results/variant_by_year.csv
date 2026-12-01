@@ -1,0 +1,265 @@
+mode,variant,year,mult,final,minEq,mdd,exit,maxU,adds
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2005,0.29,559,482,1572,tet,4,0
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2006,1.93,3704,1766,1132,tet,4,0
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2007,1.2,2304,953,968,tet,4,0
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2008,2.06,3956,1794,792,tet,4,0
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2009,1.67,3206,549,1398,tet,4,0
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2010,0.35,677,151,2206,tet,4,0
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2011,0.64,1236,999,1236,tet,4,0
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2012,0.6,1149,42,1879,tet,4,0
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2013,0.72,1392,1116,842,tet,4,0
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2014,0.89,1712,1072,958,tet,4,0
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2015,1.19,2279,1693,1321,tet,4,0
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2016,1.6,3068,1667,480,tet,4,0
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2017,1.05,2013,1296,649,tet,4,0
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2018,1.39,2676,1478,647,tet,4,0
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2019,1.51,2898,1907,195,tet,4,0
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2020,1.51,2895,1827,374,tet,4,0
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2021,1.15,2216,1889,1429,tet,4,0
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2022,1.02,1959,1698,603,tet,4,0
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2023,1.57,3009,1875,354,tet,4,0
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2024,0.87,1676,1420,731,tet,4,0
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2025,1.21,2328,1473,875,tet,4,0
+pct,"V0 Giữ 4 lệnh, không làm gì tới Tết",2026,2.32,4457,1700,3032,tet,4,0
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2005,0.29,559,482,1572,tet,4,0
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2006,1.98,3809,1766,1132,tet,5,1
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2007,1.2,2304,953,968,tet,4,0
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2008,2.1,4028,1794,1355,tet,7,2
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2009,0.89,1704,549,1371,trail,5,1
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2010,0.35,677,151,2206,tet,4,0
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2011,0.64,1236,999,1236,tet,4,0
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2012,0.6,1149,42,1879,tet,4,0
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2013,0.72,1392,1116,842,tet,4,0
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2014,0.89,1712,1072,958,tet,4,0
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2015,1.29,2479,1693,1100,trail,6,1
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2016,1.6,3068,1667,480,tet,4,0
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2017,1.05,2013,1296,649,tet,4,0
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2018,1.39,2676,1478,647,tet,4,0
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2019,1.51,2898,1907,195,tet,4,0
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2020,1.51,2895,1827,374,tet,4,0
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2021,1.19,2285,1920,1033,trail,4,0
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2022,1.02,1959,1698,603,tet,4,0
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2023,1.57,3009,1875,354,tet,4,0
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2024,0.87,1676,1420,731,tet,4,0
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2025,1.21,2328,1473,875,tet,4,0
+pct,V1 Giữ 4 lệnh + nhồi bằng lãi,2026,0.9,1727,1700,4183,trail,8,3
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2005,0.21,395,279,1775,tet,6,0
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2006,1.98,3809,1766,1132,tet,5,1
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2007,1.35,2588,899,1022,tet,5,0
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2008,2.1,4028,1794,1355,tet,7,2
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2009,1.12,2149,432,2014,trail,7,1
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2010,0.0,0,-121,2479,stopout,6,0
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2011,0.66,1267,970,1265,tet,5,0
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2012,0.0,0,-332,2252,stopout,6,0
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2013,0.76,1461,1116,842,tet,5,0
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2014,0.96,1849,1048,982,tet,5,0
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2015,1.29,2479,1693,1100,trail,6,1
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2016,1.6,3068,1667,480,tet,4,0
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2017,1.05,2013,1296,649,tet,4,0
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2018,1.39,2676,1478,647,tet,4,0
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2019,1.51,2898,1907,195,tet,4,0
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2020,1.51,2895,1827,374,tet,4,0
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2021,1.19,2285,1920,1033,trail,4,0
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2022,1.02,1959,1698,603,tet,4,0
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2023,1.57,3009,1875,354,tet,4,0
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2024,0.87,1676,1420,731,tet,4,0
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2025,1.21,2328,1473,875,tet,4,0
+pct,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2026,0.9,1727,1700,4183,trail,8,3
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2005,0.0,0,-66,2120,stopout,11,0
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2006,2.99,5751,1766,1650,tet,21,4
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2007,1.72,3300,597,1368,tet,8,0
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2008,2.5,4809,1794,6336,tet,32,5
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2009,0.0,0,-940,9742,stopout,32,3
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2010,0.21,404,260,2097,trail,11,0
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2011,0.63,1215,740,1495,tet,8,0
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2012,0.0,0,-368,2288,stopout,11,0
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2013,0.78,1506,953,1004,tet,8,0
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2014,1.09,2088,806,1485,tet,8,0
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2015,0.42,814,814,3713,trail,16,2
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2016,1.6,3066,1667,480,tet,12,1
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2017,1.23,2371,1296,650,tet,6,0
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2018,1.63,3132,1478,2101,tet,13,1
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2019,1.44,2759,1907,411,tet,12,1
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2020,1.47,2820,1810,1121,tet,12,1
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2021,0.18,339,339,3099,trail,12,1
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2022,1.02,1959,1698,603,tet,4,0
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2023,1.61,3092,1875,568,tet,12,1
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2024,0.93,1790,1406,1004,tet,6,0
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2025,1.43,2756,1472,875,tet,6,0
+pct,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2026,0.0,0,-2501,20914,stopout,40,7
+pct,V4 Lưới cố định kiểu cũ,2005,0.0,0,-98,2151,stopout,13,0
+pct,V4 Lưới cố định kiểu cũ,2006,0.0,0,-152,3903,stopout,16,3
+pct,V4 Lưới cố định kiểu cũ,2007,1.87,3600,544,1538,tet,13,1
+pct,V4 Lưới cố định kiểu cũ,2008,4.51,8670,1613,3960,tet,20,4
+pct,V4 Lưới cố định kiểu cũ,2009,0.0,0,-38,1959,stopout,13,0
+pct,V4 Lưới cố định kiểu cũ,2010,0.0,0,-121,2478,stopout,8,1
+pct,V4 Lưới cố định kiểu cũ,2011,0.65,1245,711,1524,tet,9,0
+pct,V4 Lưới cố định kiểu cũ,2012,0.0,0,-560,2481,stopout,13,0
+pct,V4 Lưới cố định kiểu cũ,2013,0.82,1575,953,1005,tet,9,0
+pct,V4 Lưới cố định kiểu cũ,2014,1.16,2224,782,1509,tet,9,0
+pct,V4 Lưới cố định kiểu cũ,2015,0.0,0,-254,5283,stopout,16,3
+pct,V4 Lưới cố định kiểu cũ,2016,2.13,4088,1498,940,tet,16,3
+pct,V4 Lưới cố định kiểu cũ,2017,1.07,2056,1296,916,tet,10,1
+pct,V4 Lưới cố định kiểu cũ,2018,1.93,3707,1478,2910,tet,18,3
+pct,V4 Lưới cố định kiểu cũ,2019,1.86,3565,1907,584,tet,16,3
+pct,V4 Lưới cố định kiểu cũ,2020,1.87,3598,1827,1494,tet,16,3
+pct,V4 Lưới cố định kiểu cũ,2021,0.0,0,-125,5611,stopout,20,4
+pct,V4 Lưới cố định kiểu cũ,2022,0.85,1635,1383,1205,tet,8,1
+pct,V4 Lưới cố định kiểu cũ,2023,2.12,4070,1875,757,tet,16,3
+pct,V4 Lưới cố định kiểu cũ,2024,0.93,1790,1406,1004,tet,6,0
+pct,V4 Lưới cố định kiểu cũ,2025,1.2,2308,597,1750,tet,8,1
+pct,V4 Lưới cố định kiểu cũ,2026,2.95,5664,37,10457,trail,20,4
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2005,0.21,395,279,1775,tet,6,0
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2006,1.1,2114,1813,244,trail,4,0
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2007,1.26,2423,899,1022,tet,5,0
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2008,1.47,2823,1794,176,tet,4,3
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2009,1.36,2609,432,1489,trail,6,2
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2010,0.93,1791,1752,477,trail,4,0
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2011,1.04,1997,1874,338,tet,4,0
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2012,0.0,0,-332,2252,stopout,6,0
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2013,0.76,1461,1116,842,tet,5,0
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2014,0.96,1849,1048,982,tet,5,0
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2015,1.27,2440,1693,464,trail,4,2
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2016,1.27,2448,1667,254,tet,4,0
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2017,1.1,2117,1296,649,tet,4,0
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2018,1.17,2245,1478,493,tet,4,0
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2019,1.22,2339,1907,49,tet,4,0
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2020,1.21,2326,1827,202,tet,4,0
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2021,1.18,2261,1920,258,trail,4,0
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2022,1.11,2141,1698,289,tet,4,0
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2023,1.25,2407,1919,89,tet,4,0
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2024,1.08,2066,1893,183,tet,4,0
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2025,1.15,2205,1705,221,tet,4,0
+pct,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2026,1.12,2154,1700,315,trail,4,1
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2005,0.0,0,-140,2412,stopout,4,0
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2006,3.25,6243,1626,2538,tet,4,0
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2007,1.4,2694,321,1599,tet,4,0
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2008,2.16,4148,1783,867,tet,4,0
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2009,1.5,2874,854,1070,tet,4,0
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2010,0.0,0,-154,2988,stopout,4,0
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2011,0.52,1000,665,1730,tet,4,0
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2012,0.0,0,-9,1930,stopout,4,0
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2013,0.53,1015,443,1552,tet,4,0
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2014,0.81,1564,15,2196,tet,4,0
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2015,1.37,2624,1541,2300,tet,4,0
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2016,2.66,5100,1312,1180,tet,4,0
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2017,1.11,2135,925,1039,tet,4,0
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2018,2.13,4086,869,1688,tet,4,0
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2019,2.77,5312,1878,643,tet,4,0
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2020,2.56,4920,1667,1107,tet,4,0
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2021,1.2,2313,1906,1759,tet,4,0
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2022,1.09,2095,1514,1190,tet,4,0
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2023,2.11,4047,1842,650,tet,4,0
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2024,0.78,1489,721,1791,tet,4,0
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2025,1.31,2513,1327,1184,tet,4,0
+vol,"V0 Giữ 4 lệnh, không làm gì tới Tết",2026,3.23,6213,1576,5162,tet,4,0
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2005,0.0,0,-140,2412,stopout,4,0
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2006,1.19,2283,1686,1882,trail,5,1
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2007,1.4,2694,321,1599,tet,4,0
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2008,2.08,3996,1783,1301,tet,6,2
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2009,1.5,2874,854,1070,tet,4,0
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2010,0.0,0,-154,2988,stopout,4,0
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2011,0.52,1000,665,1730,tet,4,0
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2012,0.0,0,-9,1930,stopout,4,0
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2013,0.53,1015,443,1552,tet,4,0
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2014,0.81,1564,15,2196,tet,4,0
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2015,1.18,2271,1541,1155,trail,5,1
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2016,1.18,2276,1312,1154,trail,8,1
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2017,1.11,2135,925,1039,tet,4,0
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2018,1.75,3353,869,1360,trail,6,2
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2019,2.93,5637,1878,1054,tet,9,4
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2020,1.83,3520,1667,1660,trail,6,2
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2021,1.03,1975,1920,1691,trail,6,1
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2022,1.06,2032,1514,1001,trail,4,0
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2023,2.14,4117,1842,650,tet,5,1
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2024,0.78,1489,721,1791,tet,4,0
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2025,1.31,2513,1327,1184,tet,4,0
+vol,V1 Giữ 4 lệnh + nhồi bằng lãi,2026,1.14,2181,1576,1293,trail,4,0
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2005,0.0,0,-132,2404,stopout,6,0
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2006,1.19,2283,1686,1882,trail,5,1
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2007,1.87,3597,38,1882,tet,6,0
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2008,2.08,3996,1783,1301,tet,6,2
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2009,1.03,1977,761,1162,trail,5,0
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2010,0.73,1397,1079,1756,trail,5,0
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2011,0.55,1052,550,1846,tet,6,0
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2012,0.0,0,-415,2336,stopout,6,0
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2013,0.57,1103,245,1750,tet,6,0
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2014,0.0,0,-280,2793,stopout,6,0
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2015,1.18,2271,1541,1155,trail,5,1
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2016,1.18,2276,1312,1154,trail,8,1
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2017,1.27,2437,925,1039,tet,5,0
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2018,2.12,4063,817,1813,trail,8,2
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2019,2.93,5637,1878,1054,tet,9,4
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2020,1.83,3520,1667,1660,trail,6,2
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2021,1.03,1975,1920,1691,trail,6,1
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2022,1.06,2032,1514,1001,trail,4,0
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2023,2.14,4117,1842,650,tet,5,1
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2024,0.92,1760,607,2412,tet,6,0
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2025,1.31,2513,1327,1184,tet,4,0
+vol,V2 Cân bằng: 2 tầng DCA nhỏ + nhồi bằng lãi,2026,1.14,2181,1576,1293,trail,4,0
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2005,0.65,1256,526,1746,trail,11,0
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2006,0.0,0,-1821,8656,stopout,23,3
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2007,0.0,0,-37,1957,stopout,11,0
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2008,3.41,6548,1783,8454,tet,39,6
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2009,0.59,1137,484,3487,trail,15,1
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2010,0.83,1588,1078,1756,trail,8,0
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2011,0.68,1310,69,2327,trail,11,0
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2012,0.0,0,-1711,3753,stopout,11,0
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2013,0.0,0,-11,2188,stopout,11,0
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2014,0.0,0,-594,4012,stopout,11,0
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2015,0.06,112,112,3866,trail,15,2
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2016,0.35,670,670,4567,trail,20,2
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2017,1.12,2145,745,2425,tet,16,1
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2018,4.01,7700,661,9067,trail,40,5
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2019,9.1,17485,1878,4985,tet,40,6
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2020,1.48,2842,1667,8578,trail,31,4
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2021,0.0,0,-752,5771,stopout,18,2
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2022,0.16,312,312,3003,trail,12,1
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2023,3.8,7291,1677,2269,tet,25,4
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2024,0.31,598,299,2212,trail,11,0
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2025,1.61,3100,1320,1191,tet,6,0
+vol,V3 Nhân mạnh: DCA dày + nhồi hết lãi,2026,0.0,0,-1119,5494,stopout,17,2
+vol,V4 Lưới cố định kiểu cũ,2005,0.0,0,-342,3587,stopout,13,0
+vol,V4 Lưới cố định kiểu cũ,2006,0.63,1210,1210,7527,trail,20,4
+vol,V4 Lưới cố định kiểu cũ,2007,0.0,0,-44,1965,stopout,13,0
+vol,V4 Lưới cố định kiểu cũ,2008,4.85,9324,1590,4336,tet,20,4
+vol,V4 Lưới cố định kiểu cũ,2009,2.73,5246,392,3479,tet,17,2
+vol,V4 Lưới cố định kiểu cũ,2010,0.0,0,-1835,5266,stopout,12,2
+vol,V4 Lưới cố định kiểu cũ,2011,0.0,0,-83,2540,stopout,8,1
+vol,V4 Lưới cố định kiểu cũ,2012,0.0,0,-4,2046,stopout,13,0
+vol,V4 Lưới cố định kiểu cũ,2013,0.0,0,-20,2197,stopout,13,0
+vol,V4 Lưới cố định kiểu cũ,2014,0.0,0,-794,4514,stopout,13,0
+vol,V4 Lưới cố định kiểu cũ,2015,0.0,0,-128,3830,stopout,12,2
+vol,V4 Lưới cố định kiểu cũ,2016,7.73,14848,267,5308,tet,22,4
+vol,V4 Lưới cố định kiểu cũ,2017,1.45,2776,745,2577,tet,17,2
+vol,V4 Lưới cố định kiểu cũ,2018,2.4,4612,609,9897,trail,25,4
+vol,V4 Lưới cố định kiểu cũ,2019,7.23,13885,1878,3216,tet,20,4
+vol,V4 Lưới cố định kiểu cũ,2020,6.66,12794,1242,5534,tet,20,4
+vol,V4 Lưới cố định kiểu cũ,2021,0.0,0,-7,6412,stopout,20,4
+vol,V4 Lưới cố định kiểu cũ,2022,0.0,0,-531,4762,stopout,16,3
+vol,V4 Lưới cố định kiểu cũ,2023,4.3,8268,1288,1815,tet,20,4
+vol,V4 Lưới cố định kiểu cũ,2024,0.0,0,-288,2799,stopout,8,1
+vol,V4 Lưới cố định kiểu cũ,2025,1.31,2515,142,2368,tet,8,1
+vol,V4 Lưới cố định kiểu cũ,2026,0.0,0,-474,6463,stopout,20,4
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2005,1.06,2040,1832,437,trail,4,0
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2006,1.42,2729,1686,376,trail,4,1
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2007,1.68,3228,38,1882,tet,6,0
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2008,1.49,2858,1783,391,tet,4,2
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2009,1.19,2280,761,1159,trail,5,0
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2010,1.1,2120,1796,439,trail,4,0
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2011,1.11,2132,1854,318,trail,4,0
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2012,0.0,0,-415,2336,stopout,6,0
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2013,0.57,1103,245,1750,tet,6,0
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2014,0.86,1650,831,1199,trail,5,0
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2015,1.63,3139,1541,380,trail,4,2
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2016,1.2,2312,1921,288,trail,4,1
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2017,1.29,2485,1666,303,tet,4,0
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2018,1.73,3327,1834,453,trail,4,3
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2019,1.69,3245,1878,137,tet,4,6
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2020,1.6,3070,1667,277,trail,4,2
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2021,1.25,2407,1920,256,trail,4,1
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2022,1.13,2166,1862,250,trail,4,0
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2023,1.49,2854,1918,163,tet,4,1
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2024,1.21,2324,1852,350,trail,4,0
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2025,1.21,2321,1632,299,tet,4,0
+vol,"V5 Giảm tải: 3 lệnh đỉnh về hòa vốn thì đóng, nhồi bằng lãi",2026,1.13,2170,1828,323,trail,4,0

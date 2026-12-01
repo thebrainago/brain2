@@ -1,0 +1,15 @@
+kind,drift,param,p_stopout,median_net,p_x2_net
+deposit,raw,0.0,17.0,1.2,17.2
+deposit,raw,1000.0,8.1,1.23,18.0
+deposit,raw,2000.0,3.6,1.24,18.1
+trail_atr,raw,1.5,15.1,1.17,11.5
+trail_atr,raw,2.0,17.0,1.2,17.2
+trail_atr,raw,2.5,18.7,1.24,24.3
+trail_atr,raw,3.0,20.3,1.32,28.8
+deposit,zero,0.0,28.5,1.03,8.6
+deposit,zero,1000.0,16.6,1.06,9.2
+deposit,zero,2000.0,8.5,1.07,9.4
+trail_atr,zero,1.5,24.2,1.05,5.1
+trail_atr,zero,2.0,28.5,1.03,8.6
+trail_atr,zero,2.5,32.0,0.98,11.9
+trail_atr,zero,3.0,34.3,0.96,14.9
