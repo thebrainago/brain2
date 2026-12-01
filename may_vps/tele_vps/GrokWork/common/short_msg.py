@@ -153,7 +153,8 @@ def zone_lines(plan, b, P, sides=("sell", "buy"), star=True, max_z=3, sym="XAU")
         if sum(1 for x in pick if x["side"] == g["side"]) >= 2: continue
         if abs((g["lo"] + g["hi"]) / 2.0 - P) > max(8 * (_risk(g) or 3.0), FAR_PTS.get(canon(sym), 25.0)): continue
         pick.append(g)
-    return [_zl(g) for g in pick], st, pick
+    pick_s = sorted(pick, key=lambda g: -g["hi"])   # gia cao truoc
+    return [_zl(g) for g in pick_s], st, pick
 
 def advice(plan, b, st, G=None):
     if not st: return "👉 Chưa có vùng đẹp, chờ giá về các vùng trên rồi mới tính"
@@ -194,7 +195,7 @@ def macro_line(sym):
         if canon(sym) == "XAU":
             sc = j.get("gold_score") or 0
             lean = "nghiêng MUA" if sc > 0 else ("nghiêng BÁN" if sc < 0 else "trung tính")
-            parts = ["Vĩ mô " + lean]
+            parts = ["Vĩ mô ngày " + lean]
             g = j.get("gvz")
             if g is not None:
                 lab = "cao" if g >= 25 else ("thường" if g >= 15 else "thấp")
@@ -224,8 +225,8 @@ def bias_word(sym, plan=None):
     s = _j(AV2_STATE + "\\sm_%s.json" % canon(sym)) or {}
     h = str(s.get("held") or "").upper()
     if not h and plan: h = str(plan.get("bias") or "").upper()
-    if h in ("LONG", "TĂNG"): return "nghiêng TĂNG"
-    if h in ("SHORT", "GIẢM"): return "nghiêng GIẢM"
+    if h in ("LONG", "TĂNG"): return "ngắn hạn TĂNG"
+    if h in ("SHORT", "GIẢM"): return "ngắn hạn GIẢM"
     if h in ("NEUTRAL", "TRUNG LẬP"): return "chưa rõ hướng"
     return ""
 

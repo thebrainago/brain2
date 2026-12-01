@@ -36,7 +36,7 @@ Các phần Telegram của Hệ 29/11 chạy trên VPS demo, chỉnh từ bản 
 
 ### Dòng vĩ mô (09:21)
 Tin kế hoạch phiên, tin trả lời "1" và báo cáo 07:30 có thêm một dòng thông tin, đặt trước dòng 👉:
-- Vàng: `Vĩ mô nghiêng MUA · biên độ cao GVZ 32 · ngày chạy khoảng 73 giá · bước DCA khoảng 36–55`
+- Vàng: `Vĩ mô ngày nghiêng MUA · biên độ cao GVZ 32 · ngày chạy khoảng 73 giá · bước DCA khoảng 36–55`
 - SP500: `Vĩ mô tuần nghiêng BÁN · VIX 24 biên độ cao · bước DCA khoảng 38`
 
 Dòng này đọc `latest.json` do `macro_filter` (bản cuối theo HANDOFF 07) ghi ra. Dữ liệu cũ hơn 36 giờ hoặc có file `MACRO_OFF` thì bỏ dòng. Dòng này không đổi vùng, không chặn tin, không tính điểm.
@@ -55,3 +55,8 @@ Dòng này đọc `latest.json` do `macro_filter` (bản cuối theo HANDOFF 07)
 | common/tele_watch.ps1 | 5 phút một lần bật lại thành phần bị tắt, chỉ khi RAM còn trống từ 300 MB và commit không quá 93% | VPS-TeleWatch |
 
 Cài đặt: chạy `tele_deploy.ps1` để chép file, có sao lưu sẵn. `install_tele.ps1 -Only <tên>` đăng ký task chạy khi đăng nhập; mỗi lần gọi chỉ một tên. `install_snap.ps1` đăng ký 6 task tin trước phiên. `tools/patch_vps.py` tạo lại các bản vá từ code máy nhà.
+
+### 09:25
+- Dòng đầu tin ghi "ngắn hạn GIẢM/TĂNG" thay cho "nghiêng …"; "chưa rõ hướng" giữ nguyên.
+- Dòng vĩ mô vàng mở đầu bằng "Vĩ mô ngày …", dòng SPX vẫn là "Vĩ mô tuần …".
+- Các dòng vùng xếp theo giá, cao nhất trước.
