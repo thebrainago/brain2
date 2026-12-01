@@ -4,8 +4,9 @@ roi sinh template EA (.tpl), danh sach launcher va he_lots.json. CHI DOC MT5 (ba
 Cong thuc (von tham chieu 100 USD = 10.000 cent):
   VANG : 1 lot cent = 1 oz. So oz o von B = lot_cent x B/100. Lot std = oz / contract_size(100 oz)  => lot = lot_cent x B/100 / contract
   US500: gia dinh ban chot 1 lot cent = 0,01 USD/diem. USD/diem o von B = lot_cent x 0,01 x B/100; lot = USD/diem / (contract x 1 USD)
-  Lam tron theo volume_step (gan nhat), khong duoi volume_min (neu duoi min -> ghi canh bao, dung min).
-  Scalp: InpCatLoPct = SL_gia x lot x contract / B x 100  (% balance)."""
+  Lam tron nua len theo volume_step (0,015 -> 0,02; 1,665 -> 1,67), khong duoi volume_min (neu duoi min -> ghi canh bao, dung min).
+  he_config.json: lot_mult (mac dinh 1) nhan vao lot sau quy doi; lot_ref_balance (neu co) dung lam von B khi tinh lot, de lot khong doi theo P/L hang ngay. CatLoPct van tinh theo so du live.
+  Scalp: InpCatLoPct = SL_gia x lot x contract / B_live x 100  (% balance)."""
 import os, sys, json, math
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from he_systems import SYSTEMS
@@ -15,7 +16,11 @@ NGHI_LE = "2026.12.25,2027.01.01,2027.01.18,2027.02.15"   # ngay le My sap toi (
 KHOA_GIO_UTC = 19   # = 21:00 gio server XM = 14:00 gio New York mua dong. EA r5L tu lui 1 gio khi New York dang DST (InpTuanKhoaTheoNY=true) -> luon 14:00 New York
 
 def rnd(v, step, vmin):
-    x = round(round(v / step) * step, 8)
+    # nua len theo buoc (tranh banker's rounding cua round(): 1.665 -> 1.67, 0.015 -> 0.02)
+    if step <= 0:
+        return max(v, vmin), v < vmin
+    n = math.floor(v / step + 0.5 + 1e-12)
+    x = round(n * step, 8)
     return max(x, vmin), x < vmin
 
 def inputs(nm, p, lot, B, contract):
@@ -47,20 +52,32 @@ def tpl(sym, prm):
     return "\r\n".join(L)
 
 EXPERTMODE = int(os.environ.get("HE_EXPERTMODE", "1"))
+def lot_raw(p, B, ct, mult):
+    if p["asset"] == "XAU": raw = p["lot_cent"] * B / REF_USD / ct
+    else: raw = p["lot_cent"] * 0.01 * B / REF_USD / ct
+    return raw * mult
+
 def main():
     c = json.load(open(os.path.join(HERE, "he_config.json"), encoding="utf-8"))
     m = C.connect(int(c["demo_login"]), list(c["symbols"].values()))
     if m is None: print("MT5 demo chua san sang:", C._m.get("err")); sys.exit(1)
-    a = m.account_info(); B = float(a.balance); ti = m.terminal_info()
-    out = dict(balance=B, currency=a.currency, login=a.login, ref_usd=REF_USD, he_so=B / REF_USD, lots={}, chi_tiet={})
+    a = m.account_info(); B_live = float(a.balance); ti = m.terminal_info()
+    if a.login != int(c["demo_login"]) or a.trade_mode != 0:
+        print("TU CHOI: khong phai demo cau hinh"); sys.exit(1)
+    mult = float(c.get("lot_mult", 1.0) or 1.0)
+    B_lot = float(c["lot_ref_balance"]) if c.get("lot_ref_balance") not in (None, "") else B_live
+    out = dict(balance=B_live, currency=a.currency, login=a.login, ref_usd=REF_USD, he_so=B_lot / REF_USD,
+               lot_mult=mult, lot_ref_balance=B_lot, equity=float(a.equity), lots={}, chi_tiet={}, vi_the=[])
+    for p in (m.positions_get() or ()):
+        out["vi_the"].append(dict(ticket=int(p.ticket), symbol=p.symbol, type=int(p.type), volume=float(p.volume),
+                                  price=float(p.price_open), profit=float(p.profit), magic=int(p.magic), comment=p.comment))
     fdir = os.path.join(ti.data_path, "MQL5", "Files", "he2911"); os.makedirs(fdir, exist_ok=True)
     launch = []
     for nm, p in SYSTEMS.items():
         sym = c["symbols"][p["asset"]]; si = m.symbol_info(sym); ct = si.trade_contract_size
-        if p["asset"] == "XAU": raw = p["lot_cent"] * B / REF_USD / ct
-        else: raw = p["lot_cent"] * 0.01 * B / REF_USD / ct
+        raw = lot_raw(p, B_lot, ct, mult)
         lot, below = rnd(raw, si.volume_step, si.volume_min)
-        prm = inputs(nm, p, lot, B, ct)
+        prm = inputs(nm, p, lot, B_live, ct)
         out["lots"][nm] = lot
         out["chi_tiet"][nm] = dict(symbol=sym, lot_cent=p["lot_cent"], lot_tho=round(raw, 5), lot=lot, duoi_min=below, contract=ct, step=si.volume_step, vmin=si.volume_min,
                                    magic=p["magic"], cat_lo_pct=prm["InpCatLoPct"], type=p["type"])

@@ -181,8 +181,12 @@ def cycle(S, dry_from=None):
     t0 = time.time()
     S["feeds"].refresh(); S["frames"] = S["feeds"].frames()
     S["lots"] = lots()
+    if S.get("_lots") != S["lots"]:
+        log("LOTS lot_mult=%s %s" % (S["cfg"].get("lot_mult"), json.dumps(S["lots"], ensure_ascii=False)))
+        S["_lots"] = dict(S["lots"])
     res = [process_asset(S, a, now, dry_from) for a in ("XAU", "US500")]
     return dict(state="chay", took_s=round(time.time() - t0, 1), assets=res, server_off_h=C.server_offset_h(),
+                lots=S["lots"], lot_mult=S["cfg"].get("lot_mult"),
                 fut_last={k: (pd.Timestamp(v, unit="ms", tz="UTC").strftime("%H:%M:%S") if v else None) for k, v in (("gc", S["feeds"].last_ms("gc")), ("es", S["feeds"].last_ms("es")))})
 
 def pid_alive(pid):

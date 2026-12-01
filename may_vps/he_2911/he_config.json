@@ -13,6 +13,8 @@
  "warmup_min": 1440,
  "csv_subdir": "he2911",
  "lots_file": "he_lots.json",
+ "lot_mult": 1.5,
+ "lot_ref_balance": 10000,
  "min_free_mb": 300,
  "max_commit_pct": 95
 }
