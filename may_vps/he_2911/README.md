@@ -6,6 +6,7 @@ Không đụng terminal `MetaTrader 5 EXNESS` (tài khoản real, chỉ theo dõ
 ## Luồng
 1. Fxaurum/Rithmic ghi tick GC/ES vào TickDb `%LOCALAPPDATA%\FxaurumRithmic\TickDb` (chỉ đọc).
 2. `he_feat.py` đọc TickDb **tăng dần** (khối 150k bản ghi, chỉ phần mới), dùng nguyên văn `se_feat.process` → đặc trưng order-flow theo phút.
+   TickDb trên VPS chỉ được Fxaurum ghi ra đĩa theo đợt (~25 phút/lần), nên phần sau tick cuối của TickDb được bù bằng file scid live của `gc_feed`/`es_feed` (`C:\GrokWork\feeds\GCG7.COMEX.scid`, `ESZ6.CME.scid`; chỉ đọc). Đo 40 phút chồng nhau ngày 01/12: ES khớp 100% (5.322 hợp đồng, 4.679 lệnh khớp); GC lệch ~1% (2.990 so với 2.961) vì scid gán phía theo quy tắc tick cho các lệnh mà TickDb để sd=0 (bị lọc bỏ). Khi TickDb ghi đợt mới, phần đó được thay bằng TickDb.
 3. `he_cfd.py` đọc nến M1 CFD **XAUUSDm / US500m từ chính terminal demo Exness** (thay cho XM GOLD.i# / US500Cash). Giờ server Exness = GMT+0 (đo bằng tick).
 4. `se_table.build_table` (nguyên văn research) dựng bảng đặc trưng trên lưới M1 CFD, cửa sổ 10 ngày.
 5. `se_signals` / `se_sig_v3` (nguyên văn research) → tín hiệu 12 hệ (`he_systems.py`), lọc ADX/phiên/tin tức + `fut_ok`; cổng như engine Python: 1 rổ/hệ, giỏ nghỉ 30 phút sau khi đóng, bỏ tin trễ > 150 s, khởi động dữ liệu ≥ 1440 phút futures.
