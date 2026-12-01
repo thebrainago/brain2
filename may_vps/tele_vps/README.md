@@ -1,0 +1,30 @@
+# tele_vps — Telegram trên VPS (01/12/2026)
+
+Các phần Telegram của Hệ 29/11 chạy trên VPS demo, chỉnh từ bản sao lưu máy nhà `home_backup_20261201.zip`. Đường dẫn đã đổi sang VPS: `C:\GrokWork`, `C:\Users\Administrator\GrokWork`. Không có token, chat id hay mật khẩu trong repo.
+
+## Tin ra kênh: luôn ngắn (lệnh anh 08:46)
+`GrokWork/common/short_msg.py` được `alert_fmt.render` gọi ở bước cuối, nên mọi tin đi qua tg_route, tg_sender.ps1 hay tg_sender_idx.ps1 đều theo dạng:
+```
+📊 VÀNG · phiên Á · 08:53 · giá 3598
+🟥 BÁN 3600 · SL 3603 · TP 3550
+🟥 BÁN 3613 · SL 3616 · TP 3602
+
+👉 Ưu tiên bán ở 3600; vượt 3602 thì đứng ngoài
+```
+- Mỗi dòng một vùng giá CFD, tối đa 3 vùng, rồi một dòng trống và một dòng 👉 việc nên làm.
+- Không có mã lệnh, dòng máy 🤖/PLAN|, danh sách nguồn hay dấu ngoặc.
+- Bản đầy đủ của tin, gồm cả dòng máy cho EA/demo, chỉ ghi vào `C:\GrokWork\common\tg_full.jsonl`.
+- Tin bias trước phiên được gộp vào tin vùng.
+
+## Thành phần
+| Thư mục | Việc | Task |
+|---|---|---|
+| idx_alerts/cfd_quotes.py | Giá Exness XAUUSDm/US500m và basis đo lại mỗi lần, ghi `mt5_quotes.json`. Do he_run gọi 5 giây một lần, chỉ chạy trên tài khoản demo | trong VPS-HeRun |
+| zone_snapshot, idx_alerts/idx_zone_snapshot.py | Tin vùng trước phiên lúc 06:30, 14:00 và 19:30 | VPS-ZoneSnap-*, VPS-IdxSnap-* |
+| tg_cmd/tg_cmd.py | Gõ "1" trong kênh thì trả ngay vùng CFD ngắn. Chỉ trả lời chat có trong danh sách | VPS-TgCmd |
+| zonewatch, watch | Cảnh báo chạm vùng và tín hiệu bất ngờ cho XAU | VPS-ZoneWatch, VPS-WatchdogXau |
+| idx_alerts/idx_watchdog.py | Cảnh báo cho US500 | VPS-IdxAlerts |
+| alerts_v2 | Tin đổi bias | VPS-Av2Daemon |
+| macro_filter, sysentry | Có sẵn nhưng chưa bật | — |
+
+Cài đặt: chạy `tele_deploy.ps1` để chép file, có sao lưu sẵn. `install_tele.ps1 -Only <tên>` đăng ký task chạy khi đăng nhập; mỗi lần gọi chỉ một tên. `install_snap.ps1` đăng ký 6 task tin trước phiên. `tools/patch_vps.py` tạo lại các bản vá từ code máy nhà.

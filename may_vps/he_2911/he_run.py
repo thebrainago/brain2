@@ -200,6 +200,20 @@ def take_lock():
         open(LOCK, "w").write(str(os.getpid())); return True
     except Exception: return True
 
+_CQ = {"mod": None, "err": 0}
+def cfd_quotes_write(c):
+    p = c.get("cfd_quotes_py", r"C:\GrokWork\idx_alerts\cfd_quotes.py")
+    if not p or not os.path.exists(p): return
+    try:
+        if _CQ["mod"] is None:
+            import importlib.util
+            sp = importlib.util.spec_from_file_location("cfd_quotes", p); mod = importlib.util.module_from_spec(sp); sp.loader.exec_module(mod)
+            _CQ["mod"] = mod
+        _CQ["mod"].write(C._m.get("m"), C._m.get("err"), writer="he_run")
+    except Exception as e:
+        _CQ["err"] += 1
+        if _CQ["err"] <= 3: log("cfd_quotes loi: %s" % repr(e)[:300])
+
 def main():
     c = cfg()
     if len(sys.argv) >= 3 and sys.argv[1] == "--dry":
@@ -222,7 +236,12 @@ def main():
         r.update(ts=dt.datetime.now().strftime("%Y-%m-%d %H:%M:%S"), pid=os.getpid(), free_mb=round(free or 0), commit_pct=round(commit or 0, 1))
         try: jdump(STATUS, r)
         except Exception: pass
-        time.sleep(c["poll_s"])
+        end = time.time() + c["poll_s"]
+        while True:                      # gia CFD Exness cho tin Telegram (idx_alerts\cfd_quotes.py), 5 s/lan, dung chung ket noi demo
+            cfd_quotes_write(c)
+            rem = end - time.time()
+            if rem <= 0: break
+            time.sleep(min(5.0, rem))
 
 if __name__ == "__main__":
     main()

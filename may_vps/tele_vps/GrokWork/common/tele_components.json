@@ -1,0 +1,65 @@
+{
+ "comment": "VPS 01/12/2026. Thanh phan Telegram do tele_watch.ps1 canh (5 phut/lan). enabled=false -> khong bat lai. Thu tu = uu tien bat.",
+ "min_free_mb": 300,
+ "max_commit_pct": 93,
+ "components": [
+  {
+   "name": "cfd",
+   "task": "VPS-CfdQuotes",
+   "script": "C:\\GrokWork\\idx_alerts\\cfd_quotes.py",
+   "status": "C:\\GrokWork\\idx_alerts\\mt5_quotes.json",
+   "stale_s": 120,
+   "enabled": false,
+   "fresh_alive_s": 30,
+   "note": "binh thuong he_run (he_2911) ghi mt5_quotes.json; script rieng chi chay khi file cu > 30 s"
+  },
+  {
+   "name": "tgcmd",
+   "task": "VPS-TgCmd",
+   "script": "C:\\GrokWork\\tg_cmd\\tg_cmd.py",
+   "status": "C:\\GrokWork\\tg_cmd\\tg_cmd_state.json",
+   "stale_s": 900,
+   "enabled": false
+  },
+  {
+   "name": "zonewatch",
+   "task": "VPS-ZoneWatch",
+   "script": "C:\\GrokWork\\zonewatch\\zonewatch.py",
+   "status": "C:\\GrokWork\\zonewatch\\zonewatch_status.json",
+   "stale_s": 600,
+   "enabled": false
+  },
+  {
+   "name": "watchdog",
+   "task": "VPS-WatchdogXau",
+   "script": "C:\\GrokWork\\watch\\watchdog.py",
+   "status": "C:\\GrokWork\\watch\\status.json",
+   "stale_s": 900,
+   "enabled": false
+  },
+  {
+   "name": "idx",
+   "task": "VPS-IdxAlerts",
+   "script": "C:\\GrokWork\\idx_alerts\\idx_watchdog.py",
+   "status": "C:\\GrokWork\\idx_alerts\\status.json",
+   "stale_s": 600,
+   "enabled": false
+  },
+  {
+   "name": "av2",
+   "task": "VPS-Av2Daemon",
+   "script": "C:\\GrokWork\\alerts_v2\\av2_daemon.py",
+   "status": "C:\\GrokWork\\alerts_v2\\state\\heartbeat.json",
+   "stale_s": 600,
+   "enabled": false
+  },
+  {
+   "name": "sysentry",
+   "task": "VPS-SysEntry",
+   "script": "C:\\GrokWork\\sysentry\\se_run.py",
+   "status": "C:\\GrokWork\\sysentry\\state\\status.json",
+   "stale_s": 600,
+   "enabled": false
+  }
+ ]
+}
