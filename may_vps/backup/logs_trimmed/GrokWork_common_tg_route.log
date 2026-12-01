@@ -1,0 +1,58 @@
+﻿2026-11-30 23:56:58 send retry system kind=system wait=1.5s: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-11-30 23:56:59 send retry system kind=system wait=3.0s: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-11-30 23:57:03 send retry system kind=system wait=4.5s: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-11-30 23:57:07 send give up system kind=system: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-11-30 23:57:08 send retry system kind=system wait=1.5s: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-11-30 23:57:10 send retry system kind=system wait=3.0s: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-12-01 00:33:12 DRY send system kind=system chat=8789315634 thread=None len=23
+2026-12-01 01:16:14 send retry XAU kind=system wait=1.5s: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-12-01 01:16:16 send retry XAU kind=system wait=3.0s: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-12-01 01:16:20 send retry XAU kind=system wait=4.5s: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-12-01 01:16:24 send give up XAU kind=system: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-12-01 01:16:25 send retry US500 kind=system wait=1.5s: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-12-01 01:16:27 send retry US500 kind=system wait=3.0s: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-12-01 01:16:30 send retry US500 kind=system wait=4.5s: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-12-01 01:16:35 send give up US500 kind=system: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-12-01 01:20:21 send retry XAU kind=system wait=1.5s: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-12-01 01:20:23 send retry XAU kind=system wait=3.0s: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-12-01 01:20:27 send retry XAU kind=system wait=4.5s: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-12-01 01:20:31 send give up XAU kind=system: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-12-01 01:20:31 send retry US500 kind=system wait=1.5s: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-12-01 01:20:33 send retry US500 kind=system wait=3.0s: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-12-01 01:20:37 send retry US500 kind=system wait=4.5s: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-12-01 01:20:41 send give up US500 kind=system: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>
+2026-12-01 01:21:07 sent XAU kind=system chat=-1005751109553 thread=None mid=5
+2026-12-01 01:21:07 sent US500 kind=system chat=-1005810174851 thread=None mid=5
+2026-12-01 08:43:36 sent XAU kind=v2_daily chat=-1005751109553 thread=None mid=6
+2026-12-01 08:43:38 sent US500 kind=v2_daily chat=-1005810174851 thread=None mid=6
+2026-12-01 08:45:02 sent US500 kind=alert chat=-1005810174851 thread=None mid=7
+2026-12-01 08:45:03 sent US500 kind=alert chat=-1005810174851 thread=None mid=8
+2026-12-01 08:45:17 sent XAU kind=plan_zone chat=-1005751109553 thread=None mid=9
+2026-12-01 08:45:30 BLOCK US500 kind=alert fam=bias_change: av2: bias do av2 quan ly (tin cu bi bo)
+2026-12-01 08:50:28 sent US500 kind=v2_neutral chat=-1005810174851 thread=None mid=9
+2026-12-01 08:51:00 BLOCK US500 kind=alert fam=session_bias: short_msg: bias gop vao tin vung
+2026-12-01 08:51:01 sent US500 kind=alert chat=-1005810174851 thread=None mid=10
+2026-12-01 08:51:09 sent XAU kind=plan_zone chat=-1005751109553 thread=None mid=10
+2026-12-01 08:53:05 BLOCK US500 kind=alert fam=session_bias: short_msg: bias gop vao tin vung
+2026-12-01 08:53:06 sent US500 kind=alert chat=-1005810174851 thread=None mid=11
+2026-12-01 08:53:16 sent XAU kind=plan_zone chat=-1005751109553 thread=None mid=13
+2026-12-01 08:56:03 sent XAU kind=v2_follow chat=-1005751109553 thread=None mid=14
+2026-12-01 08:56:41 BLOCK US500 kind=alert fam=session_bias: short_msg: bias gop vao tin vung
+2026-12-01 08:56:42 sent US500 kind=alert chat=-1005810174851 thread=None mid=12
+2026-12-01 08:59:32 BLOCK US500 kind=alert fam=session_bias: short_msg: bias gop vao tin vung
+2026-12-01 08:59:33 sent US500 kind=alert chat=-1005810174851 thread=None mid=13
+2026-12-01 09:08:08 sent XAU kind=plan_zone chat=-1005751109553 thread=None mid=16
+2026-12-01 09:08:47 sent XAU kind=v2_follow chat=-1005751109553 thread=None mid=17
+2026-12-01 09:10:08 BLOCK US500 kind=alert fam=session_bias: short_msg: bias gop vao tin vung
+2026-12-01 09:10:09 sent US500 kind=alert chat=-1005810174851 thread=None mid=14
+2026-12-01 09:10:37 sent XAU kind=v2_sample chat=-1005751109553 thread=None mid=19
+2026-12-01 09:10:38 sent US500 kind=v2_sample chat=-1005810174851 thread=None mid=15
+2026-12-01 09:11:30 sent US500 kind=v2_sample chat=-1005810174851 thread=None mid=16
+2026-12-01 09:15:01 sent XAU kind=plan_zone chat=-1005751109553 thread=None mid=20
+2026-12-01 09:24:43 sent XAU kind=v2_follow chat=-1005751109553 thread=None mid=21
+2026-12-01 09:24:56 sent XAU kind=v2_daily chat=-1005751109553 thread=None mid=22
+2026-12-01 09:24:58 sent US500 kind=v2_daily chat=-1005810174851 thread=None mid=17
+2026-12-01 09:30:20 sent US500 kind=v2_resume chat=-1005810174851 thread=None mid=18
+2026-12-01 09:35:52 sent XAU kind=plan_zone chat=-1005751109553 thread=None mid=23
+2026-12-01 09:40:07 sent XAU kind=plan_break chat=-1005751109553 thread=None mid=24
+2026-12-01 09:45:06 BLOCK XAU kind=bias fam=bias_change: av2: bias do av2 quan ly (tin cu bi bo)

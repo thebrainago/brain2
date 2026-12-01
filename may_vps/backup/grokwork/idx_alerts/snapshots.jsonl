@@ -1,0 +1,8 @@
+{"t": "2026-12-01 08:44:07", "session": "asia", "cfd": "US500", "fut": 7361.25, "bias": "TRUNG LẬP", "conf": "thấp", "basis": 4.31, "basis_src": "Exness US500m 08:44:03 vs gateway trade", "real": true}
+{"t": "2026-12-01 08:44:49", "session": "asia", "cfd": "US500", "fut": 7363.0, "bias": "TRUNG LẬP", "conf": "thấp", "basis": 4.81, "basis_src": "Exness US500m 08:44:50 vs gateway trade", "real": true}
+{"t": "2026-12-01 08:45:01", "session": "asia", "cfd": "US500", "fut": 7362.75, "bias": "TRUNG LẬP", "conf": "thấp", "basis": 4.3, "basis_src": "Exness US500m 08:45:01 vs gateway trade", "real": true}
+{"t": "2026-12-01 08:51:00", "session": "asia", "cfd": "US500", "fut": 7361.25, "bias": "TRUNG LẬP", "conf": "thấp", "basis": 4.55, "basis_src": "Exness US500m 08:50:59 vs gateway trade", "real": true}
+{"t": "2026-12-01 08:53:05", "session": "asia", "cfd": "US500", "fut": 7359.75, "bias": "SHORT", "conf": "trung bình", "basis": 4.3, "basis_src": "Exness US500m 08:53:03 vs gateway trade", "real": true}
+{"t": "2026-12-01 08:56:41", "session": "asia", "cfd": "US500", "fut": 7363.5, "bias": "LONG", "conf": "trung bình", "basis": 4.3, "basis_src": "Exness US500m 08:56:40 vs gateway trade", "real": true}
+{"t": "2026-12-01 08:59:32", "session": "asia", "cfd": "US500", "fut": 7364.75, "bias": "LONG", "conf": "trung bình", "basis": 4.54, "basis_src": "Exness US500m 08:59:31 vs gateway trade", "real": true}
+{"t": "2026-12-01 09:10:08", "session": "asia", "cfd": "US500", "fut": 7368.5, "bias": "LONG", "conf": "trung bình", "basis": 3.81, "basis_src": "Exness US500m 09:10:08 vs gateway trade", "real": true}

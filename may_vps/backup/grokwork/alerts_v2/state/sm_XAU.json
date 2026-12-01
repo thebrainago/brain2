@@ -1,0 +1,22 @@
+{
+    "held":  "SHORT",
+    "since":  1796089035.0,
+    "cand":  null,
+    "cand_start":  null,
+    "cand_ok":  null,
+    "flips":  {
+
+              },
+    "last_flip":  null,
+    "last_dir":  "SHORT",
+    "n_start":  null,
+    "last_raw":  "SHORT",
+    "rev":  {
+
+            },
+    "day":  "2026-12-01",
+    "day_flips":  0,
+    "neutral_reason":  null,
+    "neutral_since":  null,
+    "ver":  2
+}

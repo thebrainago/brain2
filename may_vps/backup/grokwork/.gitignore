@@ -1,0 +1,7 @@
+secrets/
+**/tg_config.json
+*.bak_vps
+*.bak_before_vps_mute
+logs/
+feeds/
+data/

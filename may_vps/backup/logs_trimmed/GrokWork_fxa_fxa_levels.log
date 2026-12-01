@@ -1,0 +1,200 @@
+﻿2026-12-01T06:30:55 wrote GC ok=True oi=284 mid=671 mp=3640.0 cw=3725.0 pw=3575.0 flip=3592.6176 notes= | ES ok=True oi=1352 mid=1722 mp=7275.0 cw=7440.0 pw=7200.0 flip=7169.1904 notes= | NQ ok=True oi=401 mid=1287 mp=26800.0 cw=27000.0 pw=26800.0 flip=None notes= aborted=None
+2026-12-01T06:32:43 spots {'GC': 3652.7, 'ES': 7367.0, 'NQ': 27158.0} login=True
+2026-12-01T06:32:43 snapshot_start GC
+2026-12-01T06:32:43 opt_under_check GCG7 exps=22 after_today=21
+2026-12-01T06:34:18 snapshot_done GC ok=True notes=[]
+2026-12-01T06:34:18 snapshot_start ES
+2026-12-01T06:37:46 snapshot_done ES ok=True notes=[]
+2026-12-01T06:37:46 snapshot_start NQ
+2026-12-01T06:40:56 snapshot_done NQ ok=True notes=[]
+2026-12-01T06:40:56 walls_txt wrote cw=3725.0 pw=3575.0 mp=3640.0 flip=3592.7726 net=NetGEX +1.63M FXA wall-gex
+2026-12-01T06:40:56 wrote GC ok=True oi=283 mid=671 mp=3640.0 cw=3725.0 pw=3575.0 flip=3592.7726 notes= | ES ok=True oi=1354 mid=1786 mp=7275.0 cw=7440.0 pw=7200.0 flip=7175.4978 notes= | NQ ok=True oi=413 mid=1318 mp=26775.0 cw=27000.0 pw=26800.0 flip=None notes= aborted=None
+2026-12-01T06:42:43 spots {'GC': 3654.4500000000003, 'ES': 7368.5, 'NQ': 27160.625} login=True
+2026-12-01T06:42:43 snapshot_start GC
+2026-12-01T06:42:43 opt_under_check GCG7 exps=22 after_today=21
+2026-12-01T06:44:21 snapshot_done GC ok=True notes=[]
+2026-12-01T06:44:21 snapshot_start ES
+2026-12-01T06:47:45 snapshot_done ES ok=True notes=[]
+2026-12-01T06:47:45 snapshot_start NQ
+2026-12-01T06:50:58 snapshot_done NQ ok=True notes=[]
+2026-12-01T06:50:58 walls_txt wrote cw=3725.0 pw=3575.0 mp=3640.0 flip=3592.0996 net=NetGEX +2.33M FXA wall-gex
+2026-12-01T06:50:58 wrote GC ok=True oi=283 mid=671 mp=3640.0 cw=3725.0 pw=3575.0 flip=3592.0996 notes= | ES ok=True oi=1354 mid=1786 mp=7275.0 cw=7440.0 pw=7200.0 flip=7175.8206 notes= | NQ ok=True oi=412 mid=1296 mp=26775.0 cw=27000.0 pw=26800.0 flip=None notes= aborted=None
+2026-12-01T06:52:43 spots {'GC': 3647.3, 'ES': 7371.875, 'NQ': 27184.875} login=True
+2026-12-01T06:52:43 snapshot_start GC
+2026-12-01T06:52:43 opt_under_check GCG7 exps=22 after_today=21
+2026-12-01T06:54:18 snapshot_done GC ok=True notes=[]
+2026-12-01T06:54:18 snapshot_start ES
+2026-12-01T06:57:42 snapshot_done ES ok=True notes=[]
+2026-12-01T06:57:42 snapshot_start NQ
+2026-12-01T07:00:56 snapshot_done NQ ok=True notes=[]
+2026-12-01T07:00:56 walls_txt wrote cw=3725.0 pw=3575.0 mp=3600.0 flip=3594.1381 net=NetGEX -37.72K FXA wall-gex
+2026-12-01T07:00:56 wrote GC ok=True oi=283 mid=671 mp=3600.0 cw=3725.0 pw=3575.0 flip=3594.1381 notes= | ES ok=True oi=1352 mid=1785 mp=7275.0 cw=7440.0 pw=7200.0 flip=7170.9424 notes= | NQ ok=True oi=406 mid=1285 mp=26800.0 cw=27000.0 pw=26800.0 flip=None notes= aborted=None
+2026-12-01T07:02:43 spots {'GC': 3642.3500000000004, 'ES': 7368.625, 'NQ': 27155.0} login=True
+2026-12-01T07:02:43 snapshot_start GC
+2026-12-01T07:02:43 opt_under_check GCG7 exps=22 after_today=21
+2026-12-01T07:04:19 snapshot_done GC ok=True notes=[]
+2026-12-01T07:04:19 snapshot_start ES
+2026-12-01T07:07:44 snapshot_done ES ok=True notes=[]
+2026-12-01T07:07:44 snapshot_start NQ
+2026-12-01T07:10:54 snapshot_done NQ ok=True notes=[]
+2026-12-01T07:10:54 walls_txt wrote cw=3725.0 pw=3575.0 mp=3600.0 flip=3594.816 net=NetGEX -1.70M FXA wall-gex
+2026-12-01T07:10:54 wrote GC ok=True oi=284 mid=672 mp=3600.0 cw=3725.0 pw=3575.0 flip=3594.816 notes= | ES ok=True oi=1354 mid=1794 mp=7275.0 cw=7440.0 pw=7200.0 flip=7177.9871 notes= | NQ ok=True oi=413 mid=1302 mp=26775.0 cw=27000.0 pw=26800.0 flip=None notes= aborted=None
+2026-12-01T07:12:43 spots {'GC': 3632.8, 'ES': 7369.0, 'NQ': 27158.25} login=True
+2026-12-01T07:12:43 snapshot_start GC
+2026-12-01T07:12:43 opt_under_check GCG7 exps=22 after_today=21
+2026-12-01T07:14:20 snapshot_done GC ok=True notes=[]
+2026-12-01T07:14:20 snapshot_start ES
+2026-12-01T07:17:45 snapshot_done ES ok=True notes=[]
+2026-12-01T07:17:45 snapshot_start NQ
+2026-12-01T07:20:54 snapshot_done NQ ok=True notes=[]
+2026-12-01T07:20:54 walls_txt wrote cw=3725.0 pw=3575.0 mp=3600.0 flip=3595.8489 net=NetGEX -4.90M FXA wall-gex
+2026-12-01T07:20:54 wrote GC ok=True oi=284 mid=672 mp=3600.0 cw=3725.0 pw=3575.0 flip=3595.8489 notes= | ES ok=True oi=1354 mid=1811 mp=7275.0 cw=7440.0 pw=7200.0 flip=7174.5604 notes= | NQ ok=True oi=413 mid=1304 mp=26775.0 cw=27000.0 pw=26800.0 flip=None notes= aborted=None
+2026-12-01T07:22:43 spots {'GC': 3634.9000000000005, 'ES': 7361.25, 'NQ': 27108.25} login=True
+2026-12-01T07:22:43 snapshot_start GC
+2026-12-01T07:22:43 opt_under_check GCG7 exps=22 after_today=21
+2026-12-01T07:24:18 snapshot_done GC ok=True notes=[]
+2026-12-01T07:24:18 snapshot_start ES
+2026-12-01T07:27:41 snapshot_done ES ok=True notes=[]
+2026-12-01T07:27:41 snapshot_start NQ
+2026-12-01T07:30:50 snapshot_done NQ ok=True notes=[]
+2026-12-01T07:30:50 walls_txt wrote cw=3725.0 pw=3575.0 mp=3600.0 flip=3595.4668 net=NetGEX -3.91M FXA wall-gex
+2026-12-01T07:30:50 wrote GC ok=True oi=284 mid=672 mp=3600.0 cw=3725.0 pw=3575.0 flip=3595.4668 notes= | ES ok=True oi=1360 mid=1729 mp=7275.0 cw=7440.0 pw=7200.0 flip=7175.1174 notes= | NQ ok=True oi=421 mid=1550 mp=26750.0 cw=27000.0 pw=26550.0 flip=None notes= aborted=None
+2026-12-01T07:32:43 spots {'GC': 3637.25, 'ES': 7364.625, 'NQ': 27109.25} login=True
+2026-12-01T07:32:43 snapshot_start GC
+2026-12-01T07:32:43 opt_under_check GCG7 exps=22 after_today=21
+2026-12-01T07:34:18 snapshot_done GC ok=True notes=[]
+2026-12-01T07:34:18 snapshot_start ES
+2026-12-01T07:37:40 snapshot_done ES ok=True notes=[]
+2026-12-01T07:37:40 snapshot_start NQ
+2026-12-01T07:40:53 snapshot_done NQ ok=True notes=[]
+2026-12-01T07:40:53 walls_txt wrote cw=3725.0 pw=3575.0 mp=3600.0 flip=3595.0783 net=NetGEX -3.07M FXA wall-gex
+2026-12-01T07:40:53 wrote GC ok=True oi=285 mid=672 mp=3600.0 cw=3725.0 pw=3575.0 flip=3595.0783 notes= | ES ok=True oi=1360 mid=1813 mp=7275.0 cw=7440.0 pw=7200.0 flip=7177.1507 notes= | NQ ok=True oi=421 mid=1333 mp=26750.0 cw=27000.0 pw=26550.0 flip=None notes= aborted=None
+2026-12-01T07:42:43 spots {'GC': 3637.3, 'ES': 7365.375, 'NQ': 27115.5} login=True
+2026-12-01T07:42:43 snapshot_start GC
+2026-12-01T07:42:43 opt_under_check GCG7 exps=22 after_today=21
+2026-12-01T07:44:19 snapshot_done GC ok=True notes=[]
+2026-12-01T07:44:19 snapshot_start ES
+2026-12-01T07:47:51 snapshot_done ES ok=True notes=[]
+2026-12-01T07:47:51 snapshot_start NQ
+2026-12-01T07:49:08 snapshot_done NQ ok=False notes=['sierra_kick_engine_data_age']
+2026-12-01T07:49:08 walls_txt wrote cw=3725.0 pw=3575.0 mp=3600.0 flip=3595.2567 net=NetGEX -3.01M FXA wall-gex
+2026-12-01T07:49:08 wrote GC ok=True oi=285 mid=672 mp=3600.0 cw=3725.0 pw=3575.0 flip=3595.2567 notes= | ES ok=True oi=1354 mid=1762 mp=7275.0 cw=7440.0 pw=7200.0 flip=7174.5454 notes= | NQ ok=False oi=None mid=None mp=None cw=None pw=None flip=None notes=sierra_kick_engine_data_age aborted=sierra_kick
+2026-12-01T07:49:08 SIERRA_KICKED exit 0
+2026-12-01T07:52:16 START fxa_levels pid=5128 cycle=600s
+2026-12-01T07:52:28 spots {'GC': 3635.3, 'ES': 7361.125, 'NQ': 27094.25} login=True
+2026-12-01T07:52:28 snapshot_start GC
+2026-12-01T07:52:28 opt_under_check GCG7 exps=22 after_today=21
+2026-12-01T07:54:02 snapshot_done GC ok=True notes=[]
+2026-12-01T07:54:02 snapshot_start ES
+2026-12-01T07:57:26 snapshot_done ES ok=True notes=[]
+2026-12-01T07:57:26 snapshot_start NQ
+2026-12-01T08:00:36 snapshot_done NQ ok=True notes=[]
+2026-12-01T08:00:36 walls_txt wrote cw=3725.0 pw=3575.0 mp=3600.0 flip=3595.1082 net=NetGEX -3.70M FXA wall-gex
+2026-12-01T08:00:36 wrote GC ok=True oi=285 mid=672 mp=3600.0 cw=3725.0 pw=3575.0 flip=3595.1082 notes= | ES ok=True oi=1360 mid=1717 mp=7275.0 cw=7440.0 pw=7200.0 flip=7177.2177 notes= | NQ ok=True oi=422 mid=1550 mp=26650.0 cw=27000.0 pw=26550.0 flip=None notes= aborted=None
+2026-12-01T08:02:28 spots {'GC': 3637.1000000000004, 'ES': 7359.375, 'NQ': 27100.25} login=True
+2026-12-01T08:02:28 snapshot_start GC
+2026-12-01T08:02:28 opt_under_check GCG7 exps=22 after_today=21
+2026-12-01T08:04:03 snapshot_done GC ok=True notes=[]
+2026-12-01T08:04:03 snapshot_start ES
+2026-12-01T08:07:24 snapshot_done ES ok=True notes=[]
+2026-12-01T08:07:24 snapshot_start NQ
+2026-12-01T08:10:34 snapshot_done NQ ok=True notes=[]
+2026-12-01T08:10:34 walls_txt wrote cw=3725.0 pw=3575.0 mp=3600.0 flip=3595.7267 net=NetGEX -3.65M FXA wall-gex
+2026-12-01T08:10:34 wrote GC ok=True oi=285 mid=672 mp=3600.0 cw=3725.0 pw=3575.0 flip=3595.7267 notes= | ES ok=True oi=1359 mid=1803 mp=7270.0 cw=7440.0 pw=7200.0 flip=7172.4853 notes= | NQ ok=True oi=421 mid=1585 mp=26750.0 cw=27000.0 pw=26550.0 flip=None notes= aborted=None
+2026-12-01T08:12:28 spots {'GC': 3650.9000000000005, 'ES': 7359.75, 'NQ': 27114.0} login=True
+2026-12-01T08:12:28 snapshot_start GC
+2026-12-01T08:12:28 opt_under_check GCG7 exps=22 after_today=21
+2026-12-01T08:14:03 snapshot_done GC ok=True notes=[]
+2026-12-01T08:14:03 snapshot_start ES
+2026-12-01T08:17:27 snapshot_done ES ok=True notes=[]
+2026-12-01T08:17:27 snapshot_start NQ
+2026-12-01T08:20:38 snapshot_done NQ ok=True notes=[]
+2026-12-01T08:20:38 walls_txt wrote cw=3725.0 pw=3575.0 mp=3640.0 flip=3594.0949 net=NetGEX +1.51M FXA wall-gex
+2026-12-01T08:20:38 wrote GC ok=True oi=283 mid=671 mp=3640.0 cw=3725.0 pw=3575.0 flip=3594.0949 notes= | ES ok=True oi=1359 mid=1819 mp=7270.0 cw=7440.0 pw=7200.0 flip=7170.5994 notes= | NQ ok=True oi=421 mid=1609 mp=26750.0 cw=27000.0 pw=26550.0 flip=None notes= aborted=None
+2026-12-01T08:22:28 spots {'GC': 3631.4500000000003, 'ES': 7358.125, 'NQ': 27108.5} login=True
+2026-12-01T08:22:28 snapshot_start GC
+2026-12-01T08:22:28 opt_under_check GCG7 exps=22 after_today=21
+2026-12-01T08:24:02 snapshot_done GC ok=True notes=[]
+2026-12-01T08:24:02 snapshot_start ES
+2026-12-01T08:27:26 snapshot_done ES ok=True notes=[]
+2026-12-01T08:27:26 snapshot_start NQ
+2026-12-01T08:30:57 snapshot_done NQ ok=True notes=[]
+2026-12-01T08:30:57 walls_txt wrote cw=3725.0 pw=3575.0 mp=3600.0 flip=3595.5994 net=NetGEX -4.62M FXA wall-gex
+2026-12-01T08:30:57 wrote GC ok=True oi=284 mid=672 mp=3600.0 cw=3725.0 pw=3575.0 flip=3595.5994 notes= | ES ok=True oi=1359 mid=1819 mp=7270.0 cw=7440.0 pw=7200.0 flip=7170.7079 notes= | NQ ok=True oi=421 mid=1612 mp=26750.0 cw=27000.0 pw=26550.0 flip=None notes= aborted=None
+2026-12-01T08:32:29 spots {'GC': 3620.8500000000004, 'ES': 7355.0, 'NQ': 27053.0} login=True
+2026-12-01T08:32:29 snapshot_start GC
+2026-12-01T08:32:29 opt_under_check GCG7 exps=22 after_today=21
+2026-12-01T08:34:04 snapshot_done GC ok=True notes=[]
+2026-12-01T08:34:04 snapshot_start ES
+2026-12-01T08:37:26 snapshot_done ES ok=True notes=[]
+2026-12-01T08:37:26 snapshot_start NQ
+2026-12-01T08:40:34 snapshot_done NQ ok=True notes=[]
+2026-12-01T08:40:35 walls_txt wrote cw=3725.0 pw=3575.0 mp=3615.0 flip=3649.5011 net=NetGEX -5.29M FXA wall-gex
+2026-12-01T08:40:35 wrote GC ok=True oi=409 mid=672 mp=3615.0 cw=3725.0 pw=3575.0 flip=3649.5011 notes= | ES ok=True oi=1366 mid=1797 mp=7270.0 cw=7440.0 pw=7200.0 flip=7170.8403 notes= | NQ ok=True oi=430 mid=1584 mp=26650.0 cw=27000.0 pw=26550.0 flip=None notes= aborted=None
+2026-12-01T08:42:28 spots {'GC': 3631.7, 'ES': 7360.875, 'NQ': 27106.875} login=True
+2026-12-01T08:42:28 snapshot_start GC
+2026-12-01T08:42:28 opt_under_check GCG7 exps=22 after_today=21
+2026-12-01T08:44:02 snapshot_done GC ok=True notes=[]
+2026-12-01T08:44:02 snapshot_start ES
+2026-12-01T08:47:25 snapshot_done ES ok=True notes=[]
+2026-12-01T08:47:25 snapshot_start NQ
+2026-12-01T08:50:34 snapshot_done NQ ok=True notes=[]
+2026-12-01T08:50:35 walls_txt wrote cw=3725.0 pw=3575.0 mp=3625.0 flip=3642.1317 net=NetGEX -1.09M FXA wall-gex
+2026-12-01T08:50:35 wrote GC ok=True oi=412 mid=672 mp=3625.0 cw=3725.0 pw=3575.0 flip=3642.1317 notes= | ES ok=True oi=1360 mid=1761 mp=7275.0 cw=7440.0 pw=7200.0 flip=7174.2323 notes= | NQ ok=True oi=421 mid=1607 mp=26750.0 cw=27000.0 pw=26550.0 flip=None notes= aborted=None
+2026-12-01T08:52:28 spots {'GC': 3623.9500000000003, 'ES': 7359.875, 'NQ': 27086.75} login=True
+2026-12-01T08:52:28 snapshot_start GC
+2026-12-01T08:52:28 opt_under_check GCG7 exps=22 after_today=21
+2026-12-01T08:54:02 snapshot_done GC ok=True notes=[]
+2026-12-01T08:54:02 snapshot_start ES
+2026-12-01T08:57:28 snapshot_done ES ok=True notes=[]
+2026-12-01T08:57:28 snapshot_start NQ
+2026-12-01T09:00:37 snapshot_done NQ ok=True notes=[]
+2026-12-01T09:00:37 walls_txt wrote cw=3725.0 pw=3575.0 mp=3615.0 flip=3649.3852 net=NetGEX -3.52M FXA wall-gex
+2026-12-01T09:00:37 wrote GC ok=True oi=409 mid=672 mp=3615.0 cw=3725.0 pw=3575.0 flip=3649.3852 notes= | ES ok=True oi=1359 mid=1797 mp=7270.0 cw=7440.0 pw=7200.0 flip=7171.2315 notes= | NQ ok=True oi=423 mid=1552 mp=26650.0 cw=27000.0 pw=26550.0 flip=None notes= aborted=None
+2026-12-01T09:02:28 spots {'GC': 3615.3, 'ES': 7365.125, 'NQ': 27125.125} login=True
+2026-12-01T09:02:28 snapshot_start GC
+2026-12-01T09:02:28 opt_under_check GCG7 exps=22 after_today=21
+2026-12-01T09:04:04 snapshot_done GC ok=True notes=[]
+2026-12-01T09:04:04 snapshot_start ES
+2026-12-01T09:07:27 snapshot_done ES ok=True notes=[]
+2026-12-01T09:07:27 snapshot_start NQ
+2026-12-01T09:10:37 snapshot_done NQ ok=True notes=[]
+2026-12-01T09:10:37 walls_txt wrote cw=3725.0 pw=3575.0 mp=3615.0 flip=3649.7207 net=NetGEX -6.71M FXA wall-gex
+2026-12-01T09:10:37 wrote GC ok=True oi=410 mid=672 mp=3615.0 cw=3725.0 pw=3575.0 flip=3649.7207 notes= | ES ok=True oi=1354 mid=1724 mp=7275.0 cw=7440.0 pw=7200.0 flip=7177.6382 notes= | NQ ok=True oi=417 mid=1539 mp=26750.0 cw=27000.0 pw=26550.0 flip=None notes= aborted=None
+2026-12-01T09:12:28 spots {'GC': 3619.15, 'ES': 7368.125, 'NQ': 27151.375} login=True
+2026-12-01T09:12:28 snapshot_start GC
+2026-12-01T09:12:28 opt_under_check GCG7 exps=22 after_today=21
+2026-12-01T09:14:03 snapshot_done GC ok=True notes=[]
+2026-12-01T09:14:03 snapshot_start ES
+2026-12-01T09:17:27 snapshot_done ES ok=True notes=[]
+2026-12-01T09:17:27 snapshot_start NQ
+2026-12-01T09:20:37 snapshot_done NQ ok=True notes=[]
+2026-12-01T09:20:37 walls_txt wrote cw=3725.0 pw=3575.0 mp=3615.0 flip=3649.5592 net=NetGEX -5.19M FXA wall-gex
+2026-12-01T09:20:37 wrote GC ok=True oi=410 mid=672 mp=3615.0 cw=3725.0 pw=3575.0 flip=3649.5592 notes= | ES ok=True oi=1354 mid=1758 mp=7275.0 cw=7440.0 pw=7200.0 flip=7170.9135 notes= | NQ ok=True oi=413 mid=1575 mp=26775.0 cw=27000.0 pw=26800.0 flip=None notes= aborted=None
+2026-12-01T09:22:28 spots {'GC': 3627.4500000000003, 'ES': 7372.125, 'NQ': 27189.125} login=True
+2026-12-01T09:22:28 snapshot_start GC
+2026-12-01T09:22:28 opt_under_check GCG7 exps=22 after_today=21
+2026-12-01T09:24:03 snapshot_done GC ok=True notes=[]
+2026-12-01T09:24:03 snapshot_start ES
+2026-12-01T09:27:25 snapshot_done ES ok=True notes=[]
+2026-12-01T09:27:25 snapshot_start NQ
+2026-12-01T09:30:35 snapshot_done NQ ok=True notes=[]
+2026-12-01T09:30:35 walls_txt wrote cw=3725.0 pw=3575.0 mp=3625.0 flip=3642.8507 net=NetGEX -2.66M FXA wall-gex
+2026-12-01T09:30:35 wrote GC ok=True oi=411 mid=652 mp=3625.0 cw=3725.0 pw=3575.0 flip=3642.8507 notes= | ES ok=True oi=1509 mid=1772 mp=7310.0 cw=7500.0 pw=7200.0 flip=7300.0953 notes= | NQ ok=True oi=899 mid=1601 mp=26980.0 cw=27500.0 pw=26800.0 flip=26431.5857 notes= aborted=None
+2026-12-01T09:32:29 spots {'GC': 3629.05, 'ES': 7368.75, 'NQ': 27180.625} login=True
+2026-12-01T09:32:29 snapshot_start GC
+2026-12-01T09:32:29 opt_under_check GCG7 exps=22 after_today=21
+2026-12-01T09:34:06 snapshot_done GC ok=True notes=[]
+2026-12-01T09:34:06 snapshot_start ES
+2026-12-01T09:37:30 snapshot_done ES ok=True notes=[]
+2026-12-01T09:37:30 snapshot_start NQ
+2026-12-01T09:40:43 snapshot_done NQ ok=True notes=[]
+2026-12-01T09:40:43 walls_txt wrote cw=3725.0 pw=3575.0 mp=3625.0 flip=3643.2706 net=NetGEX -2.23M FXA wall-gex
+2026-12-01T09:40:43 wrote GC ok=True oi=411 mid=672 mp=3625.0 cw=3725.0 pw=3575.0 flip=3643.2706 notes= | ES ok=True oi=1511 mid=1819 mp=7310.0 cw=7500.0 pw=7200.0 flip=7300.3636 notes= | NQ ok=True oi=899 mid=1609 mp=26980.0 cw=27500.0 pw=26800.0 flip=26413.1099 notes= aborted=None
+2026-12-01T09:42:28 spots {'GC': 3639.9000000000005, 'ES': 7371.875, 'NQ': 27206.25} login=True
+2026-12-01T09:42:28 snapshot_start GC
+2026-12-01T09:42:28 opt_under_check GCG7 exps=22 after_today=21
+2026-12-01T09:44:03 snapshot_done GC ok=True notes=[]
+2026-12-01T09:44:03 snapshot_start ES
+2026-12-01T09:47:26 snapshot_done ES ok=True notes=[]
+2026-12-01T09:47:26 snapshot_start NQ

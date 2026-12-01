@@ -1,0 +1,14 @@
+﻿2026-12-01 08:42:39 XAU dry sent=True info=dry_file file=C:\GrokWork\daily_report\out\20261201_084239_dry_xau.txt
+2026-12-01 08:42:40 US500 dry sent=True info=dry_file file=C:\GrokWork\daily_report\out\20261201_084240_dry_us500.txt
+2026-12-01 08:43:18 XAU dry sent=True info=dry_file file=C:\GrokWork\daily_report\out\20261201_084318_dry_xau.txt
+2026-12-01 08:43:20 US500 dry sent=True info=dry_file file=C:\GrokWork\daily_report\out\20261201_084320_dry_us500.txt
+2026-12-01 08:43:36 XAU test sent=True info=6 file=C:\GrokWork\daily_report\out\20261201_084335_test_xau.txt
+2026-12-01 08:43:38 US500 test sent=True info=6 file=C:\GrokWork\daily_report\out\20261201_084337_test_us500.txt
+2026-12-01 08:59:18 XAU dry sent=True info=dry_file file=C:\GrokWork\daily_report\out\20261201_085918_dry_xau.txt
+2026-12-01 08:59:19 US500 dry sent=True info=dry_file file=C:\GrokWork\daily_report\out\20261201_085919_dry_us500.txt
+2026-12-01 09:22:45 BO QUA RAM free=285 commit=87.6
+2026-12-01 09:23:20 BO QUA RAM free=290 commit=87.1
+2026-12-01 09:24:08 XAU dry sent=True info=dry_file file=C:\GrokWork\daily_report\out\20261201_092408_dry_xau.txt
+2026-12-01 09:24:08 US500 dry sent=True info=dry_file file=C:\GrokWork\daily_report\out\20261201_092408_dry_us500.txt
+2026-12-01 09:24:56 XAU live sent=True info=22 file=C:\GrokWork\daily_report\out\20261201_092455_live_xau.txt
+2026-12-01 09:24:58 US500 live sent=True info=17 file=C:\GrokWork\daily_report\out\20261201_092457_live_us500.txt

@@ -1,0 +1,14 @@
+# OTL Data 2026-11-20 09:19 UTC+7 | GC 3539 | XAU 3538 | basis +0.9 Investing | NetGEX -1.63B FlashAlpha neg gamma | Platform 09:05 + FlashAlpha 09:17 | gia GC
+CALLWALL,3800,medium,OTL +GEX 3800 (0DTE +1178)
+CALLWALL,4000,weak,FlashAlpha 20/11 xa
+OTHER,3900,weak,OTL +GEX 3900
+OTHER,3700,strong,OTL -GEX max (put OI 6260) khang cu neu hoi
+OTHER,3600,medium,OTL -GEX 3600 (0DTE -364)
+OTHER,3550,medium,OTL -GEX 3550
+OTHER,3520,medium,OTL -GEX 3520
+PUTWALL,3500,strong,FlashAlpha put wall + Platform put OI 4234 + OTL -GEX
+MAXPAIN,3745,weak,OTL xa
+MAXPAIN,3700,weak,Platform GC xa
+EM_HI,3624.5,weak,FlashAlpha EM1d +82.2
+EM_LO,3460.1,weak,FlashAlpha EM1d -82.2
+# GAMMAFLIP: KHONG CO (FlashAlpha no_boundary / Platform khong cat 0)

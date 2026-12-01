@@ -1,0 +1,34 @@
+BÁO CÁO NGÀY · US500 · 01/12 08:43 UTC+7
+TIN THỬ · kiểm tra gửi kênh
+Giá CFD Exness US500m: 7357.2 · Gốc ESZ6 7361.5 · basis 4.3 · Exness US500m 08:43:33
+Vùng và mức:
+Tường gọi CFD 7435.7 · Gốc 7440 · lệch 4.3
+Tường put CFD 7195.7 · Gốc 7200 · lệch 4.3
+Đau tối đa CFD 7265.7 · Gốc 7270 · lệch 4.3
+Lật gamma CFD 7166.54 · Gốc 7170.84 · lệch 4.3
+POC phiên CFD 7355.7 · Gốc 7360 · lệch 4.3
+VAH CFD 7366.2 · Gốc 7370.5 · lệch 4.3
+VAL CFD 7352.2 · Gốc 7356.5 · lệch 4.3
+VWAP CFD 7358.81 · Gốc 7363.11 · lệch 4.3
+Cao phiên CFD 7373.95 · Gốc 7378.25 · lệch 4.3
+Thấp phiên CFD 7337.95 · Gốc 7342.25 · lệch 4.3
+POC hôm trước CFD 7350.7 · Gốc 7355 · lệch 4.3
+Cao hôm trước CFD 7379.45 · Gốc 7383.75 · lệch 4.3
+Thấp hôm trước CFD 7310.2 · Gốc 7314.5 · lệch 4.3
+Đêm qua từ 16:00 30/11:
+Lệnh lớn:
+00:54 MUA 517 lô · CFD 7364.7 · Gốc 7369 · khoảng 190.5 triệu USD
+03:57 MUA 649 lô · CFD 7363.7 · Gốc 7368 · khoảng 239.1 triệu USD
+03:58 MUA 600 lô · CFD 7353.2 · Gốc 7357.5 · khoảng 220.7 triệu USD
+03:58 MUA 398 lô · CFD 7352.45 · Gốc 7356.75 · khoảng 146.4 triệu USD
+03:58 MUA 666 lô · CFD 7352.95 · Gốc 7357.25 · khoảng 245 triệu USD
+03:58 MUA 414 lô · CFD 7351.95 · Gốc 7356.25 · khoảng 152.3 triệu USD
+03:59 BÁN 447 lô · CFD 7341.45 · Gốc 7345.75 · khoảng 164.2 triệu USD
+04:06 BÁN 497 lô · CFD 7342.95 · Gốc 7347.25 · khoảng 182.6 triệu USD
+Quét: 18:09 quét thấp phiên tại CFD 7340.95 · Gốc 7345.25 · 18:14 quét thấp phiên tại CFD 7338.7 · Gốc 7343 · 18:34 quét thấp phiên tại CFD 7336.95 · Gốc 7341.25 · 18:44 Dấu auction chưa xong phía thấp tại CFD 7331.45 · Gốc 7335.75 · 18:54 quét thấp phiên tại CFD 7329.7 · Gốc 7334 · 18:54 Dấu auction chưa xong phía thấp tại CFD 7329.7 · Gốc 7334 · 19:04 Dấu auction chưa xong phía thấp tại CFD 7322.2 · Gốc 7326.5 · 21:34 quét cao phiên tại CFD 7357.7 · Gốc 7362
+Tường Fxaurum hiện tại: Tường gọi CFD 7435.7 · Gốc 7440 · lệch 4.3 · Tường put CFD 7195.7 · Gốc 7200 · lệch 4.3 · Đau tối đa CFD 7265.7 · Gốc 7270 · lệch 4.3 · Lật gamma CFD 7166.54 · Gốc 7170.84 · lệch 4.3
+Hệ 29/11 demo 434592421:
+Bộ sinh tin: chờ nến mới · nến gần 08:42 UTC+7
+Số dư 10052.03 USD · Vốn 10052.03 USD · nguồn số dư lot lúc cài + lãi đã chốt trong log EA
+Lệnh mở US500m: không có
+Lỗi EA: không có trong log hôm nay

@@ -1,0 +1,18 @@
+# -*- coding: utf-8 -*-
+# VPS stub: no network. Every send() appends to C:\\GrokWork\\logs\\signals.log.
+from __future__ import annotations
+import datetime
+from pathlib import Path
+
+LOG = Path(r"C:\GrokWork\logs\signals.log")
+
+def send(channel, text, kind="signal", **kwargs):
+    LOG.parent.mkdir(parents=True, exist_ok=True)
+    ts = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    line = "%s [%s/%s] %s\n" % (ts, channel, kind, text)
+    with LOG.open("a", encoding="utf-8") as f:
+        f.write(line)
+    return True, "logged"
+
+def detect_loop(*a, **k):
+    return None

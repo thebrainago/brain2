@@ -1,0 +1,60 @@
+﻿Fxaurum Platform pid=2788 mb=178 path=C:\Users\Administrator\AppData\Local\Fxaurum\platform\74cafd5-8df4e67fa5ac6dd\Fxaurum Platform.exe
+Fxaurum Platform pid=11724 mb=22 path=C:\Users\Administrator\AppData\Local\Fxaurum\platform\74cafd5-8df4e67fa5ac6dd\Fxaurum Platform.exe
+Fxaurum Platform pid=12016 mb=5 path=C:\Users\Administrator\AppData\Local\Fxaurum\platform\74cafd5-8df4e67fa5ac6dd\Fxaurum Platform.exe
+Fxaurum Platform pid=12120 mb=82 path=C:\Users\Administrator\AppData\Local\Fxaurum\platform\74cafd5-8df4e67fa5ac6dd\Fxaurum Platform.exe
+FxaurumRithmicApi_v1.13.5 pid=8660 mb=326 path=C:\Users\Administrator\Desktop\FxaurumRithmicApi_v1.13.5.exe
+Grok Bot pid=1064 mb=4 path=C:\Program Files\Grok Bot\Grok Bot.exe
+Grok Bot pid=4072 mb=1 path=C:\Program Files\Grok Bot\Grok Bot.exe
+Grok Bot pid=4828 mb=100 path=C:\Program Files\Grok Bot\Grok Bot.exe
+Grok Bot pid=5372 mb=1 path=C:\Program Files\Grok Bot\Grok Bot.exe
+Grok Bot pid=6960 mb=4 path=C:\Program Files\Grok Bot\Grok Bot.exe
+Grok Bot pid=7012 mb=1 path=C:\Program Files\Grok Bot\Grok Bot.exe
+Grok Bot pid=8048 mb=1 path=C:\Program Files\Grok Bot\Grok Bot.exe
+Grok Bot pid=8688 mb=77 path=C:\Program Files\Grok Bot\Grok Bot.exe
+Grok Bot pid=9000 mb=34 path=C:\Program Files\Grok Bot\Grok Bot.exe
+Grok Bot pid=10564 mb=99 path=C:\Program Files\Grok Bot\Grok Bot.exe
+MicrosoftEdgeUpdate pid=9556 mb=4 path=C:\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdate.exe
+msedge pid=1096 mb=9 path=C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+msedge pid=2080 mb=3 path=C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+msedge pid=2692 mb=2 path=C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+msedge pid=3096 mb=2 path=C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+msedge pid=3504 mb=26 path=C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+msedge pid=3960 mb=3 path=C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+msedge pid=4028 mb=98 path=C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+msedge pid=5876 mb=4 path=C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+msedge pid=5952 mb=3 path=C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+msedge pid=7544 mb=9 path=C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+msedge pid=7668 mb=4 path=C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+msedge pid=10504 mb=5 path=C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+msedge pid=10520 mb=4 path=C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+msedge pid=11032 mb=2 path=C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+msedgewebview2 pid=2412 mb=3 path=C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.45\msedgewebview2.exe
+msedgewebview2 pid=4376 mb=33 path=C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.45\msedgewebview2.exe
+msedgewebview2 pid=4988 mb=1 path=C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.45\msedgewebview2.exe
+msedgewebview2 pid=5188 mb=32 path=C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.45\msedgewebview2.exe
+msedgewebview2 pid=5376 mb=18 path=C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.45\msedgewebview2.exe
+msedgewebview2 pid=5920 mb=7 path=C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.45\msedgewebview2.exe
+msedgewebview2 pid=6524 mb=2 path=C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.45\msedgewebview2.exe
+msedgewebview2 pid=7420 mb=1 path=C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.45\msedgewebview2.exe
+msedgewebview2 pid=7676 mb=4 path=C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.45\msedgewebview2.exe
+msedgewebview2 pid=8716 mb=15 path=C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.45\msedgewebview2.exe
+msedgewebview2 pid=10604 mb=10 path=C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.45\msedgewebview2.exe
+msedgewebview2 pid=11204 mb=18 path=C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.45\msedgewebview2.exe
+pythonw pid=1196 mb=7 path=C:\Program Files\Python312\pythonw.exe
+pythonw pid=1532 mb=14 path=C:\Program Files\Python312\pythonw.exe
+pythonw pid=4312 mb=6 path=C:\Program Files\Python312\pythonw.exe
+pythonw pid=4372 mb=8 path=C:\Program Files\Python312\pythonw.exe
+pythonw pid=5128 mb=33 path=C:\Program Files\Python312\pythonw.exe
+pythonw pid=6260 mb=5 path=C:\Program Files\Python312\pythonw.exe
+pythonw pid=6384 mb=94 path=C:\Program Files\Python312\pythonw.exe
+pythonw pid=6596 mb=6 path=C:\Program Files\Python312\pythonw.exe
+pythonw pid=7852 mb=23 path=C:\Program Files\Python312\pythonw.exe
+pythonw pid=8456 mb=10 path=C:\Program Files\Python312\pythonw.exe
+pythonw pid=8540 mb=5 path=C:\Program Files\Python312\pythonw.exe
+pythonw pid=9736 mb=8 path=C:\Program Files\Python312\pythonw.exe
+pythonw pid=10636 mb=5 path=C:\Program Files\Python312\pythonw.exe
+pythonw pid=11996 mb=7 path=C:\Program Files\Python312\pythonw.exe
+terminal64 pid=444 mb=247 path=C:\Program Files\MetaTrader 5\terminal64.exe
+terminal64 pid=8960 mb=28 path=C:\Program Files\MetaTrader 5 EXNESS\terminal64.exe
+terminal64 pid=9092 mb=7 path=C:\Program Files\XM Global MT5\terminal64.exe
+WindowsTerminal pid=8868 mb=69 path=C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.25.3131.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe

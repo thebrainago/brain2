@@ -1,0 +1,7 @@
+{
+    "US500|v2_neutral|🟡 US500 · ĐỨNG NGOÀI · 08:50\nBias đảo liên tục, chưa có hướng rõ · bias thô đảo chiều 6 lần trong 60 phút\nGiữ nguyên trạng thái này tới khi một chiều ổn định đủ 60 phút, sớm nhất 09:50\nKhông có lệnh đang mở\nTay: không mở lệnh mới · ⭐ chỉ vào nửa size khi M5 xác nhận rõ · không DCA\n🤖 BIAS|US500|NEUTRAL|chop|until=09:50":  1796089826.682909,
+    "XAU|v2_follow|🔴 XAU · DỜI SL · X0112-08 · 08:56\nBÁN · SL 3603.1→3599.3 hòa vốn · TP giữ 3550.1 · +1.4R · giá 3594\nLý do: đạt +1R\nTay: dời SL về hòa vốn · chốt 1 phần 50% nếu muốn khóa lãi\n🤖 X0112-08|MOVE_SL|XAU|SELL|3599.3|3599.3|3550.1|-|-|CFD\n🤖 X0112-08|PARTIAL|XAU|SELL|-|-|-|0.5|-|CFD":  1796090161.748294,
+    "XAU|v2_follow|🔴 XAU · ĐÓNG · X0112-08 · 09:08\nBÁN · chạm SL 3599.3 · hòa vốn · -0.1R · giá 3599.6\nTay: đóng toàn bộ X0112-08 nếu chưa tự đóng · không vào lại cùng vùng ngay\n🤖 X0112-08|CLOSE|XAU|SELL|-|-|-|-|SL|CFD":  1796090925.468547,
+    "XAU|v2_follow|⚪ XAU · HỦY · X0112-12 · 09:24\nBÁN · X0112-12 hết hiệu lực: giá thủng SL khi chưa có M5 xác nhận\nTay: bỏ vùng 3600.9, không vào\n🤖 X0112-12|CANCEL|XAU|SELL|-|-|-|-|-|CFD":  1796091882.912998,
+    "US500|v2_resume|🔄 US500 · BIAS RÕ LẠI · 09:30\nTĂNG ổn định đủ 60 phút, thoát trạng thái đứng ngoài · đổi hướng so với trước khi đứng ngoài\nChờ ⭐ S0112-01 MUA 7355.7\nTay: vào lại tại ⭐ khi M5 xác nhận · lot bình thường\n🤖 BIAS|US500|LONG|resume|since=09:30":  1796092218.2084
+}

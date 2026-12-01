@@ -1,0 +1,469 @@
+{
+    "updated_local":  "2026-11-30 23:04:05",
+    "note":  "tham khảo phân tích, không phải tín hiệu",
+    "symbols":  {
+                    "GC":  {
+                               "last_tick_local":  "2026-11-30 23:04:03",
+                               "last_price":  3665.3,
+                               "interest_levels":  [
+                                                       {
+                                                           "lo":  3670.0,
+                                                           "hi":  3670.3,
+                                                           "side":  "sell/resistance",
+                                                           "score":  26.65,
+                                                           "touches":  7,
+                                                           "defends":  7,
+                                                           "dist_pts":  4.85
+                                                       },
+                                                       {
+                                                           "lo":  3672.8,
+                                                           "hi":  3673.1,
+                                                           "side":  "sell/resistance",
+                                                           "score":  10.56,
+                                                           "touches":  2,
+                                                           "defends":  2,
+                                                           "dist_pts":  7.65
+                                                       },
+                                                       {
+                                                           "lo":  3678.8,
+                                                           "hi":  3679.1,
+                                                           "side":  "sell/resistance",
+                                                           "score":  4.95,
+                                                           "touches":  1,
+                                                           "defends":  1,
+                                                           "dist_pts":  13.65
+                                                       },
+                                                       {
+                                                           "lo":  3528.4,
+                                                           "hi":  3528.7,
+                                                           "side":  "buy/support",
+                                                           "score":  4.55,
+                                                           "touches":  0,
+                                                           "defends":  0,
+                                                           "dist_pts":  -136.75
+                                                       },
+                                                       {
+                                                           "lo":  3652.8,
+                                                           "hi":  3653.1,
+                                                           "side":  "buy/support",
+                                                           "score":  4.02,
+                                                           "touches":  1,
+                                                           "defends":  1,
+                                                           "dist_pts":  -12.35
+                                                       },
+                                                       {
+                                                           "lo":  3530.8,
+                                                           "hi":  3531.1,
+                                                           "side":  "buy/support",
+                                                           "score":  3.2,
+                                                           "touches":  0,
+                                                           "defends":  0,
+                                                           "dist_pts":  -134.35
+                                                       },
+                                                       {
+                                                           "lo":  3723.6,
+                                                           "hi":  3723.9,
+                                                           "side":  "sell/resistance",
+                                                           "score":  3.04,
+                                                           "touches":  1,
+                                                           "defends":  1,
+                                                           "dist_pts":  58.45
+                                                       },
+                                                       {
+                                                           "lo":  3698.8,
+                                                           "hi":  3699.1,
+                                                           "side":  "sell/resistance",
+                                                           "score":  3.01,
+                                                           "touches":  1,
+                                                           "defends":  1,
+                                                           "dist_pts":  33.65
+                                                       },
+                                                       {
+                                                           "lo":  3554.0,
+                                                           "hi":  3554.3,
+                                                           "side":  "buy/support",
+                                                           "score":  2.99,
+                                                           "touches":  5,
+                                                           "defends":  5,
+                                                           "dist_pts":  -111.15
+                                                       },
+                                                       {
+                                                           "lo":  3641.2,
+                                                           "hi":  3641.5,
+                                                           "side":  "buy/support",
+                                                           "score":  2.98,
+                                                           "touches":  1,
+                                                           "defends":  1,
+                                                           "dist_pts":  -23.95
+                                                       }
+                                                   ],
+                               "trapped_zones_active":  {
+
+                                                        },
+                               "stop_runs_recent":  [
+                                                        {
+                                                            "time":  "2026-11-30 18:45:55",
+                                                            "dir":  "long",
+                                                            "level":  "SW30_L",
+                                                            "price":  3682.4
+                                                        },
+                                                        {
+                                                            "time":  "2026-11-30 20:00:59",
+                                                            "dir":  "long",
+                                                            "level":  "SW30_L",
+                                                            "price":  3672.6
+                                                        },
+                                                        {
+                                                            "time":  "2026-11-30 20:30:59",
+                                                            "dir":  "long",
+                                                            "level":  "SW30_L",
+                                                            "price":  3663.1
+                                                        },
+                                                        {
+                                                            "time":  "2026-11-30 21:33:59",
+                                                            "dir":  "short",
+                                                            "level":  "SW30_H",
+                                                            "price":  3648.6
+                                                        },
+                                                        {
+                                                            "time":  "2026-11-30 22:58:59",
+                                                            "dir":  "short",
+                                                            "level":  "SW30_H",
+                                                            "price":  3670.0
+                                                        }
+                                                    ],
+                               "absorption_gradient":  {
+                                                           "sg0":  32.5,
+                                                           "slope":  95.7,
+                                                           "trap":  0
+                                                       }
+                           },
+                    "ES":  {
+                               "last_tick_local":  "2026-11-30 23:04:07",
+                               "last_price":  7335.75,
+                               "interest_levels":  [
+                                                       {
+                                                           "lo":  7351.5,
+                                                           "hi":  7351.75,
+                                                           "side":  "sell/resistance",
+                                                           "score":  14.26,
+                                                           "touches":  6,
+                                                           "defends":  6,
+                                                           "dist_pts":  15.88
+                                                       },
+                                                       {
+                                                           "lo":  7351.0,
+                                                           "hi":  7351.25,
+                                                           "side":  "sell/resistance",
+                                                           "score":  10.21,
+                                                           "touches":  4,
+                                                           "defends":  4,
+                                                           "dist_pts":  15.38
+                                                       },
+                                                       {
+                                                           "lo":  7353.0,
+                                                           "hi":  7353.25,
+                                                           "side":  "sell/resistance",
+                                                           "score":  9.16,
+                                                           "touches":  4,
+                                                           "defends":  4,
+                                                           "dist_pts":  17.38
+                                                       },
+                                                       {
+                                                           "lo":  7352.0,
+                                                           "hi":  7352.25,
+                                                           "side":  "sell/resistance",
+                                                           "score":  9.01,
+                                                           "touches":  4,
+                                                           "defends":  4,
+                                                           "dist_pts":  16.38
+                                                       },
+                                                       {
+                                                           "lo":  7352.5,
+                                                           "hi":  7352.75,
+                                                           "side":  "sell/resistance",
+                                                           "score":  9.0,
+                                                           "touches":  4,
+                                                           "defends":  4,
+                                                           "dist_pts":  16.88
+                                                       },
+                                                       {
+                                                           "lo":  7354.0,
+                                                           "hi":  7354.25,
+                                                           "side":  "sell/resistance",
+                                                           "score":  7.12,
+                                                           "touches":  3,
+                                                           "defends":  3,
+                                                           "dist_pts":  18.38
+                                                       },
+                                                       {
+                                                           "lo":  7353.5,
+                                                           "hi":  7353.75,
+                                                           "side":  "sell/resistance",
+                                                           "score":  6.66,
+                                                           "touches":  3,
+                                                           "defends":  3,
+                                                           "dist_pts":  17.88
+                                                       },
+                                                       {
+                                                           "lo":  7355.0,
+                                                           "hi":  7355.25,
+                                                           "side":  "sell/resistance",
+                                                           "score":  6.4,
+                                                           "touches":  3,
+                                                           "defends":  3,
+                                                           "dist_pts":  19.38
+                                                       },
+                                                       {
+                                                           "lo":  7301.0,
+                                                           "hi":  7301.25,
+                                                           "side":  "sell/resistance",
+                                                           "score":  5.42,
+                                                           "touches":  1,
+                                                           "defends":  1,
+                                                           "dist_pts":  -34.62
+                                                       },
+                                                       {
+                                                           "lo":  7358.0,
+                                                           "hi":  7358.25,
+                                                           "side":  "sell/resistance",
+                                                           "score":  4.99,
+                                                           "touches":  2,
+                                                           "defends":  2,
+                                                           "dist_pts":  22.38
+                                                       }
+                                                   ],
+                               "trapped_zones_active":  [
+                                                            {
+                                                                "side":  "sell zone (trapped longs)",
+                                                                "bot":  7356.25,
+                                                                "top":  7357.25,
+                                                                "confirmed":  "2026-11-30 21:51:59",
+                                                                "delta":  63.0
+                                                            },
+                                                            {
+                                                                "side":  "sell zone (trapped longs)",
+                                                                "bot":  7356.25,
+                                                                "top":  7357.25,
+                                                                "confirmed":  "2026-11-30 21:52:59",
+                                                                "delta":  72.0
+                                                            },
+                                                            {
+                                                                "side":  "sell zone (trapped longs)",
+                                                                "bot":  7352.25,
+                                                                "top":  7353.25,
+                                                                "confirmed":  "2026-11-30 21:56:59",
+                                                                "delta":  55.0
+                                                            },
+                                                            {
+                                                                "side":  "long zone (trapped shorts)",
+                                                                "bot":  7315.25,
+                                                                "top":  7316.0,
+                                                                "confirmed":  "2026-11-30 22:33:59",
+                                                                "delta":  42.0
+                                                            },
+                                                            {
+                                                                "side":  "long zone (trapped shorts)",
+                                                                "bot":  7314.5,
+                                                                "top":  7315.5,
+                                                                "confirmed":  "2026-11-30 22:34:59",
+                                                                "delta":  95.0
+                                                            },
+                                                            {
+                                                                "side":  "long zone (trapped shorts)",
+                                                                "bot":  7314.5,
+                                                                "top":  7315.5,
+                                                                "confirmed":  "2026-11-30 22:35:59",
+                                                                "delta":  108.0
+                                                            },
+                                                            {
+                                                                "side":  "long zone (trapped shorts)",
+                                                                "bot":  7332.75,
+                                                                "top":  7333.5,
+                                                                "confirmed":  "2026-11-30 22:43:59",
+                                                                "delta":  37.0
+                                                            },
+                                                            {
+                                                                "side":  "long zone (trapped shorts)",
+                                                                "bot":  7331.75,
+                                                                "top":  7332.75,
+                                                                "confirmed":  "2026-11-30 23:04:07",
+                                                                "delta":  22.0
+                                                            }
+                                                        ],
+                               "stop_runs_recent":  [
+                                                        {
+                                                            "time":  "2026-11-30 18:00:56",
+                                                            "dir":  "short",
+                                                            "level":  "SW30_H",
+                                                            "price":  7350.75
+                                                        },
+                                                        {
+                                                            "time":  "2026-11-30 18:35:59",
+                                                            "dir":  "long",
+                                                            "level":  "SW30_L",
+                                                            "price":  7341.25
+                                                        },
+                                                        {
+                                                            "time":  "2026-11-30 19:09:59",
+                                                            "dir":  "long",
+                                                            "level":  "SW30_L",
+                                                            "price":  7323.75
+                                                        },
+                                                        {
+                                                            "time":  "2026-11-30 20:29:59",
+                                                            "dir":  "long",
+                                                            "level":  "SW30_L",
+                                                            "price":  7334.5
+                                                        },
+                                                        {
+                                                            "time":  "2026-11-30 21:25:59",
+                                                            "dir":  "short",
+                                                            "level":  "SW30_H",
+                                                            "price":  7336.0
+                                                        }
+                                                    ],
+                               "absorption_gradient":  {
+                                                           "sg0":  19.1,
+                                                           "slope":  -100.0,
+                                                           "trap":  0
+                                                       }
+                           },
+                    "NQ":  {
+                               "last_tick_local":  "2026-11-30 23:04:15",
+                               "last_price":  26993.0,
+                               "interest_levels":  [
+                                                       {
+                                                           "lo":  27068.0,
+                                                           "hi":  27068.75,
+                                                           "side":  "sell/resistance",
+                                                           "score":  9.51,
+                                                           "touches":  4,
+                                                           "defends":  4,
+                                                           "dist_pts":  75.38
+                                                       },
+                                                       {
+                                                           "lo":  27070.0,
+                                                           "hi":  27070.75,
+                                                           "side":  "sell/resistance",
+                                                           "score":  9.21,
+                                                           "touches":  4,
+                                                           "defends":  4,
+                                                           "dist_pts":  77.38
+                                                       },
+                                                       {
+                                                           "lo":  27071.0,
+                                                           "hi":  27071.75,
+                                                           "side":  "sell/resistance",
+                                                           "score":  7.72,
+                                                           "touches":  3,
+                                                           "defends":  3,
+                                                           "dist_pts":  78.38
+                                                       },
+                                                       {
+                                                           "lo":  27076.0,
+                                                           "hi":  27076.75,
+                                                           "side":  "sell/resistance",
+                                                           "score":  7.49,
+                                                           "touches":  3,
+                                                           "defends":  3,
+                                                           "dist_pts":  83.38
+                                                       },
+                                                       {
+                                                           "lo":  27080.0,
+                                                           "hi":  27080.75,
+                                                           "side":  "sell/resistance",
+                                                           "score":  7.47,
+                                                           "touches":  3,
+                                                           "defends":  3,
+                                                           "dist_pts":  87.38
+                                                       },
+                                                       {
+                                                           "lo":  27072.0,
+                                                           "hi":  27072.75,
+                                                           "side":  "sell/resistance",
+                                                           "score":  7.41,
+                                                           "touches":  3,
+                                                           "defends":  3,
+                                                           "dist_pts":  79.38
+                                                       },
+                                                       {
+                                                           "lo":  27073.0,
+                                                           "hi":  27073.75,
+                                                           "side":  "sell/resistance",
+                                                           "score":  7.39,
+                                                           "touches":  3,
+                                                           "defends":  3,
+                                                           "dist_pts":  80.38
+                                                       },
+                                                       {
+                                                           "lo":  27074.0,
+                                                           "hi":  27074.75,
+                                                           "side":  "sell/resistance",
+                                                           "score":  7.37,
+                                                           "touches":  3,
+                                                           "defends":  3,
+                                                           "dist_pts":  81.38
+                                                       },
+                                                       {
+                                                           "lo":  27081.0,
+                                                           "hi":  27081.75,
+                                                           "side":  "sell/resistance",
+                                                           "score":  7.33,
+                                                           "touches":  3,
+                                                           "defends":  3,
+                                                           "dist_pts":  88.38
+                                                       },
+                                                       {
+                                                           "lo":  27077.0,
+                                                           "hi":  27077.75,
+                                                           "side":  "sell/resistance",
+                                                           "score":  7.29,
+                                                           "touches":  3,
+                                                           "defends":  3,
+                                                           "dist_pts":  84.38
+                                                       }
+                                                   ],
+                               "trapped_zones_active":  {
+
+                                                        },
+                               "stop_runs_recent":  [
+                                                        {
+                                                            "time":  "2026-11-30 16:58:58",
+                                                            "dir":  "long",
+                                                            "level":  "SW30_L",
+                                                            "price":  26961.75
+                                                        },
+                                                        {
+                                                            "time":  "2026-11-30 17:16:59",
+                                                            "dir":  "short",
+                                                            "level":  "SW30_H",
+                                                            "price":  27023.25
+                                                        },
+                                                        {
+                                                            "time":  "2026-11-30 18:45:59",
+                                                            "dir":  "long",
+                                                            "level":  "SW30_L",
+                                                            "price":  27006.25
+                                                        },
+                                                        {
+                                                            "time":  "2026-11-30 20:42:59",
+                                                            "dir":  "long",
+                                                            "level":  "SW30_L",
+                                                            "price":  26899.25
+                                                        },
+                                                        {
+                                                            "time":  "2026-11-30 21:25:59",
+                                                            "dir":  "short",
+                                                            "level":  "SW30_H",
+                                                            "price":  26960.25
+                                                        }
+                                                    ],
+                               "absorption_gradient":  {
+                                                           "sg0":  42.6,
+                                                           "slope":  -63.8,
+                                                           "trap":  0
+                                                       }
+                           }
+                }
+}

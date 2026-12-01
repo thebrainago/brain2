@@ -1,0 +1,46 @@
+{
+    "plan_ts":  "2026-12-01 09:10:10",
+    "zones":  {
+                  "Z1":  {
+                             "armed":  true,
+                             "left":  false,
+                             "t":  0
+                         },
+                  "Z2":  {
+                             "armed":  true,
+                             "left":  false,
+                             "t":  0
+                         },
+                  "Z3":  {
+                             "armed":  true,
+                             "left":  false,
+                             "t":  0
+                         },
+                  "Z4":  {
+                             "armed":  true,
+                             "left":  false,
+                             "t":  1796091299.817704
+                         },
+                  "Z5":  {
+                             "armed":  false,
+                             "left":  true,
+                             "t":  1796092550.181628
+                         }
+              },
+    "brk":  {
+                "B1":  "09:40"
+            },
+    "day":  {
+                "2026-12-01":  6
+            },
+    "last_bar":  "2026-12-01 09:40",
+    "brkday":  {
+                   "2026-12-01":  1
+               },
+    "brklv":  {
+                  "2026-12-01|asia|long|3635.9":  "09:40"
+              },
+    "capl":  {
+
+             }
+}

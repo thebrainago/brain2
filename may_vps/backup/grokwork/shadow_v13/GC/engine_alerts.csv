@@ -1,0 +1,3 @@
+alert_id,time_local,direction,price,score,state,levels,signals,sent,alert_type,in_window,sl,tp,risk_pts,parent_id,add_status,add_reason
+20261201072250_long_E_SCORE4,2026-12-01 07:22:50,long,3636.1,4,CONFIRMED_LONG,VWAP-1SD|PD_LOW,DELTA_DIV_BULL|STACKED_IMB_BUY,,E_SCORE4,0,3633.1,3642.1,3.0,,,
+20261201084101_long_E_SCORE4,2026-12-01 08:41:01,long,3628.0,4,WATCH_LONG,VAL|VWAP-1SD,BIG_TRADE_BUY|STACKED_IMB_BUY,,E_SCORE4,0,3625.0,3634.0,3.0,,,

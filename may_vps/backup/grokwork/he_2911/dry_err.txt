@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "C:\GrokWork\he_2911\he_run.py", line 223, in <module>
+    main()
+  File "C:\GrokWork\he_2911\he_run.py", line 204, in main
+    r = cycle(S, dry_from=pd.Timestamp.now(tz="UTC").floor("min") - pd.Timedelta(hours=hrs))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\GrokWork\he_2911\he_run.py", line 181, in cycle
+    res = [process_asset(S, a, now, dry_from) for a in ("XAU", "US500")]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\GrokWork\he_2911\he_run.py", line 159, in process_asset
+    with open(SIGLOG if dry_from is None else os.path.join(HERE, "dry", "signals_dry.jsonl"), "a", encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\GrokWork\\he_2911\\dry\\signals_dry.jsonl'
