@@ -1,0 +1,18 @@
+{
+ "mode": "live",
+ "demo_login": 434592421,
+ "symbols": {"XAU": "XAUUSDm", "US500": "US500m"},
+ "gc_contracts": ["COMEX.GCZ6", "COMEX.GCG7"],
+ "es_contracts": ["CME.ESZ6", "CME.ESH7"],
+ "tickdb": null,
+ "window_days": 10,
+ "cfd_days": 10,
+ "poll_s": 10,
+ "fut_grace_s": 25,
+ "stale_s": 150,
+ "warmup_min": 1440,
+ "csv_subdir": "he2911",
+ "lots_file": "he_lots.json",
+ "min_free_mb": 300,
+ "max_commit_pct": 95
+}

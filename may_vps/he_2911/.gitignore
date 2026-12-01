@@ -1,0 +1,7 @@
+state/
+dry/
+__pycache__/
+sets/
+he_lots.json
+*.log
+*.pkl
