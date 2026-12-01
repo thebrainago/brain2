@@ -74,6 +74,11 @@ def render(sess, now, eng, sample=False):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--session", required=True, choices=list(SESS)); ap.add_argument("--dry", action="store_true"); ap.add_argument("--force", action="store_true"); ap.add_argument("--write-plan", action="store_true")
     a = ap.parse_args(); now = dt.datetime.now(); title, hh, mm = SESS[a.session]
+    try:   # VPS 01/12: gio theo DST
+        sys.path.insert(0, r"C:\GrokWork\common"); import sess_times as _ST
+        _s = _ST.sched(a.session, now); hh, mm = _s.hour, _s.minute
+    except Exception:
+        pass
     sched = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
     if not a.dry and not a.force:
         if now.weekday() >= 5: log("%s: cuối tuần, bỏ qua" % a.session); return

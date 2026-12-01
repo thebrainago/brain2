@@ -24,6 +24,16 @@ Các phần Telegram của Hệ 29/11 chạy trên VPS demo, chỉnh từ bản 
 - Tin quản lý lệnh của av2 (dời SL, đóng, cảnh báo, hủy) được viết lại thành một dòng tiêu đề và một dòng 👉. Tin "giữ lệnh" chỉ ghi vào file.
 - Dòng 🔎 vĩ mô không ra kênh; macro_filter chỉ ghi log, chạy lúc 05:30 và 13:00 qua task VPS-MacroFilter (`install_macro.ps1`).
 
+### 4 loại tin (lệnh anh 09:06)
+1. **Kế hoạch phiên.** Á lúc 06:30. Âu lúc 07:00 giờ London, tức 14:00 giờ VN mùa đông và 13:00 mùa hè. Mỹ lúc 07:30 giờ New York, tức 19:30 giờ VN mùa đông và 18:30 mùa hè. Mỗi task Âu/Mỹ chạy ở cả hai giờ, script tự bỏ lần lệch hơn 45 phút (`common/sess_times.py`). Dòng đầu ghi hướng đang giữ, sau đó 2–3 vùng CFD kèm SL/TP và dòng 👉.
+2. **Vào lệnh.** Gồm hành động, vùng vào, SL, 🎯 TP1/TP2, một dòng "Lý do: … + nến M5 xác nhận" và dòng 👉.
+3. **Đổi hướng.** Chỉ vòng bias v2 (`av2_daemon`) được đăng; tin đổi bias từ nguồn khác bị chặn và chỉ ghi file.
+4. **Nhịp bias.** Đọc 15 phút một lần khi phiên sôi động (08:00 London đến 16:00 New York, ngày thường), 30 phút ngoài giờ.
+   - Chỉ đổi khi 2 lần đọc liên tiếp cùng hướng mới.
+   - Giữa 2 tin đổi hướng của cùng một mã cách ít nhất 60 phút.
+   - Lật quá 2 lần trong 4 giờ thì chuyển sang đứng ngoài.
+   - Bỏ luật "chop" theo từng 15 giây và luật dải ATR.
+
 ## Thành phần
 | Thư mục | Việc | Task |
 |---|---|---|

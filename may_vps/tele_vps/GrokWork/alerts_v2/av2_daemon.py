@@ -17,8 +17,8 @@ SRC = {
     "XAU": dict(bias=r"C:\GrokWork\watch\bias.json", bstate=r"C:\GrokWork\watch\bias_state.json", eng=r"C:\GrokWork\engine_state.json"),
     "US500": dict(bias=r"C:\GrokWork\idx_alerts\watch\ES\bias.json", bstate=r"C:\GrokWork\idx_alerts\watch\ES\bias_state.json", eng=None),
 }
-SMCFG = dict(hold_s=1800, grace_s=240, cool_s=3600, win_s=14400, max_flips=2, neutral_exit_s=3600,
-             band_k=2.0, chop_n=6, chop_win_s=3600, day_cap=6)
+SMCFG = dict(hold_s=840, grace_s=240, cool_s=3600, win_s=14400, max_flips=2, neutral_exit_s=840,
+             band_k=0.0, chop_n=None, chop_win_s=3600, day_cap=6)   # VPS 01/12 09:06: xem _slot()
 LOOP_S = 15
 STALE_S = 180
 SM_DIR = av2.STATE
@@ -255,6 +255,17 @@ def main():
         pass
 
 
+def _interval():
+    """15 phut khi phien Au/My soi dong, 30 phut ngoai gio (common\\sess_times)."""
+    try:
+        p = r"C:\GrokWork\common"
+        if p not in sys.path: sys.path.insert(0, p)
+        import sess_times
+        return sess_times.bias_interval()
+    except Exception:
+        return 1800
+
+
 def step_sym(core, last_t, sym, cfg):
     j = av2.jload(cfg["bias"], None)
     st = core.st(sym)
@@ -266,8 +277,12 @@ def step_sym(core, last_t, sym, cfg):
             st.update(held=bs0["held"], since=epoch_of(bs0.get("since")) or time.time(), last_dir=bs0["held"])
             bias_sm.save(os.path.join(SM_DIR, "sm_%s.json" % sym), st)
             dlog("%s init tu bias cu: %s" % (sym, bs0["held"]))
-    if fresh and j.get("raw") not in (None, "KHÔNG CÓ") and last_t.get(sym) != t:
-        last_t[sym] = t
+    I = _interval()
+    slot = int((t or 0) // I)
+    if fresh and j.get("raw") not in (None, "KHÔNG CÓ") and last_t.get(sym) != slot:
+        last_t[sym] = slot
+        core.cfg["hold_s"] = I - 60; core.cfg["neutral_exit_s"] = I - 60   # = 2 lan doc lien tiep cung huong
+        dlog("%s doc bias %s nhip %dp" % (sym, j.get("raw"), I // 60))
         bs = av2.jload(cfg["bstate"], {}) or {}
         book = av2.book_load()
         price = j.get("price")

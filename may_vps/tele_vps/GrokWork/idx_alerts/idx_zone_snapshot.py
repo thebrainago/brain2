@@ -115,6 +115,11 @@ def main():
     if a.dry: dry = True
     now = dt.datetime.now()
     title, hh, mm = SESS[a.session]
+    try:   # VPS 01/12: gio theo DST
+        sys.path.insert(0, r"C:\GrokWork\common"); import sess_times as _ST
+        _s = _ST.sched(a.session, now); hh, mm = _s.hour, _s.minute
+    except Exception:
+        pass
     sched = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
     if not a.force:
         if now.weekday() >= 5:

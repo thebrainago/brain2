@@ -215,3 +215,26 @@ P("GrokWork/common/alert_fmt.py", [
    '    return _short(res, text)\n\n\ndef _short(res, orig):\n    """VPS 01/12 08:46: tin ngan chi vung CFD + viec lam (short_msg). Loi -> giu res."""\n'
    '    try:\n        p = os.path.dirname(os.path.abspath(__file__))\n        if p not in sys.path:\n            sys.path.insert(0, p)\n'
    '        import short_msg\n        return short_msg.shorten(res, orig)\n    except Exception as e:\n        flog("short_msg error %s: %s" % (type(e).__name__, str(e)[:160]))\n        return res\n')])
+
+# 09:06 lenh anh: gio tin truoc phien tu theo DST London/New York (common\sess_times.py); task chay ca 2 gio, script tu bo gio sai (>45 phut)
+_ST = ('    try:   # VPS 01/12: gio theo DST\n        sys.path.insert(0, r"C:\\GrokWork\\common"); import sess_times as _ST\n'
+       '        _s = _ST.sched(a.session, now); hh, mm = _s.hour, _s.minute\n    except Exception:\n        pass\n')
+P("GrokWork/zone_snapshot/zone_snapshot.py", [
+  ('    a = ap.parse_args(); now = dt.datetime.now(); title, hh, mm = SESS[a.session]\n',
+   '    a = ap.parse_args(); now = dt.datetime.now(); title, hh, mm = SESS[a.session]\n' + _ST)])
+P("GrokWork/idx_alerts/idx_zone_snapshot.py", [
+  ('    title, hh, mm = SESS[a.session]\n    sched =',
+   '    title, hh, mm = SESS[a.session]\n' + _ST + '    sched =')])
+# nhip bias moi: doc 15 phut khi phien soi dong (London 08:00 -> NY 16:00), 30 phut ngoai gio; doi chieu = 2 lan doc lien tiep; nghi 60 phut giua 2 tin doi
+P("GrokWork/alerts_v2/av2_daemon.py", [
+  ('SMCFG = dict(hold_s=1800, grace_s=240, cool_s=3600, win_s=14400, max_flips=2, neutral_exit_s=3600,\n             band_k=2.0, chop_n=6, chop_win_s=3600, day_cap=6)\n',
+   'SMCFG = dict(hold_s=840, grace_s=240, cool_s=3600, win_s=14400, max_flips=2, neutral_exit_s=840,\n             band_k=0.0, chop_n=None, chop_win_s=3600, day_cap=6)   # VPS 01/12 09:06: xem _slot()\n'),
+  ('    if fresh and j.get("raw") not in (None, "KHÔNG CÓ") and last_t.get(sym) != t:\n        last_t[sym] = t\n',
+   '    I = _interval()\n    slot = int((t or 0) // I)\n'
+   '    if fresh and j.get("raw") not in (None, "KHÔNG CÓ") and last_t.get(sym) != slot:\n        last_t[sym] = slot\n'
+   '        core.cfg["hold_s"] = I - 60; core.cfg["neutral_exit_s"] = I - 60   # = 2 lan doc lien tiep cung huong\n'
+   '        dlog("%s doc bias %s nhip %dp" % (sym, j.get("raw"), I // 60))\n'),
+  ('def step_sym(core, last_t, sym, cfg):\n',
+   'def _interval():\n    """15 phut khi phien Au/My soi dong, 30 phut ngoai gio (common\\\\sess_times)."""\n'
+   '    try:\n        p = r"C:\\GrokWork\\common"\n        if p not in sys.path: sys.path.insert(0, p)\n        import sess_times\n        return sess_times.bias_interval()\n'
+   '    except Exception:\n        return 1800\n\n\ndef step_sym(core, last_t, sym, cfg):\n')])
