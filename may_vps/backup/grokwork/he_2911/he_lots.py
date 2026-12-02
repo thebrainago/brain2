@@ -77,6 +77,8 @@ def main():
         sym = c["symbols"][p["asset"]]; si = m.symbol_info(sym); ct = si.trade_contract_size
         raw = lot_raw(p, B_lot, ct, mult)
         lot, below = rnd(raw, si.volume_step, si.volume_min)
+        ov = (c.get("lot_override") or {}).get(nm)          # lot dat truc tiep (x2, 02/12/2026): thang lot_mult
+        if ov: lot, below = rnd(float(ov), si.volume_step, si.volume_min); raw = float(ov)
         prm = inputs(nm, p, lot, B_live, ct)
         out["lots"][nm] = lot
         out["chi_tiet"][nm] = dict(symbol=sym, lot_cent=p["lot_cent"], lot_tho=round(raw, 5), lot=lot, duoi_min=below, contract=ct, step=si.volume_step, vmin=si.volume_min,

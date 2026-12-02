@@ -1,9 +1,18 @@
 {
  "mode": "live",
  "demo_login": 434592421,
- "symbols": {"XAU": "XAUUSDm", "US500": "US500m"},
- "gc_contracts": ["COMEX.GCZ6", "COMEX.GCG7"],
- "es_contracts": ["CME.ESZ6", "CME.ESH7"],
+ "symbols": {
+  "XAU": "XAUUSDm",
+  "US500": "US500m"
+ },
+ "gc_contracts": [
+  "COMEX.GCZ6",
+  "COMEX.GCG7"
+ ],
+ "es_contracts": [
+  "CME.ESZ6",
+  "CME.ESH7"
+ ],
  "tickdb": null,
  "window_days": 10,
  "cfd_days": 10,
@@ -16,5 +25,31 @@
  "lot_mult": 1.5,
  "lot_ref_balance": 10000,
  "min_free_mb": 300,
- "max_commit_pct": 95
+ "max_commit_pct": 95,
+ "lot_override": {
+  "g2": 0.06,
+  "x1": 0.04,
+  "u13": 3.34,
+  "u12": 2.58,
+  "u2": 2.1,
+  "up1": 2.82,
+  "up2": 3.22
+ },
+ "layer": {
+  "on": true,
+  "cap_XAU": 0.5,
+  "cap_US500": 14.0,
+  "arm_atr": 2.0,
+  "giveback_atr": 1.0,
+  "trail_on": true,
+  "magic_from": 2026112901,
+  "magic_to": 2026112999
+ },
+ "lot_override_sau_khi_EA_nap_lai": {
+  "xs2": 0.18,
+  "xs4": 0.16,
+  "xs6": 0.16,
+  "xs7": 0.24,
+  "xs10": 0.24
+ }
 }

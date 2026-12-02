@@ -10,6 +10,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import numpy as np, pandas as pd
 import se_signals as SG, se_sig_v3 as S3, se_table as T, se_feat as F, he_feat as HF, he_cfd as C
 from he_systems import SYSTEMS
+import he_layer as LY   # lop quan ly chung: tran lot + trailing theo symbol (02/12/2026)
 
 STATE_DIR = os.path.join(HERE, "state"); os.makedirs(STATE_DIR, exist_ok=True)
 STATE = os.path.join(STATE_DIR, "he_state.json"); STATUS = os.path.join(STATE_DIR, "status.json"); LOCK = os.path.join(STATE_DIR, "he_run.lock")
@@ -155,10 +156,14 @@ def process_asset(S, asset, now, dry_from=None):
                 elif p["type"] == "basket":
                     lo = C.last_out_utc(m, p["magic"])
                     if lo is not None and ts.value // 10**9 - lo < 30 * 60: ev["skip"] = "cooldown_30p"   # engine cd=30 sau khi dong ro
+            if "skip" not in ev and dry_from is None:
+                why = LY.cap_block(c, m, asset, sym, lot)   # tran TONG lot cac he tren symbol; bi chan = bo ca ro
+                if why: ev["skip"] = why; log("BO RO %s %s %s: %s" % (nm, "MUA" if d > 0 else "BAN", ts, why))
             if "skip" not in ev:
                 srv = (entry + pd.Timedelta(hours=off)).tz_localize(None).strftime("%Y.%m.%d %H:%M:%S")
                 row = "%s,%s,%d,%.3f,%s,%.2f" % (srv, sym, d, D.close.values[k], nm, lot)
                 ev["csv"] = row; ev["ok"] = csv_append(csv_path(c, nm, dry_from is not None), row); n_new += 1
+                if dry_from is None and ev["ok"]: LY.cap_note(asset, lot)
             with open(SIGLOG if dry_from is None else os.path.join(HERE, "dry", "signals_dry.jsonl"), "a", encoding="utf-8") as fh:
                 fh.write(json.dumps(ev, ensure_ascii=False) + "\n")
             if "skip" not in ev: log("TIN %s %s %s -> %s" % (nm, "MUA" if d > 0 else "BAN", ts, ev["csv"]))
@@ -229,7 +234,7 @@ def main():
     if not take_lock(): print("da co he_run khac"); return
     st = jload(STATE, {}) or {}
     S = dict(cfg=c, state=st, feeds=Feeds(c), info={}, lots={})
-    log("START pid=%d mode=%s" % (os.getpid(), c["mode"]))
+    log("START pid=%d mode=%s" % (os.getpid(), c["mode"])); log("LAYER cau hinh %s" % json.dumps(LY.L(c)))
     while True:
         try:
             r = cycle(S)
@@ -243,6 +248,8 @@ def main():
         end = time.time() + c["poll_s"]
         while True:                      # gia CFD Exness cho tin Telegram (idx_alerts\cfd_quotes.py), 5 s/lan, dung chung ket noi demo
             cfd_quotes_write(c)
+            try: LY.tick(c, C._m.get("m"))              # trailing chung theo symbol (~5 s), chi demo
+            except Exception as e: log("layer loi: %s" % repr(e)[:200])
             rem = end - time.time()
             if rem <= 0: break
             time.sleep(min(5.0, rem))

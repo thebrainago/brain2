@@ -96,6 +96,7 @@ input int             InpGioCamDen    = 2;         // ... den gio nay (cam tu <=
 input double          InpSpreadMaxGia = 0;         // khong mo lenh khi spread > X (GIA); 0 = tat
 input group "R5 KHOA CUOI TUAN (hedge-lock, mac dinh TAT)"
 input int             InpTuanKhoaGio  = 0;         // >0: tu gio server nay thu Sau (va truoc/trong ngay le) -> mo lenh W nguoc chieu = vi the rong cua ro; dong khi het cua so; cam mo ro/nhoi trong cua so
+input bool            InpTuanKhoaTheoNY = true;    // true: InpTuanKhoaGio la gio UTC mua dong; khi New York dang gio mua he (DST My) tu lui 1 gio = cung 14:00 gio New York
 input string          InpNghiLe       = "";        // ngay le (gio server) dang YYYY.MM.DD, cach nhau dau ; (vd 2026.07.03;2026.09.07;2026.11.26)
 input group "LOC CHE DO / TRANH TIN (03/11/2026, mac dinh TAT)"
 input double          InpAdxMin       = 0;         // chi mo ro moi khi ADX14(InpTF) >= X (0 = tat) - loc xu huong
@@ -109,6 +110,9 @@ input int             InpTinPhut      = 30;
 input string          InpFileTin      = "";        // CSV Common\Files: moi dong 1 thoi diem tin "YYYY.MM.DD HH:MM" (gio server); "" = khong
 input int             InpTinTruocPhut = 60;        // cam mo ro moi tu X phut truoc tin
 input int             InpTinSauPhut   = 60;        // ... den X phut sau tin
+input group "LOP QUAN LY CHUNG (02/12/2026): tran TONG lot cac he 2026112901..99 cung symbol"
+input double          InpTranLotVang  = 0.50;      // tran tong lot tren XAU* (0 = tat); lenh moi / tang nhoi lam vuot tran thi bo
+input double          InpTranLotSpx   = 14.0;      // tran tong lot tren US500* (0 = tat)
 input long            InpMagic        = 2026101701;
 input string          InpFileLog      = "brain2_xu_li_lenh_log.csv";
 input bool            InpLogChung     = true;      // ghi vao Common\Files (lay duoc ca khi chay Tester)
@@ -262,15 +266,40 @@ bool GioCam()
    return d.hour >= InpGioCamTu || d.hour < InpGioCamDen;       // vong qua 0h, vd 23 -> 2
 }
 
+// DST My: tu 2:00 Chu nhat thu 2 thang 3 den 2:00 Chu nhat thu 1 thang 11 gio New York. Gio server Exness = UTC.
+bool NewYorkDST(datetime t)
+{
+   MqlDateTime d; TimeToStruct(t, d);
+   if(d.mon < 3 || d.mon > 11) return false;
+   if(d.mon > 3 && d.mon < 11) return true;
+   MqlDateTime f = d; f.day = 1; f.hour = 0; f.min = 0; f.sec = 0;
+   MqlDateTime w; TimeToStruct(StructToTime(f), w);
+   int sun1 = 1 + (7 - w.day_of_week) % 7;               // Chu nhat dau tien cua thang
+   if(d.mon == 3)
+   {
+      int sun2 = sun1 + 7;                                 // 2:00 EST = 07:00 UTC
+      return (d.day > sun2) || (d.day == sun2 && d.hour >= 7);
+   }
+   return (d.day < sun1) || (d.day == sun1 && d.hour < 6); // thang 11: 2:00 EDT = 06:00 UTC
+}
+
+int GioKhoaTuan()
+{
+   if(InpTuanKhoaGio <= 0) return 0;
+   if(InpTuanKhoaTheoNY && NewYorkDST(TimeCurrent())) return InpTuanKhoaGio - 1;
+   return InpTuanKhoaGio;
+}
+
 bool TrongCuaSoTuan()
 {
    if(InpTuanKhoaGio <= 0) return false;
+   int gk = GioKhoaTuan();
    MqlDateTime d; TimeToStruct(TimeCurrent(), d);
-   if(d.day_of_week == 5 && d.hour >= InpTuanKhoaGio) return true;
+   if(d.day_of_week == 5 && d.hour >= gk) return true;
    if(InpNghiLe != "")
    {
       if(StringFind(InpNghiLe, StringFormat("%04d.%02d.%02d", d.year, d.mon, d.day)) >= 0) return true;
-      if(d.hour >= InpTuanKhoaGio)
+      if(d.hour >= gk)
       {
          MqlDateTime e; TimeToStruct(TimeCurrent() + 86400, e);
          if(StringFind(InpNghiLe, StringFormat("%04d.%02d.%02d", e.year, e.mon, e.day)) >= 0) return true;
@@ -400,6 +429,37 @@ bool Mo(int chieu, double lot, string tag)
 
 double Lot0Ro(int chieu) { return GVLay(GV(chieu, "lot0"), InpLot0); }   // lot dau RO (VAO_CSV co the khac InpLot0)
 
+// ---- lop quan ly chung: tran TONG lot cua 12 he (magic 2026112901..99) tren cung symbol
+datetime g_cap_log = 0; int g_csv_bo_cap = 0;
+double TranLot()
+{
+   string s = _Symbol; StringToUpper(s);
+   if(StringFind(s, "XAU") >= 0) return InpTranLotVang;
+   if(StringFind(s, "US500") >= 0) return InpTranLotSpx;
+   return 0;
+}
+bool DuocTran(double lot, string ly_do)
+{
+   double tr = TranLot();
+   if(tr <= 0) return true;
+   double tong = 0;
+   for(int i = PositionsTotal() - 1; i >= 0; i--)
+   {
+      ulong t = PositionGetTicket(i);
+      if(t == 0) continue;
+      long mg = PositionGetInteger(POSITION_MAGIC);
+      if(PositionGetString(POSITION_SYMBOL) != _Symbol || mg < 2026112901 || mg > 2026112999) continue;
+      tong += PositionGetDouble(POSITION_VOLUME);
+   }
+   if(tong + lot <= tr + 1e-9) return true;
+   if(TimeCurrent() - g_cap_log >= 60)
+   {
+      g_cap_log = TimeCurrent();
+      GhiLog(StringFormat("%s;%s;tran_lot_%s;%.2f;%.2f;%.2f;0;0;0;0;0;%I64d", TimeToString(TimeCurrent()), _Symbol, ly_do, lot, tong, tr, InpMagic));
+   }
+   return false;
+}
+
 double LotTang(int k, int chieu = 0)          // k = 0 la lenh dau
 {
    double l0 = chieu == 0 ? InpLot0 : Lot0Ro(chieu);
@@ -457,7 +517,7 @@ void QuanLi(int chieu)
    if(r.tang > g_tang_max) g_tang_max = r.tang;
 
    // 1) cat lo tuy chon
-   if(InpCatLoPct > 0 && tong <= -InpCatLoPct / 100.0 * so_du) { DongHet(chieu, true, "cat_lo"); g_so_cat++; return; }
+   if(InpCatLoPct > 0 && tong <= -InpCatLoPct * (InpLot0 > 0 ? Lot0Ro(chieu) / InpLot0 : 1.0) / 100.0 * so_du)   /* cat lo theo % tu lot cua RO: nhan lot khong thu hep SL gia */ { DongHet(chieu, true, "cat_lo"); g_so_cat++; return; }
    // 2) giu toi da
    if(InpGiuToiDaNen > 0 && iBarShift(_Symbol, InpTF, r.t_dau, false) >= InpGiuToiDaNen) { DongHet(chieu, true, "het_gio"); g_so_het_gio++; return; }
 
@@ -519,13 +579,13 @@ void QuanLi(int chieu)
       double sg = InpNhoi == NHOI_NGHICH ? -1.0 : 1.0;
       double muc = r.gia_dau * (1.0 + sg * chieu * InpBuocPct * r.tang);
       bool cham = InpNhoi == NHOI_NGHICH ? chieu * (gia_vao - muc) <= 0 : chieu * (gia_vao - muc) >= 0;
-      if(cham) Mo(chieu, LotTang(r.tang, chieu), TagT(chieu, r.tang));
+      if(cham && DuocTran(LotTang(r.tang, chieu), "nhoi")) Mo(chieu, LotTang(r.tang, chieu), TagT(chieu, r.tang));
       return;
    }
    double buoc = KhoangGia(InpBuocGia, InpBuocATR, atr) * MathPow(InpGianBuoc, r.tang - 1);
    if(buoc <= 0) return;
    bool can = InpNhoi == NHOI_NGHICH ? chieu * (r.gia_cuoi - gia_vao) >= buoc : chieu * (gia_vao - r.gia_cuoi) >= buoc;
-   if(can) Mo(chieu, LotTang(r.tang, chieu), TagT(chieu, r.tang));
+   if(can && DuocTran(LotTang(r.tang, chieu), "nhoi")) Mo(chieu, LotTang(r.tang, chieu), TagT(chieu, r.tang));
 }
 
 // tra true khi KHONG can thu lai trong nen nay (da mo, da co ro, dang cho InpChoNen); false = thu lai tick sau
@@ -545,6 +605,7 @@ bool MoRoMoi(int chieu, double lot0 = 0)
    double atr = Lay1(h_atr);
    if((atr == EMPTY_VALUE || atr <= 0) && InpVao != VAO_CSV) return true;
    double l0 = lot0 > 0 ? lot0 : InpLot0;
+   if(!DuocTran(l0, "ro_moi")) { g_csv_bo_cap++; return true; }   // vuot tran lot chung -> BO ca ro (khong thu lai)
    if(!Mo(chieu, l0, TagT(chieu, 0))) return false;   // vd [Market closed] luc 00h -> thu lai
    GlobalVariableSet(GV(chieu, "lot0"), l0);
    if(atr != EMPTY_VALUE && atr > 0) GlobalVariableSet(GV(chieu, "atr"), atr);   // buoc / TP theo ATR LUC MO RO
