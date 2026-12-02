@@ -42,3 +42,7 @@ Cần một chốt chung vì 12 EA chạy độc lập trên 12 chart: hoặc (a
 ## Chạy lại
 `python3 pl_prep.py` (cần deals ở `../backtest_gop_2911/deals` hoặc biến `DEALS`, giá như `gop_2911.py`) → `python3 pl_run.py` → `python3 pl_final.py`.
 File: `ket_qua/ho_luat.csv` (từng họ), `to_hop.csv` (2.300 tổ hợp), `walk_forward.csv`, `lan_can.csv`, `so_sanh_de_xuat.csv`, `thang.csv`, `equity_h1.csv`, `tong_hop.json`.
+
+## Nhân lot demo (02/12/2026)
+Lot cố định trên vốn 10.000, làm tròn nửa lên bước 0,01 (US500 min 0,14). Trần 0,25k / 7k, trailing ATR 2/1. Chạy: `python3 pl_scale.py` → `ket_qua/nhan_lot.csv`, `nhan_lot.json`.
+Đề xuất ×2 so với lot demo hiện tại (đã ×1,5): DD 2.779 (27,8% vốn), thử sức 1,5 lần 4.168 (41,7%). Trần vàng 0,50 / US500 14. ×2,5 sát ngưỡng (DD 34,7%, thử 1,5 lần 52,1%). Không đơn nào xuống mức ký quỹ 100% hay 50% (1:200).
