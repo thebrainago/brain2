@@ -1,0 +1,63 @@
+{
+    "ts":  "2026-12-01 09:48:05",
+    "tz":  "UTC+7",
+    "source":  "Exness demo 434592421",
+    "writer":  "he_run",
+    "pid":  6384,
+    "connected":  true,
+    "server":  "Exness-MT5Trial7",
+    "quotes":  {
+                   "XAU":  {
+                               "ok":  true,
+                               "symbol":  "XAUUSDm",
+                               "src":  "Exness XAUUSDm",
+                               "px":  3618.443,
+                               "bid":  3618.343,
+                               "ask":  3618.543,
+                               "last":  0.0,
+                               "t":  "2026-12-01 09:48:06",
+                               "minute":  "2026-12-01 09:48",
+                               "age_s":  -1.5,
+                               "broker_tick_time":  1796093286
+                           },
+                   "US500":  {
+                                 "ok":  true,
+                                 "symbol":  "US500m",
+                                 "src":  "Exness US500m",
+                                 "px":  7368.94,
+                                 "bid":  7368.74,
+                                 "ask":  7369.14,
+                                 "last":  0.0,
+                                 "t":  "2026-12-01 09:48:06",
+                                 "minute":  "2026-12-01 09:48",
+                                 "age_s":  -1.4,
+                                 "broker_tick_time":  1796093286
+                             }
+               },
+    "resolved":  {
+                     "XAU":  "XAUUSDm",
+                     "US500":  "US500m"
+                 },
+    "basis":  {
+                  "XAU":  {
+                              "ok":  true,
+                              "src":  "Exness XAUUSDm 09:48:06",
+                              "fut":  3645.3,
+                              "fut_t":  "2026-12-01 09:48:03",
+                              "fut_sym":  "GCG7",
+                              "basis":  26.86,
+                              "cfd":  3618.443,
+                              "t":  "2026-12-01 09:48:06"
+                          },
+                  "US500":  {
+                                "ok":  true,
+                                "src":  "Exness US500m 09:48:06",
+                                "fut":  7373.5,
+                                "fut_t":  "2026-12-01 09:48:01",
+                                "fut_sym":  "ESZ6",
+                                "basis":  4.56,
+                                "cfd":  7368.94,
+                                "t":  "2026-12-01 09:48:06"
+                            }
+              }
+}

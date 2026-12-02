@@ -1,0 +1,13 @@
+{
+    "ts":  "2026-12-01 09:48:05",
+    "raw":  "LONG",
+    "conf":  "trung bình",
+    "reason":  "giá trên VWAP ; 2 nến M5 liên tiếp đóng trên VWAP, delta mua",
+    "price":  7373.5,
+    "held":  "LONG",
+    "votes":  {
+                  "PRF":  1,
+                  "FLOW":  1
+              },
+    "cfd":  "US500"
+}

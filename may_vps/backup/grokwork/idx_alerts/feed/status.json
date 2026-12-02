@@ -1,0 +1,19 @@
+{
+    "ts":  "2026-12-01 09:48:05",
+    "connected":  false,
+    "md":  null,
+    "contracts":  {
+
+                  },
+    "err":  null,
+    "syms":  {
+                 "ES":  {
+                            "last_price":  null,
+                            "last_tick":  null,
+                            "age":  null,
+                            "status":  "STALE_DATA",
+                            "n_bars":  0,
+                            "contract":  null
+                        }
+             }
+}

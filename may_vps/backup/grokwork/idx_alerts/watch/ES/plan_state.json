@@ -1,0 +1,27 @@
+{
+    "plan_ts":  "2026-12-01 09:10:08",
+    "zones":  {
+                  "Z1":  {
+                             "armed":  true,
+                             "left":  false,
+                             "t":  0
+                         },
+                  "Z2":  {
+                             "armed":  true,
+                             "left":  false,
+                             "t":  0
+                         },
+                  "Z3":  {
+                             "armed":  true,
+                             "left":  false,
+                             "t":  0
+                         }
+              },
+    "brk":  {
+
+            },
+    "day":  {
+                "2026-12-01":  8
+            },
+    "last_bar":  "2026-12-01 09:40"
+}

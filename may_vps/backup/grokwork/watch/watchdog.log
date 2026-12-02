@@ -1,0 +1,21 @@
+2026-12-01 08:35:18 baseline armed: []
+2026-12-01 08:37:15 watchdog v1 start pid=4964 send=True dry=False
+2026-12-01 08:37:16 baseline armed: []
+2026-12-01 08:45:17 plan_zone long sent=True | 📍 VÀO VÙNG DCA · 🟩 MUA · Yếu · thiếu dòng lệnh · 08:45 / Vào 3601.1 · SL 3598.1 · TP 3611.7 / Nguồn: VWAP/profile / ⚠️ NGƯỢC XU HƯỚNG · giảm size, TP nhanh
+2026-12-01 08:50:38 watchdog v1 start pid=5144 send=True dry=False
+2026-12-01 08:51:09 plan_zone short sent=True | 📍 VÀO VÙNG ⭐ chính · 🟥 BÁN · TB · 08:51 / Vào 3599.3 · SL 3602.3 · TP 3549.3 / Nguồn: options + dòng lệnh
+2026-12-01 08:52:45 watchdog v1 start pid=4388 send=True dry=False
+2026-12-01 08:53:16 plan_zone short sent=True | 📍 VÀO VÙNG ⭐ chính · 🟥 BÁN · TB · 08:53 / Vào 3600.1 · SL 3603.1 · TP 3550.1 / Nguồn: options + dòng lệnh
+2026-12-01 08:56:44 watchdog v1 start pid=11392 send=True dry=False
+2026-12-01 08:59:19 watchdog v1 start pid=7864 send=True dry=False
+2026-12-01 09:08:09 plan_zone short sent=True | 📍 VÀO VÙNG ⭐ chính · 🟥 BÁN · TB · 09:08 / Vào 3598.9 · SL 3601.9 · TP 3548.9 / Nguồn: options + dòng lệnh
+2026-12-01 09:09:18 watchdog v1 start pid=1580 send=True dry=False
+2026-12-01 09:11:31 watchdog v1 start pid=5764 send=True dry=False
+2026-12-01 09:11:56 watchdog v1 start pid=9248 send=True dry=False
+2026-12-01 09:12:29 watchdog v1 start pid=10084 send=True dry=False
+2026-12-01 09:15:01 plan_zone short sent=True | 📍 VÀO VÙNG DCA · 🟥 BÁN · TB · 09:14 / Vào 3601.8 · SL 3604.8 · TP 3589.6 / Nguồn: VWAP/profile + dòng lệnh
+2026-12-01 09:22:42 watchdog v1 start pid=3788 send=True dry=False
+2026-12-01 09:26:17 watchdog v1 start pid=7852 send=True dry=False
+2026-12-01 09:35:52 plan_zone short sent=True | 📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 09:35 / Vào 3610.1 · SL 3613.1 · TP 3601.3 / Nguồn: VWAP/profile
+2026-12-01 09:40:07 plan_break long sent=True | ⚡ PHÁ 3610 · đuổi LONG · TB · 09:40 / Vào 3616.9 · SL 3607 · TP 3623.5 / Nguồn: VWAP/profile + dòng lệnh
+2026-12-01 09:45:06 bias long sent=False | 🔄 BIAS ĐỔI: SHORT→LONG · TB · 09:45 / Lý do: giá trên VWAP+POC; 2 nến M5 liên tiếp đóng trên VWAP, delta mua / Nguồn: watchdog · VWAP/profile + dòng lệnh / 👉 MUA vào 3597.8–3598.6 · SL 3595.6 · TP 3608.9

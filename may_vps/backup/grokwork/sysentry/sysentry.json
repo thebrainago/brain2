@@ -1,0 +1,14 @@
+{
+    "mode":  "preview",
+    "stale_min":  5,
+    "poll_s":  10,
+    "fut_grace_s":  20,
+    "window_days":  22,
+    "cfd_days":  23,
+    "gc_contracts":  [
+                         "COMEX.GCZ6",
+                         "COMEX.GCG7"
+                     ],
+    "es_contracts":  "CME.ESZ6",
+    "missed_log_hours":  24
+}

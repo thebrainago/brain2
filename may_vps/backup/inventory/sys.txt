@@ -1,0 +1,5 @@
+﻿when=2026-12-01 09:35:57 +07:00
+computer=WIN-2A331NBQ5CQ
+user=Administrator
+ram_free_mb=393
+ram_total_mb=4095

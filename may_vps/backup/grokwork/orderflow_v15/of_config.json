@@ -1,0 +1,46 @@
+{
+    "_note":  "orderflow v1.5 research logger - LOG-ONLY (push=0, in_window=0 always; no sender reads these files). 18/11/2026 (UTC+7).",
+    "interval_sec":  120,
+    "days_back":  8,
+    "log_from":  "2026-11-17 00:00:00",
+    "symbols":  {
+                    "GC":  {
+                               "bw":  4,
+                               "whale":  30,
+                               "tt_min_block":  18.0,
+                               "tt_zone_thr":  63.0,
+                               "tt_prox":  4
+                           },
+                    "ES":  {
+                               "bw":  2,
+                               "whale":  200,
+                               "tt_min_block":  5.0,
+                               "tt_zone_thr":  17.5,
+                               "tt_prox":  4
+                           },
+                    "NQ":  {
+                               "bw":  4,
+                               "whale":  50,
+                               "tt_min_block":  14.0,
+                               "tt_zone_thr":  49.0,
+                               "tt_prox":  8
+                           }
+                },
+    "cl_tracker":  {
+                       "enabled":  true,
+                       "div":  100,
+                       "tick":  0.01,
+                       "buf":  0.04,
+                       "minr":  0.11,
+                       "maxr":  0.57,
+                       "imb":  6,
+                       "big":  14,
+                       "_note":  "CL NY OR30 retest + DD3, log-only push=0; params = research calibration.json"
+                   },
+    "bs_seeker":  {
+                      "enabled":  true,
+                      "fvg_syms":  "GC",
+                      "lvn_syms":  "NQ",
+                      "_note":  "Brain Seeker 18/11/2026: log-only push=0. BS_LvlFVG_1m (GC), BS_LVN_retest_HVN (NQ), C flag bs_noCVDdiv. Report backtest/brain_seeker_2026-11-18/REPORT.md"
+                  }
+}

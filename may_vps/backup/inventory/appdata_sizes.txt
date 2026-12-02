@@ -1,0 +1,100 @@
+﻿DIR C:\Users\Administrator\AppData\Roaming\fxaurum-platform  files=67  mb=8.64
+  name=blob_storage
+  name=Cache
+  name=Code Cache
+  name=DawnGraphiteCache
+  name=DawnWebGPUCache
+  name=GPUCache
+  name=IndexedDB
+  name=Local Storage
+  name=Network
+  name=Session Storage
+  name=Shared Dictionary
+  name=WebStorage
+  name=Local State
+  name=lockfile
+  name=Preferences
+  name=SharedStorage
+  name=SharedStorage-wal
+  name=windows.json
+DIR C:\Users\Administrator\AppData\Roaming\fxaurum-platform_bak_vps  files=17  mb=0.07
+  name=Local Storage
+  name=Session Storage
+  name=Preferences
+  name=windows.json
+DIR C:\Users\Administrator\AppData\Roaming\RithmicUI  files=3  mb=0.00
+  name=connections.json
+  name=systems.json
+  name=theme.txt
+DIR C:\Users\Administrator\AppData\Local\FxaurumRithmic  files=45  mb=53.99
+  name=BarDb
+  name=FlowDb
+  name=OptionsDb
+  name=TickDb
+  name=gapdiag.log
+  name=gateway.log
+  name=license.key
+DIR C:\Users\Administrator\AppData\Local\RithmicUI  files=292  mb=26.39
+  name=runtime
+  name=webview2
+DIR C:\Users\Administrator\AppData\Roaming\Grok Bot  files=441  mb=23.95
+  name=attachment-image-cache
+  name=blob_storage
+  name=Cache
+  name=Code Cache
+  name=Crashpad
+  name=DawnGraphiteCache
+  name=DawnWebGPUCache
+  name=dune-reliability
+  name=GPUCache
+  name=link-favicon-cache
+  name=Local Storage
+  name=Network
+  name=Partitions
+  name=plugin-logo-cache
+  name=sand-client-persistence
+  name=sentry
+  name=Session Storage
+  name=Shared Dictionary
+  name=v8-code-cache
+  name=.grokbot-user-data-v1
+  name=box-secrets-push-state.v1.json
+  name=desktop-status.json
+  name=DIPS
+  name=DIPS-wal
+  name=Local State
+  name=lockfile
+  name=Preferences
+  name=sand-secrets.json
+  name=sand-statsig-bootstrap.json
+  name=sand-update-apply-marker.json
+DIR C:\GrokWork\data  files=12  mb=2.80
+  name=fxa_flow
+  name=fxa_levels_hist
+  name=fxa_raw
+  name=fxa_levels.json
+DIR C:\GrokWork\feeds  files=8  mb=24.88
+  name=ESZ6.CME.scid
+  name=es_feed.lock
+  name=es_feed.log
+  name=es_feed_status.json
+  name=GCG7.COMEX.scid
+  name=gc_feed.log
+  name=gc_feed_GCG7.lock
+  name=gc_feed_status.json
+DIR C:\GrokWork\macro_filter  files=18  mb=1.36
+  name=cache
+  name=__pycache__
+  name=FOR_REPORT_1.txt
+  name=history.jsonl
+  name=latest.json
+  name=line_spx.txt
+  name=line_xau.txt
+  name=macro_filter.log
+  name=macro_filter.py
+  name=macro_line.py
+  name=out_dir.txt
+  name=README.txt
+DIR C:\GrokWork\secrets  files=1  mb=0.00
+  name=tg_config.json
+FILE C:\Users\Administrator\Desktop\FxaurumRithmicApi_v1.13.5.exe  bytes=129736749  mb=123.73

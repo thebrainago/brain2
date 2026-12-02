@@ -1,0 +1,200 @@
+﻿Bias giá»¯ TRUNG TÃNH tá»« 08:50 Â· tÃ­n hiá»‡u thÃ´ lÃºc nÃ y TÄ‚NG, chÆ°a Ä‘á»§ 30 phÃºt xÃ¡c nháº­n
+LÃ½ do: giÃ¡ trÃªn VWAP+POC
+Tay: Ä‘á»©ng ngoÃ i, chá»‰ vÃ o â­ ná»­a size khi M5 xÃ¡c nháº­n
+ðŸ¤– BIAS|US500|NEUTRAL|trung_bÃ¬nh|session=Ã
+===== 2026-12-01 08:56:41 | US500 | session_plan | plan | send
+-- cÅ©:
+ðŸ”´ US500 Â· Káº¾ HOáº CH PHIÃŠN Ã Â· 08:56
+â­ BÃN 7435.7 Â· SL 7440.7 Â· TP 7425.7 Â· Yáº¿u
+DCA: MUA 7358.8 / 7354.7 Â· BÃN 7366.2 âš ï¸
+âš¡ PhÃ¡ 7366.2 Ä‘uá»•i LONG Â· Thá»§ng 7354.7 Ä‘uá»•i SHORT âš ï¸
+-- v2:
+ðŸ“Š US500 Â· Káº¾ HOáº CH Ã Â· 08:56
+â­ S0112-07 BÃN Â· VÃ o 7435.7 Â· SL 7440.7 Â· TP 7425.7 Â· Yáº¿u
+Sá»›m/DCA BÃN: S0112-08 7366.2
+PhÃ¡ S0112-09 LONG trÃªn 7366.2 Â· Thá»§ng S0112-05 SHORT dÆ°á»›i 7354.7
+Nguá»“n engine Â· fxa Â· Bias TRUNG TÃNH tá»« 08:50
+Tay: chá»‰ vÃ o táº¡i tÆ°á»ng cÃ³ M5 xÃ¡c nháº­n Â· SL ngoÃ i tÆ°á»ng Â· khÃ´ng bÃ¬nh quÃ¢n xuá»‘ng khi chÆ°a cÃ³ vÃ¹ng 2 rÃµ
+ðŸ¤– PLAN|US500|CFD|S0112-07:SELL:7435.7:7440.7:7425.7|S0112-08:SELL:7366.2:-:-|S0112-09:BUY:7366.2:-:-|S0112-05:SELL:7354.7:-:-
+===== 2026-12-01 08:56:48 | XAU | session_bias | bias_session | send
+-- cÅ©:
+ðŸ”´ XAU Â· BIAS PHIÃŠN Ã: GIáº¢M Â· 08:56 Â· giÃ¡ 3589.9
+ðŸ’¬ tin cáº­y TB Â· giÃ¡ dÆ°á»›i VWAP+POC; 2 náº¿n M5 liÃªn tiáº¿p Ä‘Ã³ng dÆ°á»›i VWAP, delta bÃ¡n
+-- v2:
+ðŸ§­ XAU Â· BIAS PHIÃŠN Ã Â· 08:56
+GIáº¢M Â· giÃ¡ 3589.9 Â· tin cáº­y TB
+Giá»¯ tá»« 08:37
+LÃ½ do: giÃ¡ dÆ°á»›i VWAP+POC; 2 náº¿n M5 liÃªn tiáº¿p Ä‘Ã³ng dÆ°á»›i VWAP, delta bÃ¡n
+Tay: Æ°u tiÃªn BÃN táº¡i â­ Â· ngÆ°á»£c bias chá»‰ ná»­a size
+ðŸ¤– BIAS|XAU|SHORT|TB|session=Ã
+===== 2026-12-01 08:56:50 | XAU | session_plan | plan | send
+-- cÅ©:
+ðŸ”´ XAU Â· Káº¾ HOáº CH PHIÃŠN Ã Â· 08:56
+â­ BÃN 3597.6 Â· SL 3600.6 Â· TP 3547.6 Â· TB
+DCA: MUA 3547.6 âš ï¸ Â· BÃN 3599.8 / 3610.2
+âš¡ PhÃ¡ 3599.8 Ä‘uá»•i LONG âš ï¸ Â· Thá»§ng 3547.6 Ä‘uá»•i SHORT
+-- v2:
+ðŸ“Š XAU Â· Káº¾ HOáº CH Ã Â· 08:56
+â­ X0112-08 BÃN Â· VÃ o 3597.6 Â· SL 3600.6 Â· TP 3547.6 Â· TB
+Sá»›m/DCA MUA: X0112-09 3547.6
+Sá»›m/DCA BÃN: X0112-04 3610.2
+PhÃ¡ X0112-10 LONG trÃªn 3599.8 Â· Thá»§ng X0112-11 SHORT dÆ°á»›i 3547.6
+Nguá»“n engine Â· fxa Â· OTL Â· Bias GIáº¢M tá»« 08:37
+Tay: chá»‰ vÃ o táº¡i tÆ°á»ng cÃ³ M5 xÃ¡c nháº­n Â· SL ngoÃ i tÆ°á»ng Â· khÃ´ng bÃ¬nh quÃ¢n xuá»‘ng khi chÆ°a cÃ³ vÃ¹ng 2 rÃµ
+ðŸ¤– PLAN|XAU|CFD|X0112-08:SELL:3599.3:3600.6:3547.6|X0112-09:BUY:3549.3:-:-|X0112-04:SELL:3611.7:-:-|X0112-10:BUY:3599.8:-:-|X0112-11:SELL:3547.6:-:-
+===== 2026-12-01 08:59:32 | US500 | session_bias | bias_session | send
+-- cÅ©:
+ðŸŸ¢ US500 Â· BIAS PHIÃŠN Ã: TÄ‚NG Â· 08:59 Â· giÃ¡ 7360.2
+ðŸ’¬ tin cáº­y trung bÃ¬nh Â· giÃ¡ trÃªn VWAP+POC
+-- v2:
+ðŸ§­ US500 Â· BIAS PHIÃŠN Ã Â· 08:59
+TRUNG TÃNH Â· giÃ¡ 7360.2 Â· tin cáº­y trung bÃ¬nh
+Bias giá»¯ TRUNG TÃNH tá»« 08:50 Â· tÃ­n hiá»‡u thÃ´ lÃºc nÃ y TÄ‚NG, chÆ°a Ä‘á»§ 30 phÃºt xÃ¡c nháº­n
+LÃ½ do: giÃ¡ trÃªn VWAP+POC
+Tay: Ä‘á»©ng ngoÃ i, chá»‰ vÃ o â­ ná»­a size khi M5 xÃ¡c nháº­n
+ðŸ¤– BIAS|US500|NEUTRAL|trung_bÃ¬nh|session=Ã
+===== 2026-12-01 08:59:32 | US500 | session_plan | plan | send
+-- cÅ©:
+ðŸ”´ US500 Â· Káº¾ HOáº CH PHIÃŠN Ã Â· 08:59
+â­ BÃN 7435.5 Â· SL 7440.5 Â· TP 7425.5 Â· Yáº¿u
+DCA: MUA 7358.6 / 7354.5 Â· BÃN 7366 âš ï¸
+âš¡ PhÃ¡ 7366 Ä‘uá»•i LONG Â· Thá»§ng 7354.5 Ä‘uá»•i SHORT âš ï¸
+-- v2:
+ðŸ“Š US500 Â· Káº¾ HOáº CH Ã Â· 08:59
+â­ S0112-07 BÃN Â· VÃ o 7435.5 Â· SL 7440.5 Â· TP 7425.5 Â· Yáº¿u
+Sá»›m/DCA BÃN: S0112-08 7366
+PhÃ¡ S0112-09 LONG trÃªn 7366 Â· Thá»§ng S0112-05 SHORT dÆ°á»›i 7354.5
+Nguá»“n engine Â· fxa Â· Bias TRUNG TÃNH tá»« 08:50
+Tay: chá»‰ vÃ o táº¡i tÆ°á»ng cÃ³ M5 xÃ¡c nháº­n Â· SL ngoÃ i tÆ°á»ng Â· khÃ´ng bÃ¬nh quÃ¢n xuá»‘ng khi chÆ°a cÃ³ vÃ¹ng 2 rÃµ
+ðŸ¤– PLAN|US500|CFD|S0112-07:SELL:7435.7:7440.5:7425.5|S0112-08:SELL:7366.2:-:-|S0112-09:BUY:7366:-:-|S0112-05:SELL:7354.5:-:-
+===== 2026-12-01 09:08:07 | XAU | zone | zone | send
+-- cÅ©:
+ðŸ”´ XAU Â· BÃN Â· VÃ¹ng â­ Â· TB Â· 09:08
+VÃ o 3598.9 Â· SL 3601.9 Â· TP 3548.9
+ðŸ’¬ options + dÃ²ng lá»‡nh
+-- v2:
+ðŸ”´ XAU Â· VÃ€O VÃ™NG â­ Â· X0112-08 Â· 09:08
+BÃN Â· VÃ o 3598.9 Â· SL 3601.9 Â· TP 3548.9
+Äá»™ máº¡nh TB Â· Nguá»“n options + dÃ²ng lá»‡nh
+Bias GIáº¢M cÃ¹ng chiá»u
+Tay: chá» M5 Ä‘Ã³ng xÃ¡c nháº­n trong vÃ¹ng rá»“i vÃ o Â· SL ngoÃ i tÆ°á»ng Â· lot x0.7
+ðŸ¤– X0112-08|ARM|XAU|SELL|3599.3|3601.9|3548.9|0.7|-|CFD
+===== 2026-12-01 09:08:45 | XAU | v2_daemon | v2_follow | send
+-- cÅ©:
+
+-- v2:
+ðŸ”´ XAU Â· ÄÃ“NG Â· X0112-08 Â· 09:08
+BÃN Â· cháº¡m SL 3599.3 Â· hÃ²a vá»‘n Â· -0.1R Â· giÃ¡ 3599.6
+Tay: Ä‘Ã³ng toÃ n bá»™ X0112-08 náº¿u chÆ°a tá»± Ä‘Ã³ng Â· khÃ´ng vÃ o láº¡i cÃ¹ng vÃ¹ng ngay
+ðŸ¤– X0112-08|CLOSE|XAU|SELL|-|-|-|-|SL|CFD
+===== 2026-12-01 09:10:08 | US500 | session_bias | bias_session | send
+-- cÅ©:
+ðŸŸ¢ US500 Â· BIAS PHIÃŠN Ã: TÄ‚NG Â· 09:10 Â· giÃ¡ 7364.7
+ðŸ’¬ tin cáº­y trung bÃ¬nh Â· giÃ¡ trÃªn VWAP+POC
+-- v2:
+ðŸ§­ US500 Â· BIAS PHIÃŠN Ã Â· 09:10
+TRUNG TÃNH Â· giÃ¡ 7364.7 Â· tin cáº­y trung bÃ¬nh
+Bias giá»¯ TRUNG TÃNH tá»« 08:50 Â· tÃ­n hiá»‡u thÃ´ lÃºc nÃ y TÄ‚NG, chÆ°a Ä‘á»§ 30 phÃºt xÃ¡c nháº­n
+LÃ½ do: giÃ¡ trÃªn VWAP+POC
+Tay: Ä‘á»©ng ngoÃ i, chá»‰ vÃ o â­ ná»­a size khi M5 xÃ¡c nháº­n
+ðŸ¤– BIAS|US500|NEUTRAL|trung_bÃ¬nh|session=Ã
+===== 2026-12-01 09:10:08 | US500 | session_plan | plan | send
+-- cÅ©:
+ðŸ”´ US500 Â· Káº¾ HOáº CH PHIÃŠN Ã Â· 09:10
+â­ BÃN 7436.2 Â· SL 7441.2 Â· TP 7426.2 Â· Yáº¿u
+DCA: MUA 7361.2 / 7359.5
+âš¡ PhÃ¡ 7367.2 Ä‘uá»•i LONG Â· Thá»§ng 7359.5 Ä‘uá»•i SHORT âš ï¸
+-- v2:
+ðŸ“Š US500 Â· Káº¾ HOáº CH Ã Â· 09:10
+â­ S0112-07 BÃN Â· VÃ o 7436.2 Â· SL 7441.2 Â· TP 7426.2 Â· Yáº¿u
+Sá»›m/DCA MUA: S0112-10 7361.2 Â· S0112-10 7359.5
+PhÃ¡ S0112-09 LONG trÃªn 7367.2 Â· Thá»§ng S0112-11 SHORT dÆ°á»›i 7359.5
+Nguá»“n engine Â· fxa Â· Bias TRUNG TÃNH tá»« 08:50
+Tay: chá»‰ vÃ o táº¡i tÆ°á»ng cÃ³ M5 xÃ¡c nháº­n Â· SL ngoÃ i tÆ°á»ng Â· khÃ´ng bÃ¬nh quÃ¢n xuá»‘ng khi chÆ°a cÃ³ vÃ¹ng 2 rÃµ
+ðŸ¤– PLAN|US500|CFD|S0112-07:SELL:7435.7:7441.2:7426.2|S0112-10:BUY:7361.2:-:-|S0112-10:BUY:7361.2:-:-|S0112-09:BUY:7367.2:-:-|S0112-11:SELL:7359.5:-:-
+===== 2026-12-01 09:10:15 | XAU | session_bias | bias_session | send
+-- cÅ©:
+ðŸ”´ XAU Â· BIAS PHIÃŠN Ã: GIáº¢M Â· 09:10 Â· giÃ¡ 3596.1
+ðŸ’¬ tin cáº­y TB Â· giÃ¡ dÆ°á»›i VWAP+POC; 2 náº¿n M5 liÃªn tiáº¿p Ä‘Ã³ng dÆ°á»›i VWAP, delta bÃ¡n
+-- v2:
+ðŸ§­ XAU Â· BIAS PHIÃŠN Ã Â· 09:10
+GIáº¢M Â· giÃ¡ 3596.1 Â· tin cáº­y TB
+Giá»¯ tá»« 08:37
+LÃ½ do: giÃ¡ dÆ°á»›i VWAP+POC; 2 náº¿n M5 liÃªn tiáº¿p Ä‘Ã³ng dÆ°á»›i VWAP, delta bÃ¡n
+Tay: Æ°u tiÃªn BÃN táº¡i â­ Â· ngÆ°á»£c bias chá»‰ ná»­a size
+ðŸ¤– BIAS|XAU|SHORT|TB|session=Ã
+===== 2026-12-01 09:10:17 | XAU | session_plan | plan | send
+-- cÅ©:
+ðŸ”´ XAU Â· Káº¾ HOáº CH PHIÃŠN Ã Â· 09:10
+â­ BÃN 3623.1â€“3624.7 Â· SL 3626.1 Â· TP 3611.7 Â· Máº¡nh
+DCA: MUA 3588.7 / 3548.7 âš ï¸ Â· BÃN 3600.9 / 3609.7
+âš¡ PhÃ¡ 3609.7 Ä‘uá»•i LONG âš ï¸ Â· Thá»§ng 3588.7 Ä‘uá»•i SHORT
+-- v2:
+ðŸ“Š XAU Â· Káº¾ HOáº CH Ã Â· 09:10
+â­ X0112-01 BÃN Â· VÃ o 3623.1â€“3624.7 Â· SL 3626.1 Â· TP 3611.7 Â· Máº¡nh
+Sá»›m/DCA MUA: X0112-03 3588.7 Â· X0112-09 3548.7
+Sá»›m/DCA BÃN: X0112-12 3600.9 Â· X0112-04 3609.7
+PhÃ¡ X0112-13 LONG trÃªn 3609.7 Â· Thá»§ng X0112-07 SHORT dÆ°á»›i 3588.7
+Nguá»“n engine Â· fxa Â· OTL Â· Bias GIáº¢M tá»« 08:37
+Tay: chá»‰ vÃ o táº¡i tÆ°á»ng cÃ³ M5 xÃ¡c nháº­n Â· SL ngoÃ i tÆ°á»ng Â· khÃ´ng bÃ¬nh quÃ¢n xuá»‘ng khi chÆ°a cÃ³ vÃ¹ng 2 rÃµ
+ðŸ¤– PLAN|XAU|CFD|X0112-01:SELL:3623.9:3626.1:3611.7|X0112-03:BUY:3588.7:-:-|X0112-09:BUY:3549.3:-:-|X0112-12:SELL:3600.9:-:-|X0112-04:SELL:3611.7:-:-|X0112-13:BUY:3609.7:-:-|X0112-07:SELL:3588.7:-:-
+===== 2026-12-01 09:14:59 | XAU | zone | zone | send
+-- cÅ©:
+ðŸ”´ XAU Â· BÃN Â· VÃ¹ng DCA Â· TB Â· 09:14
+VÃ o 3601.8 Â· SL 3604.8 Â· TP 3589.6
+ðŸ’¬ VWAP/profile + dÃ²ng lá»‡nh
+-- v2:
+ðŸ”´ XAU Â· VÃ€O VÃ™NG DCA Â· X0112-12 Â· 09:14
+BÃN Â· VÃ o 3601.8 Â· SL 3604.8 Â· TP 3589.6
+Äá»™ máº¡nh TB Â· Nguá»“n VWAP/profile + dÃ²ng lá»‡nh
+Bias GIáº¢M cÃ¹ng chiá»u
+Tay: vÃ¹ng sá»›m, chá» M5 xÃ¡c nháº­n Â· khÃ´ng bÃ¬nh quÃ¢n giÃ¡ xuá»‘ng khi chÆ°a cÃ³ vÃ¹ng 2 rÃµ
+ðŸ¤– X0112-12|ARM|XAU|SELL|3600.9|3604.8|3589.6|0.35|-|CFD
+===== 2026-12-01 09:24:42 | XAU | v2_daemon | v2_follow | send
+-- cÅ©:
+
+-- v2:
+âšª XAU Â· Há»¦Y Â· X0112-12 Â· 09:24
+BÃN Â· X0112-12 háº¿t hiá»‡u lá»±c: giÃ¡ thá»§ng SL khi chÆ°a cÃ³ M5 xÃ¡c nháº­n
+Tay: bá» vÃ¹ng 3600.9, khÃ´ng vÃ o
+ðŸ¤– X0112-12|CANCEL|XAU|SELL|-|-|-|-|-|CFD
+===== 2026-12-01 09:30:18 | US500 | v2_daemon | v2_resume | send
+-- cÅ©:
+
+-- v2:
+ðŸ”„ US500 Â· BIAS RÃ• Láº I Â· 09:30
+TÄ‚NG á»•n Ä‘á»‹nh Ä‘á»§ 60 phÃºt, thoÃ¡t tráº¡ng thÃ¡i Ä‘á»©ng ngoÃ i Â· Ä‘á»•i hÆ°á»›ng so vá»›i trÆ°á»›c khi Ä‘á»©ng ngoÃ i
+Chá» â­ S0112-01 MUA 7355.7
+Tay: vÃ o láº¡i táº¡i â­ khi M5 xÃ¡c nháº­n Â· lot bÃ¬nh thÆ°á»ng
+ðŸ¤– BIAS|US500|LONG|resume|since=09:30
+===== 2026-12-01 09:35:51 | XAU | zone | zone | send
+-- cÅ©:
+ðŸ”´ XAU Â· BÃN Â· VÃ¹ng DCA Â· Yáº¿u Â· 09:35
+VÃ o 3610.1 Â· SL 3613.1 Â· TP 3601.3
+ðŸ’¬ thiáº¿u dÃ²ng lá»‡nh
+-- v2:
+ðŸ”´ XAU Â· VÃ€O VÃ™NG DCA Â· X0112-04 Â· 09:35
+BÃN Â· VÃ o 3610.1 Â· SL 3613.1 Â· TP 3601.3
+Äá»™ máº¡nh Yáº¿u Â· Nguá»“n VWAP/profile
+Bias GIáº¢M cÃ¹ng chiá»u
+Tay: vÃ¹ng sá»›m, chá» M5 xÃ¡c nháº­n Â· khÃ´ng bÃ¬nh quÃ¢n giÃ¡ xuá»‘ng khi chÆ°a cÃ³ vÃ¹ng 2 rÃµ
+ðŸ¤– X0112-04|ARM|XAU|SELL|3611.7|3613.1|3601.3|0.25|-|CFD
+===== 2026-12-01 09:40:06 | XAU | break | break | send
+-- cÅ©:
+ðŸŸ¢ XAU Â· MUA Â· PhÃ¡ 3610 Â· TB Â· 09:40
+VÃ o 3616.9 Â· SL 3607 Â· TP 3623.5
+ðŸ’¬ VWAP/profile + dÃ²ng lá»‡nh
+-- v2:
+ðŸŸ¢ XAU Â· PHÃ Má»¨C Â· X0112-13 Â· 09:40
+MUA Ä‘uá»•i Â· phÃ¡ 3610 Â· VÃ o 3616.9 Â· SL 3607 Â· TP 3623.5
+Äá»™ máº¡nh TB Â· Nguá»“n VWAP/profile + dÃ²ng lá»‡nh
+âš ï¸ NGÆ¯á»¢C BIAS GIáº¢M Â· giáº£m size lot x0.35 Â· TP nhanh
+Tay: Ä‘uá»•i sau khi M5 Ä‘Ã£ Ä‘Ã³ng ngoÃ i má»©c Â· SL 3607 Â· khÃ´ng Ä‘uá»•i láº§n 2 Â· lot x0.35
+ðŸ¤– X0112-13|ENTER|XAU|BUY|3616.9|3607|3623.5|0.35|-|CFD
+===== 2026-12-01 09:45:06 | XAU | bias_change | bias_legacy | block
+-- cÅ©:
+ðŸŸ¢ XAU Â· Äá»”I BIAS: GIáº¢M â†’ TÄ‚NG Â· 09:45
+âœ… XÃ¡c nháº­n lá»‡nh MUA 3616.9 (09:40): giá»¯ lá»‡nh, KHÃ”NG pháº£i lá»‡nh má»›i
+ðŸ’¬ giÃ¡ trÃªn VWAP+POC; 2 náº¿n M5 liÃªn tiáº¿p Ä‘Ã³ng trÃªn VWAP, delta mua
+-- v2:
+[CHáº¶N] bias do av2 quan ly (tin cu bi bo)

@@ -181,8 +181,12 @@ def cycle(S, dry_from=None):
     t0 = time.time()
     S["feeds"].refresh(); S["frames"] = S["feeds"].frames()
     S["lots"] = lots()
+    if S.get("_lots") != S["lots"]:
+        log("LOTS lot_mult=%s %s" % (S["cfg"].get("lot_mult"), json.dumps(S["lots"], ensure_ascii=False)))
+        S["_lots"] = dict(S["lots"])
     res = [process_asset(S, a, now, dry_from) for a in ("XAU", "US500")]
     return dict(state="chay", took_s=round(time.time() - t0, 1), assets=res, server_off_h=C.server_offset_h(),
+                lots=S["lots"], lot_mult=S["cfg"].get("lot_mult"),
                 fut_last={k: (pd.Timestamp(v, unit="ms", tz="UTC").strftime("%H:%M:%S") if v else None) for k, v in (("gc", S["feeds"].last_ms("gc")), ("es", S["feeds"].last_ms("es")))})
 
 def pid_alive(pid):
@@ -199,6 +203,20 @@ def take_lock():
             if old and old != os.getpid() and pid_alive(old): return False
         open(LOCK, "w").write(str(os.getpid())); return True
     except Exception: return True
+
+_CQ = {"mod": None, "err": 0}
+def cfd_quotes_write(c):
+    p = c.get("cfd_quotes_py", r"C:\GrokWork\idx_alerts\cfd_quotes.py")
+    if not p or not os.path.exists(p): return
+    try:
+        if _CQ["mod"] is None:
+            import importlib.util
+            sp = importlib.util.spec_from_file_location("cfd_quotes", p); mod = importlib.util.module_from_spec(sp); sp.loader.exec_module(mod)
+            _CQ["mod"] = mod
+        _CQ["mod"].write(C._m.get("m"), C._m.get("err"), writer="he_run")
+    except Exception as e:
+        _CQ["err"] += 1
+        if _CQ["err"] <= 3: log("cfd_quotes loi: %s" % repr(e)[:300])
 
 def main():
     c = cfg()
@@ -222,7 +240,12 @@ def main():
         r.update(ts=dt.datetime.now().strftime("%Y-%m-%d %H:%M:%S"), pid=os.getpid(), free_mb=round(free or 0), commit_pct=round(commit or 0, 1))
         try: jdump(STATUS, r)
         except Exception: pass
-        time.sleep(c["poll_s"])
+        end = time.time() + c["poll_s"]
+        while True:                      # gia CFD Exness cho tin Telegram (idx_alerts\cfd_quotes.py), 5 s/lan, dung chung ket noi demo
+            cfd_quotes_write(c)
+            rem = end - time.time()
+            if rem <= 0: break
+            time.sleep(min(5.0, rem))
 
 if __name__ == "__main__":
     main()

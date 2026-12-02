@@ -1,0 +1,42 @@
+﻿2026-12-01 08:38:32 idx_watchdog start pid=5016 dry=True stop=False syms=['US500']
+2026-12-01 08:38:56 idx_watchdog start pid=4212 dry=False stop=False syms=['US500']
+2026-12-01 08:44:07 snap dry plan saved US500 2026-12-01 08:44:07
+2026-12-01 08:44:14 US500 plan_zone_skip long would_send=False sent=False src=sierra | US500 / ðŸ“ VÃ€O VÃ™NG â­ chÃ­nh Â· ðŸŸ© MUA Â· TB Â· 08:44 / VÃ o 7355.7 Â· SL 7350.7 Â· TP 7365.7 / Nguá»“n: VWAP/profile + dÃ²ng lá»‡nh / Äiá»ƒm 2/5 Â· 2 nguá»“n / âš ï¸ ngÆ°á»£c xu hÆ°á»›ng
+2026-12-01 08:44:29 US500 plan_zone_skip short would_send=False sent=False src=sierra | US500 / ðŸ“ VÃ€O VÃ™NG DCA Â· ðŸŸ¥ BÃN Â· Yáº¿u Â· thiáº¿u dÃ²ng lá»‡nh Â· 08:44 / VÃ o 7358.5 Â· SL 7363.5 Â· TP 7351.9 / Nguá»“n: VWAP/profile / Äiá»ƒm 2/5 Â· 1 nguá»“n
+2026-12-01 08:44:44 US500 plan_zone_skip short would_send=False sent=False src=sierra | US500 / ðŸ“ VÃ€O VÃ™NG DCA Â· ðŸŸ¥ BÃN Â· Yáº¿u Â· thiáº¿u dÃ²ng lá»‡nh Â· 08:44 / VÃ o 7360.9 Â· SL 7365.9 Â· TP 7352.4 / Nguá»“n: VWAP/profile / Äiá»ƒm 2/5 Â· 1 nguá»“n
+2026-12-01 08:44:49 snap dry plan saved US500 2026-12-01 08:44:49
+2026-12-01 08:44:59 US500 plan_zone_skip short would_send=False sent=False src=sierra | US500 / ðŸ“ VÃ€O VÃ™NG DCA Â· ðŸŸ¥ BÃN Â· Yáº¿u Â· thiáº¿u dÃ²ng lá»‡nh Â· 08:44 / VÃ o 7358.8 Â· SL 7363.8 Â· TP 7352.2 / Nguá»“n: VWAP/profile / Äiá»ƒm 2/5 Â· 1 nguá»“n
+2026-12-01 08:45:01 snap plan saved US500 2026-12-01 08:45:01 zones=5 breaks=2
+2026-12-01 08:45:02 snap US500 session_bias sent ok=True 7
+2026-12-01 08:45:03 snap US500 session_plan sent ok=True 8
+2026-12-01 08:45:14 US500 plan_zone_skip short would_send=False sent=False src=sierra | US500 / ðŸ“ VÃ€O VÃ™NG DCA Â· ðŸŸ¥ BÃN Â· Yáº¿u Â· thiáº¿u dÃ²ng lá»‡nh Â· 08:45 / VÃ o 7359.1 Â· SL 7364.1 Â· TP 7352.9 / Nguá»“n: VWAP/profile / Äiá»ƒm 2/5 Â· 1 nguá»“n
+2026-12-01 08:45:30 US500 bias_change None would_send=True sent=False src=sierra | US500 / ðŸ”„ BIAS Äá»”I: SHORTâ†’LONG Â· trung bÃ¬nh Â· 08:45 / LÃ½ do: giÃ¡ trÃªn VWAP / Nguá»“n: watchdog Â· VWAP/profile + options + dÃ²ng lá»‡nh / ðŸ‘‰ MUA vÃ o 7266.2 Â· SL 7261.2 Â· TP 7276.2
+2026-12-01 08:45:30 US500 plan_zone_skip short would_send=False sent=False src=sierra | US500 / ðŸ“ VÃ€O VÃ™NG DCA Â· ðŸŸ¥ BÃN Â· Yáº¿u Â· thiáº¿u dÃ²ng lá»‡nh Â· 08:45 / VÃ o 7361.2 Â· SL 7366.2 Â· TP 7353.2 / Nguá»“n: VWAP/profile / Äiá»ƒm 1/5 Â· 1 nguá»“n / âš ï¸ ngÆ°á»£c xu hÆ°á»›ng
+2026-12-01 08:50:14 US500 plan_zone_skip long would_send=False sent=False src=sierra | US500 / ðŸ“ VÃ€O VÃ™NG â­ chÃ­nh Â· ðŸŸ© MUA Â· Yáº¿u Â· thiáº¿u dÃ²ng lá»‡nh Â· 08:50 / VÃ o 7356.4 Â· SL 7351.4 Â· TP 7366.4 / Nguá»“n: VWAP/profile / Äiá»ƒm 1/5 Â· 1 nguá»“n / âš ï¸ ngÆ°á»£c xu hÆ°á»›ng
+2026-12-01 08:50:38 idx_watchdog start pid=11876 dry=False stop=False syms=['US500']
+2026-12-01 08:51:00 snap plan saved US500 2026-12-01 08:51:00 zones=5 breaks=2
+2026-12-01 08:51:00 snap US500 session_bias sent ok=False block: short_msg: bias gop vao tin vung
+2026-12-01 08:51:01 snap US500 session_plan sent ok=True 10
+2026-12-01 08:51:08 US500 plan_zone_skip long would_send=False sent=False src=sierra | US500 / ðŸ“ VÃ€O VÃ™NG â­ chÃ­nh Â· ðŸŸ© MUA Â· Yáº¿u Â· thiáº¿u dÃ²ng lá»‡nh Â· 08:51 / VÃ o 7355.5 Â· SL 7350.5 Â· TP 7365.5 / Nguá»“n: VWAP/profile / Äiá»ƒm 1/5 Â· 1 nguá»“n / âš ï¸ ngÆ°á»£c xu hÆ°á»›ng
+2026-12-01 08:52:45 idx_watchdog start pid=9372 dry=False stop=False syms=['US500']
+2026-12-01 08:53:05 snap plan saved US500 2026-12-01 08:53:05 zones=5 breaks=2
+2026-12-01 08:53:05 snap US500 session_bias sent ok=False block: short_msg: bias gop vao tin vung
+2026-12-01 08:53:06 snap US500 session_plan sent ok=True 11
+2026-12-01 08:56:41 snap plan saved US500 2026-12-01 08:56:41 zones=4 breaks=2
+2026-12-01 08:56:41 snap US500 session_bias sent ok=False block: short_msg: bias gop vao tin vung
+2026-12-01 08:56:42 snap US500 session_plan sent ok=True 12
+2026-12-01 08:56:44 idx_watchdog start pid=2928 dry=False stop=False syms=['US500']
+2026-12-01 08:59:19 idx_watchdog start pid=11480 dry=False stop=False syms=['US500']
+2026-12-01 08:59:32 snap plan saved US500 2026-12-01 08:59:32 zones=4 breaks=2
+2026-12-01 08:59:32 snap US500 session_bias sent ok=False block: short_msg: bias gop vao tin vung
+2026-12-01 08:59:33 snap US500 session_plan sent ok=True 13
+2026-12-01 09:09:18 idx_watchdog start pid=5328 dry=False stop=False syms=['US500']
+2026-12-01 09:10:08 snap plan saved US500 2026-12-01 09:10:08 zones=3 breaks=2
+2026-12-01 09:10:08 snap US500 session_bias sent ok=False block: short_msg: bias gop vao tin vung
+2026-12-01 09:10:09 snap US500 session_plan sent ok=True 14
+2026-12-01 09:11:31 idx_watchdog start pid=3700 dry=False stop=False syms=['US500']
+2026-12-01 09:11:56 idx_watchdog start pid=11080 dry=False stop=False syms=['US500']
+2026-12-01 09:12:30 idx_watchdog start pid=3040 dry=False stop=False syms=['US500']
+2026-12-01 09:22:42 idx_watchdog start pid=9064 dry=False stop=False syms=['US500']
+2026-12-01 09:25:12 US500 plan_break_suppress long would_send=None sent=False src=sierra | SUPPRESS PHÃ Má»¨C: backfill: bar 09:20 truoc khi feed live lai 09:22:42
+2026-12-01 09:26:17 idx_watchdog start pid=8456 dry=False stop=False syms=['US500']

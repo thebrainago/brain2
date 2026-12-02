@@ -1,0 +1,86 @@
+{
+    "scid":  "C:\\GrokWork\\feeds\\ESZ6.CME.scid",
+    "symbol":  "ESZ6.CME",
+    "price_divisor":  100.0,
+    "tick":  0.25,
+    "bar_minutes":  5,
+    "days_back":  6,
+    "interval_sec":  5,
+    "imb_ratio":  3.0,
+    "imb_min_vol":  60,
+    "stack_levels":  3,
+    "big_trade_min":  100,
+    "abs_vol_mult":  1.8,
+    "abs_delta_frac":  0.15,
+    "level_ticks":  10,
+    "wall_ticks":  20,
+    "sig_window_min":  15,
+    "ib_london":  [
+                      "14:00",
+                      "15:00"
+                  ],
+    "ib_ny":  [
+                  "20:30",
+                  "21:30"
+              ],
+    "london_start":  "14:00",
+    "ny_start":  "20:30",
+    "walls_file":  "C:\\GrokWork\\engine_ES\\walls_none.txt",
+    "state_file":  "C:\\GrokWork\\engine_ES\\engine_state.json",
+    "signals_csv":  "C:\\GrokWork\\engine_ES\\engine_signals.csv",
+    "levels_file":  "C:\\GrokWork\\engine_ES\\engine_levels.txt",
+    "alerts_csv":  "C:\\GrokWork\\engine_ES\\engine_alerts.csv",
+    "alert_min_score":  4,
+    "alert_zone_ticks":  20,
+    "alert_cooldown_min":  20,
+    "ib_london_tz":  [
+                         "Europe/London",
+                         "08:00",
+                         "09:00"
+                     ],
+    "ib_ny_tz":  [
+                     "America/New_York",
+                     "09:30",
+                     "10:30"
+                 ],
+    "alert_window":  [
+                         "20:30",
+                         "23:00"
+                     ],
+    "sl_buffer_pts":  1.5,
+    "sl_min_pts":  5.0,
+    "sl_max_pts":  16.0,
+    "tp_r":  2,
+    "c_enabled":  true,
+    "c_ib_break_min":  60,
+    "tick_data_from":  "2026-11-16 18:57:00",
+    "walls_history_dir":  "",
+    "mon_enabled":  true,
+    "trades_file":  "C:\\GrokWork\\engine_ES\\engine_trades.json",
+    "trade_events_csv":  "C:\\GrokWork\\engine_ES\\engine_trade_events.csv",
+    "mon_time_stop_min":  30,
+    "mon_max_min":  180,
+    "mon_rate_min":  5,
+    "mon_delta_frac":  0.15,
+    "mon_backfill_hours":  3,
+    "mon_push_max_age_sec":  600,
+    "mon_cut_as_warning":  true,
+    "add_enabled":  true,
+    "add_zone_ticks":  40,
+    "add_max_per_parent":  2,
+    "add_gap_min":  2,
+    "abs_min_range_ticks":  2,
+    "instrument_note":  "THU NGHIEM - nguong suy tu phan phoi tick 16-17/11/2026",
+    "sl_swing_min":  {
+                         "C_BREAKOUT":  30,
+                         "E_SCORE4":  15
+                     },
+    "sl_swing_max_pts":  24.0,
+    "vwap_filter":  true,
+    "mon_max_min_by_type":  {
+                                "C_BREAKOUT":  240
+                            },
+    "mon_time_stop_min_by_type":  {
+                                      "C_BREAKOUT":  0
+                                  }
+}

@@ -1,0 +1,32 @@
+{
+    "dry_run":  false,
+    "tz":  "UTC+7",
+    "interval_sec":  15,
+    "eval_sec":  60,
+    "push_window":  [
+                        "14:00",
+                        "20:00"
+                    ],
+    "tick_max_age_s":  600,
+    "fxa_max_age_s":  1800,
+    "ext_max_age_h":  3,
+    "plan_max_h":  13,
+    "plan_max_day":  8,
+    "brk_plan_max_h":  8,
+    "brk_resume_gap_s":  600,
+    "otl_max_age_h":  3,
+    "fxa_levels":  "C:\\GrokWork\\fxa_levels.json",
+    "ext_levels":  "C:\\GrokWork\\watch\\ext_levels.json",
+    "dryrun_log":  "C:\\GrokWork\\idx_alerts\\alerts_es_nq_dryrun.jsonl",
+    "basis_log":  "C:\\GrokWork\\idx_alerts\\basis_log.jsonl",
+    "log":  "C:\\GrokWork\\idx_alerts\\idx_alerts.log",
+    "status":  "C:\\GrokWork\\idx_alerts\\status.json",
+    "symbols":  "ES",
+    "fxa_levels_v2":  "C:\\GrokWork\\fxa_levels_v2.json",
+    "stop_file":  "C:\\GrokWork\\idx_alerts\\STOP",
+    "feed_dir":  "C:\\GrokWork\\idx_alerts\\feed",
+    "gateway_uri":  "ws://127.0.0.1:9001/",
+    "idx_levels":  "C:\\GrokWork\\idx_alerts\\idx_levels.json",
+    "mt5_quotes":  "C:\\GrokWork\\idx_alerts\\mt5_quotes.json",
+    "gateway_off":  true
+}

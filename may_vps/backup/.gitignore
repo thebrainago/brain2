@@ -1,0 +1,5 @@
+*.zip
+json_keys_only.txt
+tg_config.json
+secrets/
+**/tg_config.json

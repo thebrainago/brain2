@@ -1,0 +1,5 @@
+﻿2026-12-01 00:40:55 UTC+7 [INFO] Sender v1.3 started, watching engine_alerts.csv
+2026-12-01 00:40:56 UTC+7 [INFO] Initialized; marked 0 existing alert(s) as already seen (no backlog)
+2026-12-01 07:22:55 UTC+7 [INFO] Logged only, outside push window: 20261201072250_long_E_SCORE4 type=E_SCORE4 score=4
+2026-12-01 08:34:51 UTC+7 [INFO] Sender v1.3 started, watching engine_alerts.csv
+2026-12-01 08:41:05 UTC+7 [INFO] Logged only, outside push window: 20261201084101_long_E_SCORE4 type=E_SCORE4 score=4

@@ -1,0 +1,4 @@
+2026-11-30 23:54:22 engine 1.4.1 start pid 4312 once=False
+2026-11-30 23:54:22 start at record 0 of 37773
+2026-12-01 07:22:53 push24h E_SCORE4 long 3636.1 score 4 in_window=0 -> no: no broken resistance level (levels=['walls CALLWALL 3725', 'fxa call_wall 3725'])
+2026-12-01 08:41:02 push24h E_SCORE4 long 3628.0 score 4 in_window=0 -> no: no broken resistance level (levels=['walls CALLWALL 3725', 'fxa call_wall 3725'])

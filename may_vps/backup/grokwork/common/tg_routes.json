@@ -1,0 +1,55 @@
+{
+    "version":  1,
+    "comment":  "chat_id null = fall back to the current chat in C:\\Users\\DUNG\\GrokWork\\tg_config.json. Never put a bot token here. Auto-filled when the bot is added to a chat titled the brain-xau / the brain-sp500 / the brain-nas100 / the brain-btc, or when forum topics of those names are created.",
+    "routes":  {
+                   "XAU":  {
+                               "chat_id":  "__REDACTED__",
+                               "message_thread_id":  null,
+                               "title":  "the brain-xau",
+                               "mode":  "channel",
+                               "updated":  "2026-11-29 09:18:08"
+                           },
+                   "US500":  {
+                                 "chat_id":  "__REDACTED__",
+                                 "message_thread_id":  null,
+                                 "title":  "the brain-sp500",
+                                 "mode":  "channel",
+                                 "updated":  "2026-11-29 09:17:38"
+                             },
+                   "NAS100":  {
+                                  "chat_id":  "__REDACTED__",
+                                  "message_thread_id":  null,
+                                  "title":  null,
+                                  "mode":  null,
+                                  "updated":  null
+                              },
+                   "BTCUSD":  {
+                                  "chat_id":  "__REDACTED__",
+                                  "message_thread_id":  null,
+                                  "title":  null,
+                                  "mode":  null,
+                                  "updated":  null
+                              },
+                   "system":  {
+                                  "chat_id":  "__REDACTED__",
+                                  "message_thread_id":  null,
+                                  "title":  null,
+                                  "mode":  null,
+                                  "updated":  null
+                              }
+               },
+    "forum":  {
+                  "chat_id":  "__REDACTED__",
+                  "title":  null,
+                  "topics_created":  false,
+                  "updated":  null
+              },
+    "detect":  {
+                   "enabled":  true,
+                   "getUpdates_ok":  true,
+                   "webhook":  false,
+                   "conflict":  false,
+                   "note":  "",
+                   "updated":  "2026-11-30 23:50:14"
+               }
+}

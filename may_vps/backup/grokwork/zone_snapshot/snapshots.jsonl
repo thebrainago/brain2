@@ -1,0 +1,5 @@
+{"t": "2026-12-01 08:45:00", "session": "asia", "gc": 3633.0, "bias": "SHORT", "conf": "thấp", "basis": 26.29, "star": {"side": "sell", "lo": 3649.4, "hi": 3651.0, "conf": 2, "tags": ["VAH", "OTL flip tb", "Fxa flip", "PD_VAL"]}}
+{"t": "2026-12-01 08:51:02", "session": "asia", "gc": 3622.7, "bias": "SHORT", "conf": "TB", "basis": 25.72, "star": {"side": "sell", "lo": 3625.0, "hi": 3625.0, "conf": 2, "tags": ["Fxa maxpain", "OTL maxpain tb"]}}
+{"t": "2026-12-01 08:53:08", "session": "asia", "gc": 3623.3, "bias": "SHORT", "conf": "TB", "basis": 25.41, "star": {"side": "sell", "lo": 3625.0, "hi": 3625.0, "conf": 2, "tags": ["Fxa maxpain", "OTL maxpain tb"]}}
+{"t": "2026-12-01 08:56:44", "session": "asia", "gc": 3617.3, "bias": "SHORT", "conf": "TB", "basis": 27.39, "star": {"side": "sell", "lo": 3625.0, "hi": 3625.0, "conf": 2, "tags": ["Fxa maxpain", "OTL maxpain tb"]}}
+{"t": "2026-12-01 09:10:10", "session": "asia", "gc": 3622.4, "bias": "SHORT", "conf": "TB", "basis": 26.26, "star": {"side": "sell", "lo": 3649.3852, "hi": 3651.0, "conf": 3, "tags": ["Fxa flip", "OTL flip tb", "PD_VAL"]}}
