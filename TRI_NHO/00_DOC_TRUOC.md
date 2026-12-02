@@ -36,6 +36,11 @@ Không có tiêu chí nào khác (FDR, placebo, Holm, p-value, PF, số lệnh�
 | Sổ kết quả | `TRI_NHO/so_ket_qua/ket_qua.csv`, `nhan/so_ket_qua.py` | MỌI kết quả test của mọi phiên |
 | Báo cáo | `reports/` | `kiem_toan_he_dat.md`, `HE_TIN_HIEU_CONG_KHAI.md`, `CHIEN_LUOC_DA_LOC.md` (BỊ THAY THẾ) |
 
+## 4b. Tài liệu tổng hợp 02/12/2026
+- Nguyên lý vào lệnh: [`tai_lieu/NGUYEN_LY_VAO_LENH.md`](../tai_lieu/NGUYEN_LY_VAO_LENH.md)
+- Kết quả và bài học: [`tai_lieu/KET_QUA_VA_BAI_HOC.md`](../tai_lieu/KET_QUA_VA_BAI_HOC.md)
+- Cài template Rithmic / Sierra Chart: [`tai_lieu/CAI_DAT_TEMPLATE_RITHMIC.md`](../tai_lieu/CAI_DAT_TEMPLATE_RITHMIC.md)
+
 ## 5a. Máy nhà chạy hàng đợi git (từ 03/11/2026) — cách chính
 - Chạy (trong thư mục repo trên máy nhà): `may_nha\CHAY_THO_MT5.cmd --song-song` (mỗi slot MT5 portable đăng nhập XM một thợ,
   trần 4 và nửa số CPU). Một slot: bỏ `--song-song`. Khung giờ: `--den-gio 22:00` hoặc `--gio-chay 10`. Thử 1 việc: `--mot-lan`.
