@@ -2,7 +2,9 @@
 
 File này dành cho **Grok Bot phía VPS**. Đọc hết rồi làm đúng mục "Việc làm ngay". Ghi kết quả vào mục 6 của chính file này, rồi commit + push để máy nhà đọc lại.
 
-Cập nhật: 05/12/2026 22:47 (giờ Việt Nam). Repo: `thebrainago/brain2`, nhánh `main`. Không ghi số tài khoản, mật khẩu, token hay chat ID vào file này hay vào commit.
+Cập nhật: 05/12/2026 23:10 (giờ Việt Nam). Repo: `thebrainago/brain2`, nhánh `main`. Không ghi số tài khoản, mật khẩu, token hay chat ID vào file này hay vào commit.
+
+**Mục mới (CHƯA CHỐT):** [Kết quả MN-4: vốn tối thiểu và 3 chế độ lot — VPS kiểm tra lại rồi chốt](#mn-4). Không đổi lot, trần hay gỡ EA trên demo cho đến khi Anh chốt.
 
 ## 1. Phân vai
 
@@ -98,7 +100,7 @@ Ghi chú cho bên VPS, **chưa phải lệnh làm ngay** (máy nhà không đụ
 - Sổ chính = **14 hệ trong 1 tài khoản/terminal**: 12 r5L (2026112901..99) + IBS R6b US500 (20261220) + IBS vàng (20261222). VPS chỉ có 2 terminal (1 demo, 1 real) nên không tách kịch bản.
 - IBS **để ngoài** trần lớp chung (he_run/he_lots chỉ quản lý 12 r5L). Không thêm magic IBS vào lớp chung.
 - V19 (20261219) là phần thêm riêng, không tính vào vốn của sổ.
-- Chế độ lot và vốn tối thiểu: `cuoi_tuan/14_SO12HE_VON_VA_CHE_DO.md`. Trên tài khoản cent: `InpDanhNghia` của IBS = vốn USD × k (k = 0,5 An toàn / 1 Trung bình / 2 Rủi ro), **không để 10000**. Áp chế độ nào là việc Anh duyệt sau; demo hiện tại giữ nguyên.
+- Chế độ lot và vốn tối thiểu: xem **[mục 7 (MN-4)](#mn-4)** và `cuoi_tuan/14_SO12HE_VON_VA_CHE_DO.md`. Trên tài khoản cent: `InpDanhNghia` của IBS = vốn USD × k (k = 0,5 An toàn / 1 Trung bình / 2 Rủi ro), **không để 10000**. Áp chế độ nào là việc Anh duyệt sau; demo hiện tại giữ nguyên.
 
 ## 4. Việc VPS còn dang dở (không phải việc IBS vàng)
 
@@ -108,14 +110,14 @@ Ghi chú cho bên VPS, **chưa phải lệnh làm ngay** (máy nhà không đụ
 
 ## 5. Tài liệu và commit liên quan
 
-- `cuoi_tuan/14_SO12HE_VON_VA_CHE_DO.md` — sổ 14 hệ, tối ưu, vốn tối thiểu, 3 chế độ lot.
+- `cuoi_tuan/14_SO12HE_VON_VA_CHE_DO.md` — sổ 14 hệ, tối ưu, vốn tối thiểu, 3 chế độ lot (commit nghiên cứu `f0584bae`, số liệu `cuoi_tuan/so14he_von/`).
 - `cuoi_tuan/10_SO12HE_LAB.md` — tập con, quản lý lệnh, chia lot; giữ cấu hình hiện tại.
 - `cuoi_tuan/11_IBS_WF_VA_EXNESS.md` — IBS US500 walk-forward; tick Exness trong MT5.
 - `cuoi_tuan/12_FX_CAC_CAP.md` — FX bị loại.
 - `cuoi_tuan/13_IBS_VANG.md` — nghiên cứu IBS vàng và đề xuất.
 - `cuoi_tuan/03_TIEN_DO.md` — tiến độ, mục **ĐÃ DUYỆT – chờ bên VPS gắn**.
 - `cuoi_tuan/09_QUAN_LY_VON_12HE.md` — trần/trailing và top-5 ×1,25.
-- Commit nghiên cứu: `daf2ba56` (sổ 12 hệ), `c9f02954` (IBS WF + Exness), `440f8e80` (FX), `788ef7c5` (IBS vàng).
+- Commit nghiên cứu: `daf2ba56` (sổ 12 hệ), `c9f02954` (IBS WF + Exness), `440f8e80` (FX), `788ef7c5` (IBS vàng), `f0584bae` (MN-4: vốn và 3 chế độ lot).
 
 ## 6. Nhật ký phía VPS (máy nhà sẽ đọc)
 
@@ -131,3 +133,118 @@ Viết thêm một khối cho mỗi lần làm, theo mẫu dưới. Không ghi s
 ```
 
 (Chưa có mục nào. Bot VPS ghi từ đây trở xuống.)
+
+## 7. Kết quả MN-4: vốn tối thiểu và 3 chế độ lot — VPS kiểm tra lại rồi chốt
+
+<a id="mn-4"></a>
+
+**Trạng thái: CHƯA CHỐT** — chờ VPS kiểm tra và Anh chốt. Không đổi lot, trần, input IBS hay gỡ EA trên demo cho đến khi có lệnh chốt.
+
+Nguồn (máy nhà, 05/12/2026 khoảng 23:00 giờ Việt Nam): `cuoi_tuan/14_SO12HE_VON_VA_CHE_DO.md` (commit `f0584bae`), số liệu `cuoi_tuan/so14he_von/`. Nghiên cứu chạy trên box, không đụng VPS.
+
+### 7.1. Phạm vi sổ
+
+- Sổ = **14 hệ trên một terminal demo Exness**: 12 hệ r5L (magic 2026112901..99) + IBS R6b US500 (20261220) + IBS vàng i25-h3-MA50 (20261222).
+- **EA13 đã bị Anh loại**, không tính vào vốn hay chế độ lot. Con số "112 USD" cũ hết hiệu lực.
+- V19 Donchian55 (20261219) là phần thêm riêng, không nằm trong sổ / vốn / Monte Carlo.
+
+### 7.2. Công thức hiện tại đã tối ưu chưa?
+
+- **Chưa khẳng định tối ưu** (dữ liệu sổ chỉ 6 tháng / 131 ngày). Chỉ là: không cấu hình nào trong khoảng 15.000 đã thử tốt hơn nó ở cả hai nửa dữ liệu.
+- Deflated Sharpe ≈ 1,00. PBO lớp quản lý lệnh = 0,30.
+- Hạng 2 nửa đầu (IS), hạng 298 nửa sau (OOS, top 2,7%). Không cấu hình nào hơn nó ở cả IS lẫn OOS.
+- Trọng số từng hệ (co rút về đều lot) và vol-target đều kém hơn → giữ đều lot.
+- Hạ ½ lot khi DD > 300 hơi tốt hơn (net/DD 19,5 so với 17,4) nhưng chỉ 1 tham số, 6 tháng. **Chưa áp dụng**, theo dõi.
+- Spread ×2: lãi −9% (net 29.994, PF 2,18) — chịu được.
+- **Điểm yếu lớn nhất: trượt giá.** Trượt 1 USD vàng / 2 điểm US500 mỗi lệnh vào: lãi −33% (net 22.120, PF 1,80).
+- Tương quan PnL ngày trung bình giữa các hệ: 0,02. Không có bộ lọc giờ / thứ / chu kỳ đáng tin.
+
+Cấu hình đang giữ: trần 0,20/6 (sim) = 0,40/12 (demo), trailing 1,5/1, đều lot, đủ 12 hệ r5L. Hai hệ IBS đứng ngoài lớp chung.
+
+### 7.3. IBS để ngoài trần lớp chung
+
+- Nếu cho IBS US500 tính vào trần 6 lot: **32%** thời gian IBS giữ lệnh (06–11/2026) tổng lot sẽ vượt trần.
+- IBS vàng vào trần 0,20 chỉ vượt 0,5% thời gian, không được lợi gì.
+- **Giữ hai IBS bằng magic riêng**, lớp chung không tính chúng. Chỉ cộng chung ký quỹ và DD.
+- Ký quỹ chung không đáng kể: đỉnh sổ r5L ở m = 1 trên cent 1:2000 là **68 USC / 10.000 USC**. Mỗi IBS khoảng 5 USC × m.
+- Input IBS trên tài khoản cent: `InpDanhNghia` = vốn (USD) × k, với k = 0,5 / 1 / 2 theo chế độ. **Không để 10000** trên tài khoản cent nhỏ (sẽ to gấp ~100 lần).
+
+### 7.4. Vốn tối thiểu (cent, lot nhỏ nhất m = 0,25)
+
+| Ngưỡng | Vốn tối thiểu |
+|---|---|
+| MC DD 99% ≤ 20% (An toàn) | **50 USD** |
+| MC DD 99% ≤ 30% (Trung bình) | **34 USD** |
+| MC DD 99% ≤ 50% (Rủi ro) | 20 USD |
+| Tài khoản Exness chuẩn (USD, cùng số lot) | ×100: **5.000 / 3.400 / 2.000 USD** |
+
+### 7.5. Công thức lot và 3 chế độ
+
+Quy tắc: lot mỗi hệ = lot cent ở bảng m × (vốn USD / 100) × k, với k: **An toàn 0,5 / Trung bình 1 / Rủi ro 2**.
+- Trần lớp chung đổi theo: cap_g = 0,20 × m, cap_u = 6 × m (m = k × vốn/100).
+- IBS: `InpDanhNghia` = vốn USD × k.
+- Tránh m = 0,75 và 1,25: DD cao bất thường do làm tròn lot x1/g2. Chỉ nên dùng m = 0,25 / 0,5 / 1 / 2 / 2,5 / 3…
+
+**Bảng 100 USD** (lãi 6 tháng backtest là số trong mẫu, không phải dự báo):
+
+| Chế độ | k | Lot ví dụ (x1 / u13) | Lãi 6 th backtest | MC DD 99% (12 th) | P(DD>30%) đủ / ½ / 0 lợi thế |
+|---|---|---|---|---|---|
+| An toàn | 0,5 | 0,01 / 0,84 | 174 USD | 13 USD (13%) | 0% / 0% / 76% |
+| Trung bình | 1 | 0,02 / 1,67 | 337 USD | 24 USD (24%) | 0% / 0,6% / 94% |
+| Rủi ro | 2 | 0,04 / 3,34 | 674 USD | 49 USD (49%) | 0,6% / 15% / 99% |
+
+"0 lợi thế" = các hệ hết cạnh (kỳ vọng bằng 0), đi 12 tháng với lot cố định.
+
+**Bảng theo vốn** (cent, MC 12 tháng; cột MC DD 99% = đủ lợi thế, cùng nguồn với bảng 100 USD ở trên; cột P = kịch bản còn ½ lợi thế), chép đúng từ `14_SO12HE_VON_VA_CHE_DO.md` mục 4.2:
+
+| Vốn | Chế độ | m | Lot x1 / u13 | Lãi 6 th backtest | MC DD 99% | P(DD>30%) | P(DD>50%) |
+|---|---|---|---|---|---|---|---|
+| 50 USD | An toàn | 0,25 | 0,01 / 0,42 | 88 | 10,1 (20%) | 0,1% | 0% |
+| 50 USD | Trung bình | 0,5 | 0,01 / 0,84 | 174 | 13,3 (27%) | 1,2% | 0% |
+| 50 USD | Rủi ro | 1 | 0,02 / 1,67 | 337 | 24,5 (49%) | 15% | 1,1% |
+| 100 USD | An toàn | 0,5 | 0,01 / 0,84 | 174 | 13,4 (13%) | 0% | 0% |
+| 100 USD | Trung bình | 1 | 0,02 / 1,67 | 337 | 24,5 (24%) | 0,6% | 0% |
+| 100 USD | Rủi ro | 2 | 0,04 / 3,34 | 674 | 48,8 (49%) | 15% | 1,2% |
+| 200 USD | An toàn | 1 | 0,02 / 1,67 | 337 | 24,8 (12%) | 0% | 0% |
+| 200 USD | Trung bình | 2 | 0,04 / 3,34 | 674 | 49,0 (24%) | 0,5% | 0% |
+| 200 USD | Rủi ro | 4 | 0,08 / 6,68 | 1.347 | 99,0 (50%) | 15% | 0,9% |
+| 500 USD | An toàn | 2,5 | 0,05 / 4,18 | 853 | 66,5 (13%) | 0% | 0% |
+| 500 USD | Trung bình | 5 | 0,10 / 8,35 | 1.684 | 123 (25%) | 0,6% | 0% |
+| 500 USD | Rủi ro | 10 | 0,20 / 16,7 | 3.368 | 243 (49%) | 16% | 1,1% |
+| 1.000 USD | An toàn | 5 | 0,10 / 8,35 | 1.684 | 124 (12%) | 0% | 0% |
+| 1.000 USD | Trung bình | 10 | 0,20 / 16,7 | 3.368 | 244 (24%) | 0,6% | 0% |
+| 1.000 USD | Rủi ro | 20 | 0,40 / 33,4 | 6.735 | 490 (49%) | 15% | 1,1% |
+
+**Đề xuất máy nhà:**
+- Vốn ≥ 100 USD cent: chế độ **Trung bình**.
+- Vốn 50 USD: **An toàn**.
+- **Rủi ro** chỉ dùng khi chấp nhận khoảng 15% khả năng mất hơn 30% nếu hệ yếu đi một nửa.
+
+Ở 50 USD, An toàn đã chạm lot nhỏ nhất (x1, g2 = 0,01) nên DD% cao hơn mức An toàn ở vốn lớn.
+
+Tài khoản Exness chuẩn (USD): dùng cùng bảng với vốn ×100. Ví dụ 10.000 USD Trung bình = m 1, lot đúng như cột "1".
+
+### 7.6. Việc VPS kiểm tra lại rồi chốt
+
+Không đổi gì trên demo cho đến khi Anh chốt. VPS kiểm tra 4 việc dưới đây, ghi kết quả vào mục 7.7:
+
+1. **Đối chiếu `he_lots.json`** với cách quy đổi lot sim → demo. File 09 ghi "lot sim = 1/2 lot demo"; file 08 lại ghi bảng lot này là "lot demo ×1,5". Hai file lệch nhau. Xác nhận lot cent thực tế đang chạy trên demo (ví dụ, nếu m = 1 trên vốn tương đương 100 USD: x1 0,02 / xs7 0,12 / u13 1,67 lot cent — hoặc ghi đúng số đang gắn).
+2. **Đo trượt giá / khớp lệnh demo** so với backtest. Đây là điểm yếu lớn nhất của sổ (trượt 1 USD vàng / 2 điểm US500 mỗi lệnh vào làm lãi −33%, PF 1,80).
+3. **Gỡ hay giữ EA13 v2** trên demo (XAUUSDm M5, magic 20261214) — xem mục 3b. Anh đã loại EA13 khỏi sổ; đây là ứng viên gỡ, **chưa phải lệnh gỡ**.
+4. **Chọn chế độ lot** để áp (An toàn / Trung bình / Rủi ro), theo đề xuất ở 7.5 hoặc ý Anh.
+
+### 7.7. Ô nhật ký VPS — kết quả kiểm tra MN-4
+
+Viết thêm một khối sau khi kiểm tra. Không ghi số tài khoản, mật khẩu, token, chat ID.
+
+```
+### YYYY-MM-DD HH:MM (giờ Việt Nam) — kiểm tra MN-4
+- (1) he_lots.json / quy đổi sim→demo:
+- (2) Trượt giá / khớp lệnh demo so với backtest:
+- (3) Đề xuất gỡ EA13 v2 (magic 20261214): có / không / chờ Anh:
+- (4) Đề xuất chế độ lot: An toàn / Trung bình / Rủi ro / khác:
+- Vướng:
+- Commit (nếu có):
+```
+
+(Chưa có mục nào. Bot VPS ghi từ đây trở xuống sau khi kiểm tra.)

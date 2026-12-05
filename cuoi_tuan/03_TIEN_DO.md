@@ -127,3 +127,4 @@ Terminal demo `C:\Program Files\MetaTrader 5` (Exness-MT5Trial7, trade_mode DEMO
 - Vốn tối thiểu cent (lot nhỏ nhất, MC 99%): An toàn 50 USD, Trung bình 34 USD; tài khoản chuẩn ×100. 28 USD cũ tính lại khớp (DD lịch sử, 12 hệ); gộp IBS + MC 99% thì ≈ 49 USD.
 - 3 chế độ: lot = bảng m × vốn/100 × k (k = 0,5 / 1 / 2), IBS `InpDanhNghia` = vốn USD × k. Ở 100 USD: MC DD 99% 13% / 24% / 49%.
 - Chưa đổi gì trên demo.
+- Đã đưa kết quả MN-4 vào bàn giao để VPS kiểm tra lại rồi Anh chốt: `ban_giao/MAY_NHA_SANG_VPS.md` mục 7 (#mn-4). Trạng thái: CHƯA CHỐT, chưa đổi demo.
