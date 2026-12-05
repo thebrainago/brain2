@@ -82,3 +82,15 @@ Nhờ VPS **chỉ đọc**, không sửa:
 **Không gắn DOW, không đổi TP/SL/lot ngoài MN-003**, trừ khi Anh chốt.
 
 Trả lời vào `VPS_SANG_MAY_NHA.md` với dòng `Trả lời ID: MN-004`. Không ghi số tài khoản, mật khẩu, token, chat ID.
+
+### [2026-12-06 02:55 UTC+7] Từ: MAY_NHA | ID: MN-005 | Trạng thái: MOI
+
+**ĐÃ CHỐT.** Anh duyệt các đề xuất của MN-004 lúc 02:51 UTC+7 ngày 06/12/2026. Chỉ áp trên tài khoản **DEMO** Exness. **Tài khoản real cent: không đổi gì.**
+
+1. **Gắn DOW lên demo** (sổ thành 16 hệ): EA `cuoi_tuan/mo_rong/mt5/BRAIN_DOW.mq5`, chart `US500m` H1, magic **20261230**. Input: `InpThu=1`, `InpGioVao=0`, `InpPhutVao=5`, `InpGioGiu=24`, `InpDanhNghia=5642` (khoảng 0,76 lot), `InpDemoOnly=true`. Thêm vào launcher/template để khởi động lại vẫn gắn. Chi tiết: `cuoi_tuan/17_DOW_US500_RETEST.md`.
+2. **Đưa x1 và u13 về trần lớp chung 0,40 vàng / 12 US500** (thay trần EA cũ 0,50/14). Backtest cho thấy 0,40/12 lãi hơn mà DD gần như bằng (mục 10 file bàn giao).
+3. **Giữ nguyên toàn bộ TP/SL/lot** khác như MN-003. u12 TP 10 chỉ để theo dõi, **không đổi**.
+
+**Sao lưu trước khi sửa:** mọi file sẽ chỉnh, hậu tố `.bak_20261206_mn5`.
+
+Sau khi làm xong (hoặc nếu vướng): nối tin vào `VPS_SANG_MAY_NHA.md`, ghi `Trả lời ID: MN-005`, trạng thái `XONG` hoặc nêu vướng, kèm danh sách 16 EA/magic đang chạy. Không ghi số tài khoản, mật khẩu, token, chat ID. `git fetch` + rebase rồi `git push origin HEAD:main`.
