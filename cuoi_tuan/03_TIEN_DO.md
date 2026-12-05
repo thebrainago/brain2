@@ -102,3 +102,16 @@ Terminal demo `C:\Program Files\MetaTrader 5` (Exness-MT5Trial7, trade_mode DEMO
 - 10/12 hệ r5L cần order-flow tương lai, nên không chuyển sang FX được. g2 và xs7 (bản chỉ dùng giá) âm ở mọi cặp.
 - IBS R6b MT5 Model 4 (tick thật): âm cả 7 cặp, từ −39 đến −342, trong khi US500 được +1.187. **Không cặp FX nào thắng baseline. Không đổi gì trên demo.**
 - Ghi chú phụ: cùng mã chạy trên vàng thì IBS dương ở OOS (+1.385 / PF 1,61), là ứng viên để thử tiếp.
+
+## 05/12/2026 khuya (giờ Việt Nam): IBS vàng và các hướng phụ (`13_IBS_VANG.md`)
+- **Ứng viên IBS vàng i25-h3-MA50**: mua khi IBS < 0,25 và giá trên SMA50; thoát ở nến đóng cửa tăng đầu tiên, hoặc sau tối đa 3 ngày.
+  - XM M4 2016–11/2026: +5.497 / PF 1,69 / DD 856, lãi 9/11 năm; OOS 2025–26 +2.703.
+  - Exness M4 tick thật 09/2025–11/2026, có swap −46,11: +2.270 / PF 3,77 / DD 7,1%.
+  - 8/8 láng giềng trên XM dương. Bootstrap OOS P(lãi) 100%. Vượt phân vị 95% của placebo mua ngẫu nhiên.
+  - Tương quan PnL ngày với sổ 12 hệ, EA13, V19 và IBS US500 khoảng 0. Thêm vào danh mục: lãi tăng, DD gần như không đổi.
+- **ĐỀ XUẤT CHO PHÍA VPS (chưa triển khai, chờ anh duyệt):** chạy thêm BRAIN_IBS_R6b trên **tài khoản DEMO** XM, mã GOLD.i#, khung D1.
+  - Input đầy đủ: InpIbsMax=0.25; InpDungMA200=true; InpMaPeriod=50; InpMaxHold=3; InpExitMode=1; InpDanhNghia=10000.0; InpLotCoDinh=0.0; InpMagic=(magic riêng, khác IBS US500); InpDemoOnly=true; InpDeviation=50.
+  - Theo dõi tối thiểu 2–3 tháng trước khi bàn đến tiền thật.
+- IBS US500 giữ 3 ngày: lãi gần bằng R6b, DD thấp hơn khoảng 35%. Có thể cân nhắc, chưa đổi.
+- AUDUSD IBS (2016–2026): không có lợi thế, bỏ.
+- V19 yếu trên Exness: khoảng một nửa do bước lot (XM 0,001 so với Exness 0,01), phần còn lại do nguồn giá và nến D1. Chưa kết luận.
