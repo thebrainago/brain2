@@ -153,3 +153,58 @@ Việc không làm: thêm cổng VIX vào/ra; đưa v6/BRAIN_IBS_Demo vào live;
 ## 7. Kiểm ngoài mẫu mới trong lần này
 
 Không chạy được cửa sổ mới. Dữ liệu D1 trên box (`/workspace/du_lieu_ngay`, gồm VIX, GSPC, NDX) dừng **09/10/2026**, trùng mốc các phép đo vòng 11–12 và `so_sanh_san`. Máy nhà chưa có thư mục `D:\cuoi_tuan`. Holdout đã có sẵn: nửa 2 từ 22/05/2015 (so_sanh_san), 30% cuối và sau công bố (vòng 12), holdout từ 15/01/2019 (R6). Khi có data sau 09/10/2026, nên đo đúng luật R6 trước, không đo lại v6 như ứng viên chính.
+
+---
+
+## 8. Kiểm MT5 cho IBS R6 (cập nhật 05/12/2026, giờ Việt Nam)
+
+Mã nguồn: `cuoi_tuan/ea_ibs_r6/BRAIN_IBS_R6.mq5` (cùng `README.md`). Chạy trên máy nhà, slot tester portable `E:\mt5_tester\p6` (server XMGlobal-MT5 10, tài khoản demo, tester không giao dịch tài khoản). Không chạy trên VPS, không chạm `E:\brain2_grok`.
+
+**Cấu hình:** `US500Cash#` (bản Ultra Low, có đủ lịch sử M1 từ 08/08/2011), D1, 01/01/2016–09/10/2026 (10,77 năm), Model=4 (tick thật chỉ chiếm 11%, phần còn lại tester sinh từ M1), vốn 10.000 USD, đòn bẩy 30, danh nghĩa cố định 10.000 USD mỗi lệnh, không lãi kép. Spread lấy theo lịch sử của tester, swap theo bảng swap XM. Chạy mỗi cấu hình **một lần**, không quét tham số.
+
+| | Không lọc MA200 | Lọc đóng cửa > SMA200 |
+|---|---:|---:|
+| Số lệnh (chỉ mua) | 271 | 220 |
+| Tỉ lệ thắng | 68,27% (185/271) | 69,55% (153/220) |
+| Lãi trước swap | +9.651,72 USD | +6.434,63 USD |
+| Swap | −5.274,22 USD | −4.230,54 USD |
+| Hoa hồng | 0 | 0 |
+| **Lãi ròng** | **+4.377,50 USD** | **+2.204,09 USD** |
+| Profit Factor | 1,27 | 1,21 |
+| Lãi ròng mỗi lệnh | 16,15 USD (≈16 bps) | 10,02 USD (≈10 bps) |
+| Lãi / năm (đơn, trên 10.000 USD) | 4,06% | 2,05% |
+| CAGR (lãi kép từ 10.000 USD) | 3,43% | 1,87% |
+| Max DD equity | 3.880,49 USD = 37,99% | 2.160,88 USD = 21,16% |
+| Max DD số dư | 34,91% | 17,80% |
+| Lãi ròng / DD equity | 1,13 | 1,02 |
+| Giữ trung bình | 95 giờ | 96 giờ |
+| Lệnh lãi / lỗ trung bình | +112,19 / −190,43 | +83,96 / −158,83 |
+| Lỗ lớn nhất một lệnh | −1.811,15 | −765,99 |
+
+Lãi ròng theo năm (đã trừ swap, USD):
+
+| Năm | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (đến 09/10) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Không MA200 | −32 | −1 | −2.616 | +1.381 | +2.081 | +1.610 | −678 | +575 | +641 | +942 | +475 |
+| Có MA200 | −32 | −1 | −1.585 | +1.075 | +190 | +1.610 | −694 | +45 | +641 | +616 | +338 |
+
+Chia hai nửa (đã trừ swap): không MA200 có 2016–2020 +813 USD (112 lệnh) và 2021–2026 +3.564 USD (159 lệnh); có MA200 có 2016–2020 −353 USD (95 lệnh) và 2021–2026 +2.557 USD (125 lệnh).
+
+### Đọc kết quả
+
+1. **R6 có lợi thế thô, nhưng swap ăn hơn một nửa.** Trước swap, mỗi lệnh khoảng +35,6 USD (≈36 bps), gần số đoạn "phát hiện" ở vòng 29 (34,96 bps với US500) và thấp hơn nhiều số holdout 56,23 bps. Swap trung bình −19,5 USD mỗi lệnh (giữ gần 4 ngày) làm lãi ròng chỉ còn 16 bps. PF 2,49 của mô phỏng holdout **không lặp lại** trên MT5 có swap: PF 1,27.
+2. **Không lọc MA200 lãi hơn, lọc MA200 chịu DD nhẹ hơn.** MA200 loại bỏ phần lớn các lệnh bắt đáy sau cú rơi mạnh. Nó giảm lỗ 2018 (−2.616 xuống −1.585) nhưng cũng bỏ mất cú hồi 2020 (+2.081 xuống +190). Tỉ lệ lãi ròng trên DD gần như bằng nhau (1,13 và 1,02), PF thấp hơn (1,27 và 1,21). Không đủ bằng chứng để bật MA200 mặc định.
+3. **Cả hai đều dưới ngưỡng "lãi/năm ÷ DD ≥ 0,125".** Không lọc MA200: 4,06% ÷ 37,99% = 0,107; lọc MA200: 2,05% ÷ 21,16% = 0,097. Cả hai **dưới 0,125** nên chưa đạt ngưỡng 3 yếu tố của chủ dự án (tăng lot không đổi được tỉ lệ này).
+4. **Nửa đầu yếu hơn nửa sau.** 2016–2020 chỉ +813 USD (không MA200) hoặc −353 USD (có MA200), 2021–2026 mới là phần lãi. Một hệ có edge thật không nên phụ thuộc vào nửa sau như vậy; cần thêm dữ liệu.
+
+### Giới hạn
+
+- Tick thật chỉ 11%, còn lại là tick sinh từ M1, đúng như phần lớn các lần chạy cũ của dự án.
+- Spread dùng của tài khoản Ultra Low (`#`). Tài khoản Standard có spread lớn hơn khoảng 1,4–1,8 lần theo `so_sanh_san.md`, nên số thực tế Standard sẽ **kém hơn**.
+- Lệnh vào ở tick đầu tiên giao dịch được trong ngày (US500Cash# đóng cửa lúc 00:00 giờ server), không phải đúng giá đóng cửa như mô phỏng Python, nên chênh lệch với mô phỏng một phần do giá vào.
+- **US100 chưa chạy**: `US100Cash#` trên máy nhà chỉ có lịch sử 2026, chưa đủ cho kiểm 2016–2026.
+- Chỉ một cửa sổ, một bộ tham số, mỗi cấu hình chạy một lần. Kết quả này **không** thay thế cổng placebo và Holm.
+
+### Kết luận cập nhật
+
+R6 trên US500 **không đủ để đưa vào demo/live nguyên bản**: lãi ròng 4,06%/năm, DD 38%, swap ăn 55% lãi thô. Hai hướng đáng thử tiếp, mỗi hướng đăng ký trước một ô: (a) thoát sớm hơn hoặc giữ ngắn hơn để giảm swap (giữ trung bình 4 ngày là đắt); (b) đo lại với chi phí giữ qua đêm thấp hơn (ví dụ hợp đồng tương lai thay vì CFD), vì lợi thế thô khoảng 36 bps mỗi lệnh có thật trên mẫu này nhưng bị swap ăn hơn một nửa. Hướng (b) mới là ý tưởng, chưa đo.
