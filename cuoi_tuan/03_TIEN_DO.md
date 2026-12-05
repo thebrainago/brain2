@@ -9,7 +9,7 @@
 ## Chưa làm
 1. Test trên dữ liệu Exness thật (`XAUUSDm`/`XAUUSDc`): cần terminal Exness có lịch sử trên máy nhà, hoặc tải tick Exness về `E:\mt5_tester\p4`. VPS không dùng để test.
 2. ~~Quét trần lot, cắt rổ, walk-forward~~: xong 05/12, xem `06_QUAN_LY_LENH_VA_ENTRY.md` mục 2. Trần ≥ 0,05 không tác dụng; mức cắt không ổn định, giữ 5%.
-3. ~~u2 ×0,5 cùng lớp chung~~: xong 05/12 (mục 1). Lớp chung DD 1.390; gộp u2 ×0,5 thì 1.394, không giảm thêm. Việc còn lại: EA giám sát sách cho lớp chung.
+3. ~~u2 ×0,5 cùng lớp chung~~: xong 05/12. Lớp chung **đã chạy trên demo từ 02/12** (`he_layer.py` trong he_run + trần trong EA r5L), không cần EA mới. pl_sim có lỗi giữ đỉnh trailing; sửa xong thì lớp chung cho DD 1.549 (không phải 1.390), gộp u2 ×0,5 thì kém hơn. Xem `portfolio_layer/README.md`.
 5. V17–V19 MT5 tick: xong 05/12 (mục 3). Chỉ V19 Donchian55 còn đáng theo dõi (PF 1,32 tick, 1,14 trên 7 năm). Việc còn lại: V19 rủi ro %, lọc EMA200, ghép vào 12 hệ.
 4. Bộ lọc cho đoạn giá đi ngang (ADX hoặc khoảng cách giá–EMA55 tối thiểu).
 
@@ -33,6 +33,13 @@ Tester `E:\mt5_tester\p4` (một test một lúc, báo trước nếu worker kh�
 - Hoàn lại EA13: đóng chart EA13_v2 (EA chỉ quản lý lệnh magic 20261214; đóng các lệnh đó bằng tay nếu muốn dừng hẳn), xóa `ea13.tpl` thì launcher không gắn lại.
 - EA13 dùng chung symbol `XAUUSDm` với 7 hệ vàng của sách, nhưng khác magic nên lớp trần 0,5 lot của sách không tính EA13; tài khoản hedge nên lệnh độc lập. Tổng vàng tối đa tạm tính: sách 0,5 + EA13 0,10.
 - Quy tắc dừng giữ như trên: equity dưới 85% vốn đầu hoặc 2 tuần lỗ liên tiếp thì dừng; tăng trần chỉ sau 2 tuần khớp test.
+
+## Lớp chung + trả u2 về 2,10 (05/12/2026 khoảng 17:50, giờ Việt Nam)
+- Lớp chung (trần vàng 0,50 / US500 14 ở lot demo hiện tại, trailing ATR 2/1 theo symbol) đã chạy trên demo từ 02/12. Không viết hay gắn thêm EA nào, không khởi động lại terminal. Chi tiết và phần kiểm so với mô phỏng: `portfolio_layer/README.md`.
+- u2: **1,05 → 2,10**, sửa ở `he_config.json` `lot_override.u2`, `he_lots.json` (3 chỗ của u2), `sets\u2.set` và `MQL5\Files\he2911\u2.tpl` InpLot0. `he_run.log` lúc 17:50:29 đã ghi "LOTS ... u2: 2.1". Lot rổ mới do he_run ghi vào CSV nên không cần nạp lại EA.
+- Bản sao lưu trước khi sửa (đang ở 1,05): `*.bak_20261205_u2half` cạnh 4 file trên. Bản `*.bak_20261205_1325` (2,10) vẫn giữ nguyên.
+- Hoàn lại về u2 ×0,5: chép `*.bak_20261205_u2half` đè lên 4 file, hoặc sửa tay u2 về 1,05 ở `he_lots.json` + `he_config.json`. he_run tự đọc lại ở vòng sau.
+- Tắt lớp chung: `he_config.json` → `layer.on=false` (he_run đọc lại cấu hình); trần trong EA r5L thì đặt `InpTranLotVang`/`InpTranLotSpx` = 0 qua template, rồi khởi động lại terminal demo với `reapply.flag`.
 
 ## Cách đưa EA13 v2 lên demo nếu qua kiểm tra
 Chỉ làm khi Anh đồng ý và demo hết lệnh (GB-14). Không dùng tài khoản real.
