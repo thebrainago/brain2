@@ -450,3 +450,33 @@ Viết thêm một khối sau khi kiểm tra. Không ghi số tài khoản, mậ
 - Vướng: thị trường đóng nên chưa đo được giá, swap, tick_value cho JPY; thông số backtest của VPS xem `THONG_SO_BACKTEST_VPS_2026_12_05.md`. Không có JP225 ở real.
 - Commit (nếu có): xem kênh `kenh/VPS_SANG_MAY_NHA.md` (tin VPS-002).
 ```
+
+## 10. Kết quả MN-8: backtest toàn sổ m = 2 — VPS kiểm tra rồi Anh chốt
+
+<a id="mn-8"></a>
+
+**Trạng thái: CHƯA CHỐT.** Không đổi gì trên demo hay real từ mục này. DOW và mọi thay đổi tham số chỉ là đề xuất.
+
+Nguồn: `cuoi_tuan/18_BACKTEST_TOAN_SO.md`, số liệu ở `cuoi_tuan/backtest_toan_so/ket_qua/`. Máy nhà chạy 06/12/2026 khoảng 00:20–01:20 (UTC+7): 84 lần MT5 Model 4 trên 4 tester song song, cộng sim lớp chung.
+
+### 10.1. Tóm tắt cho VPS
+
+- **Sổ demo: 15 hệ** (12 r5L, IBS US500 20261220, IBS vàng 20261222, V19 20261219). EA13 20261214 đã bỏ. Nếu Anh duyệt DOW 20261230 thì thành 16 hệ.
+- **Mở cùng lúc (sim 06–11/2026):** tối đa 11 hệ. Lệnh r5L sau lớp chung tối đa 11. Lot r5L tối đa 0,40 vàng / 12,00 US500. Lot US500 cộng dồn tối đa 13,0 (13,76 nếu có DOW).
+- **m = 2, chi phí Exness thật (spread giữ mức XM, thận trọng):**
+
+| Bộ | Lãi 6 tháng | DD xấu 1% (MC 12 tháng) | Còn ½ lợi thế |
+|---|---|---|---|
+| 15 hệ | +66.869 USD | 4.040 (≈ 36% của 11.283) | 8.102 (≈ 72%) |
+| 16 hệ (+DOW) | +67.077 USD | 4.040 | 7.980 |
+
+- **Trần 0,40/12 tốt hơn 0,50/14:** lãi 64.763 so với 62.977, DD 2.801 so với 2.779. Nhờ VPS đưa x1/u13 về 0,40/12, như đã nêu ở MN-003.
+- **Tham số:** 72 biến thể, một tham số mỗi lần. Không có thay đổi nào đủ chắc chắn ngoài mẫu. **Giữ nguyên.** u12 TP 8 → 10 (+0,9% sổ) chỉ đưa vào danh sách theo dõi.
+- **Lot demo:** giữ đúng bảng MN-003. Bảng cent 100/200/500 USD × 3 chế độ ở file 18, mục 5.2.
+
+### 10.2. VPS kiểm tra (trả lời MN-004)
+
+1. Liệt kê EA và magic đang chạy trên demo, xác nhận là 15 hệ.
+2. Xác nhận trần he_layer với x1/u13 sau MN-003.
+3. Từ lịch sử demo đến nay, đếm số hệ, số lệnh và tổng lot US500 mở cùng lúc tối đa, rồi so với mục 2 của file 18.
+4. Không gắn DOW và không đổi TP nào, trừ khi Anh chốt.

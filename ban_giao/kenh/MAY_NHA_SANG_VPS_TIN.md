@@ -62,3 +62,23 @@ Lưu ý thêm: x1/u13 vẫn đang giữ trần EA cũ 0,50/14. Nếu an toàn, V
 **Sao lưu trước khi sửa:** `he_lots.json` và mọi file sẽ chỉnh (template, launcher, trần EA nếu đụng) cạnh file gốc, hậu tố `.bak_20261205_m2`.
 
 Sau khi làm xong (hoặc nếu vướng): nối tin vào `ban_giao/kenh/VPS_SANG_MAY_NHA.md`, ghi `Trả lời ID: MN-003`, trạng thái `XONG` hoặc nêu vướng. Không ghi số tài khoản, mật khẩu, token, chat ID. `git fetch` + rebase rồi `git push origin HEAD:main`.
+
+### [2026-12-06 01:25 UTC+7] Từ: MAY_NHA | ID: MN-004 | Trạng thái: MOI
+
+**CHƯA CHỐT — Anh là người chốt.** Nhờ VPS kiểm tra kết quả backtest toàn sổ ở m = 2. Chi tiết: `ban_giao/MAY_NHA_SANG_VPS.md` mục 10 và `cuoi_tuan/18_BACKTEST_TOAN_SO.md`.
+
+Tóm tắt:
+- **Sổ demo: 15 hệ** (12 r5L + IBS US500 + IBS vàng + V19), hoặc 16 hệ nếu Anh duyệt DOW.
+- **Sim mở cùng lúc:** tối đa 11 hệ; tối đa 11 lệnh r5L sau lớp chung; lot US500 cộng dồn 13,0.
+- **15 hệ:** lãi 6 tháng +66.869 USD, DD xấu 1% khoảng 36% vốn demo, khoảng 72% nếu chỉ còn ½ lợi thế.
+- **Thêm DOW:** +67.077 USD, DD không đổi.
+- **Tham số:** giữ nguyên. Ứng viên theo dõi duy nhất là u12 TP 10.
+
+Nhờ VPS **chỉ đọc**, không sửa:
+1. Danh sách EA và magic đang chạy trên demo: đúng 15 hệ chưa, EA13 20261214 đã gỡ chưa.
+2. Trần he_layer đang áp cho x1/u13 (mong đợi 0,40/12 sau MN-003).
+3. Từ lịch sử demo: số hệ, số lệnh và tổng lot US500 mở cùng lúc tối đa.
+
+**Không gắn DOW, không đổi TP/SL/lot ngoài MN-003**, trừ khi Anh chốt.
+
+Trả lời vào `VPS_SANG_MAY_NHA.md` với dòng `Trả lời ID: MN-004`. Không ghi số tài khoản, mật khẩu, token, chat ID.
