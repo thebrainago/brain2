@@ -45,12 +45,12 @@ Nguồn: `sp500/P1_QUY_TAC_DATA.md` (c). 106 phép thử, kỳ vọng ~5 phép "
 
 | Luật | Lệnh | TB 60′ (điểm) | Thắng | PF | Nửa 1 / nửa 2 | p cùng chiều | Kết luận |
 |---|---:|---:|---:|---:|---|---:|---|
-| big30_theo (cụm mua/bán lớn 30′ vượt P95, theo chiều) | 506 | +1,59 | 52,6% | 1,33 | +0,04 / +2,98 | 0,000 | **Cần test** (lãi dồn nửa sau) |
-| big30_theo + delta15_theo | 387 | +2,01 | 52,1% | 1,42 | +0,58 / +3,17 | 0,000 | **Cần test** |
+| big30_theo (cụm mua/bán lớn 30′ vượt P95, theo chiều) | 506 | +1,59 | 52,6% | 1,33 | +0,04 / +2,98 | 0,000 | **Ngoài mẫu 30/11–04/12 KHÔNG xác nhận** (n37, −1,49, PF 0,80; mục 9b). Hạ về **chưa đủ bằng chứng** |
+| big30_theo + delta15_theo | 387 | +2,01 | 52,1% | 1,42 | +0,58 / +3,17 | 0,000 | **Ngoài mẫu KHÔNG xác nhận** (n29, −1,05, PF 0,86; mục 9b) |
 | big30_theo + vwap_cat_theo | 58 | +6,93 | 65,5% | 2,72 | +3,30 / +10,19 | 0,000 | **Cần test** (n nhỏ) |
 | big30_theo khi POC đang ngược chiều | 34 | +7,91 | 62,5% | 6,05 | +7,96 / +7,85 | 0,000 | **Cần test** (n nhỏ) |
 | big30_theo khi VWAP đang ngược chiều | 54 | +6,53 | 67,3% | 3,11 | +2,30 / +9,89 | 0,000 | **Cần test** |
-| delta15_theo + vah_val_fade | 125 | +2,97 | 58,4% | 1,85 | +3,54 / +1,52 | 0,000 | **Cần test** (ổn định hai nửa nhất trong nhóm n > 100) |
+| delta15_theo + vah_val_fade | 125 | +2,97 | 58,4% | 1,85 | +3,54 / +1,52 | 0,000 | **Ngoài mẫu: chỉ 4 lệnh (−5,29), không kết luận được** (mục 9b) |
 | delta15_theo + vwap_cat_theo | 241 | +1,45 | 51,9% | 1,30 | +1,34 / +1,57 | 0,025 | **Cần test** |
 | flow_ab_theo (absorption Fxaurum) | 99 | +2,62 | 53,5% | 1,57 | chỉ 1 tuần | 0,035 | **Cần test** (chưa có nửa 1) |
 | oi_cum_cham_bat (chạm cụm OI lớn) | 21 | +3,54 | 66,7% | 1,98 | chỉ nửa 2 | 0,130 | **Cần test** (n 21, chưa đạt) |
@@ -77,8 +77,8 @@ Nguồn: `sp500/P1_QUY_TAC_DATA.md` (c). 106 phép thử, kỳ vọng ~5 phép "
 | S8 | RSI2 (walk-forward theo họ, L5) | `BAO_CAO_2026-11-27.md` mục 4 | Python HistData | WF 2020–2026 | không ghi | không ghi | không ghi | 62,6% | **Cần test** (26,1%/năm Python; chưa qua MT5) |
 | S9 | Xoay vòng MA200; ORB / Judas / Sweep+FVG / CHoCH | `BAO_CAO_2026-11-27.md` mục 2 | CFD XM | 2026 | — | — | — | — | **Bỏ**. MA200 chỉ 4,6%/năm sau phí XM; ORB tick chưa chạy được (Dukascopy 429) |
 | S10 | HYB+AG baseline US500 (nhồi/DCA/hedge) | `sp500/HE_XU_LY_LENH.md`, `vang/TRANG_THAI.md` | Python M1 XM | 01/06–26/11/2026 | không ghi | không ghi | không ghi | maxDD 575,97 USD | **Giữ** (lõi). +1.501,90 USD, spread×2 +1.461,06, stress 11/11. Mọi biến thể thêm tín hiệu data đều kém gốc (−71 đến −501) |
-| S11 | tay_v2 US500 mặc định (`p1_union_es`) | `phong_cach_tay/`, `sp500/LOC_NGU_CANH_DANH_MUC.md` | Python M1 XM + ES | Jun–Nov 2026 | không ghi | không ghi | không ghi | 1,77% | **Giữ** (ứng viên mạnh nhất): +657,83 USD, IS +148,21 / OOS +509,62. tay_v2 không lọc: +1.712,59 / DD 2,54% / sống 11/11. Bản ×1,5/×0,5: +920,39 / DD 1,81% / DSR 0,993 / stress 4/4. Chưa thấy đối chiếu MT5 tick cho US500 |
-| S12 | Danh mục HYB US500 + tay US500 + lệnh phụ | `sp500/STRESS_CHUNG_VON.md` | Python | Jun–Nov 2026 | không ghi | không ghi | không ghi | 4,59% | **Cần test MT5**: +3.119,31 USD, stress 11/11 trên vốn 10k (tệ nhất 45,22%). Là chặn trên |
+| S11 | tay_v2 US500 mặc định (`p1_union_es`) | `phong_cach_tay/`, `sp500/LOC_NGU_CANH_DANH_MUC.md` | Python M1 XM + ES | Jun–Nov 2026 | không ghi | không ghi | không ghi | 1,77% | **HẠ XUỐNG: CHƯA XÁC NHẬN trên MT5 tick (xem mục 9a)** — bản không lọc MT5 −322,88 / PF 0,39 trên cùng kỳ. Số Python: +657,83 USD, IS +148,21 / OOS +509,62. tay_v2 không lọc: +1.712,59 / DD 2,54% / sống 11/11. Bản ×1,5/×0,5: +920,39 / DD 1,81% / DSR 0,993 / stress 4/4. Bản lọc `p1_union_es` không chạy được trên MT5 (cần delta ES) |
+| S12 | Danh mục HYB US500 + tay US500 + lệnh phụ | `sp500/STRESS_CHUNG_VON.md` | Python | Jun–Nov 2026 | không ghi | không ghi | không ghi | 4,59% | **Cần test MT5; thành phần tay_v2 US500 đã trượt MT5 (mục 9a)** nên coi số này là chặn trên phi thực tế: +3.119,31 USD, stress 11/11 trên vốn 10k (tệ nhất 45,22%) |
 | S13 | Lệnh phụ 60′ US500 (union) | `LOC_NGU_CANH_DANH_MUC.md` | Python | Jun–Nov 2026 | không ghi | không ghi | không ghi | 1,49% | **Cần test** (+697,02, p 0,00 nhưng DSR 0,58) |
 | S14 | tay_HYB_AG US500 | `phong_cach_tay/bao_cao/` | Python | 2026 | không ghi | không ghi | không ghi | 8,75% | **Bỏ** (−450,88; sống 10/11, gãy grind −35%) |
 | S15 | Thêm filter order flow vào HYB+AG (chặn vào/DCA khi flow giảm) | `sp500/P1_QUY_TAC_DATA.md` giai đoạn B | ES tick 59 phiên | 01/06–26/11/2026 | — | — | — | — | **Bỏ**: big30 −48,47; delta15 −26,09; tổng hợp −23,32 (p 0,60–0,80). Bản 25 phiên (+97,61, p 0,02) không giữ được khi đủ 59 phiên |
@@ -218,3 +218,47 @@ Mọi mã mới cần: (1) data tick / MBO từ Rithmic ít nhất vài tuần, 
 3. MT5 tick cho V17–V19 và V10; MT5 tick cho tay_v2 US500 (S11).
 4. Ghép "big30 làm hướng + mức làm vị trí vào" trong một engine (EA thứ 13, việc 3), với hệ quản lý rủi ro tách riêng.
 5. Cập nhật file này khi có số mới; mục nào chưa có số vẫn giữ "chưa test".
+
+## 9. KẾT QUẢ BỔ SUNG (05/12/2026 ~13:30, giờ Việt Nam): hai khoảng trống quan trọng nhất
+
+### 9a. tay_v2 US500 trên MT5 tick thật (máy nhà, XM, không đụng VPS / tài khoản thật / `E:\brain2_grok`)
+
+- Cách chạy: sao chép slot `E:\mt5_tester\p4` (không kèm Tester / logs) sang bản riêng `D:\cuoi_tuan\mt5_tay` (khác slot của EA13 và IBS R6; **không** dùng p6 vì Bases của p6 là junction tới `E:\brain2_grok\shared_bases`). Strategy Tester model 4 (every tick, real ticks), `US500Cash#`, M1, 01/06/2026–26/11/2026, vốn 10.000 USD, đòn bẩy 1:500, 100% real ticks (13.019.256 tick, 175.746 nến). Mỗi lần chạy khoảng 1 phút. Spread và swap do tester XM tính (swap thật có, hoa hồng 0).
+- EA: `VANG_TayV2.ex5` (v1.02, không đổi mã), tham số = mặc định Python US500 (`P_v2("US500")`): L0 0,10, K 5, TP 6,53, khe DCA 8,32, hedge 80 điểm, maxL 20, maxH 10, không bộ lọc rủi ro. Hedge là xấp xỉ (EA dùng hfrac 1,0 × lot chính, Python dùng 5 × 0,10 cố định). Bộ lọc `p1_union_es` (+657,83) cần delta ES nên **không chạy được trên MT5**; chỉ đối chiếu được bản không lọc (Python: +1.712,59 / DD 2,54%).
+
+| Biến thể (MT5 tick, cùng kỳ) | Lãi ròng | PF | DD vốn tối đa | Lệnh | Python cùng cấu hình |
+|---|---:|---:|---:|---:|---|
+| Mặc định (maxL 20, khe 8,32) | **−322,88** | 0,39 | 577,48 (5,75%) | 1.898 | +1.712,59 / DD 2,54% |
+| maxL 10 | −336,05 | 0,37 | 585,45 (5,83%) | 1.882 | +2.023,60 / DD 1,57% |
+| khe DCA 4,0 | −313,11 | 0,57 | 727,26 (7,19%) | 2.616 | +2.760,85 / DD 4,09% |
+| maxL 10 + khe 4,0 | −721,05 | 0,18 | 1.046,65 (10,42%) | 2.208 | không có |
+
+- Bản mặc định: thắng 98,74% (1.874 / 1.898), lãi TB 0,11, lỗ TB −22,02, lỗ lớn nhất −73,65. Lệnh đã đóng trước giờ kết thúc: **+118,24 USD** (đã trừ swap −147,90). Phần âm đến từ **rổ mua 6 lệnh vẫn mở khi hết kỳ test** (giá đi từ khoảng 7.840 xuống 7.173): −441,12 USD tại 25/11 23:59. Đúng kiểu rủi ro "thắng nhỏ nhiều lần, một rổ kẹt".
+- Spread / swap thật: swap tổng −147,90 USD trên 1.898 deal (Python dùng swap −1,24 / +0,17 mỗi lot-đêm); bản mặc định trên MT5 không có lệnh nào dương đủ để bù rổ kẹt.
+- **Verdict: tay_v2 US500 KHÔNG xác nhận trên MT5 tick.** Cả bốn biến thể lỗ trong khi Python lãi. Nguyên nhân khả dĩ: EA không giống Python 1-1 (hedge, thứ tự giá trong nến, bộ lọc ES thiếu), swap thật cao hơn giả định, và kỳ test kết thúc đúng lúc rổ kẹt chưa đóng. Không nâng lot, không đưa vào danh mục thật; cần chạy lại với kỳ test kết thúc khi phẳng và đối chiếu từng rổ giữa Python và MT5 trước khi dùng.
+- Phạm vi: chỉ 5,5 tháng, một cấu hình gốc. Chưa test Python-vs-MT5 trên 2022 hay giai đoạn giảm dài.
+
+### 9b. big30 / delta15 ngoài mẫu trên data GC mới (30/11–04/12/2026)
+
+- **Khác kế hoạch:** kho MBO Telegram **không tải** được: file chỉ lấy được bằng bot token trong cấu hình VPS (`tg_config.json`), mà theo luật cứng không được đọc thông tin xác thực. Thay bằng **tick GC đã ghi sẵn trên VPS** (`GCG7.COMEX.scid`, 499.688 bản ghi, từ 30/11 17:46 đến 05/12 04:59 giờ Việt Nam, đủ chiều mua/bán chủ động), tính trực tiếp trên VPS (script đọc chỉ-đọc, vài giây, không ghi file). Đã **loại khoảng hổng 03/12 20:02–04/12 14:02** và mọi cửa sổ 15/30 phút chạm nó.
+- Giá vào / ra: nến M1 CFD Exness XAUUSDm (open nến kế, ra sau 60′), phí 0,30 điểm, giãn cách 15′ trong phiên, ngưỡng cố định lấy từ mẫu cũ (`meta_GC.json`: big30 199, delta15 227). Lớn = một bản ghi ≥ 5 hợp đồng. Đối chứng ngẫu nhiên 300 lần cùng giờ.
+- **Sai khác so với bản gốc:** nguồn là scid chứ không phải aggTrades Fxaurum (có thể gộp lệnh khác nhau); hợp đồng GCG7 thay vì GCZ6; phiên 30/11 thiếu phần Á; VAH/VAL chỉ tính được cho 2 phiên (02/12, 03/12) nên bài delta15 + vah_val_fade chỉ có 4 lệnh.
+
+| Luật | n (OOS) | Thắng | TB 60′ (điểm sau phí) | PF | Nửa 1 / nửa 2 | p cùng chiều | Mẫu cũ (P1) |
+|---|---:|---:|---:|---:|---|---:|---|
+| big30_theo | 37 | 40,5% | **−1,49** | 0,80 | +0,07 / −2,96 | 0,567 | n506, +1,59, PF 1,33 |
+| delta15_theo | 51 | 41,2% | **−4,56** | 0,52 | −0,96 / −8,03 | 0,910 | n1.281, +0,13, PF 1,03 |
+| big30_theo + delta15_theo | 29 | 41,4% | **−1,05** | 0,86 | −1,73 / −0,42 | 0,470 | n387, +2,01, PF 1,42 |
+| delta15_theo + vah_val_fade | 4 | 25,0% | −5,29 | 0,02 | — | 0,577 | n125, +2,97, PF 1,85 |
+| vah_val_fade (đơn lẻ) | 16 | 50,0% | −3,77 | 0,50 | −3,18 / −4,35 | 0,510 | — |
+| big30_nguoc (đối chứng) | 37 | 59,5% | +0,89 | 1,14 | −0,67 / +2,36 | 0,467 | n506, −2,19 |
+| delta15_nguoc (đối chứng) | 51 | 58,8% | +3,96 | 1,77 | +0,36 / +7,43 | 0,083 | n1.281, −0,73 |
+
+- **Verdict:** big30 / delta15 và hai tổ hợp **không giữ được ngoài mẫu** trong 4 ngày này (đều lỗ, PF 0,5–0,86). Đảo chiều (delta15_nguoc +3,96, PF 1,77, p 0,083) trông tốt hơn nhưng n 51, p chưa đạt và ngược hẳn mẫu cũ: có thể chỉ là chế độ thị trường tuần này. **Hạ big30 và delta15 từ "cần test" xuống "chưa đủ bằng chứng", không dùng làm cổng vào lệnh.** Mẫu này không đủ để loại hẳn (mẫu ngoài chỉ 5 phiên, n 29–51), cần ≥ 4 tuần MBO / tick mới và chạy lại bằng đúng aggTrades.
+- Hệ quả cho mục 6: ý "big30 làm cổng hướng" (mục 6.1) và "delta15 + mức" (6.2) hiện **không còn bằng chứng ngoài mẫu**; chưa nên ghép vào EA13 khi chưa test lại.
+
+### 9c. Việc còn lại sau mục 9
+
+1. Chạy lại 9b khi có thêm ≥ 4 tuần tick / MBO mới, hoặc tải kho MBO về máy nhà **khi Anh cho phép dùng bot token** (hoặc cấp quyền đọc kho Telegram bằng cách khác). Giới hạn: bot chỉ tải được file ≤ 20 MB, trong khi file giờ lên tới ~45 MB.
+2. tay_v2 US500: chạy lại MT5 với kỳ test kết thúc khi phẳng; so từng rổ Python vs MT5; thử thêm hedge cố định 0,5 lot như Python. Nếu vẫn lỗ thì bỏ khỏi danh mục S12.
+3. Dọn: bản slot riêng `D:\cuoi_tuan\mt5_tay` (~360 MB) có thể xóa khi xong.
