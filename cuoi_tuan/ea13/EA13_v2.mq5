@@ -6,7 +6,7 @@
 //| trailing SL tren lenh dang lai. Mot symbol / mot chart.          |
 //+------------------------------------------------------------------+
 #property copyright "brain2 / cuoi_tuan"
-#property version   "1.01"
+#property version   "1.02"
 #property strict
 #include <Trade/Trade.mqh>
 
@@ -20,6 +20,10 @@ input double InpLot          = 0.01;   // lot moi lenh
 input double InpMaxBuyLots   = 0.25;   // tran tong lot BUY
 input double InpMaxSellLots  = 0.25;   // tran tong lot SELL (hedge + trend sell)
 input double InpMaxTotalLots = 0.10;   // TRAN CUNG tong lot moi huong + hedge cua EA (magic nay). 0 = tat. v1.01
+input double InpAdxMin      = 0;      // v1.02: loc di ngang - ADX(H1) toi thieu de vao core/nhoi (0 = tat)
+input int    InpAdxPeriod   = 14;     // chu ky ADX H1
+input double InpEmaDistMin  = 0;      // v1.02: |dong H1 - EMA55|/ATR(H1) toi thieu de vao core/nhoi (0 = tat)
+input int    InpAtrPeriod   = 14;     // chu ky ATR H1
 input bool   InpDemoOnly     = true;   // true: tu choi chay neu tai khoan khong phai DEMO. v1.01
 // --- trend / nhoi duoi
 input int    InpEmaFast      = 50;     // EMA H1 nhanh
@@ -155,14 +159,17 @@ void Trim(double bid,double ask)
    PrintFormat("EA13 tia lo: lo %.2f, lai thang %.2f", worst, win);
 }
 
-int hDir=INVALID_HANDLE, hTr=INVALID_HANDLE;
+int hDir=INVALID_HANDLE, hTr=INVALID_HANDLE, hAdx=INVALID_HANDLE, hAtr=INVALID_HANDLE;
 int OnInit()
 {
    if(InpDemoOnly && AccountInfoInteger(ACCOUNT_TRADE_MODE)!=ACCOUNT_TRADE_MODE_DEMO){ Print("EA13: TU CHOI - tai khoan khong phai DEMO"); return INIT_FAILED; }
    trade.SetExpertMagicNumber(InpMagic); trade.SetDeviationInPoints(30);
    hDir=iMA(_Symbol,PERIOD_H1,InpDirEma,0,MODE_EMA,PRICE_CLOSE);
    hTr =iMA(_Symbol,InpTrendTF,InpTrendEma,0,MODE_EMA,PRICE_CLOSE);
+   if(InpAdxMin>0)     hAdx=iADX(_Symbol,PERIOD_H1,InpAdxPeriod);
+   if(InpEmaDistMin>0) hAtr=iATR(_Symbol,PERIOD_H1,InpAtrPeriod);
    if(hDir==INVALID_HANDLE || hTr==INVALID_HANDLE) return INIT_FAILED;
+   if((InpAdxMin>0 && hAdx==INVALID_HANDLE) || (InpEmaDistMin>0 && hAtr==INVALID_HANDLE)) return INIT_FAILED;
    startBal=AccountInfoDouble(ACCOUNT_BALANCE);
    return INIT_SUCCEEDED;
 }
@@ -199,11 +206,15 @@ void OnTick()
    int dirH = h1c>ed ? 1 : (h1c<ed ? -1 : 0);
    int trD  = tc>et ? 1 : (tc<et ? -1 : 0);
    int dir  = (dirH!=0 && (!InpUseFilter || trD==dirH)) ? dirH : 0;
+   // v1.02: loc di ngang - chi chan vao lenh core/nhoi/dca moi, KHONG chan quan ly lenh va hedge
+   bool sideOK=true;
+   if(InpAdxMin>0 && Buf(hAdx,1)<InpAdxMin) sideOK=false;
+   if(InpEmaDistMin>0){ double at=Buf(hAtr,1); if(at<=0 || MathAbs(h1c-ed)/at<InpEmaDistMin) sideOK=false; }
    datetime now=TimeCurrent();
    bool m5ok = (dir>0 && c1>o1 && c1>=c2) || (dir<0 && c1<o1 && c1<=c2);
    double cap = (dir>0)? InpMaxBuyLots : InpMaxSellLots;
    // 1) mo ro / nhoi duoi: chi theo huong, chi khi ro hien tai cung huong (hoac chua co ro)
-   if(dir!=0 && m5ok && (b.nCore==0 || b.dir==dir) && b.coreLots+InpLot<=cap+1e-9 && TotOK() && now-lastChase>=InpChaseGapMin*60)
+   if(dir!=0 && sideOK && m5ok && (b.nCore==0 || b.dir==dir) && b.coreLots+InpLot<=cap+1e-9 && TotOK() && now-lastChase>=InpChaseGapMin*60)
    {
       bool first = b.nCore==0;
       bool next  = !first && b.nChase<InpChaseMax && ((dir>0 && bid>=b.hi+InpChaseStep) || (dir<0 && ask<=b.lo-InpChaseStep));
@@ -211,7 +222,7 @@ void OnTick()
    }
    // 2) nhoi lui (khong SL) khi con cung huong va khoang gia da lui InpDcaStep so voi lenh xa nhat
    Scan(b);
-   if(dir!=0 && b.nCore>0 && b.dir==dir && b.coreLots+InpLot<=cap+1e-9 && TotOK() && b.nDca<InpDcaMax && now-lastDca>=InpDcaGapMin*60 && m5ok)
+   if(dir!=0 && sideOK && b.nCore>0 && b.dir==dir && b.coreLots+InpLot<=cap+1e-9 && TotOK() && b.nDca<InpDcaMax && now-lastDca>=InpDcaGapMin*60 && m5ok)
    {
       bool back = dir>0 ? (bid<=b.lo-InpDcaStep) : (ask>=b.hi+InpDcaStep);
       if(back){ bool ok = dir>0? trade.Buy(InpLot,_Symbol,ask,0,0,"dca") : trade.Sell(InpLot,_Symbol,bid,0,0,"dca"); if(ok) lastDca=now; }

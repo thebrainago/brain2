@@ -77,3 +77,43 @@ Lot 0,05 là quá lớn với vàng giá ~4.000 (ATR H1 lớn), nên DD 26–37%
 4. Chưa làm: data Exness cho EA13, R6 giữ lệnh ngắn để né swap.
 
 Kịch bản trên máy nhà: `D:\cuoi_tuan\ea13\sweep.ps1`, `wf2.ps1` (EA13), `D:\cuoi_tuan\qll\v_tests.ps1` (V17–V19). Tạo `D:\cuoi_tuan\STOP_TEST` để dừng hàng đợi. Một test một lúc trong `E:\mt5_tester\p4`. Chạy kịch bản sau chỉ khi kịch bản trước đã xong, nếu không terminal sẽ bỏ qua cấu hình mới và kết quả trả về rỗng.
+
+## 4. Bộ lọc thị trường đi ngang cho EA13 v2 (05/12/2026 tối, Model 4 tick thật)
+
+`ea13/EA13_v2.mq5` v1.02 thêm 4 input, **mặc định tắt** (hành vi cũ không đổi, đã kiểm: `InpAdxMin=0, InpEmaDistMin=0` cho đúng +4.543,24 / 1.267 lệnh):
+- `InpAdxMin` (ADX H1, nến đóng gần nhất, chu kỳ `InpAdxPeriod`=14): dưới mức này thì không mở core / nhồi đuổi / nhồi lùi mới.
+- `InpEmaDistMin`: |đóng H1 − EMA55| / ATR(H1, `InpAtrPeriod`=14) dưới mức này thì không mở lệnh mới.
+- Bộ lọc **chỉ chặn vào lệnh mới**; trailing, tỉa, cắt rổ, hedge breakdown vẫn chạy như cũ.
+
+Cấu hình test: `E:\mt5_tester\p4`, `GOLD.i#`, M5, Model 4, 01/09/2025–25/11/2026, vốn 10.000, lot 0,01, trần buy/sell 0,25, cắt rổ 5%, TP rổ 3%, truyền đủ mọi input.
+
+| Biến thể | Lãi | PF | Lệnh | DD equity |
+|---|---|---|---|---|
+| **Gốc (lọc tắt)** | **+4.543** | **1,27** | 1.267 | 2.530 (17,4%) |
+| ADX ≥ 18 | +4.118 | 1,26 | 1.200 | 2.777 (19,2%) |
+| ADX ≥ 22 | +3.124 | 1,20 | 1.165 | 3.526 (24,6%) |
+| ADX ≥ 25 | +2.903 | 1,20 | 1.096 | 2.434 (18,2%) |
+| Khoảng cách ≥ 0,3 ATR | +4.522 | **1,30** | 1.181 | 2.608 (18,0%) |
+| Khoảng cách ≥ 0,5 ATR | +4.280 | 1,28 | 1.184 | **2.310 (16,2%)** |
+| Khoảng cách ≥ 0,8 ATR | +2.997 | 1,19 | 1.130 | 3.321 (23,3%) |
+| ADX ≥ 22 + khoảng cách ≥ 0,5 | +2.507 | 1,17 | 1.109 | 3.687 (26,2%) |
+| ADX ≥ 18 + khoảng cách ≥ 0,3 | +4.297 | 1,28 | 1.166 | 2.477 (17,4%) |
+
+### Walk-forward 3 đoạn cho 2 biến thể tốt nhất (cắt 5%)
+| Đoạn | Gốc | Khoảng cách ≥ 0,3 ATR | Khoảng cách ≥ 0,5 ATR |
+|---|---|---|---|
+| Đ1 01/09/2025–31/01/2026 | +2.746 / 1,56 / DD 13,5% | +2.581 / 1,57 / 14,3% | +2.729 / 1,55 / 13,9% |
+| Đ2 01/02–30/06/2026 | **−617** / 0,92 / 23,1% | **−492** / 0,93 / 22,5% | **−726** / 0,90 / 22,6% |
+| Đ3 01/07–25/11/2026 | +550 / 1,11 / 13,8% | +1.058 / 1,25 / 14,2% | +537 / 1,12 / 15,3% |
+| Tổng 3 đoạn (mỗi đoạn bắt đầu rổ mới) | +2.679 | +3.147 | +2.540 |
+
+### Kết luận
+- **Bộ lọc không chữa được đoạn 02–06/2026**: vẫn lỗ ở cả hai biến thể (−492 và −726 so với gốc −617). ADX làm kém đi rõ (lãi giảm 10–36%, DD tăng) vì ADX cao thường đến sau khi xu hướng đã chạy, đúng lúc EA nhồi lệnh đuổi. Ngưỡng càng cao càng tệ (cả hai bộ lọc).
+- Khoảng cách ≥ 0,3 ATR gần như trung tính trên 15 tháng (lãi −0,5%, PF 1,27 → 1,30, DD +3%) và hơn gốc ở Đ3 (+1.058 so với +550), nhưng lợi này nằm trong nhiễu (Đ1 kém hơn, Đ2 vẫn lỗ). Khoảng cách ≥ 0,5 ATR giảm DD tuyệt đối còn 2.310 nhưng lãi giảm 6%.
+- **Khuyến nghị: không đổi demo.** Giữ EA13 v2 với bộ lọc tắt. Nếu muốn thử, chỉ `InpEmaDistMin = 0,3` là không gây hại; không dùng ADX. Điểm yếu đoạn đi ngang là của tín hiệu hướng HedgeEMA (nhiều nến đóng qua lại EMA55), không vá được bằng một ngưỡng đơn.
+- **Vốn tối thiểu trên Exness cent** (`XAUUSDc`, 0,01 lot = 1 USC mỗi 1 USD giá, như `08_VON_TOI_THIEU.md`): DD ở lot 0,01 đổi thẳng ra USC. Gốc 2.530 USC → cần 8.434 USC (≈ **84 USD**) để DD ≤ 30%. Biến thể tốt nhất về DD (khoảng cách ≥ 0,5): 2.310 USC → 7.701 USC (≈ **77 USD**); khoảng cách ≥ 0,3: 2.608 USC → 8.693 USC (≈ 87 USD). Chênh lệch nhỏ, nên bộ lọc không thay đổi câu trả lời về vốn: EA13 vẫn cần khoảng 80–85 USD vì lot tối thiểu 0,01 không nhỏ hơn được và rổ nhồi tới ~0,05 lot (đỉnh DD gần 2.500 USC trên 15 tháng, chủ yếu từ đoạn đi ngang).
+
+### Việc còn lại (cho tài khoản sau)
+1. Nếu vẫn muốn chữa đoạn đi ngang: thử bộ lọc khác ở tầng tín hiệu thay vì ngưỡng khoảng cách: (a) số lần giá cắt EMA55 trong N nến H1 gần nhất (≥ k thì coi là đi ngang), (b) độ rộng Donchian/ATR, (c) dừng mở rổ mới sau khi vừa cắt rổ −5% trong X giờ. Test Model 4, 3 đoạn như trên, chạy một test một lúc.
+2. Test lại trên dữ liệu Exness thật (chưa có). Kịch bản: `D:\cuoi_tuan\ea13\sf_common.ps1`, `sf_run1.ps1`, `sf_run2.ps1` (home PC, chỉ có trên máy nhà, không đẩy lên repo); kết quả thô `D:\cuoi_tuan\ea13\res\sf_log.txt`.
+3. Anh muốn EA13 tối ưu riêng cho US500 (xem `03_TIEN_DO.md`).

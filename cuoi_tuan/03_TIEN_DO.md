@@ -56,3 +56,11 @@ Chi tiết ở `05_EA13_SP500.md`, mã `ea13/EA13_v2_US500.mq5`. Tick thật `US
 - V19 Donchian55 vàng: thêm `InpD1Ema` và lot theo rủi ro (`qll/V19_Risk.mq5`). Tick thật 15 tháng: rủi ro 1% + D1 EMA200 PF 1,48, DD 11,3%, lãi 6.026; không lọc 7.782 (PF 1,37, DD 12,9%). Ghép vào sổ (ngoài lớp chung): lãi +2,8% đến +8%, DD sổ 1.549 → 1.390–1.426, tương quan ngày ~0,01. Đề xuất demo 1% + D1 EMA200, magic riêng, tối đa 0,10 lot. Chưa triển khai.
 - IBS R6 SP500: thoát "đóng cửa > đóng cửa hôm trước" (`ea_ibs_r6/BRAIN_IBS_R6b.mq5`, `InpExitMode=1`) tốt hơn hẳn gốc: giữ 5 ngày PF 1,47, lãi 6.970 (gốc 4.378), swap 30% (gốc 55%), DD 21% (gốc 38%). Ghép vào sổ 6 tháng: không đáng kể (−164 đến +357). Chưa triển khai.
 - Việc tiếp: lọc MA200 / ngưỡng IBS / walk-forward cho IBS bản "tăng"; xem mục "Việc còn lại" trong `07_GHEP_HE_MOI.md`.
+## Cập nhật 05/12 tối: bộ lọc đi ngang EA13 (xong, không đổi demo)
+- `EA13_v2.mq5` v1.02 thêm `InpAdxMin` và `InpEmaDistMin` (mặc định tắt). 8 biến thể + walk-forward 2 biến thể tốt nhất: **không chữa được đoạn 02–06/2026** (vẫn −492 đến −726). ADX làm kém đi. Chỉ khoảng cách ≥ 0,3 ATR là trung tính (PF 1,30, lãi như cũ). Giữ bộ lọc tắt. Chi tiết `06_QUAN_LY_LENH_VA_ENTRY.md` mục 4.
+- Vốn tối thiểu Exness cent: EA13 ≈ 84 USD (DD 2.530 USC), tốt nhất sau lọc ≈ 77 USD (khoảng cách ≥ 0,5 ATR). Bộ lọc không đổi kết luận.
+
+## Việc cho tài khoản Grok sau
+1. **EA13 riêng cho US500** (Anh yêu cầu): chạy tìm tham số mới từ đầu cho `US500Cash#` (hoặc `US500c` trên Exness), logic dành cho thị trường xu hướng, xét **chỉ mua (long-only)**. Bản port vàng sang SP500 lỗ (−2.296, PF 0,87, nhánh SELL lỗ −1.175, swap −1.173) nên không dùng lại tham số vàng. Gợi ý: chỉ BUY khi trên EMA dài, bước nhồi/trailing theo ATR của US500, cắt rổ theo ATR hoặc % vốn, thử đóng trong ngày để né swap, test Model 4 theo 3 đoạn. Mã nền: `ea13/EA13_v2_US500.mq5`, `05_EA13_SP500.md`.
+2. Bộ lọc đi ngang khác cho EA13 vàng (đếm lần cắt EMA55, độ rộng Donchian/ATR, nghỉ sau khi cắt rổ): xem `06_QUAN_LY_LENH_VA_ENTRY.md` mục 4.
+3. Test EA13 trên dữ liệu Exness.
