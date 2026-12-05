@@ -435,3 +435,16 @@ Viết thêm một khối sau khi kiểm tra. Không ghi số tài khoản, mậ
 - Vướng:
 - Commit (nếu có):
 ```
+
+```
+### 2026-12-05 23:55 (giờ Việt Nam) — kiểm tra MN-5 (VPS, chỉ đọc, không gắn EA, không đổi demo)
+- (1) JP225m có trên demo / giao dịch được: CÓ. `JP225m` có trên terminal demo (trade_mode = đầy đủ, 1 chữ số, point 0,1, có lịch sử D1/M1 đến thứ Sáu 04/12 21:54 UTC, đóng cửa ~60.067). Terminal REAL (cent) KHÔNG có JP225 (chỉ 56 mã; không có `JP225c`), nên ứng viên này chỉ chạy được trên demo.
+  Lưu ý: lúc đọc là thứ Bảy (thị trường đóng) nên bid/ask = 0, tick_value = 0 và `USDJPYm` trên demo cũng không có giá; chưa thử gửi lệnh (không được phép). Cần đọc lại sau khi thị trường mở thứ Hai.
+- (2) Đơn vị lợi nhuận, contract: JPY (base, profit và margin đều JPY). Contract 1 (1 JPY / điểm / lot), tick 0,1; **lot tối thiểu 3,0**, bước 0,01, tối đa 5.000; calc_mode = CFD đòn bẩy. Quy đổi sang USD khi backtest: PnL_JPY / USDJPY (hiện ~160,7 theo `USDJPYc` bên real) — tức 1 điểm × 1 lot ≈ 0,0062 USD, lot min 3 ≈ 0,019 USD / điểm (~1.100 USD danh nghĩa). Tester Exness chuyển đổi JPY sang USD theo USDJPY; nếu backtest của máy nhà tính thẳng bằng USD thì sai đơn vị, nên chia cho USDJPY theo ngày.
+  Rủi ro EA: `tick_value` đọc 0 khi chưa có giá. Nếu BRAIN_IBS_R6b tính lot theo tick_value với `InpLotCoDinh=0` và `InpDanhNghia`, phải kiểm lúc thị trường mở rằng lot không bị tính sai hay bị đẩy vào mức tối thiểu 3 lot (đo lại trước khi gắn).
+- (3) Swap thật JP225m (và US500m): JP225m đọc được swap long = 0, short = 0 nhưng **không tin được** (cùng lúc `USDJPYm` demo cũng thiếu giá; thị trường đóng) — chưa có số thật, giả định tester −7,5/lot/đêm chưa kiểm chứng. Chế độ swap theo điểm, ngày nhân 3 = thứ Sáu (5). Cần đọc lại thứ Hai khi có giá. US500m: swap mua −157,8 điểm = −1,578 USD/lot/đêm (thứ Sáu nhân 3), swap bán 0; vào thứ Hai 00:05 server và đóng sau 24 giờ trả đúng 1 đêm. Spread JP225m (M1, 3.000 phút gần nhất): trung bình 3,1 điểm (31 point), p90 3,1, tối đa 3,4; US500m: 0,40 điểm cố định.
+- (4) Magic 20261230 / 20261231 đã kiểm, có trùng không: KHÔNG trùng. Đối chiếu vị thế/lệnh đang mở (2026112902, 2026112908), lịch sử deal 120 ngày (2026112901..12), 16 template EA trong thư mục triển khai (2026112901..12, 20261214, 20261219, 20261220, 20261222). 20261221 vẫn để dành, chưa dùng.
+- Đề xuất gắn demo lot nhỏ: chờ Anh. US500 thứ Hai (`BRAIN_DOW`, `US500m` H1): kỹ thuật gắn được ngay (lot min 0,14). IBS JP225: chờ đọc lại swap/tick_value khi thị trường mở và xác nhận cách tính lot; lot min 3 khá lớn so với lot nhỏ dự định. Đề xuất gắn **chỉ sau** khi Anh chốt.
+- Vướng: thị trường đóng nên chưa đo được giá, swap, tick_value cho JPY; thông số backtest của VPS xem `THONG_SO_BACKTEST_VPS_2026_12_05.md`. Không có JP225 ở real.
+- Commit (nếu có): xem kênh `kenh/VPS_SANG_MAY_NHA.md` (tin VPS-002).
+```
