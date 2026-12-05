@@ -8,8 +8,9 @@
 
 ## Chưa làm
 1. Test trên dữ liệu Exness thật (`XAUUSDm`/`XAUUSDc`): cần terminal Exness có lịch sử trên máy nhà, hoặc tải tick Exness về `E:\mt5_tester\p4`. VPS không dùng để test.
-2. Quét trần lot 0,15–0,35 và cắt rổ −3/−5/−8% trên tick thật, rồi walk-forward 3 đoạn.
-3. Chạy u2 ×0,5 cùng lớp trần lot và trailing chung (`backtest_portfolio_layer/pl_run.py`).
+2. ~~Quét trần lot, cắt rổ, walk-forward~~: xong 05/12, xem `06_QUAN_LY_LENH_VA_ENTRY.md` mục 2. Trần ≥ 0,05 không tác dụng; mức cắt không ổn định, giữ 5%.
+3. ~~u2 ×0,5 cùng lớp chung~~: xong 05/12 (mục 1). Lớp chung DD 1.390; gộp u2 ×0,5 thì 1.394, không giảm thêm. Việc còn lại: EA giám sát sách cho lớp chung.
+5. V17–V19 MT5 tick: xong 05/12 (mục 3). Chỉ V19 Donchian55 còn đáng theo dõi (PF 1,32 tick, 1,14 trên 7 năm). Việc còn lại: V19 rủi ro %, lọc EMA200, ghép vào 12 hệ.
 4. Bộ lọc cho đoạn giá đi ngang (ADX hoặc khoảng cách giá–EMA55 tối thiểu).
 
 ## Cách chạy test trên máy nhà
