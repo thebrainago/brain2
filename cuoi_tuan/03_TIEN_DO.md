@@ -40,3 +40,6 @@ Chỉ làm khi Anh đồng ý và demo hết lệnh (GB-14). Không dùng tài k
 3. Input: `InpLot` 0,01; `InpMaxBuyLots` và `InpMaxSellLots` 0,10 lúc đầu (không phải 0,25); `InpMagic` 20261214 (khác 12 EA he_2911 là 20261129xx); giữ `InpUseFilter` true, `InpTrendTF` D1, các input còn lại theo mặc định.
 4. Chạy tối thiểu 2 tuần, theo dõi lệnh, DD và log. Dừng nếu equity xuống dưới 85% vốn đầu hoặc có 2 tuần lỗ liên tiếp. Không chạy trên cùng symbol với EA khác của he_2911 nếu chưa tính trần lot chung.
 5. Tăng trần lot lên 0,25 chỉ sau khi demo khớp với test (PF > 1,1, DD < 25%).
+
+## EA13 v2 cho SP500 (05/12/2026, kết quả: không đáng chạy demo)
+Chi tiết ở `05_EA13_SP500.md`, mã `ea13/EA13_v2_US500.mq5`. Tick thật `US500Cash#` 01/09/2025–25/11/2026: base −2.296 USD, PF 0,87, thắng 72,9%, 1.267 lệnh, DD equity 32,3%. 8/8 biến thể lân cận lỗ (PF 0,84–0,89), 2/6 quý lãi, swap −1.173 (một nửa khoản lỗ). So với EA13 vàng (+4.543, PF 1,27, DD 17,4%) và IBS R6 (PF 1,27, DD 38%): không đủ lợi thế. Việc còn lại nếu muốn: thử bản chỉ mua + đóng trong ngày, hoặc rổ có SL theo ATR (chưa test). Đã dừng ở đây vì kết quả âm rõ ràng.
