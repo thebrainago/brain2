@@ -64,3 +64,9 @@ Chi tiết ở `05_EA13_SP500.md`, mã `ea13/EA13_v2_US500.mq5`. Tick thật `US
 1. **EA13 riêng cho US500** (Anh yêu cầu): chạy tìm tham số mới từ đầu cho `US500Cash#` (hoặc `US500c` trên Exness), logic dành cho thị trường xu hướng, xét **chỉ mua (long-only)**. Bản port vàng sang SP500 lỗ (−2.296, PF 0,87, nhánh SELL lỗ −1.175, swap −1.173) nên không dùng lại tham số vàng. Gợi ý: chỉ BUY khi trên EMA dài, bước nhồi/trailing theo ATR của US500, cắt rổ theo ATR hoặc % vốn, thử đóng trong ngày để né swap, test Model 4 theo 3 đoạn. Mã nền: `ea13/EA13_v2_US500.mq5`, `05_EA13_SP500.md`.
 2. Bộ lọc đi ngang khác cho EA13 vàng (đếm lần cắt EMA55, độ rộng Donchian/ATR, nghỉ sau khi cắt rổ): xem `06_QUAN_LY_LENH_VA_ENTRY.md` mục 4.
 3. Test EA13 trên dữ liệu Exness.
+
+
+## 05/12/2026 — Quản lý vốn 12 hệ (file 09)
+- Đã quét chia lot, trần/trailing (100 bộ), dừng equity, tập con, tăng lot. Chọn trên IS, báo OOS: `09_QUAN_LY_VON_12HE.md`, script `quan_ly_von/qlv_sweep.py`.
+- Kết quả: trần 0,20/6 + trailing 1,5/1, OOS ND 11,1, DD 1.401, so với lớp đang chạy 9,9 / 1.549. Tập con và chia lot lệch đều overfit.
+- Chưa áp lên demo, chờ Anh. Việc còn lại xem cuối file 09.
