@@ -105,8 +105,50 @@ Theo `02_BANG_SETUP.md`, tín hiệu vàng qua MT5 tick là VANG_HedgeEMA H1 (V5
 - Số Model 1 lệch tick thật vừa phải (v2 không lọc: +8.908 so với +4.941). Theo bài học V5/V9, chỉ tin số tick.
 - Mới chạy 1 symbol (vàng XM), 1 bộ tham số, 15 tháng, chưa có walk-forward. Mới đo trên vốn 10.000 với lot 0,01, chưa đổi sang cent. Chưa đưa lên demo, real hay VPS.
 
+## D. Kiểm tra độ bền EA13 v2 (D1 EMA200), 06/12/2026
+
+Test trên `E:\mt5_tester\p4`, XM GOLD.i#, vốn 10.000, 0,01 lot. Không chỉnh tham số theo 2026.
+
+**1. Lân cận tham số** (Model 1, 01/09/2025–25/11/2026, mỗi lần đổi 1 tham số rồi thử vài cặp; bản gốc +5.142,47 / PF 1,31 / DD 14,4%):
+| Bản | Lãi | PF | DD equity |
+|---|---|---|---|
+| EMA55 → 40 | +4.325 | 1,25 | 15,9% |
+| EMA55 → 70 | +5.319 | 1,32 | 15,1% |
+| EMA200 D1 → 150 | +5.541 | 1,37 | 15,5% |
+| EMA200 D1 → 250 | +2.571 | 1,14 | **27,9%** |
+| Bước nhồi 10 → 7 | +4.233 | 1,22 | 19,7% |
+| Bước nhồi 10 → 13 | +2.415 | 1,14 | **25,9%** |
+| Trailing 14 → 10 | +3.489 | 1,20 | 18,2% |
+| Trailing 14 → 18 | +4.662 | 1,26 | 17,0% |
+| EMA 40 + 150 | +4.495 | 1,29 | 17,1% |
+| EMA 70 + 250 | +2.681 | 1,15 | **28,0%** |
+| Bước 7 + trail 10 | +3.454 | 1,18 | 20,8% |
+| Bước 13 + trail 18 | +2.606 | 1,14 | **26,1%** |
+
+Kết quả: 13/13 bản có PF ≥ 1,14 (không bản nào dưới 1,1). DD dưới 25% ở 9/13 bản. Bốn bản DD trên 25% đều là khi bước nhồi tăng lên 13 hoặc EMA200 tăng lên 250. Không có đỉnh đơn lẻ: lãi 2.415–5.541 quanh mức 5.142. Hướng xấu là bước nhồi **rộng hơn** và EMA200 **chậm hơn**. Hướng nhanh hơn (EMA200 = 150, EMA55 = 70, trailing 18) cho kết quả bằng hoặc tốt hơn bản gốc. Giữ mặc định 55 / 200 / 10 / 14, nếu đổi thì chỉ theo hướng nhanh hơn.
+
+**2. Theo quý (tick thật, Model 4, tham số gốc):**
+| Quý | Lãi | PF | Lệnh | Thắng | DD equity |
+|---|---|---|---|---|---|
+| Q3/2025 (chỉ ~tháng 9, 102 lệnh) | +810,33 | 2,24 | 102 | 79,4% | 256,51 (2,5%) |
+| Q4/2025 | +840,74 | 1,27 | 226 | 77,9% | 1.520,48 (13,8%) |
+| Q1/2026 | +1.832,31 | 1,40 | 341 | 82,4% | 1.562,03 (12,2%) |
+| Q2/2026 | **−711,29** | **0,85** | 270 | 75,2% | 1.988,18 (19,2%) |
+| Q3/2026 | **−983,53** | **0,75** | 209 | 71,8% | 1.399,21 (13,6%) |
+| Q4/2026 (đến 25/11) | +1.358,60 | 2,11 | 168 | 85,1% | 622,30 (5,8%) |
+
+4/6 quý lãi, 2/6 quý lỗ (Q2 và Q3/2026, tổng −1.694,82). DD xấu nhất một quý là 19,2%. Hai quý lỗ là giai đoạn giá đi ngang rộng và đảo chiều sau đỉnh 5.279, đúng điểm yếu đã nêu ở mục C. Tổng lãi các quý (+3.146) thấp hơn lần chạy liền 15 tháng (+4.543) vì mỗi quý bắt đầu lại từ rổ trống và không có lãi gộp qua quý.
+
+**3. Độ nhạy broker/dữ liệu.** Trên máy nhà **không có dữ liệu Exness** (không có terminal hay lịch sử Exness; terminal Exness chỉ ở VPS, không dùng để test). Tôi thử thay bằng một nguồn khác của XM là `GOLD24-7.i#`, nhưng nguồn này chỉ có lịch sử từ 01/07/2026 nên bộ lọc D1 EMA200 không có đủ dữ liệu. Vì vậy so sánh bản không lọc, 01/07–25/11/2026, Model 1:
+- GOLD.i#: +194,47, PF 1,03, 430 lệnh, DD 26,0%.
+- GOLD24-7.i#: **−1.775,26**, PF 0,78, 456 lệnh, DD 20,6%.
+
+Cùng EA, cùng giai đoạn, nguồn giá khác cho kết quả chênh 1.970 USD. Đây chưa phải Exness, và nguồn 24/7 có giao dịch ngoài giờ nên không so sánh trực tiếp được. Nhưng nó cho thấy v2 nhạy với phiên giao dịch, khoảng trống giá và swap. **Chưa kết luận được cho Exness.** Cần test trên dữ liệu Exness thật trước khi dùng trên real.
+
+**Kết luận robust:** v2 D1 không phải đỉnh đơn lẻ về tham số (13/13 bản PF ≥ 1,14), nhưng (a) 2/6 quý lỗ trong khi giá đi ngang, (b) nhạy với nguồn dữ liệu. Nên chạy demo nhỏ trước (xem `03_TIEN_DO.md`), chưa đưa lên real.
+
 ## Việc tiếp theo (cho acc sau)
 1. Chạy u2 ×0,5 cùng lớp trần lot và trailing chung (`brain2_pl/backtest_portfolio_layer/pl_run.py`), xem DD còn dưới 1.390 không.
-2. EA13 v2: quét lân cận tham số (EMA55 → 34/89, EMA200 D1 → 100/150, trần lot 0,15–0,35, cắt rổ −3%/−5%/−8%) trên tick thật, chia 3 đoạn để walk-forward. Thêm kiểm tra trên Exness hoặc US500 nếu cần.
+2. EA13 v2: lân cận tham số đã xong (mục D). Còn lại: trần lot 0,15–0,35 và cắt rổ −3%/−5%/−8%; kiểm tra trên dữ liệu Exness thật.
 3. Đoạn đi ngang 03–11/2026 vẫn hòa vốn: thử thêm bộ lọc ADX hoặc khoảng cách giá–EMA55 tối thiểu.
 4. GB-14 (nạp lại 12 EA với lot mới) chỉ làm khi demo hết lệnh và Anh đồng ý.
