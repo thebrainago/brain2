@@ -84,3 +84,10 @@ Terminal demo `C:\Program Files\MetaTrader 5` (Exness-MT5Trial7, trade_mode DEMO
   1. V19/IBS: đóng hai chart đó trong terminal demo (hoặc xóa `v19.tpl`, `ibs.tpl` để launcher không gắn lại). Lệnh magic 20261219 / 20261220 nếu có thì đóng tay.
   2. Lớp chung: chép `.bak_20261205_dh` đè `he_config.json`, `he_lots.py`, 12 template r5L; rồi tạo `reapply.flag` và chạy `restart_demo.ps1`.
   3. Launcher: chép `HE2911_Launcher.mq5.bak_20261205_dh` / `.ex5.bak_20261205_dh` (thư mục `MQL5\Scripts\he2911` của terminal demo) về lại.
+
+## 05/12/2026 tối (giờ Việt Nam) — tài khoản Grok mới, máy nhà + box (việc 4, 5 và sổ 12 hệ)
+- **Sổ 12 hệ** (`10_SO12HE_LAB.md`, `so12he_lab/`): 4.095 tập con, 11.100 cấu hình quản lý lệnh, 9 cách chia lot + lãi kép/nhắm biến động, chọn trên IS hoặc walk-forward theo tháng. Không cách nào thắng cấu hình đang chạy (0,20/6, trailing 1,5/1, đều lot, đủ 12 hệ: 32.787 / DD 1.401 / PF 2,34) ở OOS. 0/50 tập con top IS thắng cả 12; dừng ngày −3% làm thật trong sim: 27.151 / DD 1.452 (mất lãi, DD không giảm). **Không đổi gì trên demo.**
+- **Ghép EA13 + Donchian55 dưới lớp chung**: trong trần thì mất lãi (31.722 / 1.392); cách demo đang chạy (ngoài lớp) 34.151 / 1.566. V19 ngoài lớp không tăng DD; EA13 tăng DD 165.
+- **Việc 4 – EA13 US500 chỉ mua** (`ea13_us500L/`): MT5 tick thật 19 lần, tốt nhất +782 / PF 1,08 / DD 18,6%; sim tick Exness 2022–2026 + walk-forward theo năm không có lợi thế ổn định. Không đưa lên demo.
+- **Việc 5 – IBS + MA200 walk-forward theo năm**: lưới 60 bộ đang chạy trên `E:\mt5_tester\p4` (lưu ý: lịch sử XM 2016–2026 chỉ ~12% tick thật). Chưa tổng hợp.
+- Dữ liệu: tick Exness công khai (ticks.ex2archive.com) đã tải về box (M1 2022–11/2026) và máy nhà `E:\exness_ticks` (nhị phân 08/2025–11/2026).
