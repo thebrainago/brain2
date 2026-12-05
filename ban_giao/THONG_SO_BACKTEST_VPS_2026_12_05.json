@@ -1,0 +1,485 @@
+{
+ "demo": {
+  "account": {
+   "currency": "USD",
+   "leverage": 2000,
+   "trade_mode": 0,
+   "balance_class": null
+  },
+  "symbols": {
+   "XAUUSDm": {
+    "trade_contract_size": 100.0,
+    "digits": 3,
+    "point": 0.001,
+    "trade_tick_value": 0.1,
+    "trade_tick_value_profit": 0.1,
+    "trade_tick_value_loss": 0.1,
+    "trade_tick_size": 0.001,
+    "volume_min": 0.01,
+    "volume_max": 200.0,
+    "volume_step": 0.01,
+    "trade_stops_level": 0,
+    "trade_freeze_level": 0,
+    "swap_mode": 1,
+    "swap_long": -469.2,
+    "swap_short": 0.0,
+    "swap_rollover3days": 3,
+    "margin_initial": 0.0,
+    "margin_maintenance": 0.0,
+    "trade_calc_mode": 0,
+    "trade_mode": 4,
+    "spread": 220,
+    "spread_float": true,
+    "currency_base": "XAU",
+    "currency_profit": "USD",
+    "currency_margin": "XAU",
+    "path": "Standard\\Forex\\XAUUSDm",
+    "margin_1lot_buy": 189.74,
+    "margin_min_lot_buy": 1.9,
+    "bid": 3794.611,
+    "ask": 3794.831,
+    "spread_price": {
+     "Late": {
+      "n": 589,
+      "mean": 0.2002,
+      "med": 0.2,
+      "p90": 0.2,
+      "max": 0.22
+     },
+     "Asia": {
+      "n": 2100,
+      "mean": 0.1998,
+      "med": 0.2,
+      "p90": 0.2,
+      "max": 0.2
+     },
+     "EU": {
+      "n": 1800,
+      "mean": 0.1998,
+      "med": 0.2,
+      "p90": 0.2,
+      "max": 0.2
+     },
+     "US": {
+      "n": 2400,
+      "mean": 0.1999,
+      "med": 0.2,
+      "p90": 0.2,
+      "max": 0.2
+     },
+     "ALL": {
+      "n": 6889,
+      "mean": 0.1999,
+      "med": 0.2,
+      "p90": 0.2
+     }
+    }
+   },
+   "US500m": {
+    "trade_contract_size": 1.0,
+    "digits": 2,
+    "point": 0.01,
+    "trade_tick_value": 0.01,
+    "trade_tick_value_profit": 0.01,
+    "trade_tick_value_loss": 0.01,
+    "trade_tick_size": 0.01,
+    "volume_min": 0.14,
+    "volume_max": 1000.0,
+    "volume_step": 0.01,
+    "trade_stops_level": 0,
+    "trade_freeze_level": 0,
+    "swap_mode": 1,
+    "swap_long": -157.8,
+    "swap_short": 0.0,
+    "swap_rollover3days": 5,
+    "margin_initial": 0.0,
+    "margin_maintenance": 0.0,
+    "trade_calc_mode": 4,
+    "trade_mode": 4,
+    "spread": 40,
+    "spread_float": true,
+    "currency_base": "USD",
+    "currency_profit": "USD",
+    "currency_margin": "USD",
+    "path": "Standard\\Indices\\US500m",
+    "margin_1lot_buy": 3.65,
+    "margin_min_lot_buy": 0.51,
+    "bid": 7296.0,
+    "ask": 7296.4,
+    "spread_price": {
+     "Late": {
+      "n": 595,
+      "mean": 0.4104,
+      "med": 0.4,
+      "p90": 0.4,
+      "max": 0.8
+     },
+     "Asia": {
+      "n": 2100,
+      "mean": 0.4,
+      "med": 0.4,
+      "p90": 0.4,
+      "max": 0.4
+     },
+     "EU": {
+      "n": 1800,
+      "mean": 0.4,
+      "med": 0.4,
+      "p90": 0.4,
+      "max": 0.4
+     },
+     "US": {
+      "n": 2400,
+      "mean": 0.4,
+      "med": 0.4,
+      "p90": 0.4,
+      "max": 0.4
+     },
+     "ALL": {
+      "n": 6895,
+      "mean": 0.4009,
+      "med": 0.4,
+      "p90": 0.4
+     }
+    }
+   }
+  },
+  "exec": {
+   "XAUUSDm": {
+    "deals": 94,
+    "entries": 48,
+    "lots_traded": 6.46,
+    "commission_total": 0.0,
+    "fee_total": 0.0,
+    "commission_per_lot": 0.0,
+    "swap_total": 0.0,
+    "n_meas": 48,
+    "slip_mean": -0.0029,
+    "slip_med": 0.0,
+    "slip_p90": 0.0,
+    "slip_max": 0.069,
+    "slip_pos_share": 0.021,
+    "spread_entry_mean": 0.2004,
+    "spread_entry_med": 0.2,
+    "spread_entry_p90": 0.2,
+    "latency_ms_med": 1
+   },
+   "US500m": {
+    "deals": 93,
+    "entries": 48,
+    "lots_traded": 207.5,
+    "commission_total": 0.0,
+    "fee_total": 0.0,
+    "commission_per_lot": 0.0,
+    "swap_total": 0.0,
+    "n_meas": 48,
+    "slip_mean": -0.0129,
+    "slip_med": 0.0,
+    "slip_p90": 0.0,
+    "slip_max": 0.0,
+    "slip_pos_share": 0.0,
+    "spread_entry_mean": 0.4,
+    "spread_entry_med": 0.4,
+    "spread_entry_p90": 0.4,
+    "latency_ms_med": 1
+   }
+  }
+ },
+ "real": {
+  "account": {
+   "currency": "USC",
+   "leverage": 2000,
+   "trade_mode": 2,
+   "balance_class": null
+  },
+  "symbols": {
+   "XAUUSDc": {
+    "trade_contract_size": 1.0,
+    "digits": 3,
+    "point": 0.001,
+    "trade_tick_value": 0.1,
+    "trade_tick_value_profit": 0.1,
+    "trade_tick_value_loss": 0.1,
+    "trade_tick_size": 0.001,
+    "volume_min": 0.01,
+    "volume_max": 200.0,
+    "volume_step": 0.01,
+    "trade_stops_level": 0,
+    "trade_freeze_level": 0,
+    "swap_mode": 1,
+    "swap_long": -469.2,
+    "swap_short": 0.0,
+    "swap_rollover3days": 3,
+    "margin_initial": 0.0,
+    "margin_maintenance": 0.0,
+    "trade_calc_mode": 0,
+    "trade_mode": 4,
+    "spread": 220,
+    "spread_float": true,
+    "currency_base": "XAU",
+    "currency_profit": "USD",
+    "currency_margin": "XAU",
+    "path": "Cent\\Forex\\XAUUSDc",
+    "margin_1lot_buy": 189.74,
+    "margin_min_lot_buy": 1.9,
+    "bid": 3794.611,
+    "ask": 3794.831,
+    "spread_price": {
+     "Late": {
+      "n": 589,
+      "mean": 0.2002,
+      "med": 0.2,
+      "p90": 0.2,
+      "max": 0.22
+     },
+     "Asia": {
+      "n": 2100,
+      "mean": 0.1998,
+      "med": 0.2,
+      "p90": 0.2,
+      "max": 0.2
+     },
+     "EU": {
+      "n": 1800,
+      "mean": 0.1998,
+      "med": 0.2,
+      "p90": 0.2,
+      "max": 0.2
+     },
+     "US": {
+      "n": 2400,
+      "mean": 0.2,
+      "med": 0.2,
+      "p90": 0.2,
+      "max": 0.24
+     },
+     "ALL": {
+      "n": 6889,
+      "mean": 0.1999,
+      "med": 0.2,
+      "p90": 0.2
+     }
+    }
+   },
+   "US500c": {
+    "trade_contract_size": 0.01,
+    "digits": 2,
+    "point": 0.01,
+    "trade_tick_value": 0.01,
+    "trade_tick_value_profit": 0.01,
+    "trade_tick_value_loss": 0.01,
+    "trade_tick_size": 0.01,
+    "volume_min": 0.14,
+    "volume_max": 1000.0,
+    "volume_step": 0.01,
+    "trade_stops_level": 0,
+    "trade_freeze_level": 0,
+    "swap_mode": 1,
+    "swap_long": -157.8,
+    "swap_short": 0.0,
+    "swap_rollover3days": 5,
+    "margin_initial": 0.0,
+    "margin_maintenance": 0.0,
+    "trade_calc_mode": 4,
+    "trade_mode": 4,
+    "spread": 40,
+    "spread_float": true,
+    "currency_base": "USD",
+    "currency_profit": "USD",
+    "currency_margin": "USD",
+    "path": "Cent\\Indices\\US500c",
+    "margin_1lot_buy": 3.65,
+    "margin_min_lot_buy": 0.51,
+    "bid": 7296.0,
+    "ask": 7296.4,
+    "spread_price": {
+     "Late": {
+      "n": 595,
+      "mean": 0.4104,
+      "med": 0.4,
+      "p90": 0.4,
+      "max": 0.8
+     },
+     "Asia": {
+      "n": 2100,
+      "mean": 0.4,
+      "med": 0.4,
+      "p90": 0.4,
+      "max": 0.4
+     },
+     "EU": {
+      "n": 1800,
+      "mean": 0.4,
+      "med": 0.4,
+      "p90": 0.4,
+      "max": 0.4
+     },
+     "US": {
+      "n": 2400,
+      "mean": 0.4,
+      "med": 0.4,
+      "p90": 0.4,
+      "max": 0.4
+     },
+     "ALL": {
+      "n": 6895,
+      "mean": 0.4009,
+      "med": 0.4,
+      "p90": 0.4
+     }
+    }
+   }
+  },
+  "exec": {
+   "XAUUSDc": {
+    "deals": 91,
+    "entries": 48,
+    "lots_traded": 0.91,
+    "commission_total": 0.0,
+    "fee_total": 0.0,
+    "commission_per_lot": 0.0,
+    "swap_total": 0.0,
+    "n_meas": 48,
+    "slip_mean": -0.0,
+    "slip_med": 0.0,
+    "slip_p90": 0.0,
+    "slip_max": 0.0,
+    "slip_pos_share": 0.0,
+    "spread_entry_mean": 0.1999,
+    "spread_entry_med": 0.2,
+    "spread_entry_p90": 0.2,
+    "latency_ms_med": 1
+   },
+   "US500c": {
+    "deals": 0,
+    "entries": 0,
+    "lots_traded": 0,
+    "commission_total": 0,
+    "fee_total": 0,
+    "commission_per_lot": null,
+    "swap_total": 0
+   }
+  }
+ },
+ "cfg": {
+  "lots": {
+   "g2": 0.06,
+   "x1": 0.04,
+   "xs2": 0.09,
+   "xs4": 0.08,
+   "xs6": 0.08,
+   "xs7": 0.12,
+   "xs10": 0.12,
+   "u13": 3.34,
+   "u12": 2.58,
+   "u2": 2.1,
+   "up1": 2.82,
+   "up2": 3.22
+  },
+  "lot_mult": 1.5,
+  "lot_ref_balance": 10000.0,
+  "lot_override": {
+   "g2": 0.06,
+   "x1": 0.04,
+   "u13": 3.34,
+   "u12": 2.58,
+   "u2": 2.1,
+   "up1": 2.82,
+   "up2": 3.22
+  },
+  "layer": {
+   "on": true,
+   "cap_XAU": 0.4,
+   "cap_US500": 12.0,
+   "arm_atr": 1.5,
+   "giveback_atr": 1.0,
+   "trail_on": true,
+   "magic_from": 2026112901,
+   "magic_to": 2026112999
+  },
+  "symbols": {
+   "XAU": "XAUUSDm",
+   "US500": "US500m"
+  }
+ },
+ "eas": {
+  "ea13": {
+   "symbol": "XAUUSDm",
+   "tf": [
+    "0",
+    "5"
+   ],
+   "inputs": [
+    "InpMagic=20261214",
+    "InpDirEma=55",
+    "InpTrendEma=200",
+    "InpTrendTF=16408",
+    "InpUseFilter=true",
+    "InpMaxHedgeLots=0.08",
+    "InpLot=0.01",
+    "InpMaxBuyLots=0.10",
+    "InpMaxSellLots=0.10",
+    "InpMaxTotalLots=0.10",
+    "InpDemoOnly=true"
+   ]
+  },
+  "v19": {
+   "symbol": "XAUUSDm",
+   "tf": [
+    "1",
+    "1"
+   ],
+   "inputs": [
+    "InpMagic=20261219",
+    "InpMode=0",
+    "InpChanN=55",
+    "InpEma=0",
+    "InpSlAtr=1.5",
+    "InpTpAtr=3.0",
+    "InpLot=0.01",
+    "InpRiskPct=1.0",
+    "InpD1Ema=200",
+    "InpMaxLot=0.10",
+    "InpDemoOnly=true"
+   ]
+  },
+  "ibs": {
+   "symbol": "US500m",
+   "tf": [
+    "2",
+    "1"
+   ],
+   "inputs": [
+    "InpIbsMax=0.2",
+    "InpDungMA200=false",
+    "InpMaPeriod=200",
+    "InpMaxHold=5",
+    "InpExitMode=1",
+    "InpDanhNghia=10000.0",
+    "InpLotCoDinh=1.0",
+    "InpMagic=20261220",
+    "InpDemoOnly=true"
+   ]
+  },
+  "ibs_xau": {
+   "symbol": "XAUUSDm",
+   "tf": [
+    "2",
+    "1"
+   ],
+   "inputs": [
+    "InpIbsMax=0.25",
+    "InpDungMA200=true",
+    "InpMaPeriod=50",
+    "InpMaxHold=3",
+    "InpExitMode=1",
+    "InpDanhNghia=10000.0",
+    "InpLotCoDinh=0.0",
+    "InpMagic=20261222",
+    "InpDemoOnly=true",
+    "InpDeviation=50"
+   ]
+  }
+ },
+ "_ghi_chu": "Do bot VPS doc-chi-doc 05/12/2026 ~23:45 (gio Viet Nam). Khong co so tai khoan. Spread = truong spread cua nen M1 6 ngay giao dich gan nhat (gia = diem x point). Slippage = gia khop - bid/ask tai thoi diem gui lenh (>0 la xau cho lenh)."
+}

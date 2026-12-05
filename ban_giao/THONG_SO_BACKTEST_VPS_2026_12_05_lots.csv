@@ -1,0 +1,13 @@
+system,demo_lot_std,sim_lot_m1,ratio_demo_over_sim,override
+g2,0.06,0.03,2.0,True
+x1,0.04,0.02,2.0,True
+xs2,0.09,0.09,1.0,False
+xs4,0.08,0.08,1.0,False
+xs6,0.08,0.08,1.0,False
+xs7,0.12,0.12,1.0,False
+xs10,0.12,0.12,1.0,False
+u13,3.34,1.67,2.0,True
+u12,2.58,1.29,2.0,True
+u2,2.1,1.05,2.0,True
+up1,2.82,1.41,2.0,True
+up2,3.22,1.61,2.0,True
