@@ -471,6 +471,13 @@ Viết thêm một khối sau khi kiểm tra. Không ghi số tài khoản, mậ
 - Chi tiết: kênh VPS-005.
 ```
 
+```
+### 2026-12-06 03:40 (giờ Việt Nam) — vốn tối thiểu real cent cho 16 hệ; JP225 bỏ hẳn
+- JP225 (IBS magic 20261231) HỦY: cent không có JP225. Không còn việc đọc lại swap JP225.
+- Đọc chỉ đọc terminal real (MN-002): XAUUSDc min 0,01, US500c min 0,14, 100 lot cent = 1 lot chuẩn demo, đòn bẩy 2000.
+- Vốn tối thiểu 16 hệ ở lot min (K = 50): DD_USD 15,9 → vốn ≈ 23–26 USD cho DD ≤ 70%, 32 cho 50%, 53 cho 30%. Chi tiết: `VON_TOI_THIEU_REAL_CENT_16HE.md`.
+```
+
 ## 10. Kết quả MN-8: backtest toàn sổ m = 2 — VPS kiểm tra rồi Anh chốt
 
 <a id="mn-8"></a>

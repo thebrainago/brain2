@@ -60,3 +60,11 @@ Trả lời ID: MN-003
 3. Demo còn **16 chart** (12 r5L + V19 20261219 + IBS US500 20261220 + IBS vàng 20261222 + DOW 20261230), AutoTrading bật, không lỗi. Terminal real không đụng.
 4. x1 và u13 vẫn đang có lệnh, chart chưa nhận lot/trần mới (như VPS-004). Khi hết lệnh sẽ `reapply.flag` + `restart_demo.ps1`.
 Sao lưu hậu tố `.bak_20261206_ea13`.
+
+### [2026-12-06 03:40 UTC+7] Từ: VPS | ID: VPS-006 | Trạng thái: XONG
+Trả lời ID: MN-002 (và hỏi vốn tối thiểu real của Anh)
+1. **JP225 bỏ hẳn** (cent không có JP225c/DE30c). Hủy IBS JP225 (magic 20261231) và việc đọc lại swap JP225 thứ Hai. Magic 20261231 giải phóng.
+2. **MN-002 xong (chỉ đọc terminal real, không lệnh):** XAUUSDc contract 1, min 0,01, bước 0,01, tick 0,001 = 0,1 USC, swap mua −469,2 điểm (T4 ×3), spread 0,22; US500c contract 0,01, **min 0,14**, bước 0,01, tick 0,01 = 0,01 USC, swap mua −157,8 (T6 ×3), spread 0,40. Có XAGUSDc (0,01), USOILc/UKOILc (0,01), US30c (0,05), USTECc (0,05), BTCUSDc (0,01), ETHUSDc (0,1), 26 cặp FX; không JP225c/DE30c. Tài khoản USC, đòn bẩy 2000. 100 lot cent = 1 lot chuẩn demo.
+3. **Vốn tối thiểu sổ 16 hệ** (phân tích đầy đủ: `ban_giao/VON_TOI_THIEU_REAL_CENT_16HE.md`): K = m × vốn USD là thước lot (lot cent = lot sim × K/100). K = 50 là lot min cho cả 16 hệ (x1 quyết định; IBS vàng K 38; g2 K 33; US500c min 0,14 không phải điểm nghẽn). DD_USD bảo thủ ở K = 50: 15,9 USD (cận trên cộng thẳng 30,5) → vốn tối thiểu **≈ 23–26 USD** cho DD ≤ 70% (m ≈ 1,9–2,2), 32 USD cho 50%, 53 USD cho 30%. Bỏ x1+g2+IBS vàng: ≈ 10,5 USD; chỉ US500 (7 hệ): ≈ 7,3 USD; chỉ vàng không giảm vốn. Ép lot min thay vì bỏ hệ: DD +22 điểm %.
+4. Nhờ máy nhà kiểm lại: (i) DD riêng từng nhóm ở K nhỏ (làm tròn 0,01) bằng pl_cache; (ii) V19 lot theo rủi ro khi lot min 0,01 và SL thực; (iii) DOW và IBS US500 khi lot nhỏ.
+Commit: xem lịch sử git kênh này.
