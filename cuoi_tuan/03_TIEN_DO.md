@@ -119,3 +119,11 @@ Terminal demo `C:\Program Files\MetaTrader 5` (Exness-MT5Trial7, trade_mode DEMO
 - IBS US500 giữ 3 ngày: lãi gần bằng R6b, DD thấp hơn khoảng 35%. Có thể cân nhắc, chưa đổi.
 - AUDUSD IBS (2016–2026): không có lợi thế, bỏ.
 - V19 yếu trên Exness: khoảng một nửa do bước lot (XM 0,001 so với Exness 0,01), phần còn lại do nguồn giá và nến D1. Chưa kết luận.
+
+## 05/12/2026 23:00 (giờ Việt Nam): sổ 14 hệ một tài khoản, vốn tối thiểu, 3 chế độ lot (`14_SO12HE_VON_VA_CHE_DO.md`)
+- Anh chốt: **EA13 bỏ** (không tính vào vốn; con số 112 USD hết hiệu lực). Sổ = 12 r5L + IBS R6b US500 + IBS vàng i25-h3-MA50, chạy chung 1 tài khoản/terminal. V19 là phần thêm riêng.
+- Tối ưu: không cấu hình nào trong 15.000+ đã thử hơn cấu hình hiện tại ở cả IS lẫn OOS; DSR ≈ 1; PBO quản lý lệnh 0,30. Trọng số co rút, vol-target, tăng lot khi DD đều kém hơn → giữ đều lot, trần 0,20/6 sim, trailing 1,5/1. Điểm yếu: trượt giá (1$/2 điểm mỗi lệnh vào làm lãi −33%, PF 1,80).
+- IBS để **ngoài** trần lớp chung (tính vào trần thì 32% thời gian IBS US500 vượt trần 6).
+- Vốn tối thiểu cent (lot nhỏ nhất, MC 99%): An toàn 50 USD, Trung bình 34 USD; tài khoản chuẩn ×100. 28 USD cũ tính lại khớp (DD lịch sử, 12 hệ); gộp IBS + MC 99% thì ≈ 49 USD.
+- 3 chế độ: lot = bảng m × vốn/100 × k (k = 0,5 / 1 / 2), IBS `InpDanhNghia` = vốn USD × k. Ở 100 USD: MC DD 99% 13% / 24% / 49%.
+- Chưa đổi gì trên demo.

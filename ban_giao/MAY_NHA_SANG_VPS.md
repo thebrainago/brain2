@@ -86,9 +86,19 @@ Chi tiết số liệu: `cuoi_tuan/13_IBS_VANG.md`, `cuoi_tuan/03_TIEN_DO.md`.
 
 - **Giữ nguyên** cấu hình sổ 12 hệ đang chạy (trần demo 0,40/12, trailing 1,5/1, đều lot, đủ 12 hệ). Không tăng lot, không bỏ hệ, không đưa EA13/V19/IBS vào lớp chung.
 - **EA13 US500 chỉ mua:** không đưa lên demo. Không có cạnh ổn định.
+- **EA13 (mọi bản) bỏ khỏi sổ** (Anh chốt 05/12 22:56). EA13 v2 vàng trên demo là ứng viên gỡ, xem mục 3b.
 - **Các cặp FX:** IBS R6b và phần r5L chuyển được đều thua trên Exness 09/2025–11/2026. Không gắn FX.
 - **IBS US500 giữ 3 ngày:** ứng viên giảm DD (1.367 so với 2.105), lãi gần bằng R6b. **Chưa đổi**, chờ Anh.
 - **V19 yếu hơn trên Exness** (XM +6.026 so với Exness +2.799, 09/2025–11/2026): so sánh cũ dùng bước lot 0,01 trên symbol test, nên lot nhỏ hơn XM. **Trên tài khoản Exness cent, bước 0,01 lot cent = 0,0001 lot chuẩn, nên khoảng cách bước lot đó không áp dụng khi chạy demo cent.** Phần chênh còn lại là do nguồn giá và cách dựng nến D1.
+
+## 3b. Cập nhật 05/12/2026 23:00 (giờ Việt Nam): EA13 bỏ, sổ 14 hệ, chế độ lot
+
+Ghi chú cho bên VPS, **chưa phải lệnh làm ngay** (máy nhà không đụng VPS):
+- **EA13 v2 (XAUUSDm M5, magic 20261214) đã bị Anh loại** (không đáng chạy). Đây là **ứng viên gỡ khỏi demo**. Khi Anh xác nhận gỡ: đóng chart EA13_v2, xóa `ea13.tpl` (hoặc tắt `AttachEA13()` trong launcher) để launcher không gắn lại, đóng tay các lệnh magic 20261214 nếu còn. Sao lưu trước khi sửa launcher. Không đụng chart khác.
+- Sổ chính = **14 hệ trong 1 tài khoản/terminal**: 12 r5L (2026112901..99) + IBS R6b US500 (20261220) + IBS vàng (20261222). VPS chỉ có 2 terminal (1 demo, 1 real) nên không tách kịch bản.
+- IBS **để ngoài** trần lớp chung (he_run/he_lots chỉ quản lý 12 r5L). Không thêm magic IBS vào lớp chung.
+- V19 (20261219) là phần thêm riêng, không tính vào vốn của sổ.
+- Chế độ lot và vốn tối thiểu: `cuoi_tuan/14_SO12HE_VON_VA_CHE_DO.md`. Trên tài khoản cent: `InpDanhNghia` của IBS = vốn USD × k (k = 0,5 An toàn / 1 Trung bình / 2 Rủi ro), **không để 10000**. Áp chế độ nào là việc Anh duyệt sau; demo hiện tại giữ nguyên.
 
 ## 4. Việc VPS còn dang dở (không phải việc IBS vàng)
 
@@ -98,6 +108,7 @@ Chi tiết số liệu: `cuoi_tuan/13_IBS_VANG.md`, `cuoi_tuan/03_TIEN_DO.md`.
 
 ## 5. Tài liệu và commit liên quan
 
+- `cuoi_tuan/14_SO12HE_VON_VA_CHE_DO.md` — sổ 14 hệ, tối ưu, vốn tối thiểu, 3 chế độ lot.
 - `cuoi_tuan/10_SO12HE_LAB.md` — tập con, quản lý lệnh, chia lot; giữ cấu hình hiện tại.
 - `cuoi_tuan/11_IBS_WF_VA_EXNESS.md` — IBS US500 walk-forward; tick Exness trong MT5.
 - `cuoi_tuan/12_FX_CAC_CAP.md` — FX bị loại.
