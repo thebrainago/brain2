@@ -91,3 +91,8 @@ Terminal demo `C:\Program Files\MetaTrader 5` (Exness-MT5Trial7, trade_mode DEMO
 - **Việc 4 – EA13 US500 chỉ mua** (`ea13_us500L/`): MT5 tick thật 19 lần, tốt nhất +782 / PF 1,08 / DD 18,6%; sim tick Exness 2022–2026 + walk-forward theo năm không có lợi thế ổn định. Không đưa lên demo.
 - **Việc 5 – IBS + MA200 walk-forward theo năm**: lưới 60 bộ đang chạy trên `E:\mt5_tester\p4` (lưu ý: lịch sử XM 2016–2026 chỉ ~12% tick thật). Chưa tổng hợp.
 - Dữ liệu: tick Exness công khai (ticks.ex2archive.com) đã tải về box (M1 2022–11/2026) và máy nhà `E:\exness_ticks` (nhị phân 08/2025–11/2026).
+
+## 05/12/2026 khuya (giờ Việt Nam): IBS walk-forward, tick Exness trong MT5 (`11_IBS_WF_VA_EXNESS.md`)
+- **IBS R6b**: lưới 60 bộ xong. Baseline (thoát tăng, 5 ngày, IBS 0,20, MA200 tắt) 6.692 / PF 1,44 / DD 2.105, lãi 9/11 năm. MA200 bật làm kém (trung vị 967 so với 3.991). Walk-forward theo năm 2019–2026: chọn lại hằng năm 4.467 so với baseline cố định 8.009. **Giữ nguyên R6b trên demo.** Ứng viên DD thấp: giữ 3 ngày, 6.424 / DD 1.367 (chưa đổi).
+- **Tick Exness vào MT5 `mt5_ex`**: chạy được (custom symbol `US500m_EX`, `XAUUSDm_EX`, 100% real ticks, không cần demo Exness). Xác nhận Model 4: EA13 v2 vàng +5.717 / PF 1,44 / DD 15,4%; V19 +2.799 / PF 1,26 / DD 11,6%; IBS R6b +1.187 / PF 1,93 / DD 7,1% (46 lệnh); EA13_US500L −609 (PF 0,93). Swap vàng giả định, chưa phải số Exness.
+- Không có thay đổi demo/VPS nào được đề xuất từ các kết quả này.

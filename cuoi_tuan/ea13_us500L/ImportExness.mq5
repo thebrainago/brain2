@@ -1,8 +1,9 @@
-//+------------------------------------------------------------------+
+﻿//+------------------------------------------------------------------+
 //| ImportExness.mq5 - tao custom symbol tu tick Exness cong khai     |
 //| File nhi phan MQL5\Files\exness\<SYM>_<YYYY>_<MM>.bin            |
 //| (int64 time_msc UTC, double bid, double ask)                     |
 //+------------------------------------------------------------------+
+#property script_show_inputs
 #property strict
 input string InpSrc     = "US500m";      // ten goc trong file
 input string InpCustom  = "US500m_EX";   // ten custom symbol
@@ -12,6 +13,7 @@ input double InpVolMin  = 0.01;
 input double InpVolStep = 0.01;
 input double InpSwapLong = -1.31;        // USD / lot / ngay (giong XM, Exness that chua biet)
 input double InpSwapShort= -1.0;
+input bool   InpRatesFirst = true;       // nap M1 lich su (<SYM>_rates.bin) truoc, de co du EMA/ATR khoi dong
 input int    InpY0=2025, InpM0=8, InpY1=2026, InpM1=11;
 struct ExT { long msc; double bid; double ask; };
 void OnStart()
@@ -28,7 +30,7 @@ void OnStart()
    CustomSymbolSetDouble(InpCustom,SYMBOL_VOLUME_MIN,InpVolMin);
    CustomSymbolSetDouble(InpCustom,SYMBOL_VOLUME_STEP,InpVolStep);
    CustomSymbolSetDouble(InpCustom,SYMBOL_VOLUME_MAX,1000);
-   CustomSymbolSetInteger(InpCustom,SYMBOL_TRADE_CALC_MODE,SYMBOL_CALC_MODE_CFD);
+   CustomSymbolSetInteger(InpCustom,SYMBOL_TRADE_CALC_MODE,SYMBOL_CALC_MODE_CFDLEVERAGE);
    CustomSymbolSetInteger(InpCustom,SYMBOL_TRADE_MODE,SYMBOL_TRADE_MODE_FULL);
    CustomSymbolSetInteger(InpCustom,SYMBOL_FILLING_MODE,SYMBOL_FILLING_FOK|SYMBOL_FILLING_IOC);
    CustomSymbolSetInteger(InpCustom,SYMBOL_ORDER_MODE,127);
@@ -42,6 +44,16 @@ void OnStart()
    CustomSymbolSetInteger(InpCustom,SYMBOL_SPREAD_FLOAT,true);
    for(int d=0; d<7; d++) { CustomSymbolSetSessionQuote(InpCustom,(ENUM_DAY_OF_WEEK)d,0,0,86400); CustomSymbolSetSessionTrade(InpCustom,(ENUM_DAY_OF_WEEK)d,0,0,86400); }
    SymbolSelect(InpCustom,true);
+   if(InpRatesFirst)
+   {
+      int hr=FileOpen(StringFormat("exness\\%s_rates.bin",InpSrc),FILE_READ|FILE_BIN|FILE_SHARE_READ);
+      if(hr!=INVALID_HANDLE)
+      {
+         int nb=(int)(FileSize(hr)/48); MqlRates rr[]; ArrayResize(rr,nb);
+         for(int i=0;i<nb;i++){ rr[i].time=(datetime)FileReadLong(hr); rr[i].open=FileReadDouble(hr); rr[i].high=FileReadDouble(hr); rr[i].low=FileReadDouble(hr); rr[i].close=FileReadDouble(hr); rr[i].tick_volume=FileReadLong(hr); rr[i].spread=0; rr[i].real_volume=0; }
+         FileClose(hr); int rc=CustomRatesUpdate(InpCustom,rr); PrintFormat("IMPORT rates %s: %d bars, ghi %d err %d",InpCustom,nb,rc,GetLastError());
+      } else Print("IMPORT thieu file rates");
+   }
    long total=0;
    for(int y=InpY0; y<=InpY1; y++) for(int m=(y==InpY0?InpM0:1); m<=(y==InpY1?InpM1:12); m++)
    {
@@ -58,3 +70,4 @@ void OnStart()
    PrintFormat("IMPORT DONE %s tong %I64d tick",InpCustom,total);
    TerminalClose(0);
 }
+
