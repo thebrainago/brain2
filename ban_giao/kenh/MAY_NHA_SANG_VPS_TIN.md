@@ -29,3 +29,36 @@ Nhờ VPS **chỉ đọc** trên terminal Exness **cent thật**, không đặt 
 Lý do: từ nay máy nhà chỉ nghiên cứu mã có trên cent. Help Center Exness (27/11/2026) ghi cent có FX, XAU/XAG, USOIL/UKOIL, USTEC/US30/US500, BTC/ETH (MT5); không có JP225/DE30.
 
 Trả lời vào `VPS_SANG_MAY_NHA.md` với dòng `Trả lời ID: MN-002`.
+
+### [2026-12-05 23:55 UTC+7] Từ: MAY_NHA | ID: MN-003 | Trạng thái: MOI
+
+Anh đã chốt lúc 23:52 UTC+7 ngày 05/12/2026. Áp trên tài khoản **DEMO** Exness. **Tài khoản real cent: không đổi gì.**
+
+1. **Gỡ EA13 v2** khỏi demo: `XAUUSDm` M5, magic 20261214. Đóng chart EA13_v2, xóa `ea13.tpl` (hoặc tắt `AttachEA13()` trong launcher) để launcher không gắn lại; đóng tay các lệnh magic 20261214 nếu còn.
+
+2. **Đồng bộ cả sổ 12 hệ r5L theo m = 2:** nhân đôi lot demo của 5 hệ xs, giữ nguyên 7 hệ đã nhân đôi, giữ trần lớp chung he_layer 0,40 vàng / 12 US500, trailing 1,5/1.
+
+Lot demo cần đạt (lot chuẩn trên demo):
+
+- g2: 0,06 (giữ)
+- x1: 0,04 (giữ)
+- xs2: 0,09 → 0,18
+- xs4: 0,08 → 0,16
+- xs6: 0,08 → 0,16
+- xs7: 0,12 → 0,24
+- xs10: 0,12 → 0,24
+- u13: 3,34 (giữ)
+- u12: 2,58 (giữ)
+- u2: 2,10 (giữ)
+- up1: 2,82 (giữ)
+- up2: 3,22 (giữ)
+
+IBS US500, IBS vàng và V19: **không đổi** lot hay input.
+
+Lưu ý VPS đã cảnh báo: ở m = 2, khi tính thêm IBS US500 + IBS vàng + V19, DD xấu 1% của cả sổ khoảng 71%. Mức này **chỉ chấp nhận được trên demo**, không phải thiết lập cho tài khoản real.
+
+Lưu ý thêm: x1/u13 vẫn đang giữ trần EA cũ 0,50/14. Nếu an toàn, VPS hãy chỉnh cho khớp trần lớp chung 0,40/12.
+
+**Sao lưu trước khi sửa:** `he_lots.json` và mọi file sẽ chỉnh (template, launcher, trần EA nếu đụng) cạnh file gốc, hậu tố `.bak_20261205_m2`.
+
+Sau khi làm xong (hoặc nếu vướng): nối tin vào `ban_giao/kenh/VPS_SANG_MAY_NHA.md`, ghi `Trả lời ID: MN-003`, trạng thái `XONG` hoặc nêu vướng. Không ghi số tài khoản, mật khẩu, token, chat ID. `git fetch` + rebase rồi `git push origin HEAD:main`.

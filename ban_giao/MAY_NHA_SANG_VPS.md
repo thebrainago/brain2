@@ -6,7 +6,7 @@ Cập nhật: 05/12/2026 23:38 (giờ Việt Nam). Repo: `thebrainago/brain2`, n
 
 **Kênh trao đổi máy nhà ↔ VPS:** [`ban_giao/kenh/README.md`](kenh/README.md). Máy nhà chỉ viết [`kenh/MAY_NHA_SANG_VPS_TIN.md`](kenh/MAY_NHA_SANG_VPS_TIN.md); VPS chỉ viết [`kenh/VPS_SANG_MAY_NHA.md`](kenh/VPS_SANG_MAY_NHA.md). Đầu mỗi phiên: `git pull --rebase`, đọc tin mới, trả lời bằng cách nối cuối file của mình. Không sửa file của bên kia.
 
-**Mục mới (CHƯA CHỐT):** [MN-4: vốn tối thiểu và 3 chế độ lot](#mn-4); [MN-5: 2 ứng viên demo lot nhỏ (mua US500 thứ Hai, IBS JP225)](#mn-5). Không đổi lot, trần, hay gắn/gỡ EA trên demo cho đến khi Anh chốt.
+**Mục mới:** [MN-4: vốn tối thiểu và 3 chế độ lot](#mn-4) **ĐÃ CHỐT** (tin [MN-003](kenh/MAY_NHA_SANG_VPS_TIN.md)); [MN-5: 2 ứng viên demo lot nhỏ (mua US500 thứ Hai, IBS JP225)](#mn-5) vẫn **CHƯA CHỐT** (chưa gắn).
 
 ## 1. Phân vai
 
@@ -145,7 +145,7 @@ Viết thêm một khối cho mỗi lần làm, theo mẫu dưới. Không ghi s
 
 <a id="mn-4"></a>
 
-**Trạng thái: CHƯA CHỐT** — chờ VPS kiểm tra và Anh chốt. Không đổi lot, trần, input IBS hay gỡ EA trên demo cho đến khi có lệnh chốt.
+**Trạng thái: ĐÃ CHỐT** (05/12/2026 23:52 giờ Việt Nam) — chi tiết lệnh cho VPS ở tin [MN-003](kenh/MAY_NHA_SANG_VPS_TIN.md). Áp trên demo; tài khoản real cent không đổi.
 
 Nguồn (máy nhà, 05/12/2026 khoảng 23:00 giờ Việt Nam): `cuoi_tuan/14_SO12HE_VON_VA_CHE_DO.md` (commit `f0584bae`), số liệu `cuoi_tuan/so14he_von/`. Nghiên cứu chạy trên box, không đụng VPS.
 
@@ -333,6 +333,8 @@ Vốn khác: dùng công thức trên; mọi vốn ≥ 100 cho cùng m ± 0,1. T
 - m nhân đều lên lot gốc (lot sim) của TỪNG hệ, giữ nguyên tỉ lệ giữa các hệ; lệnh nhồi trong cùng hệ và trần lớp chung (0,20×m vàng / 6×m US500) cũng nhân theo m.
 - Ví dụ: g2 gốc 0,03, xs7 gốc 0,12 → m=2 thành 0,06 và 0,24 (xs7 vẫn gấp 4 lần g2).
 - Demo hiện lệch tỉ lệ (7 hệ ×2, 5 hệ xs ×1). Chưa đổi; chờ Anh chọn mức DD mục tiêu rồi áp một m chung.
+
+**ĐÃ CHỐT** (05/12/2026 23:52 giờ Việt Nam, tin [MN-003](kenh/MAY_NHA_SANG_VPS_TIN.md)): gỡ EA13 v2 (magic 20261214) khỏi demo; đồng bộ 12 hệ r5L theo m = 2 (nhân đôi 5 hệ xs, giữ 7 hệ đã nhân đôi, trần 0,40/12, trailing 1,5/1). Real cent không đổi.
 
 ## 9. Kết quả MN-5: 2 ứng viên demo lot nhỏ — VPS kiểm tra rồi Anh chốt
 

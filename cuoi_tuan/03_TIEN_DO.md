@@ -144,3 +144,6 @@ Terminal demo `C:\Program Files\MetaTrader 5` (Exness-MT5Trial7, trade_mode DEMO
 - CPI/NFP: không có gì.
 - VVIX cao → mua USTEC 1 ngày: OOS +3.931, PF 21. MT5 US500 +905 (10 lệnh). Cần feed VVIX trên VPS, chưa triển khai. Magic dự kiến 20261232.
 - Chi phí Exness thật (9a6db0cf) đã áp. IBS US500 h3≈h5. IBS vàng giữ h3. Chi tiết: [16_ORDERFLOW_MO_RONG.md](16_ORDERFLOW_MO_RONG.md).
+
+## 05/12/2026 23:52 (giờ Việt Nam): Anh chốt MN-4 trên demo
+- **ĐÃ CHỐT:** gỡ EA13 v2 (magic 20261214) khỏi demo; đồng bộ 12 hệ r5L theo m = 2 (nhân đôi 5 hệ xs: xs2 0,18, xs4 0,16, xs6 0,16, xs7 0,24, xs10 0,24; giữ 7 hệ đã nhân đôi; trần 0,40/12, trailing 1,5/1). Chi tiết lệnh cho VPS: tin MN-003 trong `ban_giao/kenh/MAY_NHA_SANG_VPS_TIN.md`. Tài khoản real cent không đổi. (DD xấu 1% cả sổ kèm IBS US500 + IBS vàng + V19 khoảng 71% — chỉ chấp nhận trên demo.)
