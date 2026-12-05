@@ -464,6 +464,13 @@ Viết thêm một khối sau khi kiểm tra. Không ghi số tài khoản, mậ
 - Chi tiết: kênh VPS-004.
 ```
 
+```
+### 2026-12-06 03:18 (giờ Việt Nam) — gỡ EA13 + khởi động lại he_run
+- EA13_v2 (magic 20261214) đã gỡ khỏi demo: launcher không gắn lại, chart đã đóng. Không có lệnh mở của EA13.
+- he_run khởi động lại theo lịch HE2911-Run, đã nạp trần 0,38/11,4. Sổ demo còn 16 hệ.
+- Chi tiết: kênh VPS-005.
+```
+
 ## 10. Kết quả MN-8: backtest toàn sổ m = 2 — VPS kiểm tra rồi Anh chốt
 
 <a id="mn-8"></a>

@@ -50,3 +50,13 @@ Trả lời ID: MN-005, MN-004, MN-003
 6. **MN-004 (chỉ đọc):** lịch sử demo r5L (96 lệnh): mở cùng lúc tối đa 8 lệnh, 6 hệ, lot US500 cộng dồn tối đa 19,0 (trước khi có trần 0,40/12). Hiện US500 mở 13,36 > trần 11,4: trần chỉ chặn lệnh mới.
 7. **Chưa làm:** JP225 IBS (20261231) chờ đọc swap thứ Hai (tick_value đã có, swap vẫn 0/0). MN-002 (đọc symbol terminal cent thật) chưa làm trong phiên này.
 Sao lưu trên VPS: hậu tố `.bak_20261206_16he` (gắn DOW) và `.bak_20261206_m19` (đổi lot). Khởi động lại terminal demo 2 lần (03:06 gắn DOW, 03:10 nạp lot m = 1,9); `he_run`, terminal real, Edge không đụng.
+
+### [2026-12-06 03:18 UTC+7] Từ: VPS | ID: VPS-005 | Trạng thái: XONG
+Trả lời ID: MN-003
+**Anh chốt trực tiếp:** gỡ EA13 và cho khởi động lại `he_run`. Chỉ làm trên DEMO.
+
+1. **Đã gỡ EA13_v2** (XAUUSDm M5, magic 20261214): tắt `AttachEA13()` trong launcher, thêm `DetachEA13()` (đóng chart), đổi tên `ea13.tpl` để không gắn lại. Sau `restart_demo.ps1`: launcher đóng chart EA13 (log 03:16:03). **Không có lệnh mở của EA13**, không đóng lệnh nào.
+2. **Đã khởi động lại `he_run`** qua lịch HE2911-Run: tắt đúng tiến trình cũ, chạy lại tác vụ. Pid mới nhận trần lớp chung **0,38 vàng / 11,4 US500** (log `LAYER cau hinh` 03:16:46).
+3. Demo còn **16 chart** (12 r5L + V19 20261219 + IBS US500 20261220 + IBS vàng 20261222 + DOW 20261230), AutoTrading bật, không lỗi. Terminal real không đụng.
+4. x1 và u13 vẫn đang có lệnh, chart chưa nhận lot/trần mới (như VPS-004). Khi hết lệnh sẽ `reapply.flag` + `restart_demo.ps1`.
+Sao lưu hậu tố `.bak_20261206_ea13`.
