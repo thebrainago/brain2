@@ -51,3 +51,8 @@ Chỉ làm khi Anh đồng ý và demo hết lệnh (GB-14). Không dùng tài k
 
 ## EA13 v2 cho SP500 (05/12/2026, kết quả: không đáng chạy demo)
 Chi tiết ở `05_EA13_SP500.md`, mã `ea13/EA13_v2_US500.mq5`. Tick thật `US500Cash#` 01/09/2025–25/11/2026: base −2.296 USD, PF 0,87, thắng 72,9%, 1.267 lệnh, DD equity 32,3%. 8/8 biến thể lân cận lỗ (PF 0,84–0,89), 2/6 quý lãi, swap −1.173 (một nửa khoản lỗ). So với EA13 vàng (+4.543, PF 1,27, DD 17,4%) và IBS R6 (PF 1,27, DD 38%): không đủ lợi thế. Việc còn lại nếu muốn: thử bản chỉ mua + đóng trong ngày, hoặc rổ có SL theo ATR (chưa test). Đã dừng ở đây vì kết quả âm rõ ràng.
+
+## Ghép V19 và IBS R6 vào sổ 12 hệ (05/12/2026, kết quả ở `07_GHEP_HE_MOI.md`)
+- V19 Donchian55 vàng: thêm `InpD1Ema` và lot theo rủi ro (`qll/V19_Risk.mq5`). Tick thật 15 tháng: rủi ro 1% + D1 EMA200 PF 1,48, DD 11,3%, lãi 6.026; không lọc 7.782 (PF 1,37, DD 12,9%). Ghép vào sổ (ngoài lớp chung): lãi +2,8% đến +8%, DD sổ 1.549 → 1.390–1.426, tương quan ngày ~0,01. Đề xuất demo 1% + D1 EMA200, magic riêng, tối đa 0,10 lot. Chưa triển khai.
+- IBS R6 SP500: thoát "đóng cửa > đóng cửa hôm trước" (`ea_ibs_r6/BRAIN_IBS_R6b.mq5`, `InpExitMode=1`) tốt hơn hẳn gốc: giữ 5 ngày PF 1,47, lãi 6.970 (gốc 4.378), swap 30% (gốc 55%), DD 21% (gốc 38%). Ghép vào sổ 6 tháng: không đáng kể (−164 đến +357). Chưa triển khai.
+- Việc tiếp: lọc MA200 / ngưỡng IBS / walk-forward cho IBS bản "tăng"; xem mục "Việc còn lại" trong `07_GHEP_HE_MOI.md`.
