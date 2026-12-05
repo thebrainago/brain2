@@ -326,3 +326,8 @@ Vốn khác: dùng công thức trên; mọi vốn ≥ 100 cho cùng m ± 0,1. T
 - Mức tiêu DD ↔ m (vốn ≥ 100 USD cent): **DD 30% ≈ m 1,2–1,3 (có ba hệ thêm: 0,85); DD 50% ≈ m 2,0–2,1 (1,4); DD 70% ≈ m 2,8–2,9 (1,9)**. Vốn 30–50 USD: chỉ nên mục tiêu 50% trở lên, vì lot vàng chạm mức tối thiểu.
 - Demo hiện chạy lẫn m = 1 (5 hệ xs) và m = 2 (7 hệ), vốn 11.283 USD; trần 0,40/12 tương ứng m = 2. Anh chọn mục tiêu DD rồi chọn một m cho cả sổ (kể cả quy về real); VPS chỉ đổi lot/trần khi Anh nói rõ.
 - Hạn chế: 131 ngày một chế độ thị trường; DD bảo thủ dựa trên hệ số 1,73 của máy nhà; trượt giá real chưa đo (chỉ giả định +0,30 USD / +0,5 điểm).
+
+### 8.x. Ghi chú VPS 05/12 23:40 — cách hiểu hệ số m
+- m nhân đều lên lot gốc (lot sim) của TỪNG hệ, giữ nguyên tỉ lệ giữa các hệ; lệnh nhồi trong cùng hệ và trần lớp chung (0,20×m vàng / 6×m US500) cũng nhân theo m.
+- Ví dụ: g2 gốc 0,03, xs7 gốc 0,12 → m=2 thành 0,06 và 0,24 (xs7 vẫn gấp 4 lần g2).
+- Demo hiện lệch tỉ lệ (7 hệ ×2, 5 hệ xs ×1). Chưa đổi; chờ Anh chọn mức DD mục tiêu rồi áp một m chung.
