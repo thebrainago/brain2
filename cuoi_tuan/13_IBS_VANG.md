@@ -48,8 +48,9 @@ Ghi chú cách tính:
 - **IBS US500 giữ 3 ngày** (XM 2016–2026): lãi gần như R6b. IS 4.719 so với 4.781; OOS 2025–26 là 1.705 so với 1.911. DD thấp hơn hẳn: 1.367 so với 2.105. Exness M4: +1.260 / PF 2,04 / DD 4,8% so với +1.187 / PF 1,93 / DD 7,1%. Đây là lựa chọn giảm DD chứ không tăng lãi. Chưa đủ để đổi.
 - **AUDUSD IBS với lịch sử dài (2016–2026)**: R6b IS −1.606 (PF 0,86). Bộ chọn trên IS ra OOS +12. Walk-forward −1.434. **Bỏ hướng này.** Kết quả AUD +159 trước đây chỉ là may (9 lệnh).
 - **Vì sao V19 yếu trên Exness** (09/2025–11/2026: XM +6.026, Exness +2.799):
-  - Khoảng một nửa chênh lệch do khối lượng. XM cho bước lot 0,001 nên lot trung vị 0,055, còn Exness bước 0,01 nên trung vị 0,04. Quy cùng lot 0,05: XM +4.550 / PF 1,35 so với Exness +2.307 / PF 1,17.
-  - Phần còn lại do khác nguồn giá và khác nến D1 (Exness UTC có nến Chủ nhật rất ngắn). Bản dịch sang giờ New York cho V19 +2.973, chưa đóng được khoảng cách. Chưa kết luận.
+  - So sánh trước đây dùng bước lot Exness 0,01 (lot trung vị 0,04 so với XM 0,001 / trung vị 0,055). Quy cùng lot 0,05: XM +4.550 / PF 1,35, Exness +2.307 / PF 1,17. **Trên tài khoản Exness cent, bước 0,01 lot cent = 0,0001 lot chuẩn**, nên khoảng cách bước lot đó **không áp dụng** khi chạy trên demo cent.
+  - Phần chênh còn lại là do khác nguồn giá và cách dựng nến D1 (Exness UTC có nến Chủ nhật rất ngắn). Bản dịch sang giờ New York cho V19 +2.973, chưa đóng được khoảng cách.
+- **Duyệt demo (05/12/2026 22:47 giờ Việt Nam):** IBS vàng i25-h3-MA50 đã được duyệt gắn lên demo Exness XAUUSDm D1, magic 20261222. Hướng dẫn cho VPS: `ban_giao/MAY_NHA_SANG_VPS.md`. Chi tiết và cách hoàn lại cũng ghi trong `03_TIEN_DO.md`. Chưa triển khai từ máy nhà.
 
 ## File
 - `ibs_vang/`:

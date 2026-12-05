@@ -109,9 +109,13 @@ Terminal demo `C:\Program Files\MetaTrader 5` (Exness-MT5Trial7, trade_mode DEMO
   - Exness M4 tick thật 09/2025–11/2026, có swap −46,11: +2.270 / PF 3,77 / DD 7,1%.
   - 8/8 láng giềng trên XM dương. Bootstrap OOS P(lãi) 100%. Vượt phân vị 95% của placebo mua ngẫu nhiên.
   - Tương quan PnL ngày với sổ 12 hệ, EA13, V19 và IBS US500 khoảng 0. Thêm vào danh mục: lãi tăng, DD gần như không đổi.
-- **ĐỀ XUẤT CHO PHÍA VPS (chưa triển khai, chờ anh duyệt):** chạy thêm BRAIN_IBS_R6b trên **tài khoản DEMO** XM, mã GOLD.i#, khung D1.
-  - Input đầy đủ: InpIbsMax=0.25; InpDungMA200=true; InpMaPeriod=50; InpMaxHold=3; InpExitMode=1; InpDanhNghia=10000.0; InpLotCoDinh=0.0; InpMagic=(magic riêng, khác IBS US500); InpDemoOnly=true; InpDeviation=50.
-  - Theo dõi tối thiểu 2–3 tháng trước khi bàn đến tiền thật.
+- **ĐÃ DUYỆT – chờ bên VPS gắn** (Anh duyệt 05/12/2026 22:47 giờ Việt Nam). Repo này chỉ ghi hướng dẫn, **không đụng VPS**. Chi tiết cho bot VPS: `ban_giao/MAY_NHA_SANG_VPS.md`. Gắn thêm `BRAIN_IBS_R6b` trên terminal demo **Exness-MT5Trial7** (cùng terminal với các EA khác), **tài khoản DEMO**, chart **XAUUSDm** khung D1. Không gắn lên tài khoản real.
+  - Input đầy đủ: InpIbsMax=0.25; InpDungMA200=true; InpMaPeriod=50; InpMaxHold=3; InpExitMode=1; InpDanhNghia=10000.0; InpLotCoDinh=0.0; InpMagic=20261222; InpDemoOnly=true; InpDeviation=50.
+  - Magic **20261222**: đã kiểm tra, không trùng 2026112901..99 (sổ 12 hệ), 20261214 (EA13), 20261219 (V19), 20261220 (IBS US500). Không dùng 20261221 vì đó là mặc định của `EA13_US500L.mq5` (chưa lên demo, nhưng đã giữ chỗ). Magic nằm ngoài dải lớp chung nên lớp chung không đếm, không trailing, không đóng lệnh này.
+  - File EA: `cuoi_tuan/ea_ibs_r6/BRAIN_IBS_R6b.mq5` (trên terminal: `Experts\cuoi_tuan\BRAIN_IBS_R6b.ex5`). Template: `cuoi_tuan/deploy_dh/ibs_xau.tpl` → `MQL5\Files\he2911\ibs_xau.tpl`. Không sửa chart IBS US500 (`ibs.tpl`, magic 20261220).
+  - Sao lưu / gắn (bên VPS làm): sao lưu `HE2911_Launcher.mq5/.ex5` và template mới thành `*.bak_20261205_ibsxau` trước khi sửa launcher (hàm `AttachGeneric`, idempotent, giống IBS US500). Biên dịch nếu terminal demo chưa có `.ex5` mới. Kiểm sau gắn: login vẫn là demo (không phải real); AutoTrading bật; journal có thêm đúng 1 chart BRAIN_IBS_R6b trên XAUUSDm D1, magic 20261222, không có "TU CHOI"; các EA cũ giữ nguyên. Tín hiệu đầu chỉ sau khi nến D1 đóng đạt điều kiện (IBS < 0,25 và đóng cửa > SMA50), không kỳ vọng vào lệnh ngay trong ngày gắn.
+  - Hoàn lại: đóng chart IBS vàng đó (hoặc xóa `ibs_xau.tpl` để launcher không gắn lại). Lệnh magic 20261222 nếu có thì đóng tay. Không đụng các chart/template khác. Nếu đã sửa launcher thì chép bản `.bak_20261205_ibsxau` về lại.
+  - Theo dõi 2–3 tháng trên demo trước khi bàn đến tiền thật: đối chiếu lệnh với luật i25-h3-MA50, lot khoảng 10.000 / (giá × 100) (trên cent, bước 0,0001 lot chuẩn), swap thực tế, tương quan với sổ 12 hệ / EA13 / V19 / IBS US500, và lệch ngày do nến D1 UTC.
 - IBS US500 giữ 3 ngày: lãi gần bằng R6b, DD thấp hơn khoảng 35%. Có thể cân nhắc, chưa đổi.
 - AUDUSD IBS (2016–2026): không có lợi thế, bỏ.
 - V19 yếu trên Exness: khoảng một nửa do bước lot (XM 0,001 so với Exness 0,01), phần còn lại do nguồn giá và nến D1. Chưa kết luận.
