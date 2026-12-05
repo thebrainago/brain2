@@ -76,8 +76,37 @@ Mã nguồn và đặc tả ở `cuoi_tuan/ea13/` (README.md, EA13_TayAnh.mq5). 
 
 **Kết luận EA13:** bản v1 chưa có lợi thế (PF 0,96). Cách đánh tay của Anh có lãi tuần này (+40%) nhờ Anh chọn đúng hướng và đúng vùng giá. Phần đó luật cố định chưa thay được. Riêng khung quản lý (trần lot, trailing, tỉa lỗ, cắt rổ) thì giúp DD giảm từ 7.386 xuống khoảng 1.530–1.978. **Chưa đưa lên demo hay real.**
 
+## C. EA13 v2 (hướng theo HedgeEMA H1 + lọc EMA200)
+
+Theo `02_BANG_SETUP.md`, tín hiệu vàng qua MT5 tick là VANG_HedgeEMA H1 (V5: +13.051,52 trên 10.000, PF 1,13). v2 lấy hướng từ đó (nến H1 đóng trên/dưới EMA55), giữ nguyên rổ, trailing, trần lot của v1. Lọc EMA200 (D1 hoặc H1) chỉ cho nhồi cùng hướng. Hedge ngược hướng chỉ khi breakdown. Mã: `ea13/EA13_v2.mq5`.
+
+**Cách test:** terminal XM portable `E:\mt5_tester\p4`, GOLD.i#, vốn 10.000, lot 0,01, đòn bẩy 1:200, input mặc định trừ mục ghi khác. Giá vàng: 3.477 (01/09/2025) → 5.279 (02/2026, đỉnh) → 3.589 (11/2026). Chu kỳ tăng là 01/09/2025–27/02/2026. Chu kỳ giảm là 01/03–25/11/2026, trong đó 01/06–25/11/2026 là đoạn 4.540 → 3.654.
+
+**Model 1 (M1 OHLC), PF / số lệnh / thắng / DD equity (% vốn):**
+| Bản | Tăng 09/2025–02/2026 | Giảm 03–11/2026 | Giảm 06–11/2026 | Toàn kỳ 09/2025–11/2026 |
+|---|---|---|---|---|
+| v1 | +2.929,70 / 1,36 / 707 / 77,5% / 14,2% | +306,91 / 1,02 / 1.145 / 72,9% / 17,1% | −295,95 / 0,96 / 601 / 71,6% / 17,5% | +1.637,43 / 1,07 / 1.794 / 74,5% / 19,8% |
+| v2 lọc H1 EMA200 | +2.340,91 / 1,24 / 653 / 79,5% / 17,3% | +2.553,38 / 1,19 / 1.021 / 79,8% / 29,3% | +1.067,84 / 1,15 / 560 / 79,5% / 18,1% | +6.399,74 / 1,30 / 1.609 / 79,9% / 17,3% |
+| **v2 lọc D1 EMA200** | +4.303,23 / **1,73** / 541 / 80,8% / 13,7% | −238,64 / 0,98 / 727 / 78,0% / 22,6% | +1.570,95 / **1,25** / 518 / 79,9% / 12,1% | +5.142,47 / 1,31 / 1.259 / 79,2% / 14,4% |
+| v2 không lọc | +4.510,98 / 1,54 / 683 / 80,5% / 13,2% | +2.120,26 / 1,15 / 1.044 / 79,6% / 29,0% | +793,38 / 1,10 / 561 / 78,8% / 20,4% | +8.907,94 / 1,47 / 1.586 / 80,2% / 9,2% |
+
+**Model 4 (tick thật), toàn kỳ 01/09/2025–25/11/2026:**
+| Bản | Lãi | PF | Lệnh | Thắng | DD equity |
+|---|---|---|---|---|---|
+| v1 | +1.665,77 | 1,07 | 1.784 | 73,8% | 2.675,82 (19,2%) |
+| v2 lọc H1 | +2.955,73 | 1,12 | 1.659 | 79,2% | 4.428,02 (30,9%) |
+| **v2 lọc D1** | **+4.543,24** | **1,27** | 1.267 | 78,4% | **2.530,19 (17,4%)** |
+| v2 không lọc | +4.940,97 | 1,22 | 1.627 | 79,2% | 2.722,73 (23,5%) |
+
+**Kết luận v2:**
+- v2 hơn v1 ở cả hai chế độ test. Trên tick thật: lãi gấp 2,7 lần (4.543 so với 1.666), PF 1,27 so với 1,07, DD thấp hơn (17,4% so với 19,2%). Riêng đoạn 06–11/2026, v1 lỗ −295,95, còn v2 D1 lãi +1.570,95 (PF 1,25, DD 12,1%).
+- **Bản nên giữ: v2 lọc D1 EMA200** (đã đặt làm mặc định). Bộ lọc H1 làm xấu DD khi test tick (30,9%), nên không dùng. Không lọc có lãi cao hơn một chút trên tick nhưng DD 23,5% và đoạn giảm 03–11/2026 có DD 29%.
+- Điểm yếu: đoạn giảm 03–11/2026 bản D1 vẫn hòa vốn (−238,64, PF 0,98, DD 22,6%). Đoạn này giá đi ngang rộng sau đỉnh 5.279, hướng EMA55 bị cắt nhiều.
+- Số Model 1 lệch tick thật vừa phải (v2 không lọc: +8.908 so với +4.941). Theo bài học V5/V9, chỉ tin số tick.
+- Mới chạy 1 symbol (vàng XM), 1 bộ tham số, 15 tháng, chưa có walk-forward. Mới đo trên vốn 10.000 với lot 0,01, chưa đổi sang cent. Chưa đưa lên demo, real hay VPS.
+
 ## Việc tiếp theo (cho acc sau)
 1. Chạy u2 ×0,5 cùng lớp trần lot và trailing chung (`brain2_pl/backtest_portfolio_layer/pl_run.py`), xem DD còn dưới 1.390 không.
-2. EA13 v2: dùng EA13 làm "khung quản lý" cho hướng Anh chọn. Thêm input `InpDirection` (chỉ BUY / chỉ SELL / tự động) và vùng giá Anh nhập, rồi test lại trên giai đoạn vàng tăng (ví dụ dữ liệu Exness 2025) để biết khung này có giữ được lợi thế khi hướng đúng không.
-3. Sửa log lặp "dong sell" khi thị trường đóng (giới hạn 1 lần/phút).
+2. EA13 v2: quét lân cận tham số (EMA55 → 34/89, EMA200 D1 → 100/150, trần lot 0,15–0,35, cắt rổ −3%/−5%/−8%) trên tick thật, chia 3 đoạn để walk-forward. Thêm kiểm tra trên Exness hoặc US500 nếu cần.
+3. Đoạn đi ngang 03–11/2026 vẫn hòa vốn: thử thêm bộ lọc ADX hoặc khoảng cách giá–EMA55 tối thiểu.
 4. GB-14 (nạp lại 12 EA với lot mới) chỉ làm khi demo hết lệnh và Anh đồng ý.

@@ -18,3 +18,11 @@ EA một symbol, một chart, magic `20261213`. Không có SL cố định. Mọ
 
 Build: MetaEditor trên máy nhà, 0 lỗi, 0 cảnh báo. `sim13_box.py` là mô phỏng M5 trên box. `to_hop_12he.py` là phân tích tổ hợp 12 hệ.
 Lỗi nhỏ đã biết: khi thị trường đóng (khoảng 01:00 giờ server), lệnh đóng sell bị từ chối nên log "dong sell" lặp lại mỗi tick. Cần thêm giới hạn 1 lần/phút.
+
+## EA13_v2 (06/12 12:45, giờ Việt Nam)
+Giữ nguyên khung rổ v1 (trần lot, nhồi đuổi/lùi, trailing, tỉa lỗ, đóng rổ +3%/−5%). Thay phần chọn hướng:
+- Hướng = nến H1 vừa đóng trên EMA55 thì BUY, dưới thì SELL (cùng họ `VANG_HedgeEMA`).
+- Lọc (tuỳ chọn, `InpUseFilter`): nến đóng của khung `InpTrendTF` (mặc định D1) phải cùng phía EMA200 thì mới mở rổ / nhồi. Khuyến nghị D1.
+- Nhồi đuổi/lùi chỉ theo hướng rổ. Hedge ngược hướng chỉ khi breakdown (H1 đóng phá đáy/đỉnh 24 nến H1 trước, M5 và EMA55 cùng chiều phá), trần hedge 0,08 lot, đóng hedge khi giá hồi ngược 30.
+- Đã sửa lỗi log lặp khi thị trường đóng (đóng hedge giới hạn 1 lần/phút).
+- Chạy tester: đặt input rõ ràng cho từng lần chạy (tester nhớ input của lần trước).
