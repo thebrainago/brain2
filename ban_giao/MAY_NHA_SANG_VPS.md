@@ -329,6 +329,10 @@ Vốn khác: dùng công thức trên; mọi vốn ≥ 100 cho cùng m ± 0,1. T
 - Demo hiện chạy lẫn m = 1 (5 hệ xs) và m = 2 (7 hệ), vốn 11.283 USD; trần 0,40/12 tương ứng m = 2. Anh chọn mục tiêu DD rồi chọn một m cho cả sổ (kể cả quy về real); VPS chỉ đổi lot/trần khi Anh nói rõ.
 - Hạn chế: 131 ngày một chế độ thị trường; DD bảo thủ dựa trên hệ số 1,73 của máy nhà; trượt giá real chưa đo (chỉ giả định +0,30 USD / +0,5 điểm).
 
+### 8.6. Áp dụng 06/12/2026 03:15 (giờ Việt Nam)
+
+Anh chọn DD tối đa 70%. Sổ demo thực chạy (12 r5L + IBS US500 + IBS vàng + V19 + DOW): **m = 1,9**, DD bảo thủ ≈ 61,9% (lot thực tế) / 67,5% (quy ước 8.3 + DOW 7,9%). Lot và trần xem kênh VPS-004 và ô nhật ký 9.7.
+
 ### 8.x. Ghi chú VPS 05/12 23:40 — cách hiểu hệ số m
 - m nhân đều lên lot gốc (lot sim) của TỪNG hệ, giữ nguyên tỉ lệ giữa các hệ; lệnh nhồi trong cùng hệ và trần lớp chung (0,20×m vàng / 6×m US500) cũng nhân theo m.
 - Ví dụ: g2 gốc 0,03, xs7 gốc 0,12 → m=2 thành 0,06 và 0,24 (xs7 vẫn gấp 4 lần g2).
@@ -449,6 +453,15 @@ Viết thêm một khối sau khi kiểm tra. Không ghi số tài khoản, mậ
 - Đề xuất gắn demo lot nhỏ: chờ Anh. US500 thứ Hai (`BRAIN_DOW`, `US500m` H1): kỹ thuật gắn được ngay (lot min 0,14). IBS JP225: chờ đọc lại swap/tick_value khi thị trường mở và xác nhận cách tính lot; lot min 3 khá lớn so với lot nhỏ dự định. Đề xuất gắn **chỉ sau** khi Anh chốt.
 - Vướng: thị trường đóng nên chưa đo được giá, swap, tick_value cho JPY; thông số backtest của VPS xem `THONG_SO_BACKTEST_VPS_2026_12_05.md`. Không có JP225 ở real.
 - Commit (nếu có): xem kênh `kenh/VPS_SANG_MAY_NHA.md` (tin VPS-002).
+```
+
+```
+### 2026-12-06 03:15 (giờ Việt Nam) — gắn DOW + áp m = 1,9 cho cả sổ demo (Anh chốt DD ≤ 70%)
+- DOW `BRAIN_DOW` US500m H1 magic 20261230 đã gắn (launcher + `dow.tpl`), InpDanhNghia 10720 (= 5642 × m).
+- m = 1,9: DD bảo thủ ước tính 61,9% (lot thực tế hệ thêm), 67,5% theo quy ước bảng 8.3 + DOW; m = 2,0 → 71,1%.
+- Lot r5L = lot sim × 1,9 (làm tròn xuống): g2 0,05, x1 0,03, xs2 0,17, xs4 0,15, xs6 0,15, xs7 0,22, xs10 0,22, u13 3,17, u12 2,45, u2 1,99, up1 2,67, up2 3,05; trần 0,38/11,4. IBS US500 1,9 lot; IBS vàng 19000; V19 1,9% / max 0,19.
+- x1/u13 đang có lệnh → chưa nhận template mới (chờ hết lệnh). Trần Python của he_run vẫn 0,40/12 đến khi khởi động lại he_run. EA13 chưa gỡ (chờ Anh).
+- Chi tiết: kênh VPS-004.
 ```
 
 ## 10. Kết quả MN-8: backtest toàn sổ m = 2 — VPS kiểm tra rồi Anh chốt
