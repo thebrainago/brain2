@@ -1,0 +1,83 @@
+# Việc 3 cuối tuần: tối ưu tổ hợp 12 hệ và EA thứ 13
+
+Ngày làm: 05/12/2026. Phân tích chạy trên box, còn compile và Strategy Tester EA13 chạy trên máy nhà. Không đụng VPS, không đụng tài khoản real.
+
+## A. Tổ hợp 12 hệ (sách Cân bằng 29/11)
+
+**Dữ liệu:** 2.847 lệnh deals MT5 tick thật của XM, từ 01/06 đến 25/11/2026 (cache `portfolio_layer`). Equity tính thả nổi từng phút M1, DD lấy theo equity xấu nhất trong nến.
+
+**Đơn vị:** USD trên demo 10.000 USD ở lot demo đang chạy (×1,5 lot sách). Con số này tương đương USC trên tài khoản cent 10.000 USC khi chạy cùng hệ số lot ×1,5. Chia mẫu thành IS (06–08) và OOS (09–11).
+
+Nền 12 hệ: lãi 32.923, DD 1.903 (19,0%). IS: lãi 16.971, DD 1.105. OOS: lãi 15.963, DD 1.903.
+Đợt DD lớn nhất là 08/09 18:20 → 10/09 13:59. Những hệ góp nhiều vào đợt này: u2 −474, xs6 −382, up2 −280, xs2 −264, u12 −225.
+
+### Từng hệ
+| Hệ | Lệnh | Lãi | DD | Lãi/DD | PF | Lãi OOS | DD OOS |
+|---|---|---|---|---|---|---|---|
+| g2 | 400 | 2.396 | 664 | 3,61 | 7,47 | 1.162 | 446 |
+| x1 | 461 | 3.159 | 1.548 | 2,04 | 3,81 | 1.380 | 1.548 |
+| xs2 | 115 | 3.305 | 763 | 4,33 | 1,82 | 1.332 | 763 |
+| xs4 | 270 | 2.596 | 699 | 3,71 | 1,31 | 1.397 | 386 |
+| xs6 | 95 | 2.701 | 696 | 3,88 | 1,98 | 1.102 | 664 |
+| xs7 | 89 | 2.350 | 642 | 3,66 | 1,60 | 768 | 642 |
+| xs10 | 120 | 4.056 | 889 | 4,56 | 1,92 | 2.394 | 285 |
+| u13 | 327 | 3.119 | 515 | 6,06 | 2,78 | 1.500 | 515 |
+| u12 | 205 | 2.172 | 490 | 4,43 | 3,60 | 1.139 | 490 |
+| u2 | 276 | 1.724 | 1.312 | **1,31** | 1,89 | 1.027 | 1.271 |
+| up1 | 282 | 2.993 | 774 | 3,87 | 2,92 | 1.421 | 461 |
+| up2 | 207 | 2.351 | 649 | 3,62 | 2,70 | 1.342 | 649 |
+
+**Tương quan lãi/lỗ theo ngày:** hầu hết các cặp nằm trong khoảng −0,19 đến 0,28. Riêng cặp **u12–up2 là 0,67**, vì hai hệ cùng dùng tín hiệu `rnd_break_50`, nên gần như là một hệ chạy hai lần.
+
+### Bỏ từng hệ (cả giai đoạn)
+Bỏ u2 cho kết quả tốt nhất: lãi/DD 19,32, DD 1.615. Xếp sau là bỏ up2 (18,89; DD 1.618), bỏ u12 (18,36), bỏ xs6 (18,12). Nếu bỏ xs10, x1 hoặc up1, lãi/DD xấu đi, xuống dưới 16.
+
+### Các phương án thử (lãi / DD; lãi/DD; IS; OOS)
+| Bộ | Lãi | DD | Lãi/DD | Lãi/DD IS | Lãi OOS | DD OOS | Lãi/DD OOS |
+|---|---|---|---|---|---|---|---|
+| 12 hệ nền | 32.923 | 1.903 | 17,30 | 15,36 | 15.963 | 1.903 | 8,39 |
+| **u2 ×0,5** | 32.061 | 1.664 | 19,27 | 15,19 | 15.449 | 1.664 | 9,28 |
+| bỏ u2 | 31.199 | 1.615 | 19,32 | 15,03 | 14.936 | 1.615 | 9,25 |
+| u2 ×0,5, up2 ×0,5 | 30.885 | 1.584 | 19,50 | 15,14 | 14.779 | 1.584 | 9,33 |
+| bỏ u2, x1 ×0,5 | 29.620 | 1.437 | 20,61 | 13,90 | 14.246 | 1.437 | 9,91 |
+| Trọng số tối ưu trên IS (0/0,5/1/1,5) | 34.504 | **2.459** | 14,03 | 24,19 | 16.148 | 2.459 | 6,57 |
+
+Kết luận: **không nên tối ưu trọng số theo IS.** IS đẹp gấp đôi nhưng DD OOS tăng từ 1.903 lên 2.459, tức là khớp quá. Chỉ nên làm thay đổi nhỏ, có lý do rõ ràng:
+1. **u2 ×0,5.** Hệ này có lãi/DD thấp nhất (1,31) và lỗ nặng nhất trong đợt DD tháng 09. Giảm một nửa làm DD giảm 239 (−12,6%) mà chỉ mất 2,6% lãi, và cải thiện cả OOS.
+2. Tùy chọn **up2 ×0,5**, vì up2 trùng tín hiệu với u12 (tương quan 0,67). DD giảm thêm 80, lãi mất thêm 1.176.
+3. Giữ nguyên 10 hệ còn lại ở lot hiện tại.
+4. Kết hợp với lớp quản lý chung đã đề xuất ngày 02/12 (`backtest_portfolio_layer`): trần vàng 0,25 lot, US500 7 lot, trailing chung theo ATR. Lớp này một mình đã cho DD 1.390. Chưa chạy chung với u2 ×0,5, đây là việc tiếp theo.
+
+### Stress test lot (DD tính trên vốn 10.000)
+| Lot | 12 hệ: lãi / DD / %DD | u2 ×0,5: lãi / DD / %DD |
+|---|---|---|
+| 1× sách | 21.949 / 1.268 / 12,7% | 21.374 / 1.109 / 11,1% |
+| 1,5× (demo hiện tại) | 32.923 / 1.903 / 19,0% | 32.061 / 1.664 / 16,6% |
+| 2× sách | 43.897 / 2.537 / 25,4% | 42.748 / 2.219 / 22,2% |
+
+Lot tăng tuyến tính nên DD cũng tăng tuyến tính. Ký quỹ đỉnh ở mức 1,5× là 1.276 (đòn bẩy 1:200), tức margin level thấp nhất khoảng 650%, còn xa mức stop-out.
+**Lot an toàn cho tài khoản cent:** chạy **1× sách** (bảng `lot_cent` trong `he_systems.py`) cho mỗi 10.000 USC, cộng với u2 ×0,5. DD dự kiến khoảng 11%. Mức 1,5× chỉ nên dùng khi chấp nhận DD khoảng 17–19%. Mức 2× vượt 22%, không khuyến nghị cho sách không SL.
+Lưu ý: vốn dưới 10.000 USC thì lot vàng nhỏ (g2 0,02, x1 0,01) sẽ bị làm tròn lên 0,01, tức rủi ro thật cao hơn tỉ lệ.
+
+## B. EA thứ 13: `EA13_TayAnh`
+
+Mã nguồn và đặc tả ở `cuoi_tuan/ea13/` (README.md, EA13_TayAnh.mq5). EA tái hiện cách đánh tay của Anh theo logic của các script VPS `real_trend.py`, `real_dca4.py` và `real_hedge2.py`, nhưng dùng luật cố định thay cho vùng giá Anh chọn tay. Cụ thể: không SL cố định, trần 0,25 lot, nhồi đuổi theo trend H1 (cách 10 giá và 15 phút), nhồi lùi không SL, hedge SELL chỉ khi breakdown, tỉa lệnh lỗ, đóng rổ theo tổng P&L, trailing đỉnh − 14 cho lệnh lãi.
+
+**Compile:** MetaEditor trên máy nhà, 0 lỗi, 0 cảnh báo.
+**Strategy Tester trên máy nhà:** terminal XM portable, GOLD.i#, M5, chế độ M1 OHLC, 01/06–25/11/2026, vốn 10.000, lot 0,01 (tương đương 10.000 USC trên tài khoản cent).
+- Lãi ròng **−295,95**, PF 0,96, 601 lệnh, thắng 71,55%.
+- DD balance tối đa 1.933,50 (17,14%), DD equity tối đa 1.977,62 (17,49%).
+- Lệnh lỗ lớn nhất −276,71, lệnh lãi lớn nhất 93,50.
+
+**Mô phỏng trên box** (M5, cùng giai đoạn; giá vàng đi từ 4.540 xuống 3.654, giảm 20%):
+- Chỉ BUY, không cắt rổ: lãi từ −1.110 đến −4.311, DD 2.741–7.386. Rổ nhồi lùi không SL bị kẹt trong xu hướng giảm.
+- Thêm tỉa lỗ và hedge breakdown: lãi −1.110, DD 2.772 (tốt nhất trong nhóm không cắt).
+- Thêm cắt rổ −5% balance và rổ SELL theo trend giảm: lãi +152, DD 1.530. Đây là cấu hình mặc định của EA.
+
+**Kết luận EA13:** bản v1 chưa có lợi thế (PF 0,96). Cách đánh tay của Anh có lãi tuần này (+40%) nhờ Anh chọn đúng hướng và đúng vùng giá. Phần đó luật cố định chưa thay được. Riêng khung quản lý (trần lot, trailing, tỉa lỗ, cắt rổ) thì giúp DD giảm từ 7.386 xuống khoảng 1.530–1.978. **Chưa đưa lên demo hay real.**
+
+## Việc tiếp theo (cho acc sau)
+1. Chạy u2 ×0,5 cùng lớp trần lot và trailing chung (`brain2_pl/backtest_portfolio_layer/pl_run.py`), xem DD còn dưới 1.390 không.
+2. EA13 v2: dùng EA13 làm "khung quản lý" cho hướng Anh chọn. Thêm input `InpDirection` (chỉ BUY / chỉ SELL / tự động) và vùng giá Anh nhập, rồi test lại trên giai đoạn vàng tăng (ví dụ dữ liệu Exness 2025) để biết khung này có giữ được lợi thế khi hướng đúng không.
+3. Sửa log lặp "dong sell" khi thị trường đóng (giới hạn 1 lần/phút).
+4. GB-14 (nạp lại 12 EA với lot mới) chỉ làm khi demo hết lệnh và Anh đồng ý.
