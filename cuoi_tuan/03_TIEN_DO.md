@@ -128,3 +128,12 @@ Terminal demo `C:\Program Files\MetaTrader 5` (Exness-MT5Trial7, trade_mode DEMO
 - 3 chế độ: lot = bảng m × vốn/100 × k (k = 0,5 / 1 / 2), IBS `InpDanhNghia` = vốn USD × k. Ở 100 USD: MC DD 99% 13% / 24% / 49%.
 - Chưa đổi gì trên demo.
 - Đã đưa kết quả MN-4 vào bàn giao để VPS kiểm tra lại rồi Anh chốt: `ban_giao/MAY_NHA_SANG_VPS.md` mục 7 (#mn-4). Trạng thái: CHƯA CHỐT, chưa đổi demo.
+
+## 05/12/2026 khuya (giờ Việt Nam): mở rộng nghiên cứu (`15_MO_RONG_NGHIEN_CUU.md`)
+- ~4.000 cấu hình, 21 mã Exness, IS đến 2023 / OOS 2024–11/2026, so mua-giữ theo phơi nhiễm, placebo, bootstrap, Holm. **Không ý tưởng nào qua Holm 5% trên 587 phép thử.**
+- Ứng viên demo (chưa duyệt, chưa triển khai, không đụng VPS):
+  1. Mua US500 ngày thứ Hai (EA mới `mo_rong/mt5/BRAIN_DOW.mq5`, magic đề xuất 20261230). MT5 M4 Exness 09/2025–11/2026: +1.685 / PF 2,50 / DD 2,3%; ngày khác T3–T6: +15 / −173 / −1.114 / −900.
+  2. IBS JP225 (`BRAIN_IBS_R6b` i20-h3-MA50, magic đề xuất 20261231). MT5 M4 Exness: +2.228 / PF 2,55 / DD 7,9%; 4/4 biến thể dương. Cần kiểm JP225m có trên demo.
+  3. (phụ, chưa MT5) Mua JP225 sau ngày US30 giảm >0,5%: OOS +6.107 / PF 1,98; cùng họ với (2).
+- Loại: giữ qua đêm chỉ số Mỹ, gap fill, giờ trong ngày, chu kỳ FFT, ML, bộ lọc chế độ cho 2 hệ IBS, COT, VIX spike, FOMC, cặp vàng/bạc, hệ trên bạc/dầu/BTC/FX.
+- Lỗi đã sửa trong sim: khớp ở bid mở cửa sau rollover/mở tuần tạo lãi giả ("thứ Hai FX"); nay khớp mid 19:00 NY + nửa spread thực.

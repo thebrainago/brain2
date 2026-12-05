@@ -1,0 +1,11 @@
+mon_us500 | US500m_EX | net 1 685.33 | PF 2.50 | trades 64 | EqDD 272.20 (2.33%) | 100% real ticks
+dow2_us500 | US500m_EX | net 15.15 | PF 1.01 | trades 64 | EqDD 533.90 (5.33%) | 100% real ticks
+dow3_us500 | US500m_EX | net -172.87 | PF 0.90 | trades 65 | EqDD 991.78 (9.45%) | 100% real ticks
+dow4_us500 | US500m_EX | net -1 113.73 | PF 0.60 | trades 65 | EqDD 1 392.95 (13.65%) | 100% real ticks
+dow5_us500 | US500m_EX | net -899.58 | PF 0.68 | trades 65 | EqDD 1 601.26 (15.29%) | 100% real ticks
+mon_h21_us500 | US500m_EX | net 1 982.12 | PF 2.98 | trades 64 | EqDD 282.05 (2.36%) | 100% real ticks
+mon_e6_us500 | US500m_EX | net 1 535.65 | PF 2.49 | trades 64 | EqDD 251.57 (2.21%) | 100% real ticks
+jpIBS_i20h3ma50 | JP225m_EX | net 2 227.65 | PF 2.55 | trades 30 | EqDD 1 036.61 (7.92%) | 100% real ticks
+jpIBS_i20h1ma50 | JP225m_EX | net 1 090.92 | PF 1.59 | trades 31 | EqDD 718.56 (6.14%) | 100% real ticks
+jpIBS_i30h1ma50 | JP225m_EX | net 2 158.75 | PF 2.32 | trades 45 | EqDD 689.99 (5.41%) | 100% real ticks
+jpIBS_i20h5noMA | JP225m_EX | net 3 323.03 | PF 2.54 | trades 55 | EqDD 969.33 (6.94%) | 100% real ticks
