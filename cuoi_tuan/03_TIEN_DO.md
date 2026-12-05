@@ -15,6 +15,23 @@
 ## Cách chạy test trên máy nhà
 Tester `E:\mt5_tester\p4` (một test một lúc, báo trước nếu worker khác dùng). EA đã biên dịch vào `E:\mt5_tester\p4\MQL5\Experts\cuoi_tuan\`. Kịch bản chạy `D:\cuoi_tuan\ea13\runtest.ps1 -Name tên -Exp EA13_v2 -From 2025.09.01 -To 2026.11.25 -Inputs "InpDirEma=55;...;" -Model 4 -Sym GOLD.i#`. **Luôn đặt đủ input**, vì tester nhớ input của lần trước. D1 = 16408, H1 = 16385. Model 1 chạy khoảng 13 giây cho 15 tháng, Model 4 (tick thật) khoảng 5 phút. Chỉ tin số Model 4.
 
+## Triển khai 05/12/2026 (Anh duyệt "làm abc": a = EA13 v2 lên demo trần 0,10; c = u2 ×0,5)
+**Trạng thái: u2 xong, EA13 v2 đã chuẩn bị đủ nhưng CHƯA gắn lên chart, chờ một lần khởi động lại terminal demo (cần Anh đồng ý).**
+
+### c) u2 ×0,5 — đã áp dụng, có hiệu lực ngay
+- Sách 12 hệ chạy trên VPS, terminal demo Exness (`C:\Program Files\MetaTrader 5`, symbol `XAUUSDm`/`US500m`), bộ sinh tín hiệu `C:\GrokWork\he_2911\he_run.py`. Lot của từng hệ do `he_run.py` ghi vào cột lot của CSV vào lệnh, đọc lại `he_lots.json` mỗi vòng nên đổi lot không cần khởi động lại EA.
+- u2: **2,10 → 1,05** lot (`he_lots.json` `lots.u2`, `he_config.json` `lot_override.u2`; template `u2.tpl`/`u2.set` InpLot0 cũng 1,05). Log `he_run.log` ghi "LOTS ... u2: 1.05". Lệnh u2 đang mở (nếu có) giữ nguyên, chỉ rổ mới dùng 1,05.
+- Hoàn lại: chép `*.bak_20261205_1325` đè lên 4 file (`he_lots.json`, `he_config.json`, `sets\u2.set`, `MQL5\Files\he2911\u2.tpl`), hoặc sửa tay u2 về 2,1 ở `he_lots.json` + `he_config.json`.
+
+### a) EA13 v2 v1.01 trên demo, trần 0,10
+- `EA13_v2.mq5` v1.01 thêm `InpMaxTotalLots` (mặc định 0,10, tổng lot core + hedge của magic EA, 0 = tắt) và `InpDemoOnly` (true: `OnInit` từ chối nếu tài khoản không phải DEMO). Đã biên dịch trong terminal demo: 0 lỗi 0 cảnh báo, `MQL5\Experts\cuoi_tuan\EA13_v2.ex5`. Test cũ dùng `InpMaxTotalLots=0,25` nếu muốn tái hiện số liệu v2 (mặc định mới 0,10 sẽ cắt sớm hơn).
+- Tham số gắn: `XAUUSDm`, khung M5, magic 20261214, `InpLot` 0,01, `InpMaxBuyLots`/`InpMaxSellLots`/`InpMaxTotalLots` 0,10, `InpMaxHedgeLots` 0,08, D1 EMA200 lọc bật; còn lại mặc định. Template `MQL5\Files\he2911\ea13.tpl` (bản sao `he_2911\sets\ea13.set`).
+- `HE2911_Launcher` (bản sao `he_2911\mql5\`) đã thêm hàm `AttachEA13()`: mở chart XAUUSDm M5 và gắn EA13_v2 nếu chưa có chart EA13_v2 trên symbol; chạy ở cuối launcher. Bản cũ: `HE2911_Launcher.mq5.bak_20261205_1335` / `.ex5.bak_...`.
+- Terminal demo đang chạy, VPS không có màn hình (RDP ngắt) và chạy lại terminal thứ hai với `/config` không làm gì, nên launcher chỉ chạy khi terminal demo khởi động. Để gắn: chạy `C:\GrokWork\he_2911\restart_demo.ps1` một lần (đóng terminal demo êm, chờ tối đa 60 giây, mở lại và chạy launcher; 12 EA r5L tự nạp lại, launcher bỏ qua các chart đã có). Làm trước 05:00 sáng thứ Hai (giờ VN) khi thị trường mở. Kiểm tra sau đó: `MQL5\Logs` có "HE2911_Launcher: EA13_v2 -> chart", `positions_get()` magic 20261214, chỉ một chart EA13_v2.
+- Hoàn lại EA13: đóng chart EA13_v2 (EA chỉ quản lý lệnh magic 20261214; đóng các lệnh đó bằng tay nếu muốn dừng hẳn), xóa `ea13.tpl` thì launcher không gắn lại.
+- EA13 dùng chung symbol `XAUUSDm` với 7 hệ vàng của sách, nhưng khác magic nên lớp trần 0,5 lot của sách không tính EA13; tài khoản hedge nên lệnh độc lập. Tổng vàng tối đa tạm tính: sách 0,5 + EA13 0,10.
+- Quy tắc dừng giữ như trên: equity dưới 85% vốn đầu hoặc 2 tuần lỗ liên tiếp thì dừng; tăng trần chỉ sau 2 tuần khớp test.
+
 ## Cách đưa EA13 v2 lên demo nếu qua kiểm tra
 Chỉ làm khi Anh đồng ý và demo hết lệnh (GB-14). Không dùng tài khoản real.
 1. Biên dịch `EA13_v2.mq5` bằng MetaEditor, đặt vào `MQL5\Experts` của terminal demo.
