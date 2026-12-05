@@ -138,3 +138,9 @@ Terminal demo `C:\Program Files\MetaTrader 5` (Exness-MT5Trial7, trade_mode DEMO
 - Loại: giữ qua đêm chỉ số Mỹ, gap fill, giờ trong ngày, chu kỳ FFT, ML, bộ lọc chế độ cho 2 hệ IBS, COT, VIX spike, FOMC, cặp vàng/bạc, hệ trên bạc/dầu/BTC/FX.
 - Lỗi đã sửa trong sim: khớp ở bid mở cửa sau rollover/mở tuần tạo lãi giả ("thứ Hai FX"); nay khớp mid 19:00 NY + nửa spread thực.
 - Đã đưa 2 ứng viên vào bàn giao để VPS kiểm tra rồi Anh chốt: `ban_giao/MAY_NHA_SANG_VPS.md` mục 9 (#mn-5). Trạng thái: CHƯA CHỐT, chưa gắn demo. Kênh tin hai chiều: `ban_giao/kenh/`.
+
+## 2026-12-05 23:55 (UTC+7) — Vòng 2 nghiên cứu (file 16)
+- Order-flow SI/CL/MNQ→CFD: không có ứng viên, chỉ đưa vào danh sách theo dõi. Không có dữ liệu NKD/FDAX, và JP225/DE30 không có trên cent nên bỏ.
+- CPI/NFP: không có gì.
+- VVIX cao → mua USTEC 1 ngày: OOS +3.931, PF 21. MT5 US500 +905 (10 lệnh). Cần feed VVIX trên VPS, chưa triển khai. Magic dự kiến 20261232.
+- Chi phí Exness thật (9a6db0cf) đã áp. IBS US500 h3≈h5. IBS vàng giữ h3. Chi tiết: [16_ORDERFLOW_MO_RONG.md](16_ORDERFLOW_MO_RONG.md).
