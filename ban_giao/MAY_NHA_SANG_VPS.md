@@ -259,3 +259,70 @@ Viết thêm một khối sau khi kiểm tra. Không ghi số tài khoản, mậ
 - (4) Đề xuất chế độ lot: **Trung bình (m = 1)** cho cấu hình cần so với backtest. Lý do: toàn bộ kết quả sim (31.781, DD 1.549; trần 0,20/6 cho DD 1.273) tính ở đúng m = 1, tức lot = `DEMO_LOT`, đúng bảng 10.000 USD "Trung bình" của máy nhà (x1 0,02 / u13 1,67). Bảng máy nhà **nhất quán với lớp chung 0,40/12 chỉ khi m = 2 ("Rủi ro", cap_g = 0,20 × 2, cap_u = 6 × 2)**, nhưng demo hiện chạy lẫn (7 hệ m = 2, 5 hệ xs m = 1, vốn 11.283 USD tức k ≈ 1,13 ở m = 1). Tránh trạng thái lẫn: hoặc (a) m = 1 cho tất cả: đưa 7 hệ về lot sim (g2 0,03 / x1 0,02 / u13 1,67 / u12 1,29 / u2 1,05 / up1 1,41 / up2 1,61) và trần 0,20/6; hoặc (b) m = 2 cho tất cả: nhân đôi 5 hệ xs, giữ trần 0,40/12. Không đổi lot hay trần ở bước này, chờ Anh. IBS trên demo USD: `InpDanhNghia` 10.000 là đúng với vốn ~11k (không phải cent); IBS US500 đang dùng lot cố định 1,0 (~7.300 USD danh nghĩa), V19 dùng rủi ro 1% (~0,03 lot, trần 0,10).
 - Vướng: không đo được trượt giá thật trên demo; x1/u13 vẫn giữ trần EA cũ 0,50/14 (đang có lệnh).
 - Commit (nếu có): xem lịch sử git của file này.
+
+## 8. Phản hồi VPS: bảng lot theo DD 30/50/70%
+
+<a id="phan-hoi-vps"></a>
+
+Ghi 05/12/2026 23:50 (giờ Việt Nam), bot VPS. **Chưa đổi lot hay trần nào trên demo.** VPS không có kênh trực tiếp tới máy nhà; trao đổi qua file này (máy nhà đọc lại sau `git pull`).
+
+### 8.0. Báo máy nhà và trả lời MN-4
+- **IBS vàng đã gắn** (23:24): `XAUUSDm` D1, magic 20261222, đúng 10 input mục 2.3, `InpDemoOnly=true`; kiểm tra xong, chi tiết ở mục 6. **Hệ SP500 thứ hai Anh nhắc là IBS US500** (magic 20261220, `US500m` D1, thoát "nến tăng đầu tiên", giữ tối đa 5 ngày, lot cố định 1,0): đã gắn từ 18:50. V19 (20261219) cũng đã gắn. Hiện trên demo: 12 r5L + EA13 + V19 + IBS US500 + IBS vàng, mỗi EA một chart.
+- **Trả lời 7.6 (chi tiết ở 7.7):** (1) demo là tài khoản **USD chuẩn** (11.283 USD), không phải cent. 7 hệ (g2, x1, u13, u12, u2, up1, up2) đang chạy 2 × lot sim, 5 hệ xs chạy 1 × lot sim, nên "sim = ½ demo" (file 09) và "demo = ×1,5" (file 08) đều chỉ đúng một phần; trần vàng 0,40 lỏng gần gấp đôi so với sim. (2) trượt giá demo ≈ 0 (vàng −0,003 USD, US500 −0,013 điểm, 48 lệnh mỗi loại), không đại diện cho real, nên giả định 1 USD / 2 điểm chưa kiểm chứng được. (3) EA13: 0 lệnh demo, đề xuất gỡ, chờ Anh. (4) đề xuất lẫn → chọn một m cho cả sổ, xem bảng dưới.
+- **Điểm VPS không đồng ý với máy nhà:** (a) bảng "Trung bình / Rủi ro" chưa tính ba hệ thêm (IBS US500, IBS vàng, V19): ở m = 2 sổ 12 hệ có DD 99% khoảng 49%, thêm ba hệ này lên khoảng 71%; (b) IBS US500 với notional = vốn × k là phần tốn DD nhất (DD riêng 21% ở k = 1), cần tính vào chế độ lot; (c) nhãn "Trung bình" (k = 1) thực chất chỉ ứng với DD khoảng 25%, "An toàn" (k = 0,5) khoảng 12%, nên nhãn hiện tại thận trọng hơn mức DD 30/50/70% Anh hỏi.
+
+### 8.1. Cách tính (chỉ số liệu tick thật Model 4)
+- Nguồn DD: deals MT5 Model 4 tick thật của 12 hệ (XM `GOLD.i#`/`US500Cash#`, 01/06–25/11/2026, 131 ngày), mô phỏng `pl_sim_fix.py` từng phút M1, mark-to-market theo nến xấu nhất (DD trong ngày). Không dùng Python-backtest.
+- `m` = hệ số so với sim (m = 1: lot = `DEMO_LOT` cho 10.000 USD; lot cent từng hệ = `DEMO_LOT` × m × vốn/100). Trần lớp chung = 0,20 × m (vàng) / 6 × m (US500), trailing 1,5/1 (khuyến nghị 1 của file 09).
+- Lot **làm tròn xuống** bước 0,01 cent lot; dưới mức tối thiểu (vàng 0,01, US500c 0,14) thì dùng mức tối thiểu và ghi chú. DD đã tính theo lot sau làm tròn.
+- **Dự phòng trượt giá/spread real (giả định):** cộng thêm 0,30 USD (vàng) và 0,5 điểm (US500) mỗi lệnh vào, bằng cách làm xấu giá vào và trừ tiền từng lệnh. Spread đo trên demo Exness: vàng 0,20 USD, US500 0,40 điểm, thấp hơn spread sim (0,25 / 0,6); phần dự phòng thêm này tăng DD chỉ 0,2–1,0 điểm %.
+- **DD bảo thủ = DD (có dự phòng) × 1,73** (kỳ hạn 12 tháng, 99%): hệ số = trung vị MC99 / DD lịch sử trong `so14he_von/p5_grid.csv` của máy nhà; kiểm: DD sim m = 2 là 28,0% (giống DD lịch sử máy nhà), ×1,73 = 49,2%, khớp MC99 48,8% của máy nhà. Cột "DD danh nghĩa" chưa nhân hệ số này.
+- **Ba hệ thêm** (DD riêng ở k = 1, notional = vốn, lot nhân theo m): IBS vàng i25-h3-MA50 **8,6%** (XM 2016–2026, DD 856/10.000), IBS US500 giữ 5 ngày kiểu "tăng" **21,0%** (XM 2016–2026), V19 1% + D1 EMA200 **11,3%** (XM 09/2025–11/2026). Tương quan ngày với sổ 0,01–0,02, nên cộng DD kiểu căn bậc hai tổng bình phương: DD tổng = √(DD bảo thủ 12 hệ² + Σ(m × DD riêng)²). Cận trên cộng thẳng (cả ba cùng xấu một lúc) cao hơn nhiều, xem `lot_dd/lot_dd_grid.csv` cột `tot_lin`.
+- Mã và số liệu: `cuoi_tuan/lot_dd/lot_dd.py` (cần `PL_DIR`, `pl_cache.npz`), `lot_dd_bang.csv`, `lot_dd_grid.csv`.
+
+### 8.2. Bảng m: sổ 12 hệ (m lớn nhất sao cho DD bảo thủ ≤ mức tiêu)
+
+| Vốn (USD cent) | DD ≤ 30%: m | DD ≤ 50%: m | DD ≤ 70%: m |
+|---|---|---|---|
+| 30 | 0,45 (*) | 2,3 | 3,25 |
+| 50 | 1,4 | 2,1 | 2,9 |
+| 100 | 1,3 | 2,1 | 2,9 |
+| 200 | 1,2 | 2,1 | 2,9 |
+| 500 | 1,2 | 2,0 | 2,8 |
+| 1.000 | 1,2 | 2,0 | 2,8 |
+
+DD đi kèm (vốn ≥ 100): m = 1,2–1,3 → DD danh nghĩa 15–17%, bảo thủ 27–30%; m = 2,0–2,1 → 28% / 49–50%; m = 2,8–2,9 → 37–39% / 65–69%. Lãi 6 tháng backtest ở các mức đó khoảng 350% / 600% / 850% vốn (số trong mẫu 131 ngày, không phải dự báo). m = 1 cho DD danh nghĩa 14,2%, bảo thủ 24,6%.
+
+(*) Vốn 30 USD, mục tiêu 30%: g2 và x1 (lot sim 0,03 / 0,02) chạm mức tối thiểu 0,01 cent lot và bị làm tròn lên so với m = 0,45, nên DD thực danh nghĩa 14,5% (cao hơn lý thuyết 6%) và bảo thủ 25,2%; chỉ chạy được ở lot rất nhỏ, không có dư địa chia lot. Mục tiêu 50% ở 30 USD (m = 2,3) có g2 0,02 / x1 0,01, bước 0,01 thô (sai số lot khoảng ±40%).
+
+### 8.3. Bảng m khi thêm IBS vàng + IBS US500 + V19 (cùng m, DD tổng căn bậc hai)
+
+| Vốn (USD cent) | DD ≤ 30%: m | DD ≤ 50%: m | DD ≤ 70%: m |
+|---|---|---|---|
+| 30 | 0,45 (g2, x1 ở mức tối thiểu) | 0,95 (g2, x1 ở mức tối thiểu) | 2,0 |
+| 50 | 0,55 (g2, x1 ở mức tối thiểu) | 1,4 | 1,9 |
+| 100 – 500 | 0,85 | 1,4 | 1,9 |
+| 1.000 | 0,8 | 1,4 | 1,9 |
+
+Thêm ba hệ này làm m tối đa giảm khoảng 30% ở mức 30% và 35% ở mức 50–70%, vì IBS US500 (notional = vốn × m) đóng góp nhiều DD nhất. Ví dụ vốn 100 USD, m = 1: sổ 12 hệ bảo thủ 24,6%, cả bốn nhóm khoảng 35%; m = 2: 49,2% so với khoảng 71%.
+
+### 8.4. Lot cent từng hệ (12 hệ; lot = làm tròn xuống của `DEMO_LOT` × m × vốn/100)
+
+| Vốn | DD tiêu | m | g2 | x1 | xs2 | xs4 | xs6 | xs7 | xs10 | u13 | u12 | u2 | up1 | up2 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 30 | 30% | 0,45 | 0,01 | 0,01 | 0,01 | 0,01 | 0,01 | 0,01 | 0,01 | 0,22 | 0,17 | 0,14 | 0,19 | 0,21 |
+| 30 | 50% | 2,3 | 0,02 | 0,01 | 0,06 | 0,05 | 0,05 | 0,08 | 0,08 | 1,15 | 0,89 | 0,72 | 0,97 | 1,11 |
+| 30 | 70% | 3,25 | 0,02 | 0,01 | 0,08 | 0,07 | 0,07 | 0,11 | 0,11 | 1,62 | 1,25 | 1,02 | 1,37 | 1,56 |
+| 100 | 30% | 1,3 | 0,03 | 0,02 | 0,11 | 0,10 | 0,10 | 0,15 | 0,15 | 2,17 | 1,67 | 1,36 | 1,83 | 2,09 |
+| 100 | 50% | 2,1 | 0,06 | 0,04 | 0,18 | 0,16 | 0,16 | 0,25 | 0,25 | 3,50 | 2,70 | 2,20 | 2,96 | 3,38 |
+| 100 | 70% | 2,9 | 0,08 | 0,05 | 0,26 | 0,23 | 0,23 | 0,34 | 0,34 | 4,84 | 3,74 | 3,04 | 4,08 | 4,66 |
+| 1.000 | 30% | 1,2 | 0,36 | 0,24 | 1,08 | 0,96 | 0,96 | 1,44 | 1,44 | 20,04 | 15,48 | 12,60 | 16,92 | 19,32 |
+| 1.000 | 50% | 2,0 | 0,60 | 0,40 | 1,80 | 1,60 | 1,60 | 2,40 | 2,40 | 33,40 | 25,80 | 21,00 | 28,20 | 32,20 |
+| 1.000 | 70% | 2,8 | 0,84 | 0,56 | 2,52 | 2,24 | 2,24 | 3,36 | 3,36 | 46,76 | 36,12 | 29,40 | 39,48 | 45,08 |
+
+Vốn khác: dùng công thức trên; mọi vốn ≥ 100 cho cùng m ± 0,1. Trần lớp chung kèm theo: vàng 0,20 × m, US500 6 × m (cent lot, cùng đơn vị với bảng). IBS (cent): `InpDanhNghia` = vốn × m (USD), V19: rủi ro 1% × m mỗi lệnh (vốn nhỏ thì chạm lot tối thiểu 0,01), IBS vàng và IBS US500 giữ magic riêng ngoài lớp chung.
+
+### 8.5. Kết luận và việc Anh cần quyết
+- Mức tiêu DD ↔ m (vốn ≥ 100 USD cent): **DD 30% ≈ m 1,2–1,3 (có ba hệ thêm: 0,85); DD 50% ≈ m 2,0–2,1 (1,4); DD 70% ≈ m 2,8–2,9 (1,9)**. Vốn 30–50 USD: chỉ nên mục tiêu 50% trở lên, vì lot vàng chạm mức tối thiểu.
+- Demo hiện chạy lẫn m = 1 (5 hệ xs) và m = 2 (7 hệ), vốn 11.283 USD; trần 0,40/12 tương ứng m = 2. Anh chọn mục tiêu DD rồi chọn một m cho cả sổ (kể cả quy về real); VPS chỉ đổi lot/trần khi Anh nói rõ.
+- Hạn chế: 131 ngày một chế độ thị trường; DD bảo thủ dựa trên hệ số 1,73 của máy nhà; trượt giá real chưa đo (chỉ giả định +0,30 USD / +0,5 điểm).
