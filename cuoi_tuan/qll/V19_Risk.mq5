@@ -7,7 +7,7 @@
 //|  - Loc EMA (0 = tat): mua khi close H1 > EMA, ban khi < EMA      |
 //|  - SL/TP = k * ATR14 Wilder cua nen tin hieu                     |
 //+------------------------------------------------------------------+
-#property version "1.01"
+#property version "1.02"
 #include <Trade/Trade.mqh>
 input long   InpMagic   = 20261217;
 input int    InpMode    = 0;     // 0 Donchian, 1 Fractal
@@ -19,8 +19,9 @@ input double InpLot     = 0.05;  // lot co dinh (InpRiskPct = 0)
 input double InpRiskPct = 0.0;   // >0: lot = balance*risk%/(SL*100)
 input int    InpD1Ema   = 0;     // loc D1 EMA (0 = tat): mua khi close D1 hom qua > EMA D1, ban khi <
 input double InpMaxLot  = 5.0;   // tran lot
+input bool   InpDemoOnly = true; // true: OnInit tu choi neu khong phai tai khoan DEMO
 CTrade tr; datetime lastH1=0; int hEma=INVALID_HANDLE, hD1=INVALID_HANDLE;
-int OnInit(){ tr.SetExpertMagicNumber(InpMagic); if(InpEma>0) hEma=iMA(_Symbol,PERIOD_H1,InpEma,0,MODE_EMA,PRICE_CLOSE); if(InpD1Ema>0) hD1=iMA(_Symbol,PERIOD_D1,InpD1Ema,0,MODE_EMA,PRICE_CLOSE); return INIT_SUCCEEDED; }
+int OnInit(){ if(InpDemoOnly && AccountInfoInteger(ACCOUNT_TRADE_MODE)!=ACCOUNT_TRADE_MODE_DEMO){ Print("V19_Risk: TU CHOI - khong phai tai khoan demo"); return INIT_FAILED; } tr.SetExpertMagicNumber(InpMagic); tr.SetTypeFillingBySymbol(_Symbol); if(InpEma>0) hEma=iMA(_Symbol,PERIOD_H1,InpEma,0,MODE_EMA,PRICE_CLOSE); if(InpD1Ema>0) hD1=iMA(_Symbol,PERIOD_D1,InpD1Ema,0,MODE_EMA,PRICE_CLOSE); return INIT_SUCCEEDED; }
 bool HasPos(){ for(int i=PositionsTotal()-1;i>=0;i--){ ulong t=PositionGetTicket(i); if(PositionGetInteger(POSITION_MAGIC)==InpMagic && PositionGetString(POSITION_SYMBOL)==_Symbol) return true; } return false; }
 double AtrW(int shift){ int n=14, L=400; MqlRates r[]; ArraySetAsSeries(r,false); if(CopyRates(_Symbol,PERIOD_H1,shift,L+1,r)<L+1) return 0;
    double a=0; for(int i=1;i<=L;i++){ double trv=MathMax(r[i].high-r[i].low,MathMax(MathAbs(r[i].high-r[i-1].close),MathAbs(r[i].low-r[i-1].close))); a = (i==1)? trv : a+(trv-a)/n; } return a; }

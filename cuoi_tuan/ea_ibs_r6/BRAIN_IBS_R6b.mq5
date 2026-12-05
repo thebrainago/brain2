@@ -5,7 +5,7 @@
 //| Chi chay Strategy Tester / DEMO. Khong dung tai khoan that.      |
 //+------------------------------------------------------------------+
 #property copyright "brain2"
-#property version   "1.01"
+#property version   "1.02"
 #property strict
 #include <Trade\Trade.mqh>
 
@@ -17,6 +17,7 @@ input int    InpExitMode    = 0;        // 0: thoat khi dong cua > dinh hom truo
 input double InpDanhNghia   = 10000.0;  // gia tri danh nghia moi lenh (USD), lot = DanhNghia / (gia * contract)
 input double InpLotCoDinh   = 0.0;      // >0: dung lot co dinh thay cho danh nghia
 input long   InpMagic       = 20261205; // magic
+input bool   InpDemoOnly    = true;     // true: OnInit tu choi neu khong phai tai khoan DEMO
 input int    InpDeviation   = 50;       // truot toi da (diem)
 
 CTrade   trade;
@@ -26,6 +27,7 @@ int      g_barsHeld = 0;
 
 int OnInit()
 {
+   if(InpDemoOnly && AccountInfoInteger(ACCOUNT_TRADE_MODE) != ACCOUNT_TRADE_MODE_DEMO){ Print("BRAIN_IBS_R6b: TU CHOI - khong phai tai khoan demo"); return INIT_FAILED; }
    trade.SetExpertMagicNumber(InpMagic);
    trade.SetDeviationInPoints(InpDeviation);
    trade.SetTypeFillingBySymbol(_Symbol);

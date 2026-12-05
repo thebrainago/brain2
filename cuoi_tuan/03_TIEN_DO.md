@@ -70,3 +70,17 @@ Chi tiết ở `05_EA13_SP500.md`, mã `ea13/EA13_v2_US500.mq5`. Tick thật `US
 - Đã quét chia lot, trần/trailing (100 bộ), dừng equity, tập con, tăng lot. Chọn trên IS, báo OOS: `09_QUAN_LY_VON_12HE.md`, script `quan_ly_von/qlv_sweep.py`.
 - Kết quả: trần 0,20/6 + trailing 1,5/1, OOS ND 11,1, DD 1.401, so với lớp đang chạy 9,9 / 1.549. Tập con và chia lot lệch đều overfit.
 - Chưa áp lên demo, chờ Anh. Việc còn lại xem cuối file 09.
+
+## Triển khai demo 05/12/2026 ~18:50 (giờ Việt Nam): V19, IBS R6b, lớp chung mới (Anh duyệt "Duyệt hết")
+Terminal demo `C:\Program Files\MetaTrader 5` (Exness-MT5Trial7, trade_mode DEMO, không phải tài khoản real) khởi động lại **một lần** bằng `restart_demo.ps1`. Terminal real, Edge, Grok Bot, Fxaurum không đụng. Không Strategy Tester trên VPS, không gửi Telegram.
+- **V19_Risk v1.02** (`qll/V19_Risk.mq5`, thêm `InpDemoOnly`, `SetTypeFillingBySymbol`): chart `XAUUSDm` H1, magic 20261219, `InpRiskPct=1.0`, `InpD1Ema=200`, `InpMaxLot=0.10`, SL 1,5 / TP 3 ATR, Donchian 55, `InpEma=0`, `InpDemoOnly=true`. Template `Files\he2911\v19.tpl` (bản mẫu `deploy_dh/v19.tpl`).
+- **BRAIN_IBS_R6b v1.02** (`ea_ibs_r6/BRAIN_IBS_R6b.mq5`, thêm `InpDemoOnly`): chart `US500m` D1, magic 20261220, `InpExitMode=1` (thoát khi đóng cửa > đóng cửa hôm trước), `InpMaxHold=5`, `InpIbsMax=0.2`, MA200 tắt, lot cố định `InpLotCoDinh=1.0` (khoảng 7.500 USD danh nghĩa, nhỏ hơn nhiều so với 10.000/giá của test). Template `ibs.tpl`.
+- Cả hai magic nằm ngoài dải lớp chung 2026112901..99 nên lớp chung không đếm, không trailing, không đóng chúng. Gắn bằng `HE2911_Launcher` (hàm `AttachGeneric`, idempotent). Biên dịch 0 lỗi, 0 cảnh báo.
+- **Lớp chung mới** (khuyến nghị 1 của `09_QUAN_LY_VON_12HE.md`): trần demo vàng 0,40 / US500 12, trailing arm 1,5 ATR / giveback 1 ATR. Sửa `he_config.json` (layer) và thêm `InpTranLotVang=0.40`, `InpTranLotSpx=12.0` vào 12 template r5L và `he_lots.py` (để template sinh lại vẫn giữ). Không áp top-5 ×1,25 (chờ 2 tuần).
+- Áp template r5L bằng `reapply.flag`: **10/12** chart nhận trần mới (g2, xs2, xs4, xs6, xs7, xs10, u12, u2, up1, up2). **x1 và u13 đang có lệnh mở nên launcher bỏ qua**, chúng giữ trần EA 0,50/14 cho đến khi hết lệnh. Việc cần làm sau: khi x1 và u13 không còn lệnh, tạo `MQL5\Files\he2911\reapply.flag` rồi chạy `restart_demo.ps1` (hoặc chạy lại script launcher).
+- **Chưa có hiệu lực: phần Python của lớp chung.** `he_run.py` chỉ đọc `he_config.json` khi khởi động, nên `cap_block` (không ghi rổ mới) và trailing vẫn dùng 0,50/14 và arm 2 (log `LAYER` 18:52 còn ghi 0,50/14,00) cho đến khi he_run được khởi động lại. Chưa làm vì cần Anh đồng ý khởi động lại he_run.
+- Kiểm sau khởi động: login demo `434592421` (không phải 263646760), trade_mode DEMO; journal: V19_Risk x1, BRAIN_IBS_R6b x1, EA13_v2 x1 chart, r5L nạp lại 12 + 10 gắn lại, không có "TU CHOI". 5 ticket u13/x1 giữ nguyên (u13: 3 lệnh US500m, x1: 2 lệnh XAUUSDm). he_run vẫn chạy (cùng pid).
+- Hoàn lại (tất cả sao lưu `*.bak_20261205_dh` cạnh file gốc: `he_config.json`, `he_lots.py`, 12 `*.tpl` r5L, `HE2911_Launcher.mq5/.ex5`):
+  1. V19/IBS: đóng hai chart đó trong terminal demo (hoặc xóa `v19.tpl`, `ibs.tpl` để launcher không gắn lại). Lệnh magic 20261219 / 20261220 nếu có thì đóng tay.
+  2. Lớp chung: chép `.bak_20261205_dh` đè `he_config.json`, `he_lots.py`, 12 template r5L; rồi tạo `reapply.flag` và chạy `restart_demo.ps1`.
+  3. Launcher: chép `HE2911_Launcher.mq5.bak_20261205_dh` / `.ex5.bak_20261205_dh` (thư mục `MQL5\Scripts\he2911` của terminal demo) về lại.
