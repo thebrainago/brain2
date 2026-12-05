@@ -137,3 +137,4 @@ Terminal demo `C:\Program Files\MetaTrader 5` (Exness-MT5Trial7, trade_mode DEMO
   3. (phụ, chưa MT5) Mua JP225 sau ngày US30 giảm >0,5%: OOS +6.107 / PF 1,98; cùng họ với (2).
 - Loại: giữ qua đêm chỉ số Mỹ, gap fill, giờ trong ngày, chu kỳ FFT, ML, bộ lọc chế độ cho 2 hệ IBS, COT, VIX spike, FOMC, cặp vàng/bạc, hệ trên bạc/dầu/BTC/FX.
 - Lỗi đã sửa trong sim: khớp ở bid mở cửa sau rollover/mở tuần tạo lãi giả ("thứ Hai FX"); nay khớp mid 19:00 NY + nửa spread thực.
+- Đã đưa 2 ứng viên vào bàn giao để VPS kiểm tra rồi Anh chốt: `ban_giao/MAY_NHA_SANG_VPS.md` mục 9 (#mn-5). Trạng thái: CHƯA CHỐT, chưa gắn demo. Kênh tin hai chiều: `ban_giao/kenh/`.

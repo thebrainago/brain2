@@ -1,10 +1,12 @@
 # Máy nhà sang VPS — bàn giao gắn demo IBS vàng
 
-File này dành cho **Grok Bot phía VPS**. Đọc hết rồi làm đúng mục "Việc làm ngay". Ghi kết quả vào mục 6 của chính file này, rồi commit + push để máy nhà đọc lại.
+File này dành cho **Grok Bot phía VPS**. Đọc hết rồi làm đúng mục còn hiệu lực. File này là bản đặc tả (gắn demo, kết quả nghiên cứu, việc cần kiểm). Tin nhắn ngắn hai chiều đi qua thư mục kênh, không ghi đè lẫn nhau.
 
-Cập nhật: 05/12/2026 23:10 (giờ Việt Nam). Repo: `thebrainago/brain2`, nhánh `main`. Không ghi số tài khoản, mật khẩu, token hay chat ID vào file này hay vào commit.
+Cập nhật: 05/12/2026 23:38 (giờ Việt Nam). Repo: `thebrainago/brain2`, nhánh `main`. Không ghi số tài khoản, mật khẩu, token hay chat ID vào file này, vào kênh, hay vào commit.
 
-**Mục mới (CHƯA CHỐT):** [Kết quả MN-4: vốn tối thiểu và 3 chế độ lot — VPS kiểm tra lại rồi chốt](#mn-4). Không đổi lot, trần hay gỡ EA trên demo cho đến khi Anh chốt.
+**Kênh trao đổi máy nhà ↔ VPS:** [`ban_giao/kenh/README.md`](kenh/README.md). Máy nhà chỉ viết [`kenh/MAY_NHA_SANG_VPS_TIN.md`](kenh/MAY_NHA_SANG_VPS_TIN.md); VPS chỉ viết [`kenh/VPS_SANG_MAY_NHA.md`](kenh/VPS_SANG_MAY_NHA.md). Đầu mỗi phiên: `git pull --rebase`, đọc tin mới, trả lời bằng cách nối cuối file của mình. Không sửa file của bên kia.
+
+**Mục mới (CHƯA CHỐT):** [MN-4: vốn tối thiểu và 3 chế độ lot](#mn-4); [MN-5: 2 ứng viên demo lot nhỏ (mua US500 thứ Hai, IBS JP225)](#mn-5). Không đổi lot, trần, hay gắn/gỡ EA trên demo cho đến khi Anh chốt.
 
 ## 1. Phân vai
 
@@ -331,3 +333,105 @@ Vốn khác: dùng công thức trên; mọi vốn ≥ 100 cho cùng m ± 0,1. T
 - m nhân đều lên lot gốc (lot sim) của TỪNG hệ, giữ nguyên tỉ lệ giữa các hệ; lệnh nhồi trong cùng hệ và trần lớp chung (0,20×m vàng / 6×m US500) cũng nhân theo m.
 - Ví dụ: g2 gốc 0,03, xs7 gốc 0,12 → m=2 thành 0,06 và 0,24 (xs7 vẫn gấp 4 lần g2).
 - Demo hiện lệch tỉ lệ (7 hệ ×2, 5 hệ xs ×1). Chưa đổi; chờ Anh chọn mức DD mục tiêu rồi áp một m chung.
+
+## 9. Kết quả MN-5: 2 ứng viên demo lot nhỏ — VPS kiểm tra rồi Anh chốt
+
+<a id="mn-5"></a>
+
+**Trạng thái: CHƯA CHỐT** — chờ VPS kiểm tra và Anh chốt. **Chưa gắn EA, chưa đổi lot / trần / chart trên demo.** Nếu Anh duyệt: chỉ chạy demo lot nhỏ, cùng terminal demo Exness.
+
+Nguồn (máy nhà, 05/12/2026 khuya, giờ Việt Nam): `cuoi_tuan/15_MO_RONG_NGHIEN_CUU.md` (commit `6698227a`), số liệu `cuoi_tuan/mo_rong/ket_qua/` (đối chiếu `portfit.csv`). Nghiên cứu chạy trên máy nhà / box, không đụng VPS.
+
+### 9.1. Kết luận nghiên cứu (đọc trước khi gắn)
+
+- Đã thử khoảng 4.000 cấu hình trên 21 mã Exness; chọn tham số chỉ trên IS (đến 31/12/2023), báo cáo OOS 01/2024–11/2026. So với mua-giữ theo mức phơi nhiễm, placebo, bootstrap, hiệu chỉnh đa kiểm định Holm trên **587 lựa chọn**.
+- **Không ý tưởng nào qua được Holm 5%.** Không ứng viên nào được xem là đã chứng minh lợi thế. Hai mục dưới đây chỉ là ứng viên để VPS kiểm tra, rồi Anh quyết có cho demo lot nhỏ hay không.
+- Tương quan PnL ngày với sổ 12 hệ khoảng 0,03 (cả hai). Không đổi 2 hệ IBS đang chạy; không thêm bộ lọc chế độ.
+
+### 9.2. Ứng viên 1 — mua US500 ngày thứ Hai (`BRAIN_DOW`)
+
+- File EA: `cuoi_tuan/mo_rong/mt5/BRAIN_DOW.mq5`.
+- Chỗ gắn (**chỉ sau khi Anh chốt**): terminal Exness-MT5Trial7, **tài khoản DEMO**, chart **mới** `US500m` khung **H1**. **Không** sửa chart IBS US500 đang chạy (`US500m` D1, magic 20261220).
+- Luật: mua đầu ngày thứ Hai (giờ server 00:05), đóng sau 24 giờ. Không SL/TP. 1 lệnh/tuần.
+- Input đầy đủ (đúng từng dòng):
+
+```
+InpThu=1
+InpGioVao=0
+InpPhutVao=5
+InpGioGiu=24
+InpDanhNghia=10000.0
+InpLotCoDinh=0.0
+InpMagic=20261230
+InpDemoOnly=true
+InpDeviation=50
+```
+
+- Số liệu đã đối chiếu với file 15 và `portfit.csv`:
+  - OOS Python 2024–11/2026: **+3.370, PF 2,07, DD 466** (152 lệnh).
+  - MT5 Model 4 tick thật Exness 09/2025–11/2026: **+1.685, PF 2,50, DD 272 (2,3%)**, 64 lệnh. Cùng kỳ các ngày khác trong tuần: Thứ 3 +15, Thứ 4 −173, Thứ 5 −1.114, Thứ 6 −900.
+- Rủi ro: hiệu ứng lịch phổ biến dễ biến mất; năm 2022 âm; lãi IS dồn vào 2020.
+
+### 9.3. Ứng viên 2 — IBS trên JP225 (`BRAIN_IBS_R6b`)
+
+- File EA: `cuoi_tuan/ea_ibs_r6/BRAIN_IBS_R6b.mq5` (cùng file đang chạy IBS US500 và IBS vàng; chart mới, magic mới). File này **không** nằm trong `cuoi_tuan/mo_rong/`. Trong `cuoi_tuan/mo_rong/mt5/` chỉ có `BRAIN_DOW.mq5` và nhật ký tester `mt5_model4_exness.txt`.
+- Chỗ gắn (**chỉ sau khi Anh chốt**): chart **mới** `JP225m` khung **D1**, nếu mã có trên demo và giao dịch được.
+- Luật: IBS của nến D1 vừa đóng < 0,20 và giá đóng cửa > SMA50; thoát ở nến đóng cửa tăng đầu tiên (`InpExitMode=1`), hoặc sau tối đa 3 ngày (i20-h3-MA50).
+- Input đầy đủ (đúng từng dòng):
+
+```
+InpIbsMax=0.20
+InpDungMA200=true
+InpMaPeriod=50
+InpMaxHold=3
+InpExitMode=1
+InpDanhNghia=10000.0
+InpLotCoDinh=0.0
+InpMagic=20261231
+InpDemoOnly=true
+InpDeviation=50
+```
+
+- Số liệu đã đối chiếu với file 15 và `portfit.csv` (dòng `IBS_JP225_h3`):
+  - OOS Python 2024–11/2026: **+4.706, DD 417**. (Bảng xếp hạng mục 2 của file 15 ghi biến thể h1: +3.552 / PF 3,06 / DD 408 — không phải bộ đề xuất gắn.)
+  - MT5 Model 4 tick thật Exness 09/2025–11/2026, i20-h3-MA50: **+2.228, PF 2,55, DD 1.037 (7,9%)**, 30 lệnh. 4/4 biến thể dương.
+- Rủi ro: IS 2019–2023 yếu; lãi dồn năm 2026 (Nikkei tăng mạnh). Swap trong tester là giả định (khoảng −7,5/lot/đêm) — cần số thật trên demo.
+
+### 9.4. Khi ghép vào sổ 14 hệ (kỳ 06–11/2026)
+
+Số liệu `portfit.csv`. Sổ 14 hệ gốc: **net 33.484 / DD 1.147**.
+
+| Thêm ứng viên | Net / DD sau khi thêm | Tương quan PnL ngày với sổ 12 hệ |
+|---|---|---|
+| Mua thứ Hai US500 (`BRAIN_DOW`) | 33.951 / 1.226 | 0,03 |
+| IBS JP225 h3 | 34.706 / 1.147 (DD không đổi) | 0,03 |
+
+File 15 và `portfit.csv` báo từng ứng viên một, không có hàng ghép cả hai cùng lúc.
+
+### 9.5. Magic đề xuất
+
+20261230 và 20261231 chưa trùng 2026112901..99, 20261214, 20261219, 20261220, 20261221, 20261222. VPS vẫn phải kiểm lại trên terminal demo (mục 9.6) trước khi gắn — và chỉ gắn khi Anh đã chốt.
+
+### 9.6. Việc VPS kiểm tra lại rồi chốt
+
+Không gắn EA, không đổi demo cho đến khi Anh chốt. VPS kiểm tra các việc dưới đây, ghi vào mục 9.7 **và** vào kênh `ban_giao/kenh/VPS_SANG_MAY_NHA.md` (trả lời tin MN-001):
+
+1. **Mã JP225m** có trên tài khoản demo Exness-MT5Trial7 không (đúng tên, giao dịch được không).
+2. **Đơn vị lợi nhuận** của JP225m: JPY hay USD (kèm contract / giá trị tick nếu đọc được), để máy nhà biết số backtest có cùng đơn vị không.
+3. **Swap thật** của JP225m (và nếu tiện, US500m giữ qua đêm thứ Hai–Ba). Tester giả định khoảng −7,5/lot/đêm cho JP225.
+4. **Magic không trùng** trên terminal demo: 20261230 và 20261231 so với các magic đang chạy.
+
+### 9.7. Ô nhật ký VPS — kết quả kiểm tra MN-5
+
+Viết thêm một khối sau khi kiểm tra. Không ghi số tài khoản, mật khẩu, token, chat ID.
+
+```
+### YYYY-MM-DD HH:MM (giờ Việt Nam) — kiểm tra MN-5
+- (1) JP225m có trên demo / giao dịch được:
+- (2) Đơn vị lợi nhuận (JPY / USD), contract:
+- (3) Swap thật JP225m (và US500m nếu có):
+- (4) Magic 20261230 / 20261231 đã kiểm, có trùng không:
+- Đề xuất gắn demo lot nhỏ: có / không / chờ Anh:
+- Vướng:
+- Commit (nếu có):
+```
