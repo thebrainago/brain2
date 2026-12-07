@@ -1,2 +1,0 @@
-﻿2026-12-01 09:00:33 start out=C:\GrokWork\macro_filter
-2026-12-01 09:00:37 ok as_of=2026-11-30 gold=1 spx_w=-1 flags={'gvz_ge_25': True, 'vix_ge_20': True, 'vix_backwardation': True, 'gex_negative': False} stale=False

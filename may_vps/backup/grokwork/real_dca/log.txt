@@ -1,0 +1,18 @@
+12-03 20:12:58 start dry=True
+12-03 20:12:58 end
+12-03 20:13:09 start dry=False
+12-03 21:15:09 BUY OK A ask 3743.07 sl 3722.0 ticket 2395766239
+12-03 23:01:50 cap reached
+12-03 23:01:50 end
+12-03 23:28:41 start v2 cap 0.25
+12-03 23:50:01 BUY OK PB ask 3743.213 sl 3722.0 ticket 2396882578
+12-04 00:35:02 BUY OK PB ask 3746.144 sl 3722.0 ticket 2397056478
+12-04 01:25:02 BUY OK PB ask 3745.223 sl 3722.0 ticket 2397235805
+12-04 09:09:45 end
+12-04 09:10:08 start v3 noSL cap 0.25
+12-04 11:50:29 equity guard
+12-04 11:50:29 end
+12-04 13:07:59 start v4 noSL cap 0.25
+12-04 15:05:08 BUY OK PB2 ask 3636.235 sl 0.0 ticket 2400664709
+12-04 15:35:08 BUY OK PB2 ask 3648.948 sl 0.0 ticket 2400830683
+12-05 00:46:35 end

@@ -1,0 +1,73 @@
+{
+    "updated_local":  "2026-12-03 18:16:05",
+    "tz":  "UTC+7",
+    "price_units":  "GC futures",
+    "open":  0,
+    "trades":  {
+                   "id":  "20261203171458_long_C_BREAKOUT",
+                   "alert_type":  "C_BREAKOUT",
+                   "dir":  "long",
+                   "sg":  1,
+                   "entry_t":  37407,
+                   "sl_t":  37257,
+                   "tp_t":  37707,
+                   "risk_t":  150,
+                   "ref_t":  36910,
+                   "entry_us":  4005454498585358,
+                   "entry_local":  "2026-12-03 17:14:58",
+                   "levels":  "IB_LONDON_H",
+                   "status":  "CLOSED",
+                   "last_us":  4005458160431879,
+                   "last_t":  37708,
+                   "mfe_t":  301,
+                   "mae_t":  13,
+                   "keys":  [
+                                "big",
+                                "be",
+                                "delta"
+                            ],
+                   "big_against":  [
+                                       4005456989019012,
+                                       4005457058290141,
+                                       4005457477730886,
+                                       4005457508717222
+                                   ],
+                   "last_nf_us":  4005457498538345,
+                   "pending":  {
+
+                               },
+                   "events":  [
+                                  [
+                                      "2026-12-03 17:18:50",
+                                      "WARN",
+                                      7.7
+                                  ],
+                                  [
+                                      "2026-12-03 17:50:24",
+                                      "BE",
+                                      15.0
+                                  ],
+                                  [
+                                      "2026-12-03 18:04:58",
+                                      "WARN",
+                                      17.6
+                                  ],
+                                  [
+                                      "2026-12-03 18:16:00",
+                                      "TP",
+                                      30.1
+                                  ]
+                              ],
+                   "result":  "TP",
+                   "closed_local":  "2026-12-03 18:16:00",
+                   "signals":  "STACKED_IMB_BUY 3 levels 3745.4-3745.6",
+                   "score":  0,
+                   "parent":  null,
+                   "children":  {
+
+                                },
+                   "dup_keys":  {
+
+                                }
+               }
+}

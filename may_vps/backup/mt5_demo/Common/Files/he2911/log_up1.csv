@@ -3,3 +3,52 @@ thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
 thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
 2026.12.01 02:20;US500m;tong_ket;0;0;0;0;0;0;0;0;so_ro=0 tang_max=0 tp=0 trailing=0 khoa=0 go=0 cat_lo=0 het_gio=0 hedging=co csv=138/138 bo_tre=0 bo_co_ro=0 tach=0 loc_regime=0 loc_tin=0
 thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
+2026.12.01 15:22;US500m;vao;1.41;7369.57000;7369.17000;7369.57000;40;0.00;0.00;0.00;XL_B#0
+2026.12.01 15:26;US500m;dong_ro_mua;0;0;7377.67000;7378.07000;40;0;0;0;tp
+2026.12.01 15:26;US500m;ra;1.41;7377.67000;7377.67000;7378.07000;40;0.00;0.00;11.42;
+2026.12.01 21:00;US500m;vao;1.41;7415.08000;7414.68000;7415.08000;40;0.00;0.00;0.00;XL_B#0
+2026.12.02 13:24;US500m;dong_ro_mua;0;0;7422.97000;7423.37000;40;0;0;0;tp
+2026.12.02 13:24;US500m;ra;1.41;7422.97000;7422.97000;7423.37000;40;0.00;0.00;11.12;
+2026.12.02 15:09;US500m;vao;2.82;7419.73000;7419.73000;7420.13000;40;0.00;0.00;0.00;XL_S#0
+2026.12.02 15:16;US500m;dong_ro_ban;0;0;7411.22000;7411.62000;40;0;0;0;tp
+2026.12.02 15:16;US500m;ra;2.82;7411.62000;7411.22000;7411.62000;40;0.00;0.00;22.87;
+2026.12.02 21:01;US500m;vao;2.82;7408.23000;7408.23000;7408.63000;40;0.00;0.00;0.00;XL_S#0
+2026.12.02 21:45;US500m;dong_ro_ban;0;0;7399.28000;7399.68000;40;0;0;0;tp
+2026.12.02 21:45;US500m;ra;2.82;7399.68000;7399.28000;7399.68000;40;0.00;0.00;24.11;
+2026.12.03 08:52;US500m;vao;2.82;7389.32000;7389.32000;7389.72000;40;0.00;0.00;0.00;XL_S#0
+2026.12.03 09:24;US500m;dong_ro_ban;0;0;7380.96000;7381.36000;40;0;0;0;tp
+2026.12.03 09:24;US500m;ra;2.82;7381.36000;7380.96000;7381.36000;40;0.00;0.00;22.45;
+2026.12.03 10:00;US500m;vao;2.82;7354.48000;7354.08000;7354.48000;40;0.00;0.00;0.00;XL_B#0
+2026.12.03 10:04;US500m;dong_ro_mua;0;0;7362.57000;7362.97000;40;0;0;0;tp
+2026.12.03 10:04;US500m;ra;2.82;7362.70000;7362.57000;7362.97000;40;0.00;0.00;23.18;
+2026.12.03 11:13;US500m;vao;2.82;7359.53000;7359.13000;7359.53000;40;0.00;0.00;0.00;XL_B#0
+2026.12.03 14:37;US500m;dong_ro_mua;0;0;7367.87000;7368.27000;40;0;0;0;tp
+2026.12.03 14:37;US500m;ra;2.82;7367.87000;7367.87000;7368.27000;40;0.00;0.00;23.52;
+2026.12.04 15:10;US500m;vao;2.82;7322.97000;7322.07000;7322.47000;40;0.00;0.00;0.00;XL_B#0
+2026.12.04 15:10;US500m;dong_ro_mua;0;0;7331.12000;7331.52000;40;0;0;0;tp
+2026.12.04 15:10;US500m;ra;2.82;7331.12000;7331.12000;7331.52000;40;0.00;0.00;22.98;
+2026.12.04 16:19;US500m;vao;2.82;7329.13000;7329.13000;7329.53000;40;0.00;0.00;0.00;XL_S#0
+2026.12.04 17:35;US500m;dong_ro_ban;0;0;7320.83000;7321.23000;40;0;0;0;tp
+2026.12.04 17:35;US500m;ra;2.82;7321.23000;7320.83000;7321.23000;40;0.00;0.00;22.28;
+2026.12.04 18:38;US500m;vao;2.82;7304.87000;7304.47000;7304.87000;40;0.00;0.00;0.00;XL_B#0
+2026.12.04 19:00;US500m;vao;2.82;7304.83000;7304.58000;7304.98000;40;0.00;0.00;0.00;XL_WB
+2026.12.04 19:08;US500m;dong_ro_mua;0;0;7313.82000;7314.22000;40;0;0;0;tp
+2026.12.04 19:08;US500m;ra;2.82;7313.82000;7313.82000;7314.22000;40;0.00;0.00;25.24;
+2026.12.04 19:08;US500m;ra;2.82;7314.22000;7313.82000;7314.22000;40;0.00;0.00;-26.48;
+2026.12.04 19:08;US500m;ra;2.82;7314.22000;7313.82000;7314.22000;40;0.00;0.00;-26.48;
+2026.12.05 06:26;US500m;tong_ket;0;0;0;0;0;0;0;0;so_ro=10 tang_max=1 tp=10 trailing=0 khoa=0 go=0 cat_lo=0 het_gio=0 hedging=co csv=148/148 bo_tre=0 bo_co_ro=0 tach=0 loc_regime=0 loc_tin=0
+thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
+2026.12.05 11:50;US500m;tong_ket;0;0;0;0;0;0;0;0;so_ro=0 tang_max=0 tp=0 trailing=0 khoa=0 go=0 cat_lo=0 het_gio=0 hedging=co csv=148/148 bo_tre=0 bo_co_ro=0 tach=0 loc_regime=0 loc_tin=0
+thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
+2026.12.05 11:50;US500m;tong_ket;0;0;0;0;0;0;0;0;so_ro=0 tang_max=0 tp=0 trailing=0 khoa=0 go=0 cat_lo=0 het_gio=0 hedging=co csv=148/148 bo_tre=0 bo_co_ro=0 tach=0 loc_regime=0 loc_tin=0
+thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
+2026.12.05 16:24;US500m;tong_ket;0;0;0;0;0;0;0;0;so_ro=0 tang_max=0 tp=0 trailing=0 khoa=0 go=0 cat_lo=0 het_gio=0 hedging=co csv=148/148 bo_tre=0 bo_co_ro=0 tach=0 loc_regime=0 loc_tin=0
+thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
+2026.12.05 20:06;US500m;tong_ket;0;0;0;0;0;0;0;0;so_ro=0 tang_max=0 tp=0 trailing=0 khoa=0 go=0 cat_lo=0 het_gio=0 hedging=co csv=148/148 bo_tre=0 bo_co_ro=0 tach=0 loc_regime=0 loc_tin=0
+thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
+2026.12.05 20:10;US500m;tong_ket;0;0;0;0;0;0;0;0;so_ro=0 tang_max=0 tp=0 trailing=0 khoa=0 go=0 cat_lo=0 het_gio=0 hedging=co csv=148/148 bo_tre=0 bo_co_ro=0 tach=0 loc_regime=0 loc_tin=0
+thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
+2026.12.05 20:10;US500m;tong_ket;0;0;0;0;0;0;0;0;so_ro=0 tang_max=0 tp=0 trailing=0 khoa=0 go=0 cat_lo=0 het_gio=0 hedging=co csv=148/148 bo_tre=0 bo_co_ro=0 tach=0 loc_regime=0 loc_tin=0
+thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
+2026.12.05 20:15;US500m;tong_ket;0;0;0;0;0;0;0;0;so_ro=0 tang_max=0 tp=0 trailing=0 khoa=0 go=0 cat_lo=0 het_gio=0 hedging=co csv=148/148 bo_tre=0 bo_co_ro=0 tach=0 loc_regime=0 loc_tin=0
+thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu

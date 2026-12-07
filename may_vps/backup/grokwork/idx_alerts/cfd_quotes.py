@@ -4,7 +4,7 @@ Thay idx_mt5_quotes.py (XM) cua may nha. Ghi C:\\GrokWork\\idx_alerts\\mt5_quote
 (quotes.XAU / quotes.US500: ok, symbol, px=mid, bid, ask, t=gio tick UTC+7, ...) de alert_fmt / xm_basis / idx_basis /
 tg_sender*.ps1 doc nhu truoc, va them khoi "basis": basis = gia futures live (scid gc_feed/es_feed, hop dong active)
 - mid CFD Exness, do TUNG LAN (khong offset co dinh). Thieu / cu (>60 s) / lech gio -> ok=false, ghi "KHÔNG CÓ".
-An toan: chi gan vao C:\\Program Files\\MetaTrader 5\\terminal64.exe; tu choi neu tai khoan dang mo khong phai demo 434592421
+An toan: chi gan vao C:\\Program Files\\MetaTrader 5\\terminal64.exe; tu choi neu tai khoan dang mo khong phai demo __REDACTED_ACCOUNT__
 (trade_mode != DEMO). Khong dang nhap, khong gui lenh, khong khoi dong terminal (he_watch lo viec do). Khong doc mat khau.
 Dung: tao file STOP_CFD canh file nay.
 Binh thuong he_run.py (he_2911) goi write() moi 5 s (dung chung ket noi MT5, khong ton them RAM); chay rieng file nay chi khi he_run khong chay."""
@@ -16,11 +16,12 @@ LOG = os.path.join(HERE, "cfd_quotes.log")
 HIST = os.path.join(HERE, "cfd_basis_log.jsonl")
 STOP = os.path.join(HERE, "STOP_CFD")
 EXE = r"C:\Program Files\MetaTrader 5\terminal64.exe"
-DEMO_LOGIN = 434592421
+DEMO_LOGIN = __REDACTED__
 SYMS = {"XAU": "XAUUSDm", "US500": "US500m"}
 FUT = {"XAU": ("gc", 10.0), "US500": ("es", 100.0)}
 LIM = {"XAU": (-20.0, 80.0), "US500": (-80.0, 80.0)}    # GC/ES - CFD hop ly; ngoai khoang -> khong dung
 MAX_AGE = 60
+FUT_AGE = 150   # 04/12 Anh: bot hay bao KHONG CO gia CFD vi tick futures lech >60s; basis troi cham nen nhan 150s
 INTERVAL = 5
 EPOCH_US = 2209161600 * 1000000
 UTC7 = dt.timedelta(hours=7)
@@ -35,7 +36,12 @@ def log(m):
 def jsave(p, o):
     tmp = p + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f: json.dump(o, f, ensure_ascii=False, indent=1, default=str)
-    os.replace(tmp, p)
+    for _i in range(5):   # VPS 01/12: file dang bi doc (Windows khoa) -> thu lai, tranh PermissionError
+        try:
+            os.replace(tmp, p); break
+        except PermissionError:
+            if _i == 4: raise
+            time.sleep(0.1 * (_i + 1))
 
 def demo_running():
     try:
@@ -111,7 +117,7 @@ def build(m, err=None, writer="cfd_quotes"):
         if f is not None: b.update(fut=f[0], fut_t=f[1].strftime("%Y-%m-%d %H:%M:%S"), fut_sym=f[2])
         if q.get("ok") and f is not None:
             tq = dt.datetime.strptime(q["t"], "%Y-%m-%d %H:%M:%S")
-            if (now() - f[1]).total_seconds() <= MAX_AGE and abs((tq - f[1]).total_seconds()) <= MAX_AGE:
+            if (now() - f[1]).total_seconds() <= FUT_AGE and abs((tq - f[1]).total_seconds()) <= FUT_AGE:
                 v = round(f[0] - q["px"], 2); lo, hi = LIM[asset]
                 if lo <= v <= hi:
                     b.update(ok=True, basis=v, cfd=q["px"], t=q["t"], src="Exness %s %s" % (q["symbol"], tq.strftime("%H:%M:%S")))

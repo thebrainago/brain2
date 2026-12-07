@@ -1,22 +1,25 @@
 {
-    "held":  "SHORT",
-    "since":  1796089035.0,
+    "held":  "LONG",
+    "since":  1796632240.0,
     "cand":  null,
     "cand_start":  null,
     "cand_ok":  null,
-    "flips":  {
-
-              },
-    "last_flip":  null,
-    "last_dir":  "SHORT",
-    "n_start":  null,
+    "flips":  [
+                  1796623254.0,
+                  1796632240.0
+              ],
+    "last_flip":  1796632240.0,
+    "last_dir":  "LONG",
+    "n_start":  1796641255.0,
     "last_raw":  "SHORT",
-    "rev":  {
-
-            },
-    "day":  "2026-12-01",
-    "day_flips":  0,
+    "rev":  [
+                1796607184.0,
+                1796631340.0,
+                1796640355.0
+            ],
+    "day":  "2026-12-07",
+    "day_flips":  2,
     "neutral_reason":  null,
-    "neutral_since":  null,
+    "neutral_since":  1796292906.0,
     "ver":  2
 }

@@ -1,6 +1,6 @@
 # he_2911 — "Hệ giao dịch đã chốt 29/11/2026" (sách CÂN BẰNG) chạy tự động trên DEMO Exness (VPS)
 
-**Chỉ tài khoản DEMO** Exness Standard 434592421 (Exness-MT5Trial7), terminal `C:\Program Files\MetaTrader 5`.
+**Chỉ tài khoản DEMO** Exness Standard __REDACTED_ACCOUNT__ (Exness-MT5Trial7), terminal `C:\Program Files\MetaTrader 5`.
 Không đụng terminal `MetaTrader 5 EXNESS` (tài khoản real, chỉ theo dõi) và terminal XM. EA và launcher tự từ chối nếu tài khoản không phải demo; bộ đọc giá Python từ chối nếu login khác cấu hình.
 
 ## Luồng

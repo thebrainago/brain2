@@ -24,7 +24,7 @@ def rnd(v, step, vmin):
     return max(x, vmin), x < vmin
 
 def inputs(nm, p, lot, B, contract):
-    base = dict(InpVao=4, InpTF=1, InpN=50, InpNguongZ=2.0, InpRsiThap=30, InpRsiCao=70, InpChieuKhongTin=1, InpChoNen=30, InpLot0=lot,
+    base = dict(InpTranLotVang=CAP_XAU, InpTranLotSpx=CAP_US500, InpVao=4, InpTF=1, InpN=50, InpNguongZ=2.0, InpRsiThap=30, InpRsiCao=70, InpChieuKhongTin=1, InpChoNen=30, InpLot0=lot,
                 InpFileCsv="he2911\\%s.csv" % nm, InpCsvChung="true", InpCsvMa="", InpCsvTreGiay=120, InpXuatGia="false",
                 InpCsvLive="true", InpMotRo="true",
                 InpNhoi=1, InpBuocGia=0, InpBuocATR=0, InpGianBuoc=1.4, InpKieuLot=0, InpHeSoLot=1.5, InpMaxTang=1, InpBuocPct=0,
@@ -51,6 +51,7 @@ def tpl(sym, prm):
           "scale_fix_min_val=0.000000", "scale_fix_max=0", "scale_fix_max_val=0.000000", "expertmode=0", "fixed_height=-1", "</indicator>", "</window>", "</chart>", ""]
     return "\r\n".join(L)
 
+CAP_XAU, CAP_US500 = 0.40, 12.0
 EXPERTMODE = int(os.environ.get("HE_EXPERTMODE", "1"))
 def lot_raw(p, B, ct, mult):
     if p["asset"] == "XAU": raw = p["lot_cent"] * B / REF_USD / ct
@@ -64,6 +65,8 @@ def main():
     a = m.account_info(); B_live = float(a.balance); ti = m.terminal_info()
     if a.login != int(c["demo_login"]) or a.trade_mode != 0:
         print("TU CHOI: khong phai demo cau hinh"); sys.exit(1)
+    global CAP_XAU, CAP_US500
+    CAP_XAU = float(c["layer"]["cap_XAU"]); CAP_US500 = float(c["layer"]["cap_US500"])   # tran EA = tran lop chung (06/12/2026, m=1,9)
     mult = float(c.get("lot_mult", 1.0) or 1.0)
     B_lot = float(c["lot_ref_balance"]) if c.get("lot_ref_balance") not in (None, "") else B_live
     out = dict(balance=B_live, currency=a.currency, login=a.login, ref_usd=REF_USD, he_so=B_lot / REF_USD,
@@ -77,6 +80,8 @@ def main():
         sym = c["symbols"][p["asset"]]; si = m.symbol_info(sym); ct = si.trade_contract_size
         raw = lot_raw(p, B_lot, ct, mult)
         lot, below = rnd(raw, si.volume_step, si.volume_min)
+        ov = (c.get("lot_override") or {}).get(nm)          # lot dat truc tiep (x2, 02/12/2026): thang lot_mult
+        if ov: lot, below = rnd(float(ov), si.volume_step, si.volume_min); raw = float(ov)
         prm = inputs(nm, p, lot, B_live, ct)
         out["lots"][nm] = lot
         out["chi_tiet"][nm] = dict(symbol=sym, lot_cent=p["lot_cent"], lot_tho=round(raw, 5), lot=lot, duoi_min=below, contract=ct, step=si.volume_step, vmin=si.volume_min,

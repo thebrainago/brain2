@@ -1,0 +1,10 @@
+import MetaTrader5 as mt5
+ok=mt5.initialize(path=r"C:\Program Files\MetaTrader 5\terminal64.exe",timeout=20000)
+print("init",ok,mt5.last_error())
+a=mt5.account_info()
+print("login",a.login,"trade_mode",a.trade_mode,"(0=DEMO)","server",a.server,"balance",a.balance,"equity",a.equity,"margin_mode",a.margin_mode,"lev",a.leverage)
+t=mt5.terminal_info(); print("connected",t.connected,"trade_allowed",t.trade_allowed,"path",t.path)
+s=mt5.symbol_info("XAUUSDm"); print("XAUUSDm",s.visible,s.trade_mode,s.volume_min,s.volume_step,s.volume_max,s.trade_contract_size,s.digits,s.spread)
+print("positions",[(p.symbol,p.magic,p.volume) for p in mt5.positions_get()])
+print("magic20261214 positions",len([p for p in mt5.positions_get() if p.magic==20261214]))
+mt5.shutdown()

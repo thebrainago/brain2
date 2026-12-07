@@ -1,0 +1,96 @@
+{
+    "type":  "ib_set",
+    "day":  "2026-12-01",
+    "ib_hi":  7411.25,
+    "ib_lo":  7359.25,
+    "nbars":  21,
+    "ts_local":  "2026-12-01 22:30:05"
+}
+{
+    "type":  "ib_break",
+    "id":  "2026-12-01_up",
+    "dir":  1,
+    "ts_local":  "2026-12-01 22:56:00",
+    "fut":  7415.5,
+    "ib_hi":  7411.25,
+    "ib_lo":  7359.25,
+    "basis":  1.13,
+    "basis_real":  true,
+    "cfd_px":  7414.37
+}
+{
+    "type":  "outcome",
+    "event_id":  "2026-12-01_up",
+    "h_min":  15,
+    "ts_local":  "2026-12-01 23:11:12",
+    "fut_now":  7412.5,
+    "move_pts_dir":  -3.0
+}
+{
+    "type":  "outcome",
+    "event_id":  "2026-12-01_up",
+    "h_min":  30,
+    "ts_local":  "2026-12-01 23:26:13",
+    "fut_now":  7407.75,
+    "move_pts_dir":  -7.75
+}
+{
+    "type":  "outcome",
+    "event_id":  "2026-12-01_up",
+    "h_min":  60,
+    "ts_local":  "2026-12-01 23:56:01",
+    "fut_now":  7415.0,
+    "move_pts_dir":  -0.5
+}
+{
+    "type":  "ib_set",
+    "day":  "2026-12-02",
+    "ib_hi":  7438.25,
+    "ib_lo":  7393.0,
+    "nbars":  18,
+    "ts_local":  "2026-12-02 22:30:03"
+}
+{
+    "type":  "ib_set",
+    "day":  "2026-12-04",
+    "ib_hi":  7362.75,
+    "ib_lo":  7310.5,
+    "nbars":  14,
+    "ts_local":  "2026-12-04 22:30:02"
+}
+{
+    "type":  "ib_break",
+    "id":  "2026-12-04_down",
+    "dir":  -1,
+    "ts_local":  "2026-12-05 01:02:00",
+    "fut":  7307.5,
+    "ib_hi":  7362.75,
+    "ib_lo":  7310.5,
+    "basis":  1.52,
+    "basis_real":  true,
+    "cfd_px":  7305.98
+}
+{
+    "type":  "outcome",
+    "event_id":  "2026-12-04_down",
+    "h_min":  15,
+    "ts_local":  "2026-12-05 01:17:05",
+    "fut_now":  7306.5,
+    "move_pts_dir":  1.0
+}
+{
+    "type":  "outcome",
+    "event_id":  "2026-12-04_down",
+    "h_min":  30,
+    "ts_local":  "2026-12-05 01:32:06",
+    "fut_now":  7315.25,
+    "move_pts_dir":  -7.75
+}
+{
+    "type":  "outcome",
+    "event_id":  "2026-12-04_down",
+    "h_min":  60,
+    "ts_local":  "2026-12-05 02:02:07",
+    "fut_now":  7305.0,
+    "move_pts_dir":  2.5
+}

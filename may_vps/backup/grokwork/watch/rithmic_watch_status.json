@@ -1,0 +1,22 @@
+{
+    "t":  "2026-12-07 18:13:17",
+    "market_open":  true,
+    "problems":  {
+
+                 },
+    "actions":  {
+
+                },
+    "api_alive":  true,
+    "api_pids":  11460,
+    "sockets":  5,
+    "port9001":  true,
+    "flow_age_s":  {
+                       "GC":  0,
+                       "ES":  7
+                   },
+    "mbo_status_age_s":  29,
+    "mbo_state":  "recording",
+    "mbo_md":  true,
+    "ok":  true
+}

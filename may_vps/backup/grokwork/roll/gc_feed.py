@@ -5,7 +5,7 @@
 l=giá nếu bên bán chủ động, c=giá, nt=1, v=q, bv=q nếu bán, av=q nếu mua), giá x10. side rỗng -> quy tắc tick.
 Chỉ đọc dữ liệu (aggTrades + stream @trade). Không đặt lệnh (fxa_lib chặn place*). Local Python, 0 token.
   python gc_feed.py [--sym GCG7] [--days 4] [--once-backfill]"""
-import asyncio, json, os, struct, sys, time, msvcrt
+import asyncio, json, os, struct, sys, time, msvcrt, random
 from datetime import datetime
 sys.path.insert(0, r"C:\GrokWork\fxa"); sys.path.insert(0, r"C:\GrokWork\roll")
 from fxa_lib import connect, set_below_normal
@@ -72,6 +72,7 @@ def status(w, live):
 
 async def run(sym, days, once):
     w = Writer(sym); log("START pid=%d sym=%s file=%s last=%s" % (os.getpid(), sym, w.path, w.last_us))
+    back = 30
     while not os.path.exists(STOP):
         ws = None
         try:
@@ -83,7 +84,7 @@ async def run(sym, days, once):
             status(w, False)
             if once: return
             st = "COMEX.%s@trade" % sym; key = st.lower()
-            await g.rpc("SUBSCRIBE", [st], timeout=10); log("live subscribed " + st)
+            await g.rpc("SUBSCRIBE", [st], timeout=10); log("live subscribed " + st); back = 30
             # vá khoảng giữa backfill và subscribe
             gap_from = int(w.last_us // 1000) if w.last_us else int(time.time() * 1000)
             n2 = await backfill(g, w, gap_from, int(time.time() * 1000)); log("gap_after_sub +%d" % n2)
@@ -107,7 +108,7 @@ async def run(sym, days, once):
                 except Exception: pass
         status(w, False)
         if once: return
-        await asyncio.sleep(30)
+        await asyncio.sleep(back + random.uniform(0, 15)); back = min(back * 2, 120)
     log("STOP")
 
 def main():

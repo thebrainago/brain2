@@ -21,8 +21,10 @@ SPECS = {
     "ES": {"exch": "CME", "fut": "ESZ6", "mult": 50, "tick": 0.25, "band": 250, "max_exp": 10, "dte_win": 3},
     "NQ": {"exch": "CME", "fut": "NQZ6", "mult": 20, "tick": 0.25, "band": 600, "max_exp": 10, "dte_win": 3},
 }
+import random as _rnd
+if not os.path.exists(r"C:\GrokWork\fxa\ENABLE_NQ"): SPECS.pop("NQ", None)   # 07/12 giam tai Rithmic: US100 ngoai tam; tao file ENABLE_NQ de bat lai
 R_RATE = 0.04
-CYCLE_SEC = 600
+CYCLE_SEC = 900   # 07/12: 600 -> 900 (giam tai Rithmic)
 CHAIN_WAIT = 7
 T_FLOOR_DAYS = 2.0 / 24.0  # ~2h so 0DTE gamma is large but finite
 
@@ -796,7 +798,7 @@ async def main():
             log("cycle_err %s: %s" % (type(e).__name__, e))
         if once:
             break
-        await asyncio.sleep(max(30, CYCLE_SEC - (time.time() - t0)))
+        await asyncio.sleep(max(30, CYCLE_SEC - (time.time() - t0)) + _rnd.uniform(0, 60))
     return 0
 
 if __name__ == "__main__":

@@ -1,10 +1,10 @@
 {
-    "ts":  "2026-12-01 09:48:00",
-    "held":  "LONG",
-    "since":  "2026-12-01 09:30:17",
+    "ts":  "2026-12-07 18:14:32",
+    "held":  "SHORT",
+    "since":  "2026-12-07 18:00:10",
     "raw":  "LONG",
     "conf":  "trung bình",
     "neutral_reason":  null,
-    "flips_today":  1,
+    "flips_today":  2,
     "fresh":  true
 }

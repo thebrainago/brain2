@@ -1,0 +1,55 @@
+{
+    "comment":  "Khoang du lieu thieu/khong tin cay - backtest nen loai bo. Gio UTC+7 (VPS). Ghi 04/12/2026 14:30.",
+    "gaps":  [
+                 {
+                     "what":  "MBO book snapshots GC/ES/NQ (mbo_vps)",
+                     "from":  "2026-12-03 20:02:06",
+                     "to":  "2026-12-04 14:02:11",
+                     "reason":  "Rithmic LoginFailed, mbo_rec md=False; book khong the backfill (history chi co trade)",
+                     "recoverable":  false
+                 },
+                 {
+                     "what":  "MBO ngat ngan sau khi login lai",
+                     "from":  "2026-12-04 14:04:28",
+                     "to":  "2026-12-04 14:05:36",
+                     "recoverable":  false
+                 },
+                 {
+                     "what":  "MBO ngat ngan",
+                     "from":  "2026-12-04 14:08:19",
+                     "to":  "2026-12-04 14:12:41",
+                     "recoverable":  false
+                 },
+                 {
+                     "what":  "ES scid (feeds\\ESZ6.CME.scid) lo trade",
+                     "from":  "2026-12-04 00:32",
+                     "to":  "2026-12-04 02:02",
+                     "recoverable":  false
+                 },
+                 {
+                     "what":  "ES scid lo trade",
+                     "from":  "2026-12-04 02:22",
+                     "to":  "2026-12-04 03:32",
+                     "recoverable":  false
+                 },
+                 {
+                     "what":  "ES scid lo trade (truoc nghi 05:00-06:00 binh thuong)",
+                     "from":  "2026-12-04 03:59",
+                     "to":  "2026-12-04 05:00",
+                     "recoverable":  false
+                 },
+                 {
+                     "what":  "GC scid (GCG7) da backfill +95253 record luc 14:06:48, khong con lo \u003e 5 phut",
+                     "from":  "2026-12-03 20:02",
+                     "to":  "2026-12-04 14:06",
+                     "recoverable":  true,
+                     "note":  "du lieu trade OK, nhung khong co MBO; flow/engine tinh trong khoang nay dung backfill, khong phai tick thoi gian thuc"
+                 },
+                 {
+                     "what":  "Engine/alert XAU+US500 mu (khong co tin hieu thoi gian thuc)",
+                     "from":  "2026-12-03 20:02",
+                     "to":  "2026-12-04 14:06",
+                     "recoverable":  false
+                 }
+             ]
+}

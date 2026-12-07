@@ -1,12 +1,12 @@
 {
-    "ts":  "2026-12-01 09:48:08",
-    "raw":  "LONG",
+    "ts":  "2026-12-07 18:13:55",
+    "raw":  "SHORT",
     "conf":  "TB",
-    "reason":  "giá trên VWAP+POC; 2 nến M5 liên tiếp đóng trên VWAP, delta mua",
-    "price":  3645.1,
-    "held":  "LONG",
+    "reason":  "giá dưới VWAP+POC; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán",
+    "price":  3792.6,
+    "held":  "SHORT",
     "votes":  {
-                  "PRF":  1,
-                  "FLOW":  1
+                  "PRF":  -1,
+                  "FLOW":  -1
               }
 }

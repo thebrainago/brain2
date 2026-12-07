@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
 """se_cfd.py - nen M1 CFD vang, CHI DOC (copy_rates / symbol_info_tick). Khong dang nhap, khong gui lenh, khong khoi dong terminal.
-VPS 01/12/2026: nguon = terminal DEMO Exness (C:\\Program Files\\MetaTrader 5, XAUUSDm, tai khoan demo 434592421, tu choi neu khong phai demo).
+VPS 01/12/2026: nguon = terminal DEMO Exness (C:\\Program Files\\MetaTrader 5, XAUUSDm, tai khoan demo __REDACTED_ACCOUNT__, tu choi neu khong phai demo).
 Gio server Exness = UTC+0 (do 01/12) -> nen da la UTC (khong doi Europe/Athens nhu XM). load_csv giu nguyen cho replay CSV XM cu."""
 import os, time, subprocess, numpy as np, pandas as pd
 EXE = r"C:\Program Files\MetaTrader 5\terminal64.exe"   # VPS: terminal demo Exness
 SYMBOL = "XAUUSDm"
-DEMO_LOGIN = 434592421
+DEMO_LOGIN = __REDACTED__
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(HERE, "cache", "cfd_m1.pkl")
 _mt5 = {"m": None, "t": 0.0}

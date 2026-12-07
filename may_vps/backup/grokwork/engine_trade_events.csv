@@ -1,0 +1,5 @@
+event_id,time_local,trade_id,alert_type,direction,entry,sl,tp,event,final,price,pnl_pts,pnl_R,mfe_pts,mae_pts,reason,push
+20261203171458_long_C_BREAKOUT_WARN_4005454730,2026-12-03 17:18:50,20261203171458_long_C_BREAKOUT,C_BREAKOUT,long,3740.7,3725.7,3770.7,WARN,0,3748.4,7.7,0.51,9.2,0.7,Lệnh lớn ngược chiều: 35 lots aggressive sell tại 3748.5,1
+20261203171458_long_C_BREAKOUT_BE_4005456624,2026-12-03 17:50:24,20261203171458_long_C_BREAKOUT,C_BREAKOUT,long,3740.7,3725.7,3770.7,BE,0,3755.7,15.0,1.0,15.0,1.3,"Đã đạt +1R. Có thể dời SL về hòa vốn, nhưng backtest cho thấy giữ SL gốc có kỳ vọng tốt hơn",1
+20261203171458_long_C_BREAKOUT_WARN_4005457498,2026-12-03 18:04:58,20261203171458_long_C_BREAKOUT,C_BREAKOUT,long,3740.7,3725.7,3770.7,WARN,0,3758.3,17.6,1.17,25.7,1.3,"Delta nến M5 ngược chiều (-166/1092 hợp đồng), CVD đảo hướng",1
+20261203171458_long_C_BREAKOUT_TP_4005458160,2026-12-03 18:16:00,20261203171458_long_C_BREAKOUT,C_BREAKOUT,long,3740.7,3725.7,3770.7,TP,1,3770.8,30.1,2.01,30.1,1.3,"Giá chạm TP 2R, lệnh ảo kết thúc",1

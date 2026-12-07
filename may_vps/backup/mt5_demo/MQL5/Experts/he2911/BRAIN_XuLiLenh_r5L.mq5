@@ -109,6 +109,9 @@ input int             InpTinPhut      = 30;
 input string          InpFileTin      = "";        // CSV Common\Files: moi dong 1 thoi diem tin "YYYY.MM.DD HH:MM" (gio server); "" = khong
 input int             InpTinTruocPhut = 60;        // cam mo ro moi tu X phut truoc tin
 input int             InpTinSauPhut   = 60;        // ... den X phut sau tin
+input group "LOP QUAN LY CHUNG (02/12/2026): tran TONG lot cac he 2026112901..99 cung symbol"
+input double          InpTranLotVang  = 0.50;      // tran tong lot tren XAU* (0 = tat); lenh moi / tang nhoi lam vuot tran thi bo
+input double          InpTranLotSpx   = 14.0;      // tran tong lot tren US500* (0 = tat)
 input long            InpMagic        = 2026101701;
 input string          InpFileLog      = "brain2_xu_li_lenh_log.csv";
 input bool            InpLogChung     = true;      // ghi vao Common\Files (lay duoc ca khi chay Tester)
@@ -400,6 +403,37 @@ bool Mo(int chieu, double lot, string tag)
 
 double Lot0Ro(int chieu) { return GVLay(GV(chieu, "lot0"), InpLot0); }   // lot dau RO (VAO_CSV co the khac InpLot0)
 
+// ---- lop quan ly chung: tran TONG lot cua 12 he (magic 2026112901..99) tren cung symbol
+datetime g_cap_log = 0; int g_csv_bo_cap = 0;
+double TranLot()
+{
+   string s = _Symbol; StringToUpper(s);
+   if(StringFind(s, "XAU") >= 0) return InpTranLotVang;
+   if(StringFind(s, "US500") >= 0) return InpTranLotSpx;
+   return 0;
+}
+bool DuocTran(double lot, string ly_do)
+{
+   double tr = TranLot();
+   if(tr <= 0) return true;
+   double tong = 0;
+   for(int i = PositionsTotal() - 1; i >= 0; i--)
+   {
+      ulong t = PositionGetTicket(i);
+      if(t == 0) continue;
+      long mg = PositionGetInteger(POSITION_MAGIC);
+      if(PositionGetString(POSITION_SYMBOL) != _Symbol || mg < 2026112901 || mg > 2026112999) continue;
+      tong += PositionGetDouble(POSITION_VOLUME);
+   }
+   if(tong + lot <= tr + 1e-9) return true;
+   if(TimeCurrent() - g_cap_log >= 60)
+   {
+      g_cap_log = TimeCurrent();
+      GhiLog(StringFormat("%s;%s;tran_lot_%s;%.2f;%.2f;%.2f;0;0;0;0;0;%I64d", TimeToString(TimeCurrent()), _Symbol, ly_do, lot, tong, tr, InpMagic));
+   }
+   return false;
+}
+
 double LotTang(int k, int chieu = 0)          // k = 0 la lenh dau
 {
    double l0 = chieu == 0 ? InpLot0 : Lot0Ro(chieu);
@@ -457,7 +491,7 @@ void QuanLi(int chieu)
    if(r.tang > g_tang_max) g_tang_max = r.tang;
 
    // 1) cat lo tuy chon
-   if(InpCatLoPct > 0 && tong <= -InpCatLoPct / 100.0 * so_du) { DongHet(chieu, true, "cat_lo"); g_so_cat++; return; }
+   if(InpCatLoPct > 0 && tong <= -InpCatLoPct * (InpLot0 > 0 ? Lot0Ro(chieu) / InpLot0 : 1.0) / 100.0 * so_du)   /* cat lo theo % tu lot cua RO: nhan lot khong thu hep SL gia */ { DongHet(chieu, true, "cat_lo"); g_so_cat++; return; }
    // 2) giu toi da
    if(InpGiuToiDaNen > 0 && iBarShift(_Symbol, InpTF, r.t_dau, false) >= InpGiuToiDaNen) { DongHet(chieu, true, "het_gio"); g_so_het_gio++; return; }
 
@@ -519,13 +553,13 @@ void QuanLi(int chieu)
       double sg = InpNhoi == NHOI_NGHICH ? -1.0 : 1.0;
       double muc = r.gia_dau * (1.0 + sg * chieu * InpBuocPct * r.tang);
       bool cham = InpNhoi == NHOI_NGHICH ? chieu * (gia_vao - muc) <= 0 : chieu * (gia_vao - muc) >= 0;
-      if(cham) Mo(chieu, LotTang(r.tang, chieu), TagT(chieu, r.tang));
+      if(cham && DuocTran(LotTang(r.tang, chieu), "nhoi")) Mo(chieu, LotTang(r.tang, chieu), TagT(chieu, r.tang));
       return;
    }
    double buoc = KhoangGia(InpBuocGia, InpBuocATR, atr) * MathPow(InpGianBuoc, r.tang - 1);
    if(buoc <= 0) return;
    bool can = InpNhoi == NHOI_NGHICH ? chieu * (r.gia_cuoi - gia_vao) >= buoc : chieu * (gia_vao - r.gia_cuoi) >= buoc;
-   if(can) Mo(chieu, LotTang(r.tang, chieu), TagT(chieu, r.tang));
+   if(can && DuocTran(LotTang(r.tang, chieu), "nhoi")) Mo(chieu, LotTang(r.tang, chieu), TagT(chieu, r.tang));
 }
 
 // tra true khi KHONG can thu lai trong nen nay (da mo, da co ro, dang cho InpChoNen); false = thu lai tick sau
@@ -545,6 +579,7 @@ bool MoRoMoi(int chieu, double lot0 = 0)
    double atr = Lay1(h_atr);
    if((atr == EMPTY_VALUE || atr <= 0) && InpVao != VAO_CSV) return true;
    double l0 = lot0 > 0 ? lot0 : InpLot0;
+   if(!DuocTran(l0, "ro_moi")) { g_csv_bo_cap++; return true; }   // vuot tran lot chung -> BO ca ro (khong thu lai)
    if(!Mo(chieu, l0, TagT(chieu, 0))) return false;   // vd [Market closed] luc 00h -> thu lai
    GlobalVariableSet(GV(chieu, "lot0"), l0);
    if(atr != EMPTY_VALUE && atr > 0) GlobalVariableSet(GV(chieu, "atr"), atr);   // buoc / TP theo ATR LUC MO RO

@@ -33,13 +33,6 @@
       <Delay>PT2M</Delay>
       <UserId>WIN-2A331NBQ5CQ\Administrator</UserId>
     </LogonTrigger>
-    <TimeTrigger>
-      <StartBoundary>2026-12-01T08:52:50+07:00</StartBoundary>
-      <Repetition>
-        <Interval>PT10M</Interval>
-        <StopAtDurationEnd>true</StopAtDurationEnd>
-      </Repetition>
-    </TimeTrigger>
   </Triggers>
   <Actions Context="Author">
     <Exec>

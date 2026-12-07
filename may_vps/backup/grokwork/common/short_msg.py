@@ -254,7 +254,7 @@ def fresh_plan(sym, max_min=15):
 def flip_text(sym, text, direction):
     a = canon(sym); hm = dt.datetime.now().strftime("%H:%M"); px, b = quote(a)
     t = str(text or "").upper()
-    neutral = direction not in ("long", "short") or "ĐỨNG NGOÀI" in t or "TRUNG LẬP" in t
+    neutral = direction not in ("long", "short")
     if px is None or b is None: return no_cfd(a, hm, "tin đổi hướng")
     if neutral:
         return _b("🔄 %s · %s · giá %s\nHướng chưa rõ\n👉 Đứng ngoài, chờ tin vùng tiếp theo" % (NAME[a], hm, r(px)))
@@ -277,7 +277,11 @@ def clean(text, max_lines=5):
     for ln in str(text or "").splitlines():
         s = ln.strip()
         if not s or s.startswith("🤖") or s.startswith("🔎") or re.match(r"^[A-Z_]+\|", s) or s.count("|") >= 2: continue
-        if re.match(r"^(Nguồn|Tay:|Gốc |Basis|Bias v2|Lý do|Điểm \d)", s): continue
+        if re.match(r"^(Nguồn|Tay:|Gốc |Basis|Bias|Lý do|Điểm \d|Độ mạnh|⚠️ NGƯỢC)", s): continue
+        s = re.sub(r"\b(\d{3,5})[.,]\d+\b", lambda m: str(int(round(float(m.group(0).replace(",", "."))))), s)
+        s = re.sub(r"\bLONG\b", "MUA", s); s = re.sub(r"\bSHORT\b", "BÁN", s)
+        s = re.sub(r"\bXAU\b", "VÀNG", s); s = re.sub(r"\bUS500\b", "SP500", s)
+        s = re.sub(r"\s*·\s*Độ mạnh.*$", "", s)
         if s in ("XAU", "US500", "NAS100"): continue
         s = re.sub(r"^v\d+\.\d+\s*\|\s*", "", s)
         s = re.sub(r"\b[XSN]\d{4}-\d{2}\b\s*", "", s)
@@ -292,6 +296,10 @@ REASON = [(r"CALLWALL|PUTWALL|[Tt]ường|wall", "chạm tường"), (r"GAMMA|[F
           (r"[Pp]há|BREAK", "phá mức"), (r"SWEEP|[Qq]uét", "quét đỉnh đáy rồi quay lại"), (r"E_SCORE|SCORE", "đủ điểm tín hiệu engine")]
 
 def reason_line(body, lo, hi):
+    mb = re.search(r"phá\s+(" + NUM + ")", body)
+    if mb: return "Lý do: phá %s + nến M5 đóng ngoài mức" % r(mb.group(1).replace(",", "."))
+    mt = re.search(r"thủng\s+(" + NUM + ")", body)
+    if mt: return "Lý do: thủng %s + nến M5 đóng ngoài mức" % r(mt.group(1).replace(",", "."))
     for rx, txt in REASON:
         if re.search(rx, body):
             if txt.startswith("chạm") or txt.startswith("về"): txt = "%s %s" % (txt, rng(lo, hi))
@@ -333,6 +341,20 @@ def signal_text(sym, text, family, direction=None):
     L.append(reason_line(body, lo, hi))
     L.append("👉 %s quanh %s khi nến M5 xác nhận%s" % (word(side).capitalize(), rng(lo, hi), ("; sai thì cắt ở " + r(sl)) if sl is not None else ""))
     return _b("\n".join(L))
+
+def watch_text(sym, text, direction=None):
+    """Tin CANH (chua phai lenh): vung CFD cho gia lui/hoi ve + SL + 👉 cho xac nhan, khong duoi. None neu khong doc duoc."""
+    a = canon(sym); hm = dt.datetime.now().strftime("%H:%M"); t = str(text or ""); px, _ = quote(a)
+    if "KHÔNG CÓ giá CFD" in t: return no_cfd(a, hm, "tin canh")
+    d = direction if direction in ("long", "short") else ("short" if re.search(r"\bBÁN\b|SHORT", t) else ("long" if re.search(r"\bMUA\b|LONG", t) else None))
+    m = re.search(r"chờ\s+(?:lùi|hồi|về|giá)?\s*(?:về|lên)?\s*(" + NUM + r")(?:\s*[–-]\s*(" + NUM + "))?", t)
+    if not m or d is None: return None
+    lo = float(m.group(1).replace(",", ".")); hi = float((m.group(2) or m.group(1)).replace(",", "."))
+    ms = re.search(r"SL\s+(" + NUM + ")", t); sl = (" · SL " + r(ms.group(1).replace(",", "."))) if ms else ""
+    gp = (" · giá " + r(px)) if px else ""
+    if d == "long":
+        return _b("🟢 %s · canh MUA · %s%s\n🟩 MUA khi lùi về %s giữ được%s\n👉 Chờ giá lùi vào vùng, nến M5 xác nhận rồi mua; không đuổi giá" % (NAME[a], hm, gp, rng(lo, hi), sl))
+    return _b("🔴 %s · canh BÁN · %s%s\n🟥 BÁN khi hồi lên %s không vượt được%s\n👉 Chờ giá hồi vào vùng, nến M5 xác nhận rồi bán; không đuổi giá" % (NAME[a], hm, gp, rng(lo, hi), sl))
 
 def follow_text(sym, text):
     """Tin quan ly lenh cua av2 (DOI SL / DONG / CANH BAO / GIU / HUY) -> 1 dong tieu de + 👉 viec lam. None = khong gui."""
@@ -380,7 +402,13 @@ def shorten(res, orig_text=""):
         elif fam.startswith("bias") and not kind.startswith("v2"):
             res["action"] = "block"; res["reason"] = "short_msg: tin đổi bias chỉ do vòng bias v2 đăng"; new = None
         elif fam == "bias_change" or kind == "v2_flip":
-            new = flip_text(sym, full, res.get("dir"))
+            d_ = res.get("dir")
+            if d_ not in ("long", "short"):
+                mf = re.search(r"→\s*(TĂNG|GIẢM|TRUNG|ĐỨNG|LONG|SHORT|MUA|BÁN)", U)
+                if mf: d_ = {"TĂNG": "long", "LONG": "long", "MUA": "long", "GIẢM": "short", "SHORT": "short", "BÁN": "short"}.get(mf.group(1))
+            new = flip_text(sym, full, d_)
+        elif fam == "watch" and re.search(r"chờ\s", full):
+            new = watch_text(sym, full, res.get("dir")) or clean(full, 4)
         elif kind == "v2_sample" and full.startswith("MẪU"):
             new = full   # tin mau da dung dinh dang, gan nhan MAU
         elif kind == "v2_follow":

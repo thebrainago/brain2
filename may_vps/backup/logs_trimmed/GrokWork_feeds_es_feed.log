@@ -1,4 +1,0 @@
-﻿2026-11-30 23:47:16 START pid=6596 sym=ESZ6 file=C:\GrokWork\feeds\ESZ6.CME.scid last=0
-2026-11-30 23:48:12 backfill ESZ6 +271729 rec (from 2026-11-30 17:47:20.173000)
-2026-11-30 23:48:12 live subscribed CME.ESZ6@trade
-2026-11-30 23:48:14 gap_after_sub +723

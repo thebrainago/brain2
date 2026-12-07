@@ -666,6 +666,14 @@ def render(symbol, text, kind="alert"):
             res["action"] = "mute"
             res["reason"] = "MUTE_NAS100"
         return _short(res, orig)
+    try:   # 04/12 CHE DO DU PHONG: ke hoach/bias truoc phien khi flow GC/ES mat -> tin vung tu nen MT5 (fallback_mode.py)
+        import fallback_mode as _FB
+        _fr = _FB.intercept_session(symbol, text, kind)
+        if _fr is not None:
+            _fr["orig_sha"] = hashlib.sha1(("" if text is None else str(text)).encode("utf-8")).hexdigest()[:12]
+            return _fr
+    except Exception as e:
+        flog("fallback hook error %s: %s" % (type(e).__name__, str(e)[:160]))
     res = _render_legacy(symbol, text, kind)
     try:
         m = _av2_load()

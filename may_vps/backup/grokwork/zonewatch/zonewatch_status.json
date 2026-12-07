@@ -1,9 +1,9 @@
 {
-    "updated_local":  "2026-12-01 09:48:08",
-    "price":  3645.3,
+    "updated_local":  "2026-12-07 18:14:46",
+    "price":  3793.5,
     "src":  "engine_state",
-    "age_sec":  5.2,
-    "tick_local":  "2026-12-01 09:48:03",
+    "age_sec":  4.7,
+    "tick_local":  "2026-12-07 18:14:42",
     "n_zones":  0,
     "stale":  false,
     "last_alert":  null,

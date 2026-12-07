@@ -1,0 +1,33 @@
+{
+    "action":  "send",
+    "text":  "📊 VÀNG · KẾ HOẠCH ÂU · 14:00\n⭐ BÁN · Vào 3647 · SL 3650 · TP 3632 · Yếu · ⚠️ ngược bias\nSớm/DCA MUA: 3632\nSớm/DCA BÁN: 3676 · 3686\nPhá MUA trên 3647 · Thủng BÁN dưới 3632",
+    "family":  "session_plan",
+    "sym":  "XAU",
+    "dir":  "short",
+    "kind":  "alert",
+    "orig_sha":  "e419f0cd6025",
+    "meta":  {
+                 "star":  {
+                              "dir":  "short",
+                              "entry":  "3647.2"
+                          },
+                 "dca_levels":  [
+                                    {
+                                        "dir":  "long",
+                                        "px":  3632.2,
+                                        "s":  "3632.2"
+                                    },
+                                    {
+                                        "dir":  "short",
+                                        "px":  3676.2,
+                                        "s":  "3676.2"
+                                    },
+                                    {
+                                        "dir":  "short",
+                                        "px":  3686.2,
+                                        "s":  "3686.2"
+                                    }
+                                ]
+             },
+    "v2":  true
+}

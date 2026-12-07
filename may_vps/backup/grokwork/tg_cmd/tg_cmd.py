@@ -80,6 +80,14 @@ def report(asset):
     """08:46 lenh anh: tra loi '1' NGAN - chi vung gia CFD + viec lam (common\\short_msg.plan_text). Khong ghi plan.json."""
     import short_msg as SM
     t = now(); sess = session_of(t); plan = None
+    try:   # 04/12 CHE DO DU PHONG: flow GC/ES mat >10 phut -> tra loi bang nen MT5 (common\fallback_mode.py, tat bang file common\FALLBACK_OFF)
+        import fallback_mode as FB
+        fb = FB.text(asset)
+        if fb:
+            SM.log_full(asset, "cmd1_fallback", "fallback", fb); log("report %s: che do du phong" % asset)
+            return fb
+    except Exception:
+        log("fallback %s loi %s" % (asset, traceback.format_exc()[-300:]))
     try:
         if asset == "XAU":
             import zone_snapshot as Z, msgfmt as MZ

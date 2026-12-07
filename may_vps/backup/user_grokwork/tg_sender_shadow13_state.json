@@ -1,8 +1,23 @@
 {
-    "day":  "2026-12-01",
+    "day":  "2026-12-03",
     "sent_ids":  [
                      "20261201072250_long_E_SCORE4",
-                     "20261201084101_long_E_SCORE4"
+                     "20261201084101_long_E_SCORE4",
+                     "20261201134821_short_E_SCORE4",
+                     "20261201170203_long_E_SCORE4",
+                     "20261201170208_long_E_SCORE4_DUP",
+                     "20261201225804_short_E_SCORE4",
+                     "20261201233959_short_C_BREAKOUT",
+                     "20261201234043_short_E_SCORE4",
+                     "20261202074529_long_E_SCORE4",
+                     "20261202081748_long_E_SCORE4",
+                     "20261203064624_long_E_SCORE4",
+                     "20261203065805_long_E_SCORE4",
+                     "20261203134455_long_C_BREAKOUT",
+                     "20261203171458_long_C_BREAKOUT",
+                     "20261203181030_short_E_SCORE4",
+                     "20261203182147_short_E_SCORE4",
+                     "20261203182156_short_E_SCORE4_DUP"
                  ],
     "initialized":  true
 }

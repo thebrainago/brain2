@@ -1,4 +1,4 @@
-﻿. C:\GrokWork\tmp_uia_lib.ps1
+. C:\GrokWork\tmp_uia_lib.ps1
 Add-Type @"
 using System;
 using System.Text;
@@ -59,7 +59,7 @@ function GetHwnd($id){ [IntPtr](Get-ById $dlg $id).Current.NativeWindowHandle }
 
 [FormFill]::SetText((GetHwnd '10022'), 'Viet Anh')
 [FormFill]::SetText((GetHwnd '10728'), 'Pham')
-[FormFill]::SetText((GetHwnd '10032'), 'thebrainago@gmail.com')
+[FormFill]::SetText((GetHwnd '10032'), '__REDACTED_EMAIL__')
 "first='$([FormFill]::GetText((GetHwnd '10022')))' second='$([FormFill]::GetText((GetHwnd '10728')))' email='$([FormFill]::GetText((GetHwnd '10032')))'"
 
 $dob=GetHwnd '10732'

@@ -1,0 +1,9 @@
+{
+    "action":  "send",
+    "text":  "🔴 VÀNG · kế hoạch bù phiên Âu · 14:43 · giá 3638 · hướng GIẢM chưa xác nhận\nCản 3646–3653 / 3665–3680 / 3688–3698 / 3728\nĐỡ 3633–3637 / 3587 / 3570 · 🟥 BÁN 3646–3653 · SL 3656 · TP 3633\n\n👉 Ưu tiên bán khi hồi lên 3646–3653; thủng 3632 thì đứng ngoài",
+    "family":  "pre",
+    "sym":  "XAU",
+    "dir":  "short",
+    "kind":  "alert",
+    "orig_sha":  "f4b5a7422b0f"
+}

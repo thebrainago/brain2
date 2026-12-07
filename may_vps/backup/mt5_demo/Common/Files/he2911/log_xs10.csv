@@ -3,3 +3,43 @@ thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
 thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
 2026.12.01 02:20;XAUUSDm;tong_ket;0;0;0;0;0;0;0;0;so_ro=0 tang_max=0 tp=0 trailing=0 khoa=0 go=0 cat_lo=0 het_gio=0 hedging=co csv=81/81 bo_tre=0 bo_co_ro=0 tach=0 loc_regime=0 loc_tin=0
 thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
+2026.12.02 01:05;XAUUSDm;vao;0.12;3587.24600;3587.04600;3587.24600;200;0.00;0.00;0.00;XL_B#0
+2026.12.02 01:17;XAUUSDm;dong_ro_mua;0;0;3576.56500;3576.76500;200;0;0;0;cat_lo
+2026.12.02 01:17;XAUUSDm;ra;0.12;3576.67600;3576.67600;3576.87600;200;0.00;0.00;-126.84;
+2026.12.02 01:18;XAUUSDm;vao;0.12;3577.45900;3577.25900;3577.45900;200;0.00;0.00;0.00;XL_B#0
+2026.12.02 01:48;XAUUSDm;dong_ro_mua;0;0;3586.73700;3586.93700;200;0;0;0;het_gio
+2026.12.02 01:48;XAUUSDm;ra;0.12;3586.73700;3586.73700;3586.93700;200;0.00;0.00;111.33;
+2026.12.04 14:45;XAUUSDm;vao;0.12;3725.94900;3725.94900;3726.14900;200;0.00;0.00;0.00;XL_S#0
+2026.12.04 15:15;XAUUSDm;dong_ro_ban;0;0;3722.31500;3722.51500;200;0;0;0;het_gio
+2026.12.04 15:15;XAUUSDm;ra;0.12;3722.51500;3722.31500;3722.51500;200;0.00;0.00;41.21;
+2026.12.04 15:15;XAUUSDm;vao;0.12;3721.12500;3721.12500;3721.32500;200;0.00;0.00;0.00;XL_S#0
+2026.12.04 15:36;XAUUSDm;dong_ro_ban;0;0;3732.13900;3732.33900;200;0;0;0;cat_lo
+2026.12.04 15:36;XAUUSDm;ra;0.12;3732.33900;3732.13900;3732.33900;200;0.00;0.00;-134.57;
+2026.12.04 15:37;XAUUSDm;vao;0.12;3731.49900;3731.49900;3731.69900;200;0.00;0.00;0.00;XL_S#0
+2026.12.04 16:02;XAUUSDm;dong_ro_ban;0;0;3742.40000;3742.60000;200;0;0;0;cat_lo
+2026.12.04 16:02;XAUUSDm;ra;0.12;3742.60000;3742.40000;3742.60000;200;0.00;0.00;-133.21;
+2026.12.04 16:05;XAUUSDm;vao;0.12;3744.37300;3744.37300;3744.57300;200;0.00;0.00;0.00;XL_S#0
+2026.12.04 16:07;XAUUSDm;dong_ro_ban;0;0;3754.49500;3754.69500;200;0;0;0;cat_lo
+2026.12.04 16:07;XAUUSDm;ra;0.12;3754.69500;3754.49500;3754.69500;200;0.00;0.00;-123.86;
+2026.12.04 16:08;XAUUSDm;vao;0.12;3755.03600;3755.03600;3755.23600;200;0.00;0.00;0.00;XL_S#0
+2026.12.04 16:38;XAUUSDm;dong_ro_ban;0;0;3750.78600;3750.98600;200;0;0;0;het_gio
+2026.12.04 16:38;XAUUSDm;ra;0.12;3750.98600;3750.78600;3750.98600;200;0.00;0.00;48.60;
+2026.12.05 06:26;XAUUSDm;tong_ket;0;0;0;0;0;0;0;0;so_ro=7 tang_max=1 tp=0 trailing=0 khoa=0 go=0 cat_lo=4 het_gio=3 hedging=co csv=88/88 bo_tre=0 bo_co_ro=0 tach=0 loc_regime=0 loc_tin=0
+thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
+2026.12.05 11:50;XAUUSDm;tong_ket;0;0;0;0;0;0;0;0;so_ro=0 tang_max=0 tp=0 trailing=0 khoa=0 go=0 cat_lo=0 het_gio=0 hedging=co csv=88/88 bo_tre=0 bo_co_ro=0 tach=0 loc_regime=0 loc_tin=0
+thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
+2026.12.05 11:50;XAUUSDm;tong_ket;0;0;0;0;0;0;0;0;so_ro=0 tang_max=0 tp=0 trailing=0 khoa=0 go=0 cat_lo=0 het_gio=0 hedging=co csv=88/88 bo_tre=0 bo_co_ro=0 tach=0 loc_regime=0 loc_tin=0
+thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
+2026.12.05 16:24;XAUUSDm;tong_ket;0;0;0;0;0;0;0;0;so_ro=0 tang_max=0 tp=0 trailing=0 khoa=0 go=0 cat_lo=0 het_gio=0 hedging=co csv=88/88 bo_tre=0 bo_co_ro=0 tach=0 loc_regime=0 loc_tin=0
+thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
+2026.12.05 20:06;XAUUSDm;tong_ket;0;0;0;0;0;0;0;0;so_ro=0 tang_max=0 tp=0 trailing=0 khoa=0 go=0 cat_lo=0 het_gio=0 hedging=co csv=88/88 bo_tre=0 bo_co_ro=0 tach=0 loc_regime=0 loc_tin=0
+thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
+2026.12.05 20:10;XAUUSDm;tong_ket;0;0;0;0;0;0;0;0;so_ro=0 tang_max=0 tp=0 trailing=0 khoa=0 go=0 cat_lo=0 het_gio=0 hedging=co csv=88/88 bo_tre=0 bo_co_ro=0 tach=0 loc_regime=0 loc_tin=0
+thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
+2026.12.05 20:10;XAUUSDm;tong_ket;0;0;0;0;0;0;0;0;so_ro=0 tang_max=0 tp=0 trailing=0 khoa=0 go=0 cat_lo=0 het_gio=0 hedging=co csv=88/88 bo_tre=0 bo_co_ro=0 tach=0 loc_regime=0 loc_tin=0
+thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
+2026.12.05 20:15;XAUUSDm;tong_ket;0;0;0;0;0;0;0;0;so_ro=0 tang_max=0 tp=0 trailing=0 khoa=0 go=0 cat_lo=0 het_gio=0 hedging=co csv=88/88 bo_tre=0 bo_co_ro=0 tach=0 loc_regime=0 loc_tin=0
+thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
+2026.12.07 01:42;XAUUSDm;vao;0.22;3758.26700;3758.06700;3758.26700;200;0.00;0.00;0.00;XL_B#0
+2026.12.07 02:06;XAUUSDm;dong_ro_mua;0;0;3776.54700;3776.74700;200;0;0;0;tp
+2026.12.07 02:06;XAUUSDm;ra;0.22;3776.54700;3776.54700;3776.74700;200;0.00;0.00;402.16;

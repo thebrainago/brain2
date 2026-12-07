@@ -5,7 +5,8 @@ Tu choi chay neu tai khoan dang mo KHONG phai tai khoan demo cau hinh (bao ve ta
 Gio server Exness = GMT+0; offset do bang tick (round gio) va ghi vao status."""
 import os, time, subprocess, numpy as np, pandas as pd
 EXE = r"C:\Program Files\MetaTrader 5\terminal64.exe"
-_m = {"m": None, "t": 0.0, "off_h": 0, "err": None}
+_m = {"m": None, "t": 0.0, "off_h": 0, "err": None, "off_meas": None}
+FIXED_OFF = 0   # gio server Exness demo = GMT+0 (da kiem 07/12/2026: tick.time - utc = 0.00h). he_run.main() co the ghi de bang cfg["server_off_h"].
 
 def demo_running():
     try:
@@ -38,7 +39,10 @@ def connect(login, symbols):
         _m["m"] = mt5; _m["err"] = None
         t = mt5.symbol_info_tick(symbols[0])
         if t is not None and t.time > 0:
-            _m["off_h"] = int(round((t.time - time.time()) / 3600.0))
+            # CHI DO de ghi nhan: tick cuoi cua cuoi tuan/ngoai gio la tick CU nen (tick.time - utc) co the = -22h (loi 07/12/2026).
+            _m["off_meas"] = int(round((t.time - time.time()) / 3600.0))
+        if FIXED_OFF is not None: _m["off_h"] = int(FIXED_OFF)
+        elif _m["off_meas"] is not None and -1 <= _m["off_meas"] <= 3: _m["off_h"] = _m["off_meas"]
         return mt5
     except Exception as e:
         _m["err"] = repr(e); return None

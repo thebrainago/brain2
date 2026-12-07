@@ -104,3 +104,7 @@ Nhóm chính (không gồm Edge/Cốc Cốc):
 - Tin Telegram: kế hoạch phiên, lệnh “1”, đổi bias — thử gõ `1` trên kênh
 - RAM trống ≥ 300 MB; không mở Strategy Tester
 - Tài khoản thật: chỉ xác nhận còn đăng nhập, không gửi lệnh
+
+## Loại trừ khỏi bản public (từ 2026-12-07)
+
+Để repo GitHub không chứa bí mật, bản public **không** gồm: `BAN_GIAO_PRIVATE.md`, nhật ký gửi Telegram (`tg_sends.jsonl`, `tg_full.jsonl`, `tg_final.jsonl`, `tg_blocked.jsonl`), thư mục `logs` / `logs_trimmed` / `feeds` / `mbo_vps\sent` / dữ liệu tick nén, file `.zip` / `.gz`. Cột `chat_id` trong CSV được che; số tài khoản MT5 và email trong bản copy public được thay bằng `__REDACTED__`. File đầy đủ vẫn nằm ở zip Google Drive (riêng).

@@ -32,7 +32,7 @@ Không khởi động thêm tiến trình nếu RAM trống dưới 350 MB hoặ
 ## Nguồn dữ liệu (chỉ đọc)
 
 - Mức/vùng: `engine_state.json`, `engine_levels.txt`, `walls.txt` / `walls_history`, `fxa_levels.json`
-- Basis sống: `idx_alerts\mt5_quotes.json` do `cfd_quotes.py` / `he_run.py` ghi từ demo Exness 434592421
+- Basis sống: `idx_alerts\mt5_quotes.json` do `cfd_quotes.py` / `he_run.py` ghi từ demo Exness __REDACTED_ACCOUNT__
 - Đêm qua (từ 16:00 UTC+7 hôm trước): `engine_signals.csv` (lệnh lớn, quét), lịch sử tường
 - Demo: `he_2911\state\status.json`, `he_lots.json`, `Common\Files\he2911\log_*.csv`, journal `Logs\YYYYMMDD.log` của terminal `C:\Program Files\MetaTrader 5`
 

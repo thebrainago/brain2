@@ -1,9 +1,9 @@
 {
-    "ts":  "2026-12-01 09:48:05",
+    "ts":  "2026-12-07 18:14:47",
     "tz":  "UTC+7",
-    "source":  "Exness demo 434592421",
+    "source":  "Exness demo __REDACTED_ACCOUNT__",
     "writer":  "he_run",
-    "pid":  6384,
+    "pid":  1380,
     "connected":  true,
     "server":  "Exness-MT5Trial7",
     "quotes":  {
@@ -11,27 +11,27 @@
                                "ok":  true,
                                "symbol":  "XAUUSDm",
                                "src":  "Exness XAUUSDm",
-                               "px":  3618.443,
-                               "bid":  3618.343,
-                               "ask":  3618.543,
+                               "px":  3768.345,
+                               "bid":  3768.245,
+                               "ask":  3768.445,
                                "last":  0.0,
-                               "t":  "2026-12-01 09:48:06",
-                               "minute":  "2026-12-01 09:48",
-                               "age_s":  -1.5,
-                               "broker_tick_time":  1796093286
+                               "t":  "2026-12-07 18:14:47",
+                               "minute":  "2026-12-07 18:14",
+                               "age_s":  0.3,
+                               "broker_tick_time":  1796642087
                            },
                    "US500":  {
                                  "ok":  true,
                                  "symbol":  "US500m",
                                  "src":  "Exness US500m",
-                                 "px":  7368.94,
-                                 "bid":  7368.74,
-                                 "ask":  7369.14,
+                                 "px":  7299.87,
+                                 "bid":  7299.67,
+                                 "ask":  7300.07,
                                  "last":  0.0,
-                                 "t":  "2026-12-01 09:48:06",
-                                 "minute":  "2026-12-01 09:48",
-                                 "age_s":  -1.4,
-                                 "broker_tick_time":  1796093286
+                                 "t":  "2026-12-07 18:14:46",
+                                 "minute":  "2026-12-07 18:14",
+                                 "age_s":  1.0,
+                                 "broker_tick_time":  1796642086
                              }
                },
     "resolved":  {
@@ -41,23 +41,23 @@
     "basis":  {
                   "XAU":  {
                               "ok":  true,
-                              "src":  "Exness XAUUSDm 09:48:06",
-                              "fut":  3645.3,
-                              "fut_t":  "2026-12-01 09:48:03",
+                              "src":  "Exness XAUUSDm 18:14:47",
+                              "fut":  3793.5,
+                              "fut_t":  "2026-12-07 18:14:42",
                               "fut_sym":  "GCG7",
-                              "basis":  26.86,
-                              "cfd":  3618.443,
-                              "t":  "2026-12-01 09:48:06"
+                              "basis":  25.16,
+                              "cfd":  3768.345,
+                              "t":  "2026-12-07 18:14:47"
                           },
                   "US500":  {
                                 "ok":  true,
-                                "src":  "Exness US500m 09:48:06",
-                                "fut":  7373.5,
-                                "fut_t":  "2026-12-01 09:48:01",
+                                "src":  "Exness US500m 18:14:46",
+                                "fut":  7298.0,
+                                "fut_t":  "2026-12-07 18:14:46",
                                 "fut_sym":  "ESZ6",
-                                "basis":  4.56,
-                                "cfd":  7368.94,
-                                "t":  "2026-12-01 09:48:06"
+                                "basis":  -1.87,
+                                "cfd":  7299.87,
+                                "t":  "2026-12-07 18:14:46"
                             }
               }
 }

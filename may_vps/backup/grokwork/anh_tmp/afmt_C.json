@@ -1,0 +1,13 @@
+{
+    "action":  "send",
+    "text":  "📊 VÀNG · KẾ HOẠCH ÂU · 14:42\n⭐ Chưa có vùng vào trong tầm scalp",
+    "family":  "session_plan",
+    "sym":  "XAU",
+    "dir":  "neutral",
+    "kind":  "alert",
+    "orig_sha":  "37e7b4041e9a",
+    "meta":  {
+
+             },
+    "v2":  true
+}

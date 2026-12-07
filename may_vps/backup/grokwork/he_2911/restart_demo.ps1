@@ -3,7 +3,7 @@
 $exe = "C:\Program Files\MetaTrader 5\terminal64.exe"
 $p = Get-Process terminal64 -ErrorAction SilentlyContinue | ? { $_.Path -eq $exe }
 if ($p) {
-  if ($p.MainWindowTitle -notmatch '434592421') { "Terminal demo khong mang tai khoan 434592421 -> dung"; exit 1 }
+  if ($p.MainWindowTitle -notmatch '__REDACTED_ACCOUNT__') { "Terminal demo khong mang tai khoan __REDACTED_ACCOUNT__ -> dung"; exit 1 }
   $p.CloseMainWindow() | Out-Null; if (-not $p.WaitForExit(60000)) { "Terminal demo khong tat trong 60s -> dung"; exit 1 }
 }
 $ini = "C:\GrokWork\he_2911\state\demo_start.ini"

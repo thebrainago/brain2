@@ -10,6 +10,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import numpy as np, pandas as pd
 import se_signals as SG, se_sig_v3 as S3, se_table as T, se_feat as F, he_feat as HF, he_cfd as C
 from he_systems import SYSTEMS
+import he_layer as LY   # lop quan ly chung: tran lot + trailing theo symbol (02/12/2026)
 
 STATE_DIR = os.path.join(HERE, "state"); os.makedirs(STATE_DIR, exist_ok=True)
 STATE = os.path.join(STATE_DIR, "he_state.json"); STATUS = os.path.join(STATE_DIR, "status.json"); LOCK = os.path.join(STATE_DIR, "he_run.lock")
@@ -115,8 +116,14 @@ def ram_ok(c):
 
 def process_asset(S, asset, now, dry_from=None):
     c = S["cfg"]; m = S["mt5"]; sym = c["symbols"][asset]; st = S["state"]; L = S["lots"]
-    x = C.update(m, sym, c["cfd_days"], os.path.join(STATE_DIR, "cfd_%s.pkl" % asset))
+    cpath = os.path.join(STATE_DIR, "cfd_%s.pkl" % asset)
+    x = C.update(m, sym, c["cfd_days"], cpath)
     if x is None or len(x) == 0: return dict(asset=asset, state="cho_nen_cfd")
+    if x.index[-1] > now + pd.Timedelta(minutes=5):   # nen o tuong lai = lech gio server -> cache hong: xoa de dung lai tu dau
+        log("CACHE_HONG %s: nen cuoi %s > now %s (off_h=%s) -> xoa %s" % (asset, x.index[-1], now, C.server_offset_h(), cpath))
+        try: os.remove(cpath)
+        except Exception: pass
+        return dict(asset=asset, state="cache_loi_gio", off_h=C.server_offset_h())
     last_closed = now.floor("min") - pd.Timedelta(minutes=1)
     x = x[x.index <= last_closed]
     latest = x.index[-1]
@@ -132,6 +139,8 @@ def process_asset(S, asset, now, dry_from=None):
         return dict(asset=asset, state="cho_tick_futures")
     gc, es = S["frames"]
     if gc is None: return dict(asset=asset, state="thieu_tickdb")
+    fut_age = None if fl is None else (bar_end.value // 10**6 - fl) / 1000.0   # tick futures cuoi cu bao nhieu giay so voi cuoi nen
+    fut_stale = dry_from is None and (fut_age is None or fut_age > c.get("fut_max_age_s", 600))
     f, fa = (gc, es) if asset == "XAU" else (es, gc)
     tick = S["info"][asset]["point"]
     D = make_table(x, f, fa, latest, c["window_days"], tick)
@@ -147,6 +156,7 @@ def process_asset(S, asset, now, dry_from=None):
             p = SYSTEMS[nm]; lot = float(L.get(nm, 0) or 0)
             ev = dict(sys=nm, asset=asset, bar=str(ts), entry_utc=str(entry), dir=d, close=float(D.close.values[k]), lot=lot)
             if warm is None or ts < warm: ev["skip"] = "khoi_dong_du_lieu"
+            elif fut_stale: ev["skip"] = "futures_cu"   # khong vao lenh khi tick futures cu hon fut_max_age_s (mac dinh 600 s)
             elif dry_from is None and (now - entry).total_seconds() > c["stale_s"]: ev["skip"] = "tre"
             elif lot <= 0: ev["skip"] = "chua_co_lot"
             elif dry_from is None:
@@ -155,15 +165,19 @@ def process_asset(S, asset, now, dry_from=None):
                 elif p["type"] == "basket":
                     lo = C.last_out_utc(m, p["magic"])
                     if lo is not None and ts.value // 10**9 - lo < 30 * 60: ev["skip"] = "cooldown_30p"   # engine cd=30 sau khi dong ro
+            if "skip" not in ev and dry_from is None:
+                why = LY.cap_block(c, m, asset, sym, lot)   # tran TONG lot cac he tren symbol; bi chan = bo ca ro
+                if why: ev["skip"] = why; log("BO RO %s %s %s: %s" % (nm, "MUA" if d > 0 else "BAN", ts, why))
             if "skip" not in ev:
                 srv = (entry + pd.Timedelta(hours=off)).tz_localize(None).strftime("%Y.%m.%d %H:%M:%S")
                 row = "%s,%s,%d,%.3f,%s,%.2f" % (srv, sym, d, D.close.values[k], nm, lot)
                 ev["csv"] = row; ev["ok"] = csv_append(csv_path(c, nm, dry_from is not None), row); n_new += 1
+                if dry_from is None and ev["ok"]: LY.cap_note(asset, lot)
             with open(SIGLOG if dry_from is None else os.path.join(HERE, "dry", "signals_dry.jsonl"), "a", encoding="utf-8") as fh:
                 fh.write(json.dumps(ev, ensure_ascii=False) + "\n")
             if "skip" not in ev: log("TIN %s %s %s -> %s" % (nm, "MUA" if d > 0 else "BAN", ts, ev["csv"]))
     if dry_from is None: st[key] = latest.isoformat()
-    return dict(asset=asset, state="chay", last_bar=str(latest), bars=k1 - k0, csv_moi=n_new, fut_ok=bool(D.fut_ok.iloc[-1]), tin_hieu_tu=str(warm))
+    return dict(asset=asset, state="chay", last_bar=str(latest), bars=k1 - k0, csv_moi=n_new, fut_ok=bool(D.fut_ok.iloc[-1]), fut_cu=bool(fut_stale), tin_hieu_tu=str(warm))
 
 def connect(S):
     c = S["cfg"]; syms = list(c["symbols"].values())
@@ -229,7 +243,8 @@ def main():
     if not take_lock(): print("da co he_run khac"); return
     st = jload(STATE, {}) or {}
     S = dict(cfg=c, state=st, feeds=Feeds(c), info={}, lots={})
-    log("START pid=%d mode=%s" % (os.getpid(), c["mode"]))
+    C.FIXED_OFF = c.get("server_off_h", 0)   # None = tu do (chi nhan -1..3)
+    log("START pid=%d mode=%s server_off_h=%s" % (os.getpid(), c["mode"], C.FIXED_OFF)); log("LAYER cau hinh %s" % json.dumps(LY.L(c)))
     while True:
         try:
             r = cycle(S)
@@ -243,6 +258,8 @@ def main():
         end = time.time() + c["poll_s"]
         while True:                      # gia CFD Exness cho tin Telegram (idx_alerts\cfd_quotes.py), 5 s/lan, dung chung ket noi demo
             cfd_quotes_write(c)
+            try: LY.tick(c, C._m.get("m"))              # trailing chung theo symbol (~5 s), chi demo
+            except Exception as e: log("layer loi: %s" % repr(e)[:200])
             rem = end - time.time()
             if rem <= 0: break
             time.sleep(min(5.0, rem))

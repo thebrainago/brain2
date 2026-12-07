@@ -1,0 +1,12 @@
+{
+    "action":  "send",
+    "text":  "🟡 VÀNG\n📊 VÀNG · kế hoạch bù phiên Âu · 14:42 · giá 3639 · hướng GIẢM chưa xác nhận\nCản 3646–3653 / 3665–3680 / 3688–3698 / 3728\nĐỡ 3633–3637 / 3587 / 3570",
+    "family":  "other",
+    "sym":  "XAU",
+    "dir":  null,
+    "kind":  "alert",
+    "orig_sha":  "123a7eeb0766",
+    "meta":  {
+
+             }
+}

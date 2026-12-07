@@ -1,0 +1,62 @@
+[
+    {
+        "ticket":  5208193399,
+        "symbol":  "US500m",
+        "type":  0,
+        "volume":  3.34,
+        "price":  7377.86,
+        "sl":  0.0,
+        "tp":  0.0,
+        "magic":  2026112908,
+        "comment":  "XL_B#0",
+        "profit":  -273.41
+    },
+    {
+        "ticket":  5208598879,
+        "symbol":  "US500m",
+        "type":  0,
+        "volume":  3.34,
+        "price":  7318.23,
+        "sl":  0.0,
+        "tp":  0.0,
+        "magic":  2026112908,
+        "comment":  "XL_B#1",
+        "profit":  -74.25
+    },
+    {
+        "ticket":  5210251231,
+        "symbol":  "XAUUSDm",
+        "type":  1,
+        "volume":  0.04,
+        "price":  3767.786,
+        "sl":  0.0,
+        "tp":  0.0,
+        "magic":  2026112902,
+        "comment":  "XL_S#0",
+        "profit":  -108.18
+    },
+    {
+        "ticket":  5210281710,
+        "symbol":  "XAUUSDm",
+        "type":  0,
+        "volume":  0.04,
+        "price":  3767.4809999999998,
+        "sl":  0.0,
+        "tp":  0.0,
+        "magic":  2026112902,
+        "comment":  "XL_WS",
+        "profit":  108.52
+    },
+    {
+        "ticket":  5210281747,
+        "symbol":  "US500m",
+        "type":  1,
+        "volume":  6.68,
+        "price":  7304.83,
+        "sl":  0.0,
+        "tp":  0.0,
+        "magic":  2026112908,
+        "comment":  "XL_WB",
+        "profit":  56.31
+    }
+]

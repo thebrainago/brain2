@@ -28,7 +28,7 @@ SYSTEMS_US500 = ("u13", "u12", "u2", "up1", "up2")
 COMMON_FILES = os.path.join(os.environ.get("APPDATA", r"C:\Users\Administrator\AppData\Roaming"),
                             "MetaQuotes", "Terminal", "Common", "Files", "he2911")
 DEMO_TERM = r"C:\Users\Administrator\AppData\Roaming\MetaQuotes\Terminal\D0E8209F77C8CF37AD8BF550E51FF075"
-DEMO_LOGIN = "434592421"
+DEMO_LOGIN = "__REDACTED_ACCOUNT__"
 
 def now():
     return dt.datetime.now()
@@ -735,11 +735,19 @@ def build_message(asset, test=False):
     except Exception: pass
     if COMMON not in sys.path: sys.path.insert(0, COMMON)
     import short_msg as SM
+    fb = None
+    try:   # 04/12 CHE DO DU PHONG: flow GC/ES mat >10 phut -> bao cao tu nen MT5 (common\fallback_mode.py, tat bang file common\FALLBACK_OFF)
+        import fallback_mode as FB
+        fb = FB.text(asset, label="báo cáo sáng")
+    except Exception:
+        log("fallback %s loi %s" % (asset, traceback.format_exc()[-300:]))
     try:
-        plan = zone_plan(asset)
+        plan = None if fb else zone_plan(asset)
     except Exception:
         log("zone_plan %s loi %s" % (asset, traceback.format_exc()[-300:])); plan = None
-    if plan:
+    if fb:
+        text = fb
+    elif plan:
         text = SM.plan_text(asset, plan, label="báo cáo sáng")
     else:
         text = "📊 %s · báo cáo sáng · %s\nKHÔNG CÓ dữ liệu giá mới\n\n👉 Đứng ngoài, chờ tin vùng phiên tiếp theo" % (SM.NAME[asset], now().strftime("%H:%M"))
