@@ -1,6 +1,6 @@
 # VPS — trạng thái đang đổi
 
-**Cập nhật lần cuối: 2026-12-09 23:00 UTC+7** (phiên VPS). Nếu ngày này đã cũ hơn 1–2 ngày, kiểm tra lại trên máy trước khi tin. Phiên nào sửa trạng thái thì cập nhật dòng này. Phần ổn định: [`VPS_HE_THONG.md`](VPS_HE_THONG.md). Chỉ mục: [`VPS_BAN_GIAO.md`](VPS_BAN_GIAO.md).
+**Cập nhật lần cuối: 2026-12-09 23:10 UTC+7** (phiên VPS). Nếu ngày này đã cũ hơn 1–2 ngày, kiểm tra lại trên máy trước khi tin. Phiên nào sửa trạng thái thì cập nhật dòng này. Phần ổn định: [`VPS_HE_THONG.md`](VPS_HE_THONG.md). Chỉ mục: [`VPS_BAN_GIAO.md`](VPS_BAN_GIAO.md).
 
 ## Demo
 - Sổ 16 hệ chạy, `he_run`, terminal demo, Fxaurum đều đang sống (kiểm tra 15:10). Tuần demo vừa rồi kém → đã backtest trailing và **bật trailing từng lệnh** cho u13, u12, up1, up2, x1 từ 09/12 10:11 (Anh duyệt). Hoàn tác: `tgp\REVERT_trail_20261209.txt`; tắt nhanh: `"trail_pertrade": {"mode":"off"}` trong `he_config.json`.
@@ -25,6 +25,9 @@
 | GB-39: M1 backtest 3–6 tháng GC `.scid` | máy nhà | Chờ máy nhà bật, qua kênh git; chấm lại log shadow m1 sau 2–3 tuần |
 | TP/SL theo loại tin (07/12) | vps | Chấm lại hiệu quả sau vài tuần |
 | Viết lại lịch sử git (commit `8d23c628` có chat ID và số tài khoản demo) | Anh | **Chờ Anh**; chỉ làm khi Anh đồng ý |
+| Kho order-flow (iceberg/tường) + sao lưu Telegram | vps | **Đang chạy** từ 09/12 22:48: `VPS-FlowRec` ghi GC/ES; `VPS-FlowDailyZip` 00:30 hằng ngày đẩy gói ngày hôm trước qua bộ tải MBO có sẵn. **Việc cần kiểm**: sáng 10/12 xem `flow_daily.log` có `UPLOAD_OK` cho ngày 20261209 (ngày đó chỉ có dữ liệu từ 22:48; trước đó nằm trong gói lịch sử). Chi tiết `VPS_HE_THONG.md` mục 6 |
+| Event study iceberg/tường GC, ES | vps | **Xong, chưa có edge** (6 phiên; `executed` chỉ 39 GC / 58 ES). Chạy lại sau ≥ 8 tuần dữ liệu. `nghien_cuu/iceberg_liquidity.md` |
+| Sweeps/stops/absorption không còn dữ liệu từ 04/12 14:10 | vps | Recorder trong gateway không chạy (stream vẫn đăng ký được). Sửa cần khởi động lại Fxaurum API: **chờ Anh quyết**; hoặc dựng lại từ `aggTrades` |
 | Ý tưởng blockchain | — | Anh chưa trả lời |
 | GB-3, GB-4, GB-11, GB-13 (chờ duyệt); GB-6, GB-7, GB-20 (xếp hàng) | vps | Cũ, chưa đụng |
 

@@ -18,7 +18,7 @@
 | Nhóm | Thành phần | Ghi chú |
 |---|---|---|
 | Sổ demo | `HE2911-Run`, `HE2911-Watch` (watchdog 5 phút), `HE2911-MT5Demo`, he_run.py | watchdog tự bật lại he_run |
-| Dữ liệu futures | `VPS-FxaSupervisor`, `VPS-GcFeed`, `VPS-EsFeed`, `VPS-FxaLevels`, `VPS-MboRec`, `VPS-MboUpload`, `VPS-RithmicWatch` + `FxaurumRithmicApi` | Rithmic qua phần mềm Fxaurum; MBO recorder ghi dữ liệu sổ lệnh |
+| Dữ liệu futures | `VPS-FxaSupervisor`, `VPS-GcFeed`, `VPS-EsFeed`, `VPS-FxaLevels`, `VPS-MboRec`, `VPS-MboUpload`, `VPS-FlowRec`, `VPS-FlowDailyZip`, `VPS-RithmicWatch` + `FxaurumRithmicApi` | Rithmic qua phần mềm Fxaurum; MBO recorder ghi dữ liệu sổ lệnh; `FlowRec` ghi iceberg/tường thanh khoản (mục 6) |
 | Tín hiệu | `VPS-XauEngine`, `VPS-IdxEngine`, `VPS-Shadow13-GC/ES`, `VPS-Av2Daemon`, `VPS-ZoneWatch`, `VPS-WatchdogXau`, `VPS-IdxAlerts`, `VPS-MacroFilter`, `VPS-CfdQuotes` | `Av2Daemon` = engine cảnh báo v2 (`C:\GrokWork\alerts_v2`) |
 | Telegram | `VPS-TelegramSender*`, `VPS-TgCmd`, `VPS-TeleWatch`, `VPS-ZoneSnap-Asia/EU/US`, `VPS-IdxSnap-Asia/EU/US` | pipeline có sẵn, không gửi thử |
 | Khác | `HE-DailyReport(+Watch)`, `VPS-Backup`, `VPS-LogRotate`, `Regime-Shadow`, `Grok-SyncTimeHttp` | báo cáo ngày, sao lưu public (`may_vps/backup`) |
@@ -36,3 +36,14 @@ Hai kênh: **the brain-xau** (vàng) và **the brain-sp500** (US500); không ghi
 
 ## 5. Tài khoản real: quy tắc vận hành
 Anh tự giao dịch. VPS chỉ **đọc** (`anh_review_ro`) và khuyến nghị. Công cụ tự động trên real chỉ được chạy khi Anh vừa yêu cầu, có giới hạn thời gian và có cách dừng bằng file (ví dụ `hedge_guard.stop`). Không bao giờ gắn EA, không đóng lệnh, không dời SL của lệnh Anh mở nếu Anh chưa bảo.
+
+## 6. Kho order-flow (iceberg, tường thanh khoản) và sao lưu ngoài VPS
+Dữ liệu này (iceberg, liquidity wall; sweeps/stops/absorption khi gateway có) là nguyên liệu để backtest và tìm kiểu vào lệnh mới, **không chỉ làm bộ lọc cho 16 hệ**. Repo này công khai: **không đưa dữ liệu thô, ID kênh, ID tin lên git**.
+- **Ghi**: task `VPS-FlowRec` chạy `C:\GrokWork\flow_archive\flow_rec.py` (pythonw; mở lúc khởi động/đăng nhập, canh lại mỗi 10 phút, một bản duy nhất). Chỉ đọc từ gateway `ws://127.0.0.1:9001`, nghe `@sweeps @stops @iceberg @absorption @liquidity` cho GC và ES (hợp đồng gần). Ra `C:\GrokWork\data\flow_archive\<YYYYMMDD>\<GC|ES>_<loại>.jsonl` (ngày theo đồng hồ VPS UTC+7), ngày cũ tự nén `.gz`, giữ 120 ngày trên VPS. Mỗi dòng: `{"r": ms_nhận, "s": mã, "k": loại, "d": dữ liệu gateway}`; bản iceberg chưa đóng chỉ giữ `nev` thay cho dòng thời gian `events`. Đệm đĩa: dưới 3 GB trống ở C: thì tạm dừng. Dừng: tạo `C:\GrokWork\flow_archive\STOP_FLOW`. Trạng thái `flow_rec_status.json` (30 s), log `flow_rec.log`. Chạy lại: `schtasks /Run /TN VPS-FlowRec`.
+- **Sao lưu ngoài VPS (hằng ngày)**: task `VPS-FlowDailyZip` lúc 00:30 UTC+7 chạy `flow_daily_zip.py`: nén ngày hôm trước thành `FLOW_ARCHIVE_<YYYYMMDD>_v<N>.zip` (mỗi gói ≤ 17 MB, mở được riêng) vào `C:\GrokWork\mbo_vps\data\ready\`. **Dùng lại bộ tải lên có sẵn** `mbo_upload.py` (task `VPS-MboUpload`) gửi im lặng lên kênh Telegram lưu trữ riêng tư (kênh MBO), ghi `index.csv`, rồi chuyển sang `mbo_vps\sent\`. Không đọc/ghi token hay ID kênh. Không chạy bản `mbo_upload.py` thứ hai (cơ chế chống chạy đôi sẽ chặn); `STOP_UP` dừng cả MBO lẫn FLOW.
+- **Log thành công/thất bại**: `C:\GrokWork\flow_archive\flow_daily.log` (`queued`, `UPLOAD_OK` kèm số gói, `UPLOAD_PENDING`, `FAIL`); trạng thái `flow_daily_state.json`. Kiểm tra: `findstr "UPLOAD_ FAIL" C:\GrokWork\flow_archive\flow_daily.log`. Gửi lại một ngày: xóa khóa ngày đó trong `flow_daily_state.json` rồi `schtasks /Run /TN VPS-FlowDailyZip`. Nếu bộ tải lên chết, gói chờ trong `data\ready`, job kiểm lại ở lần chạy sau.
+- **Khôi phục**: tải mọi gói của ngày từ kênh (`index.csv` ghi tên file và id), giải nén vào một thư mục, giải nén `.gz`.
+- **Đã làm một lần (09/12/2026)**: sao lưu FlowDb cũ (iceberg/liquidity 02–09/12, sweeps/stops/absorption 30/11 và 04/12) và bản trích csv lên kênh lưu trữ (2 gói `FLOW_HISTORY_...`).
+- **Lưu ý đĩa**: C: còn ≈ 7 GB lúc đặt; theo dõi.
+- **Sweeps/stops/absorption hiện không có**: stream đăng ký được nhưng recorder trong gateway (v1.13.5) không chạy từ 04/12 14:10, `flowRecs.cov` rỗng. Chưa sửa được nếu không khởi động lại API. Chi tiết: `nghien_cuu/iceberg_liquidity.md` mục 3.
+- Kết quả nghiên cứu và lịch sử API: [`../nghien_cuu/iceberg_liquidity.md`](../nghien_cuu/iceberg_liquidity.md).
