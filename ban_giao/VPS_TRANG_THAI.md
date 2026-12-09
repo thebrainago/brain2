@@ -1,6 +1,6 @@
 # VPS — trạng thái đang đổi
 
-**Cập nhật lần cuối: 2026-12-09 17:15 UTC+7** (phiên VPS). Nếu ngày này đã cũ hơn 1–2 ngày, kiểm tra lại trên máy trước khi tin. Phiên nào sửa trạng thái thì cập nhật dòng này. Phần ổn định: [`VPS_HE_THONG.md`](VPS_HE_THONG.md). Chỉ mục: [`VPS_BAN_GIAO.md`](VPS_BAN_GIAO.md).
+**Cập nhật lần cuối: 2026-12-09 23:00 UTC+7** (phiên VPS). Nếu ngày này đã cũ hơn 1–2 ngày, kiểm tra lại trên máy trước khi tin. Phiên nào sửa trạng thái thì cập nhật dòng này. Phần ổn định: [`VPS_HE_THONG.md`](VPS_HE_THONG.md). Chỉ mục: [`VPS_BAN_GIAO.md`](VPS_BAN_GIAO.md).
 
 ## Demo
 - Sổ 16 hệ chạy, `he_run`, terminal demo, Fxaurum đều đang sống (kiểm tra 15:10). Tuần demo vừa rồi kém → đã backtest trailing và **bật trailing từng lệnh** cho u13, u12, up1, up2, x1 từ 09/12 10:11 (Anh duyệt). Hoàn tác: `tgp\REVERT_trail_20261209.txt`; tắt nhanh: `"trail_pertrade": {"mode":"off"}` trong `he_config.json`.
@@ -18,6 +18,7 @@
 | Việc | Chủ | Trạng thái |
 |---|---|---|
 | NV-001 / VPS-007: 11 hiệu ứng có lý thuyết (`nghien_cuu/theory_catalog/`) | máy nhà | **Xong** (MAY_NHA-004): 2/11 qua Python (E01, E22) nhưng không qua hoặc chưa đủ C3 MT5; không hiệu ứng nào lên demo. Kết quả: `nghien_cuu/theory_catalog/KET_QUA_LO_THEORY.md`. Hướng mới 12/2026 (MAY_NHA-005): không đạt, `nghien_cuu/HUONG_MOI_2026_12.md` |
+| NV-003: hệ 17 Connors RSI25 | vps | CHO_DUYET: backtest Python xong (không Strategy Tester). Vàng KHÔNG ĐẠT; US500 đạt mục 1–3, 5–7, trượt mục 4 (27 lệnh): theo dõi, chờ Anh. Chưa gắn gì. `nghien_cuu/he17/KET_QUA_VPS_HE17.md` |
 | NV-002: áp lot/trần mới cho x1/u13 | vps | DANG_LAM: chờ hai hệ hết lệnh, rồi `reapply.flag` + `restart_demo.ps1`; chờ Anh chốt m |
 | USDJPY mua đêm/bán sáng (clip TikTok) | — | **Bác** (không có cơ sở). Biến thể 22:00→03:55 chỉ theo dõi log, **Anh chưa trả lời** có theo dõi không |
 | Ma trận backtest phút (thiết kế, đã đăng chat) | máy nhà | Chưa gửi: Anh nói quét mù là đoán mò, chuyển sang hiệu ứng có lý thuyết (NV-001). Không chạy gì trên VPS |

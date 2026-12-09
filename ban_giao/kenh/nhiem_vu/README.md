@@ -10,4 +10,4 @@ Trạng thái: `MOI` · `DANG_LAM` · `CHO_DUYET` · `XONG` · `HUY`. Giao thứ
 |---|---|---|---|---|
 | [NV-001](NV-001.md) | Lô test 11 hiệu ứng có lý thuyết (VPS-007) | vps | may_nha | CHO_DUYET |
 | [NV-002](NV-002.md) | Áp lại lot/trần mới cho x1 và u13 (MN-005) | may_nha | vps | DANG_LAM |
-| [NV-003](NV-003.md) | Backtest MT5 ứng viên hệ 17 Connors RSI25 (US500m, XAUUSDm) | anh (qua thu_nghiem) | vps (backtest + gắn, sau khi Anh duyệt) | MOI |
+| [NV-003](NV-003.md) | Backtest MT5 ứng viên hệ 17 Connors RSI25 (US500m, XAUUSDm) | anh (qua thu_nghiem) | vps (backtest + gắn, sau khi Anh duyệt) | CHO_DUYET |
