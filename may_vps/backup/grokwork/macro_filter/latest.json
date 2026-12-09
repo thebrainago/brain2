@@ -1,65 +1,65 @@
 {
-    "fetched_utc7":  "2026-12-07 13:00:08",
-    "as_of":  "2026-12-04",
+    "fetched_utc7":  "2026-12-09 13:00:07",
+    "as_of":  "2026-12-08",
     "stale":  false,
     "gold_score":  -1,
     "gold_components":  {
                             "dgs2_5d":  -1
                         },
-    "dgs2_chg_5d":  0.23,
+    "dgs2_chg_5d":  0.1,
     "dgs2_used":  {
-                      "date":  "2026-12-02",
-                      "value":  4.86
+                      "date":  "2026-12-04",
+                      "value":  4.79
                   },
     "dgs2_base":  {
-                      "date":  "2026-11-24",
-                      "value":  4.63
+                      "date":  "2026-11-27",
+                      "value":  4.69
                   },
-    "spx_weekly_score":  2,
+    "spx_weekly_score":  -2,
     "spx_components":  {
-                           "dix_gt_45":  1,
-                           "vix_term":  1
+                           "dix_gt_45":  -1,
+                           "vix_term":  -1
                        },
-    "dix":  0.45419344631041747,
-    "dix_date":  "2026-12-03",
-    "gex":  2868214114.8899984,
-    "gex_date":  "2026-12-03",
-    "gvz":  29.18,
-    "gvz_date":  "2026-12-03",
-    "vix":  18.46,
-    "vix_date":  "2026-12-03",
-    "vix3m":  22.54,
-    "vix3m_date":  "2026-12-04",
+    "dix":  0.4197030094837378,
+    "dix_date":  "2026-12-07",
+    "gex":  1433798631.1899998,
+    "gex_date":  "2026-12-07",
+    "gvz":  30.28,
+    "gvz_date":  "2026-12-07",
+    "vix":  23.26,
+    "vix_date":  "2026-12-07",
+    "vix3m":  22.82,
+    "vix3m_date":  "2026-12-08",
     "vol_flags":  {
                       "gvz_ge_25":  true,
-                      "vix_ge_20":  false,
-                      "vix_backwardation":  false,
+                      "vix_ge_20":  true,
+                      "vix_backwardation":  true,
                       "gex_negative":  false
                   },
-    "gc_close":  3784.300048828125,
-    "atr14":  114.29,
-    "atr14_date":  "2026-12-07",
-    "edr":  69.56,
+    "gc_close":  3780.300048828125,
+    "atr14":  105.61,
+    "atr14_date":  "2026-12-09",
+    "edr":  72.11,
     "dca_gold":  {
                      "regime":  "high",
                      "max_layers":  5,
                      "method":  "0.5xATR14/EDR",
-                     "step_atr":  57.1,
-                     "step_edr":  34.8,
-                     "step":  34.8,
-                     "step_hi":  57.1,
-                     "tp":  52.2,
-                     "tp_hi":  85.7,
-                     "stop":  173.9,
-                     "stop_hi":  285.7
+                     "step_atr":  52.8,
+                     "step_edr":  36.1,
+                     "step":  36.1,
+                     "step_hi":  52.8,
+                     "tp":  54.1,
+                     "tp_hi":  79.2,
+                     "stop":  180.3,
+                     "stop_hi":  264.0
                  },
     "dca_spx":  {
-                    "regime":  "normal",
+                    "regime":  "high",
                     "max_layers":  5,
                     "method":  "table",
-                    "step":  30,
-                    "tp":  45,
-                    "stop":  150
+                    "step":  38,
+                    "tp":  57,
+                    "stop":  190
                 },
     "lags":  {
                  "DGS2":  1,
@@ -80,67 +80,67 @@
                     "DGS2":  {
                                  "src":  "FRED",
                                  "cached":  false,
-                                 "n":  12623,
+                                 "n":  12625,
                                  "last":  [
-                                              "2026-12-03",
-                                              4.86
+                                              "2026-12-07",
+                                              4.79
                                           ]
                              },
                     "GVZCLS":  {
                                    "src":  "FRED",
                                    "cached":  false,
-                                   "n":  4658,
+                                   "n":  4660,
                                    "last":  [
-                                                "2026-12-03",
-                                                29.18
+                                                "2026-12-07",
+                                                30.28
                                             ]
                                },
                     "VIXCLS":  {
                                    "src":  "FRED",
                                    "cached":  false,
-                                   "n":  9331,
+                                   "n":  9333,
                                    "last":  [
-                                                "2026-12-03",
-                                                18.46
+                                                "2026-12-07",
+                                                23.26
                                             ]
                                },
                     "VIX3M":  {
                                   "src":  "CBOE",
                                   "cached":  false,
-                                  "n":  4330,
+                                  "n":  4332,
                                   "last":  [
-                                               "2026-12-04",
-                                               22.54
+                                               "2026-12-08",
+                                               22.82
                                            ],
                                   "error":  null
                               },
                     "VIX_CBOE":  {
                                      "src":  "CBOE",
                                      "cached":  false,
-                                     "n":  9331,
+                                     "n":  9333,
                                      "last":  [
-                                                  "2026-12-04",
-                                                  21.67
+                                                  "2026-12-08",
+                                                  21.83
                                               ],
                                      "error":  null
                                  },
                     "DIX":  {
                                 "src":  "SqueezeMetrics",
                                 "cached":  false,
-                                "n":  3923,
+                                "n":  3925,
                                 "last":  [
-                                             "2026-12-04",
-                                             0.4351142146963962
+                                             "2026-12-08",
+                                             0.4419845289611947
                                          ],
                                 "error":  null
                             },
                     "GC=F":  {
                                  "src":  "Yahoo GC=F daily",
                                  "cached":  false,
-                                 "n":  127,
+                                 "n":  128,
                                  "last":  [
-                                              "2026-12-07",
-                                              3784.300048828125
+                                              "2026-12-09",
+                                              3780.300048828125
                                           ],
                                  "error":  null
                              }
@@ -148,9 +148,9 @@
     "errors":  {
 
                },
-    "info_line_xau":  "🔎 Vĩ mô · vàng nghiêng BÁN · lãi suất 2 năm tăng · biến động vàng cao GVZ 29,2 · DCA vàng biến động cao · bước 35–57 · tối đa 5 tầng · TP 52–86 · dừng tổng trừ 174–286 · tham khảo, không tính điểm",
-    "info_line_spx":  "🔎 Vĩ mô · SPX tuần +2 · DIX mua · VIX contango · biến động SPX thường VIX 18,5 · DCA US500 biến động vừa · bước 30 · tối đa 5 tầng · TP 45 · dừng tổng trừ 150 · tham khảo, không tính điểm",
-    "info_line":  "🔎 Vĩ mô · vàng nghiêng BÁN · lãi suất 2 năm tăng · SPX tuần +2 · DIX mua · VIX contango · biến động vàng cao GVZ 29,2 · biến động SPX thường VIX 18,5 · DCA vàng biến động cao · bước 35–57 · tối đa 5 tầng · TP 52–86 · dừng tổng trừ 174–286 · DCA US500 biến động vừa · bước 30 · tối đa 5 tầng · TP 45 · dừng tổng trừ 150 · tham khảo, không tính điểm",
-    "dca_line_xau":  "DCA vàng biến động cao · bước 35–57 · tối đa 5 tầng · TP 52–86 · dừng tổng trừ 174–286",
-    "dca_line_spx":  "DCA US500 biến động vừa · bước 30 · tối đa 5 tầng · TP 45 · dừng tổng trừ 150"
+    "info_line_xau":  "🔎 Vĩ mô · vàng nghiêng BÁN · lãi suất 2 năm tăng · biến động vàng cao GVZ 30,3 · DCA vàng biến động cao · bước 36–53 · tối đa 5 tầng · TP 54–79 · dừng tổng trừ 180–264 · tham khảo, không tính điểm",
+    "info_line_spx":  "🔎 Vĩ mô · SPX tuần -2 · DIX bán · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 23,3 · VIX đảo kỳ hạn · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "info_line":  "🔎 Vĩ mô · vàng nghiêng BÁN · lãi suất 2 năm tăng · SPX tuần -2 · DIX bán · VIX đảo kỳ hạn · biến động vàng cao GVZ 30,3 · biến động SPX cao · VIX cao 23,3 · VIX đảo kỳ hạn · DCA vàng biến động cao · bước 36–53 · tối đa 5 tầng · TP 54–79 · dừng tổng trừ 180–264 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "dca_line_xau":  "DCA vàng biến động cao · bước 36–53 · tối đa 5 tầng · TP 54–79 · dừng tổng trừ 180–264",
+    "dca_line_spx":  "DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190"
 }

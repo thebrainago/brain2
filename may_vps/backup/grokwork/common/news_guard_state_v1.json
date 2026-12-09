@@ -1,0 +1,10 @@
+{
+    "start":  1796834026.0417163,
+    "range_high":  3816.944,
+    "trigger":  3817.944,
+    "basis":  "range_high_3h",
+    "entered":  false,
+    "rearm_used":  false,
+    "ticket":  null,
+    "startup_ask":  3788.317
+}

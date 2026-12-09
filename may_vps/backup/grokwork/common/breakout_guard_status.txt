@@ -1,0 +1,1 @@
+DONE position closed close=3811.943 pnl=44.7 | last_check 2026-12-09 22:12:58 UTC+7

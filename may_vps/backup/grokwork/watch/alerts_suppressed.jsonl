@@ -169,3 +169,171 @@
     "plan_session":  "us",
     "price_gc":  3672.4
 }
+{
+    "ts":  "2026-12-07 18:38:40",
+    "reason":  "cap_zone: da 8/8 tin VAO VUNG hom nay",
+    "plan_ts":  "2026-12-07 14:00:03",
+    "plan_session":  "eu",
+    "kind":  "plan_zone",
+    "zone":  "Z4",
+    "zone_kind":  "dca",
+    "side":  "sell",
+    "price_gc":  3798.4
+}
+{
+    "ts":  "2026-12-07 18:47:55",
+    "reason":  "cap_zone: da 8/8 tin VAO VUNG hom nay",
+    "plan_ts":  "2026-12-07 14:00:03",
+    "plan_session":  "eu",
+    "kind":  "plan_zone",
+    "zone":  "Z1",
+    "zone_kind":  "star",
+    "side":  "buy",
+    "price_gc":  3791.5
+}
+{
+    "ts":  "2026-12-07 19:03:56",
+    "reason":  "cap_zone: da 8/8 tin VAO VUNG hom nay",
+    "plan_ts":  "2026-12-07 14:00:03",
+    "plan_session":  "eu",
+    "kind":  "plan_zone",
+    "zone":  "Z2",
+    "zone_kind":  "dca",
+    "side":  "buy",
+    "price_gc":  3780.2
+}
+{
+    "ts":  "2026-12-07 21:54:12",
+    "reason":  "cap_zone: da 8/8 tin VAO VUNG hom nay",
+    "plan_ts":  "2026-12-07 19:30:03",
+    "plan_session":  "us",
+    "kind":  "plan_zone",
+    "zone":  "Z5",
+    "zone_kind":  "dca",
+    "side":  "sell",
+    "price_gc":  3804.4
+}
+{
+    "ts":  "2026-12-08 06:35:54",
+    "reason":  "cap_zone: da 8/8 tin VAO VUNG hom nay",
+    "plan_ts":  "2026-12-08 06:30:02",
+    "plan_session":  "asia",
+    "kind":  "plan_zone",
+    "zone":  "Z3",
+    "zone_kind":  "dca",
+    "side":  "buy",
+    "price_gc":  3810.5
+}
+{
+    "ts":  "2026-12-08 08:17:09",
+    "reason":  "cap_zone: da 8/8 tin VAO VUNG hom nay",
+    "plan_ts":  "2026-12-08 06:30:02",
+    "plan_session":  "asia",
+    "kind":  "plan_zone",
+    "zone":  "Z2",
+    "zone_kind":  "dca",
+    "side":  "buy",
+    "price_gc":  3811.0
+}
+{
+    "ts":  "2026-12-08 08:18:09",
+    "reason":  "cap_zone: da 8/8 tin VAO VUNG hom nay",
+    "plan_ts":  "2026-12-08 06:30:02",
+    "plan_session":  "asia",
+    "kind":  "plan_zone",
+    "zone":  "Z1",
+    "zone_kind":  "star",
+    "side":  "buy",
+    "price_gc":  3814.0
+}
+{
+    "ts":  "2026-12-08 14:00:43",
+    "reason":  "cap_zone: da 8/8 tin VAO VUNG hom nay",
+    "plan_ts":  "2026-12-08 14:00:03",
+    "plan_session":  "eu",
+    "kind":  "plan_zone",
+    "zone":  "Z4",
+    "zone_kind":  "dca",
+    "side":  "sell",
+    "price_gc":  3812.4
+}
+{
+    "ts":  "2026-12-08 21:28:17",
+    "reason":  "cap_zone: da 8/8 tin VAO VUNG hom nay",
+    "plan_ts":  "2026-12-08 19:30:02",
+    "plan_session":  "us",
+    "kind":  "plan_zone",
+    "zone":  "Z5",
+    "zone_kind":  "dca",
+    "side":  "sell",
+    "price_gc":  3806.3
+}
+{
+    "ts":  "2026-12-09 06:10:05",
+    "kind":  "plan_break",
+    "reason":  "plan_stale_age\u003e8h",
+    "id":  "B2",
+    "direction":  "short",
+    "level":  3779.6,
+    "sl":  3782.6,
+    "bar_t":  "2026-12-09 06:05",
+    "close_gc":  3777.2,
+    "plan_ts":  "2026-12-08 19:30:02",
+    "plan_session":  "us",
+    "price_gc":  3777.8
+}
+{
+    "ts":  "2026-12-09 08:06:51",
+    "reason":  "cap_zone: da 8/8 tin VAO VUNG hom nay",
+    "plan_ts":  "2026-12-09 06:30:02",
+    "plan_session":  "asia",
+    "kind":  "plan_zone",
+    "zone":  "Z1",
+    "zone_kind":  "star",
+    "side":  "sell",
+    "price_gc":  3780.0
+}
+{
+    "ts":  "2026-12-09 08:07:21",
+    "reason":  "cap_zone: da 8/8 tin VAO VUNG hom nay",
+    "plan_ts":  "2026-12-09 06:30:02",
+    "plan_session":  "asia",
+    "kind":  "plan_zone",
+    "zone":  "Z2",
+    "zone_kind":  "dca",
+    "side":  "buy",
+    "price_gc":  3777.5
+}
+{
+    "ts":  "2026-12-09 10:02:06",
+    "reason":  "cap_zone: da 8/8 tin VAO VUNG hom nay",
+    "plan_ts":  "2026-12-09 06:30:02",
+    "plan_session":  "asia",
+    "kind":  "plan_zone",
+    "zone":  "Z4",
+    "zone_kind":  "dca",
+    "side":  "sell",
+    "price_gc":  3781.9
+}
+{
+    "ts":  "2026-12-09 10:15:05",
+    "reason":  "cap_zone: da 8/8 tin VAO VUNG hom nay",
+    "plan_ts":  "2026-12-09 06:30:02",
+    "plan_session":  "asia",
+    "kind":  "plan_zone",
+    "zone":  "Z5",
+    "zone_kind":  "dca",
+    "side":  "sell",
+    "price_gc":  3793.4
+}
+{
+    "ts":  "2026-12-10 02:41:04",
+    "reason":  "cap_zone: da 8/8 tin VAO VUNG hom nay",
+    "plan_ts":  "2026-12-09 19:30:02",
+    "plan_session":  "us",
+    "kind":  "plan_zone",
+    "zone":  "Z1",
+    "zone_kind":  "star",
+    "side":  "sell",
+    "price_gc":  3794.2
+}

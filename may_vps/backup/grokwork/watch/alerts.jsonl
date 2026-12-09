@@ -1211,3 +1211,839 @@
     "sent":  false,
     "send_error":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
 }
+{
+    "ts":  "2026-12-07 20:35:11",
+    "kind":  "plan_break",
+    "direction":  "short",
+    "text":  "⚡ PHÁ 3754.6 · đuổi SHORT · TB · 20:35\nVào 3753.1 · SL 3757.6 · TP 3725\nNguồn: VWAP/profile + dòng lệnh",
+    "level":  3779.6,
+    "price_gc":  3778.1,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-07 21:50:12",
+    "kind":  "watch",
+    "direction":  "long",
+    "text":  "🟩 CANH LONG 3793.8 · Yếu · 21:50\nNguồn: watchdog · dòng lệnh\nKhớp: mua dồn dập; mua áp đảo dai dẳng\nChờ lùi 3787.6–3781.3 giữ được rồi long · SL 3778.3 · hoặc M5 đóng trên 3797.5 kèm mua\nKHÔNG CÓ basis CFD · giá GC",
+    "key":  "long|D,S",
+    "conditions":  [
+                       "D",
+                       "S"
+                   ],
+    "price_gc":  3793.8,
+    "basis":  null,
+    "basis_src":  "KHÔNG CÓ",
+    "hi30":  3797.0,
+    "lo30":  3781.3,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-07 21:55:12",
+    "kind":  "plan_break",
+    "direction":  "long",
+    "text":  "⚡ PHÁ 3776.2 · đuổi LONG · TB · 21:55\nVào 3782.6 · SL 3773.2 · TP 3790.6\nNguồn: VWAP/profile + dòng lệnh",
+    "level":  3800.2,
+    "price_gc":  3806.6,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-07 22:01:27",
+    "kind":  "bias",
+    "direction":  "long",
+    "text":  "🔄 BIAS ĐỔI: SHORT→LONG · thấp · 22:01\nLý do: giá trên VWAP+POC; vượt vùng cản options ~3800\nNguồn: watchdog · VWAP/profile + options\n👉 MUA vào 3771.7–3772.4 · SL 3769.4 · TP 3780.7",
+    "old":  "SHORT",
+    "new":  "LONG",
+    "conf":  "thấp",
+    "reason":  "giá trên VWAP+POC; vượt vùng cản options ~3800",
+    "price_gc":  3809.2,
+    "sent":  false,
+    "send_error":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-08 00:05:22",
+    "kind":  "plan_zone",
+    "direction":  "long",
+    "text":  "📍 VÀO VÙNG DCA · 🟩 MUA · TB · 00:05\nVào 3755.1 · SL 3752.1 · TP 3769.5\nNguồn: VWAP/profile + dòng lệnh\n⚠️ NGƯỢC XU HƯỚNG · giảm size, TP nhanh",
+    "zone":  "Z2",
+    "zone_kind":  "dca",
+    "price_gc":  3781.3,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-08 00:25:22",
+    "kind":  "watch",
+    "direction":  "short",
+    "text":  "🟥 CANH SHORT 3757.5 · TB · 00:25\nNguồn: watchdog · options + dòng lệnh\nKhớp: mức options dịch xuống; mua mạnh nhưng giá vẫn tụt · bị hấp thụ\nChờ hồi 3761.2–3764.8 bị từ chối rồi short · SL 3767.8 · hoặc M5 đóng dưới 3756.2 kèm bán",
+    "key":  "short|A,O",
+    "conditions":  [
+                       "O",
+                       "A"
+                   ],
+    "price_gc":  3781.2,
+    "basis":  23.65,
+    "basis_src":  "Exness XAUUSDm 00:25:20",
+    "hi30":  3788.4,
+    "lo30":  3780.3,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-08 01:25:37",
+    "kind":  "watch",
+    "direction":  "long",
+    "text":  "🟩 CANH LONG 3761.2 · TB · 01:25\nNguồn: watchdog · options + dòng lệnh\nKhớp: mức options dịch lên; mua áp đảo dai dẳng\nChờ lùi 3755.6–3750 giữ được rồi long · SL 3747 · hoặc M5 đóng trên 3762.3 kèm mua",
+    "key":  "long|O,S",
+    "conditions":  [
+                       "O",
+                       "S"
+                   ],
+    "price_gc":  3785.6,
+    "basis":  24.43,
+    "basis_src":  "Exness XAUUSDm 01:25:36",
+    "hi30":  3786.2,
+    "lo30":  3774.4,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-08 01:43:07",
+    "kind":  "plan_zone",
+    "direction":  "short",
+    "text":  "📍 VÀO VÙNG ⭐ chính · 🟥 BÁN · Yếu · thiếu dòng lệnh · 01:43\nVào 3769.5 · SL 3772.5 · TP 3755.1\nNguồn: VWAP/profile",
+    "zone":  "Z1",
+    "zone_kind":  "star",
+    "price_gc":  3792.4,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-08 02:50:08",
+    "kind":  "plan_zone",
+    "direction":  "short",
+    "text":  "📍 VÀO VÙNG ⭐ chính · 🟥 BÁN · TB · 02:50\nVào 3769.7 · SL 3772.7 · TP 3755.3\nNguồn: VWAP/profile + dòng lệnh",
+    "zone":  "Z1",
+    "zone_kind":  "star",
+    "price_gc":  3792.1,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-08 03:02:53",
+    "kind":  "plan_zone",
+    "direction":  "short",
+    "text":  "📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 03:02\nVào 3775.5 · SL 3778.5 · TP 3769.3\nNguồn: VWAP/profile\n⚠️ NGƯỢC XU HƯỚNG · giảm size, TP nhanh",
+    "zone":  "Z4",
+    "zone_kind":  "dca",
+    "price_gc":  3798.3,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-08 03:37:53",
+    "kind":  "plan_zone",
+    "direction":  "short",
+    "text":  "📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 03:37\nVào 3780 · SL 3783 · TP 3775.8\nNguồn: VWAP/profile\n⚠️ NGƯỢC XU HƯỚNG · giảm size, TP nhanh",
+    "zone":  "Z5",
+    "zone_kind":  "dca",
+    "price_gc":  3802.5,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-08 06:30:09",
+    "kind":  "plan_zone",
+    "direction":  "short",
+    "text":  "📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 06:30\nVào 3795.3 · SL 3798.3 · TP 3789.3\nNguồn: VWAP/profile\n⚠️ NGƯỢC XU HƯỚNG · giảm size, TP nhanh",
+    "zone":  "Z4",
+    "zone_kind":  "dca",
+    "price_gc":  3819.0,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-08 06:33:54",
+    "kind":  "plan_zone",
+    "direction":  "long",
+    "text":  "📍 VÀO VÙNG ⭐ chính · 🟩 MUA · Yếu · thiếu dòng lệnh · 06:33\nVào 3790.1 · SL 3787.1 · TP 3796.1\nNguồn: VWAP/profile",
+    "zone":  "Z1",
+    "zone_kind":  "star",
+    "price_gc":  3816.8,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-08 06:34:54",
+    "kind":  "plan_zone",
+    "direction":  "long",
+    "text":  "📍 VÀO VÙNG DCA · 🟩 MUA · Yếu · thiếu dòng lệnh · 06:34\nVào 3788.3 · SL 3785.3 · TP 3796.8\nNguồn: VWAP/profile",
+    "zone":  "Z2",
+    "zone_kind":  "dca",
+    "price_gc":  3813.5,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-08 06:40:09",
+    "kind":  "plan_break",
+    "direction":  "short",
+    "text":  "⚡ PHÁ 3787.5 · đuổi SHORT · TB · 06:40\nVào 3781 · SL 3790.5 · TP 3760\nNguồn: VWAP/profile + dòng lệnh",
+    "level":  3812.49,
+    "price_gc":  3806.0,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-08 06:45:24",
+    "kind":  "watch",
+    "direction":  "short",
+    "text":  "🟥 CANH SHORT 3777.6 · Yếu · 06:45\nNguồn: watchdog · dòng lệnh\nKhớp: bán dồn dập; bán áp đảo dai dẳng\nChờ hồi 3786.6–3795.5 bị từ chối rồi short · SL 3798.5 · hoặc M5 đóng dưới 3773.2 kèm bán",
+    "key":  "short|D,S",
+    "conditions":  [
+                       "D",
+                       "S"
+                   ],
+    "price_gc":  3803.0,
+    "basis":  25.36,
+    "basis_src":  "Exness XAUUSDm 06:45:21",
+    "hi30":  3820.9,
+    "lo30":  3799.1,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-08 07:50:39",
+    "kind":  "watch",
+    "direction":  "short",
+    "text":  "🟥 CANH SHORT 3764.3 · Yếu · thiếu dòng lệnh · 07:50\nNguồn: watchdog · options + VWAP/profile\nKhớp: mức options dịch xuống; giá dưới VWAP xa, chưa hồi lại\nChờ hồi 3773.6–3782.9 bị từ chối rồi short · SL 3785.9 · hoặc M5 đóng dưới 3764.9 kèm bán",
+    "key":  "short|O,V",
+    "conditions":  [
+                       "O",
+                       "V"
+                   ],
+    "price_gc":  3789.6,
+    "basis":  25.31,
+    "basis_src":  "Exness XAUUSDm 07:50:36",
+    "hi30":  3808.2,
+    "lo30":  3790.7,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-08 08:35:24",
+    "kind":  "watch",
+    "direction":  "long",
+    "text":  "🟩 CANH LONG 3784 · TB · 08:35\nNguồn: watchdog · options + dòng lệnh\nKhớp: mức options dịch lên; mua áp đảo dai dẳng\nChờ lùi 3775.1–3766.2 giữ được rồi long · SL 3763.2 · hoặc M5 đóng trên 3790.7 kèm mua",
+    "key":  "long|O,S",
+    "conditions":  [
+                       "O",
+                       "S"
+                   ],
+    "price_gc":  3809.2,
+    "basis":  25.24,
+    "basis_src":  "Exness XAUUSDm 08:35:25",
+    "hi30":  3815.4,
+    "lo30":  3791.4,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-08 09:50:40",
+    "kind":  "bias",
+    "direction":  "short",
+    "text":  "🔄 BIAS ĐỔI: LONG→SHORT · TB · 09:50\nLý do: giá dưới VWAP+POC; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán\nNguồn: watchdog · VWAP/profile + dòng lệnh\n👉 BÁN vào 3774.8 · SL 3777.8 · TP 3759.8",
+    "old":  "LONG",
+    "new":  "SHORT",
+    "conf":  "TB",
+    "reason":  "giá dưới VWAP+POC; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán",
+    "price_gc":  3798.9,
+    "sent":  false,
+    "send_error":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-08 10:51:41",
+    "kind":  "bias",
+    "direction":  "long",
+    "text":  "🔄 BIAS ĐỔI: SHORT→LONG · thấp · 10:51\nLý do: giá trên VWAP+POC\nNguồn: watchdog · VWAP/profile\n👉 MUA vào 3781.2–3783 · SL 3780 · TP 3790",
+    "old":  "SHORT",
+    "new":  "LONG",
+    "conf":  "thấp",
+    "reason":  "giá trên VWAP+POC",
+    "price_gc":  3813.4,
+    "sent":  false,
+    "send_error":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-08 11:52:28",
+    "kind":  "bias",
+    "direction":  "short",
+    "text":  "🔄 BIAS ĐỔI: LONG→SHORT · TB · 11:52\nLý do: giá dưới VWAP+POC; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán\nNguồn: watchdog · VWAP/profile + dòng lệnh\n👉 BÁN vào 3775.4 · SL 3778.4 · TP 3760.2",
+    "old":  "LONG",
+    "new":  "SHORT",
+    "conf":  "TB",
+    "reason":  "giá dưới VWAP+POC; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán",
+    "price_gc":  3794.0,
+    "sent":  false,
+    "send_error":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-08 14:20:44",
+    "kind":  "bias",
+    "direction":  "long",
+    "text":  "🔄 BIAS ĐỔI: SHORT→LONG · thấp · 14:20\nLý do: giá trên VWAP+POC\nNguồn: watchdog · VWAP/profile\n👉 MUA vào 3781.6–3783.4 · SL 3780.4 · TP 3790.4",
+    "old":  "SHORT",
+    "new":  "LONG",
+    "conf":  "thấp",
+    "reason":  "giá trên VWAP+POC",
+    "price_gc":  3810.8,
+    "sent":  false,
+    "send_error":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-08 14:40:14",
+    "kind":  "plan_break",
+    "direction":  "short",
+    "text":  "⚡ PHÁ 3780.5 · đuổi SHORT · TB · 14:40\nVào 3779.1 · SL 3783.5 · TP 3775.7\nNguồn: VWAP/profile + dòng lệnh",
+    "level":  3805.37,
+    "price_gc":  3804.0,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-08 19:50:32",
+    "kind":  "watch",
+    "direction":  "short",
+    "text":  "🟥 CANH SHORT 3767.6 · TB · 19:50\nNguồn: watchdog · VWAP/profile + dòng lệnh\nKhớp: giá dưới VWAP xa, chưa hồi lại; M5 đóng thủng đáy gần nhất kèm bán\nChờ hồi 3771.3–3775.1 bị từ chối rồi short · SL 3778.1 · hoặc M5 đóng dưới 3766.6 kèm bán",
+    "key":  "short|B,V",
+    "conditions":  [
+                       "V",
+                       "B"
+                   ],
+    "price_gc":  3792.2,
+    "basis":  24.63,
+    "basis_src":  "Exness XAUUSDm 19:50:29",
+    "hi30":  3799.7,
+    "lo30":  3791.7,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-08 21:00:17",
+    "kind":  "watch",
+    "direction":  "long",
+    "text":  "🟩 CANH LONG 3769.1 · Yếu · 21:00\nNguồn: watchdog · dòng lệnh\nKhớp: mua dồn dập; mua áp đảo dai dẳng\n⚠️ NGƯỢC XU HƯỚNG · giảm size, TP nhanh\nChờ lùi 3763.2–3757.4 giữ được rồi long · SL 3754.4 · hoặc M5 đóng trên 3774.1 kèm mua",
+    "key":  "long|D,S",
+    "conditions":  [
+                       "D",
+                       "S"
+                   ],
+    "price_gc":  3793.2,
+    "basis":  24.1,
+    "basis_src":  "Exness XAUUSDm 21:00:17",
+    "hi30":  3797.7,
+    "lo30":  3781.5,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-08 21:30:03",
+    "kind":  "plan_break",
+    "direction":  "long",
+    "text":  "⚡ PHÁ 3782.1 · đuổi LONG · TB · 21:30\nVào 3784 · SL 3779.1 · TP 3788.1\nNguồn: VWAP/profile + dòng lệnh",
+    "level":  3806.2,
+    "price_gc":  3808.1,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-08 22:46:18",
+    "kind":  "watch",
+    "direction":  "long",
+    "text":  "🟩 CANH LONG 3779.3 · Yếu · thiếu dòng lệnh · 22:46\nNguồn: watchdog · options\nKhớp: vượt vùng cản options ~3800; mức options dịch lên\nChờ lùi 3773.7–3768 giữ được rồi long · SL 3765 · hoặc M5 đóng trên 3781.8 kèm mua",
+    "key":  "long|O,W",
+    "conditions":  [
+                       "W",
+                       "O"
+                   ],
+    "price_gc":  3804.6,
+    "basis":  25.29,
+    "basis_src":  "Exness XAUUSDm 22:46:18",
+    "hi30":  3806.6,
+    "lo30":  3793.3,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 00:00:04",
+    "kind":  "bias",
+    "direction":  "short",
+    "text":  "🔄 BIAS ĐỔI: LONG→SHORT · thấp · 00:00\nLý do: giá dưới VWAP+POC\nNguồn: watchdog · VWAP/profile\n👉 BÁN vào 3773.4 · SL 3776.4 · TP 3760.6",
+    "old":  "LONG",
+    "new":  "SHORT",
+    "conf":  "thấp",
+    "reason":  "giá dưới VWAP+POC",
+    "price_gc":  3794.0,
+    "sent":  false,
+    "send_error":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-09 00:15:04",
+    "kind":  "plan_zone",
+    "direction":  "short",
+    "text":  "📍 VÀO VÙNG ⭐ chính · 🟥 BÁN · Yếu · thiếu dòng lệnh · 00:15\nVào 3775.5 · SL 3778.5 · TP 3760.5\nNguồn: options + VWAP/profile",
+    "zone":  "Z1",
+    "zone_kind":  "star",
+    "price_gc":  3799.3,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 02:55:20",
+    "kind":  "watch",
+    "direction":  "short",
+    "text":  "🟥 CANH SHORT 3763.4 · TB · 02:55\nNguồn: watchdog · VWAP/profile + dòng lệnh\nKhớp: giá dưới VWAP xa, chưa hồi lại; M5 đóng thủng đáy gần nhất kèm bán\nChờ hồi 3767.4–3771.4 bị từ chối rồi short · SL 3774.4 · hoặc M5 đóng dưới 3762.6 kèm bán",
+    "key":  "short|B,V",
+    "conditions":  [
+                       "V",
+                       "B"
+                   ],
+    "price_gc":  3788.0,
+    "basis":  24.56,
+    "basis_src":  "Exness XAUUSDm 02:55:16",
+    "hi30":  3796.0,
+    "lo30":  3787.7,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 02:58:49",
+    "kind":  "plan_zone",
+    "direction":  "long",
+    "text":  "📍 VÀO VÙNG DCA · 🟩 MUA · Yếu · thiếu dòng lệnh · 02:58\nVào 3760.4 · SL 3757.4 · TP 3775.4\nNguồn: VWAP/profile\n⚠️ NGƯỢC XU HƯỚNG · giảm size, TP nhanh",
+    "zone":  "Z2",
+    "zone_kind":  "dca",
+    "price_gc":  3787.0,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 04:15:35",
+    "kind":  "watch",
+    "direction":  "short",
+    "text":  "🟥 CANH SHORT 3760.3 · TB · 04:15\nNguồn: watchdog · VWAP/profile + dòng lệnh\nKhớp: giá dưới VWAP xa, chưa hồi lại; mua mạnh nhưng giá vẫn tụt · bị hấp thụ\nChờ hồi 3763.7–3767.2 bị từ chối rồi short · SL 3770.2 · hoặc M5 đóng dưới 3757.9 kèm bán",
+    "key":  "short|A,V",
+    "conditions":  [
+                       "V",
+                       "A"
+                   ],
+    "price_gc":  3784.2,
+    "basis":  23.93,
+    "basis_src":  "Exness XAUUSDm 04:15:35",
+    "hi30":  3791.1,
+    "lo30":  3782.3,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 04:20:05",
+    "kind":  "plan_zone",
+    "direction":  "long",
+    "text":  "📍 VÀO VÙNG DCA · 🟩 MUA · TB · 04:20\nVào 3753.3 · SL 3750.3 · TP 3758.8\nNguồn: VWAP/profile + dòng lệnh\n⚠️ NGƯỢC XU HƯỚNG · giảm size, TP nhanh",
+    "zone":  "Z3",
+    "zone_kind":  "dca",
+    "price_gc":  3780.5,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 06:10:35",
+    "kind":  "watch",
+    "direction":  "short",
+    "text":  "🟥 CANH SHORT 3752.5 · Yếu · 06:10\nNguồn: watchdog · dòng lệnh\nKhớp: bán dồn dập; M5 đóng thủng đáy gần nhất kèm bán\nChờ hồi 3757.4–3762.2 bị từ chối rồi short · SL 3765.2 · hoặc M5 đóng dưới 3751.1 kèm bán",
+    "key":  "short|B,D",
+    "conditions":  [
+                       "D",
+                       "B"
+                   ],
+    "price_gc":  3776.2,
+    "basis":  23.68,
+    "basis_src":  "Exness XAUUSDm 06:10:33",
+    "hi30":  3785.9,
+    "lo30":  3775.3,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 06:30:05",
+    "kind":  "plan_zone",
+    "direction":  "short",
+    "text":  "📍 VÀO VÙNG ⭐ chính · 🟥 BÁN · Yếu · thiếu dòng lệnh · 06:30\nVào 3756.4 · SL 3759.4 · TP 3726.8\nNguồn: VWAP/profile",
+    "zone":  "Z1",
+    "zone_kind":  "star",
+    "price_gc":  3778.7,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 06:30:07",
+    "kind":  "plan_zone",
+    "direction":  "long",
+    "text":  "📍 VÀO VÙNG DCA · 🟩 MUA · Yếu · thiếu dòng lệnh · 06:30\nVào 3754.4 · SL 3751.4 · TP 3759.7\nNguồn: VWAP/profile\n⚠️ NGƯỢC XU HƯỚNG · giảm size, TP nhanh",
+    "zone":  "Z2",
+    "zone_kind":  "dca",
+    "price_gc":  3778.7,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 06:40:05",
+    "kind":  "plan_break",
+    "direction":  "short",
+    "text":  "⚡ PHÁ 3754.4 · đuổi SHORT · TB · 06:40\nVào 3753.8 · SL 3757.4 · TP 3726.8\nNguồn: VWAP/profile + dòng lệnh",
+    "level":  3777.6,
+    "price_gc":  3777.0,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 06:45:20",
+    "kind":  "plan_zone",
+    "direction":  "short",
+    "text":  "📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 06:45\nVào 3759.3 · SL 3762.3 · TP 3756.1\nNguồn: VWAP/profile\n⚠️ NGƯỢC XU HƯỚNG · giảm size, TP nhanh",
+    "zone":  "Z4",
+    "zone_kind":  "dca",
+    "price_gc":  3781.6,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 07:15:06",
+    "kind":  "plan_break",
+    "direction":  "long",
+    "text":  "⚡ PHÁ 3760.2 · đuổi LONG · TB · 07:15\nVào 3761.4 · SL 3757.2 · TP 3772.8\nNguồn: VWAP/profile + dòng lệnh",
+    "level":  3782.8,
+    "price_gc":  3784.0,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 07:20:36",
+    "kind":  "bias",
+    "direction":  "long",
+    "text":  "🔄 BIAS ĐỔI: SHORT→LONG · TB · 07:20\nLý do: giá trên VWAP+POC; 2 nến M5 liên tiếp đóng trên VWAP, delta mua\nNguồn: watchdog · VWAP/profile + dòng lệnh\n👉 MUA vào 3756.2–3758 · SL 3755 · TP 3772",
+    "old":  "SHORT",
+    "new":  "LONG",
+    "conf":  "TB",
+    "reason":  "giá trên VWAP+POC; 2 nến M5 liên tiếp đóng trên VWAP, delta mua",
+    "price_gc":  3786.5,
+    "sent":  false,
+    "send_error":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-09 07:34:51",
+    "kind":  "plan_zone",
+    "direction":  "short",
+    "text":  "📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 07:34\nVào 3772 · SL 3775 · TP 3759.4\nNguồn: VWAP/profile\n⚠️ NGƯỢC XU HƯỚNG · giảm size, TP nhanh",
+    "zone":  "Z5",
+    "zone_kind":  "dca",
+    "price_gc":  3793.4,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 08:06:36",
+    "kind":  "plan_zone",
+    "direction":  "short",
+    "text":  "📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 08:06\nVào 3759 · SL 3762 · TP 3755.8\nNguồn: VWAP/profile",
+    "zone":  "Z4",
+    "zone_kind":  "dca",
+    "price_gc":  3782.7,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 08:10:51",
+    "kind":  "watch",
+    "direction":  "short",
+    "text":  "🟥 CANH SHORT 3752.7 · Yếu · 08:10\nNguồn: watchdog · dòng lệnh\nKhớp: bán dồn dập; bán áp đảo dai dẳng\nChờ hồi 3762.6–3772.6 bị từ chối rồi short · SL 3775.6 · hoặc M5 đóng dưới 3743.7 kèm bán",
+    "key":  "short|D,S",
+    "conditions":  [
+                       "D",
+                       "S"
+                   ],
+    "price_gc":  3776.2,
+    "basis":  23.54,
+    "basis_src":  "Exness XAUUSDm 08:10:47",
+    "hi30":  3796.1,
+    "lo30":  3767.7,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 08:35:21",
+    "kind":  "bias",
+    "direction":  "short",
+    "text":  "🔄 BIAS ĐỔI: LONG→SHORT · TB · 08:35\nLý do: giá dưới VWAP+POC; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán\nNguồn: watchdog · VWAP/profile + dòng lệnh\n👉 BÁN vào 3756.3–3757.2 · SL 3759.3 · TP 3745.5",
+    "old":  "LONG",
+    "new":  "SHORT",
+    "conf":  "TB",
+    "reason":  "giá dưới VWAP+POC; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán",
+    "price_gc":  3776.3,
+    "sent":  false,
+    "send_error":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-09 08:55:21",
+    "kind":  "watch",
+    "direction":  "short",
+    "text":  "🟥 CANH SHORT 3740.5 · Yếu · 08:55\nNguồn: watchdog · dòng lệnh\nKhớp: bán áp đảo dai dẳng; M5 đóng thủng đáy gần nhất kèm bán\nChờ hồi 3749.6–3758.8 bị từ chối rồi short · SL 3761.8 · hoặc M5 đóng dưới 3737 kèm bán",
+    "key":  "short|B,S",
+    "conditions":  [
+                       "S",
+                       "B"
+                   ],
+    "price_gc":  3765.4,
+    "basis":  24.94,
+    "basis_src":  "Exness XAUUSDm 08:55:21",
+    "hi30":  3783.7,
+    "lo30":  3762.4,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 10:10:35",
+    "kind":  "bias",
+    "direction":  "long",
+    "text":  "🔄 BIAS ĐỔI: SHORT→LONG · TB · 10:10\nLý do: giá trên VWAP+POC; 2 nến M5 liên tiếp đóng trên VWAP, delta mua\nNguồn: watchdog · VWAP/profile + dòng lệnh\n👉 MUA vào 3757.9 · SL 3754.9 · TP 3770.7",
+    "old":  "SHORT",
+    "new":  "LONG",
+    "conf":  "TB",
+    "reason":  "giá trên VWAP+POC; 2 nến M5 liên tiếp đóng trên VWAP, delta mua",
+    "price_gc":  3792.1,
+    "sent":  false,
+    "send_error":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-09 11:15:35",
+    "kind":  "watch",
+    "direction":  "long",
+    "text":  "🟩 CANH LONG 3783.3 · TB · 11:15\nNguồn: watchdog · VWAP/profile + dòng lệnh\nKhớp: giá trên VWAP xa, chưa quay lại; M5 đóng vượt đỉnh gần nhất kèm mua\nChờ lùi 3778.5–3773.7 giữ được rồi long · SL 3770.7 · hoặc M5 đóng trên 3785.3 kèm mua",
+    "key":  "long|B,V",
+    "conditions":  [
+                       "V",
+                       "B"
+                   ],
+    "price_gc":  3807.6,
+    "basis":  24.31,
+    "basis_src":  "Exness XAUUSDm 11:15:36",
+    "hi30":  3809.1,
+    "lo30":  3798.0,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 12:41:36",
+    "kind":  "watch",
+    "direction":  "long",
+    "text":  "🟩 CANH LONG 3761.8 · Yếu · 12:41\nNguồn: watchdog · dòng lệnh\nKhớp: bán mạnh nhưng giá vẫn lên · bị hấp thụ; cụm lệnh mua lớn\nChờ lùi 3759.6–3757.4 giữ được rồi long · SL 3754.4 · hoặc M5 đóng trên 3774.4 kèm mua",
+    "key":  "long|A,P",
+    "conditions":  [
+                       "A",
+                       "P"
+                   ],
+    "price_gc":  3786.9,
+    "basis":  25.13,
+    "basis_src":  "Exness XAUUSDm 12:41:32",
+    "hi30":  3799.0,
+    "lo30":  3785.8,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 14:40:06",
+    "kind":  "plan_break",
+    "direction":  "long",
+    "text":  "⚡ PHÁ 3761.5 · đuổi LONG · TB · 14:40\nVào 3765 · SL 3758.5 · TP 3769.4\nNguồn: VWAP/profile + dòng lệnh",
+    "level":  3785.07,
+    "price_gc":  3788.6,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 17:05:37",
+    "kind":  "watch",
+    "direction":  "long",
+    "text":  "🟩 CANH LONG 3787.1 · Yếu · 17:05\nNguồn: watchdog · dòng lệnh\nKhớp: mua dồn dập; M5 đóng vượt đỉnh gần nhất kèm mua\nChờ lùi 3782.8–3778.4 giữ được rồi long · SL 3775.4 · hoặc M5 đóng trên 3789.2 kèm mua",
+    "key":  "long|B,D",
+    "conditions":  [
+                       "D",
+                       "B"
+                   ],
+    "price_gc":  3810.7,
+    "basis":  23.56,
+    "basis_src":  "Exness XAUUSDm 17:05:37",
+    "hi30":  3812.3,
+    "lo30":  3802.0,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 19:35:08",
+    "kind":  "plan_break",
+    "direction":  "long",
+    "text":  "⚡ PHÁ 3775.6 · đuổi LONG · TB · 19:35\nVào 3776 · SL 3772.6 · TP 3780.6\nNguồn: VWAP/profile + dòng lệnh",
+    "level":  3800.0,
+    "price_gc":  3800.4,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 19:43:38",
+    "kind":  "watch",
+    "direction":  "long",
+    "text":  "🟩 CANH LONG 3775.8 · TB · 19:43\nNguồn: watchdog · options + dòng lệnh\nKhớp: mức options dịch lên; cụm lệnh mua lớn\nChờ lùi 3772.3–3768.8 giữ được rồi long · SL 3765.8 · hoặc M5 đóng trên 3777.9 kèm mua",
+    "key":  "long|O,P",
+    "conditions":  [
+                       "O",
+                       "P"
+                   ],
+    "price_gc":  3800.4,
+    "basis":  24.6,
+    "basis_src":  "Exness XAUUSDm 19:43:38",
+    "hi30":  3802.0,
+    "lo30":  3793.4,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-09 20:05:38",
+    "kind":  "watch",
+    "direction":  "short",
+    "text":  "🟥 CANH SHORT 3774.2 · TB · 20:05\nNguồn: watchdog · options + dòng lệnh\nKhớp: mức options dịch xuống; bán dồn dập\nChờ hồi 3776.8–3779.3 bị từ chối rồi short · SL 3782.3 · hoặc M5 đóng dưới 3769.5 kèm bán",
+    "key":  "short|D,O",
+    "conditions":  [
+                       "O",
+                       "D"
+                   ],
+    "price_gc":  3798.6,
+    "basis":  24.36,
+    "basis_src":  "Exness XAUUSDm 20:05:34",
+    "hi30":  3803.7,
+    "lo30":  3794.4,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-10 00:09:57",
+    "kind":  "plan_zone",
+    "direction":  "short",
+    "text":  "📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 00:09\nVào 3781.1 · SL 3784.1 · TP 3776.1\nNguồn: VWAP/profile\n⚠️ NGƯỢC XU HƯỚNG · giảm size, TP nhanh",
+    "zone":  "Z5",
+    "zone_kind":  "dca",
+    "price_gc":  3806.4,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-10 00:53:02",
+    "kind":  "watch",
+    "direction":  "long",
+    "text":  "🟩 CANH LONG 3785.8 · Yếu · 00:53\nNguồn: watchdog · dòng lệnh\nKhớp: bán mạnh nhưng giá vẫn lên · bị hấp thụ; cụm lệnh mua lớn\nChờ lùi 3783.1–3780.5 giữ được rồi long · SL 3777.5 · hoặc M5 đóng trên 3786.5 kèm mua",
+    "key":  "long|A,P",
+    "conditions":  [
+                       "A",
+                       "P"
+                   ],
+    "price_gc":  3810.3,
+    "basis":  24.55,
+    "basis_src":  "Exness XAUUSDm 00:53:00",
+    "hi30":  3810.6,
+    "lo30":  3805.1,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-10 01:07:47",
+    "kind":  "plan_zone",
+    "direction":  "short",
+    "text":  "📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 01:07\nVào 3775.6 · SL 3778.6 · TP 3771\nNguồn: VWAP/profile",
+    "zone":  "Z4",
+    "zone_kind":  "dca",
+    "price_gc":  3802.0,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-10 02:00:03",
+    "kind":  "plan_zone",
+    "direction":  "long",
+    "text":  "📍 VÀO VÙNG DCA · 🟩 MUA · Yếu · thiếu dòng lệnh · 02:00\nVào 3765.2 · SL 3762.2 · TP 3771\nNguồn: VWAP/profile",
+    "zone":  "Z2",
+    "zone_kind":  "dca",
+    "price_gc":  3789.9,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-10 02:01:18",
+    "kind":  "plan_zone",
+    "direction":  "long",
+    "text":  "📍 VÀO VÙNG DCA · 🟩 MUA · Yếu · thiếu dòng lệnh · 02:01\nVào 3753.6 · SL 3750.6 · TP 3763\nNguồn: VWAP/profile\n⚠️ NGƯỢC XU HƯỚNG · giảm size, TP nhanh",
+    "zone":  "Z3",
+    "zone_kind":  "dca",
+    "price_gc":  3778.6,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-10 02:05:03",
+    "kind":  "plan_break",
+    "direction":  "short",
+    "text":  "⚡ PHÁ 3755.6 · đuổi SHORT · TB · 02:05\nVào 3751.2 · SL 3758.6 · TP 3725.4\nNguồn: VWAP/profile + dòng lệnh",
+    "level":  3780.2,
+    "price_gc":  3775.8,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-10 02:05:48",
+    "kind":  "watch",
+    "direction":  "short",
+    "text":  "🟥 CANH SHORT 3741.2 · Yếu · 02:05\nNguồn: watchdog · dòng lệnh\nKhớp: bán dồn dập; bán áp đảo dai dẳng; M5 đóng thủng đáy gần nhất kèm bán; cụm lệnh bán lớn\nChờ hồi 3763.6–3786.1 bị từ chối rồi short · SL 3789.1 · hoặc M5 đóng dưới 3745 kèm bán",
+    "key":  "short|B,D,P,S",
+    "conditions":  [
+                       "D",
+                       "S",
+                       "B",
+                       "P"
+                   ],
+    "price_gc":  3766.7,
+    "basis":  25.53,
+    "basis_src":  "Exness XAUUSDm 02:05:47",
+    "hi30":  3811.6,
+    "lo30":  3771.0,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-10 02:10:48",
+    "kind":  "bias",
+    "direction":  "short",
+    "text":  "🔄 BIAS ĐỔI: LONG→SHORT · TB · 02:10\nLý do: giá dưới VWAP+POC; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán\nNguồn: watchdog · VWAP/profile + dòng lệnh\n👉 BÁN vào 3726.2 · SL 3729.2 · TP 3676.2",
+    "old":  "LONG",
+    "new":  "SHORT",
+    "conf":  "TB",
+    "reason":  "giá dưới VWAP+POC; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán",
+    "price_gc":  3747.0,
+    "sent":  false,
+    "send_error":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-10 02:35:49",
+    "kind":  "watch",
+    "direction":  "short",
+    "text":  "🟥 CANH SHORT 3734.3 · TB · 02:35\nNguồn: watchdog · options + dòng lệnh\nKhớp: mức options dịch xuống; cụm lệnh bán lớn\nChờ hồi 3744.4–3754.5 bị từ chối rồi short · SL 3757.5 · hoặc M5 đóng dưới 3716.6 kèm bán",
+    "key":  "short|O,P",
+    "conditions":  [
+                       "O",
+                       "P"
+                   ],
+    "price_gc":  3757.2,
+    "basis":  22.93,
+    "basis_src":  "Exness XAUUSDm 02:35:48",
+    "hi30":  3777.4,
+    "lo30":  3740.0,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-10 02:38:19",
+    "kind":  "plan_zone",
+    "direction":  "long",
+    "text":  "📍 VÀO VÙNG DCA · 🟩 MUA · Yếu · thiếu dòng lệnh · 02:38\nVào 3765 · SL 3762 · TP 3774.4\nNguồn: VWAP/profile\n⚠️ NGƯỢC XU HƯỚNG · giảm size, TP nhanh",
+    "zone":  "Z3",
+    "zone_kind":  "dca",
+    "price_gc":  3779.3,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-10 02:39:19",
+    "kind":  "plan_zone",
+    "direction":  "long",
+    "text":  "📍 VÀO VÙNG DCA · 🟩 MUA · Yếu · thiếu dòng lệnh · 02:39\nVào 3782.1 · SL 3779.1 · TP 3787.9\nNguồn: VWAP/profile\n⚠️ NGƯỢC XU HƯỚNG · giảm size, TP nhanh",
+    "zone":  "Z2",
+    "zone_kind":  "dca",
+    "price_gc":  3789.9,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-10 02:39:34",
+    "kind":  "plan_zone",
+    "direction":  "short",
+    "text":  "📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 02:39\nVào 3782.4 · SL 3785.4 · TP 3777.8\nNguồn: VWAP/profile",
+    "zone":  "Z4",
+    "zone_kind":  "dca",
+    "price_gc":  3799.2,
+    "sent":  true
+}
+{
+    "ts":  "2026-12-10 02:39:49",
+    "kind":  "plan_zone",
+    "direction":  "short",
+    "text":  "📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 02:39\nVào 3771.7 · SL 3774.7 · TP 3766.7\nNguồn: VWAP/profile\n⚠️ NGƯỢC XU HƯỚNG · giảm size, TP nhanh",
+    "zone":  "Z5",
+    "zone_kind":  "dca",
+    "price_gc":  3805.4,
+    "sent":  true
+}

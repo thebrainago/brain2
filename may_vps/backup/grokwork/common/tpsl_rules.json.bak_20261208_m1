@@ -1,0 +1,38 @@
+{
+    "version":  1,
+    "comment":  "07/12/2026 TP/SL theo loai tin (phan tich tg_signal_opt.csv). Tat nhanh: enabled=false (doc lai sau \u003c=30s, khong can restart). Go han: chep lai cac file *.bak_20261207_tpsl roi restart task.",
+    "enabled":  true,
+    "rules":  {
+                  "US500_session_plan":  {
+                                             "sl_mult":  0.75,
+                                             "tp_R":  1.5
+                                         },
+                  "XAU_break":  {
+                                    "sl_mult":  0.5,
+                                    "tp_R":  1.0
+                                },
+                  "XAU_zone":  {
+                                   "sl_mult":  1.25,
+                                   "tp_R":  1.0
+                               }
+              },
+    "flip_levels":  false,
+    "fill":  {
+                 "enabled":  true,
+                 "tol":  {
+                             "XAU":  0.3,
+                             "US500":  0.5
+                         },
+                 "m5_confirm":  true
+             },
+    "r":  {
+              "min_risk":  {
+                               "XAU":  1.0,
+                               "US500":  1.5
+                           },
+              "cap":  10.0
+          },
+    "close_msg_all_filled":  true,
+    "be_on_rule_trades":  false,
+    "plan_manage_since":  "2026-12-07 23:40:00"
+}

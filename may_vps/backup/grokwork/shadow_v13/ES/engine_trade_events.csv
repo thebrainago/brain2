@@ -1,0 +1,7 @@
+event_id,time_local,trade_id,alert_type,direction,entry,sl,tp,event,final,price,pnl_pts,pnl_R,mfe_pts,mae_pts,reason,push
+20261207225319_short_E_SCORE4_SL_4005820480,2026-12-07 22:54:40,20261207225319_short_E_SCORE4,E_SCORE4,short,7242.75,7247.75,7232.75,SL,1,7248.0,-5.25,-1.05,4.0,5.25,"Giá chạm SL, lệnh ảo kết thúc",1
+20261208224749_short_E_SCORE4_SL_4005906825,2026-12-08 22:53:45,20261208224749_short_E_SCORE4,E_SCORE4,short,7229.25,7234.25,7219.25,SL,1,7234.25,-5.0,-1.0,4.0,5.0,"Giá chạm SL, lệnh ảo kết thúc",1
+20261208225959_short_C_BREAKOUT_BE_4005907471,2026-12-08 23:04:31,20261208225959_short_C_BREAKOUT,C_BREAKOUT,short,7219.0,7224.0,7209.0,BE,0,7214.0,5.0,1.0,5.0,2.75,"Đã đạt +1R. Có thể dời SL về hòa vốn, nhưng backtest cho thấy giữ SL gốc có kỳ vọng tốt hơn",1
+20261208225959_short_C_BREAKOUT_SL_4005907667,2026-12-08 23:07:47,20261208225959_short_C_BREAKOUT,C_BREAKOUT,short,7219.0,7224.0,7209.0,SL,1,7224.0,-5.0,-1.0,6.25,5.0,"Giá chạm SL, lệnh ảo kết thúc",1
+20261209221514_short_E_SCORE4_BE_4005991021,2026-12-09 22:17:01,20261209221514_short_E_SCORE4,E_SCORE4,short,7291.5,7296.5,7281.5,BE,0,7286.5,5.0,1.0,5.0,1.25,"Đã đạt +1R. Có thể dời SL về hòa vốn, nhưng backtest cho thấy giữ SL gốc có kỳ vọng tốt hơn",1
+20261209221514_short_E_SCORE4_TP_4005991095,2026-12-09 22:18:15,20261209221514_short_E_SCORE4,E_SCORE4,short,7291.5,7296.5,7281.5,TP,1,7281.5,10.0,2.0,10.0,1.25,"Giá chạm TP 2R, lệnh ảo kết thúc",1

@@ -1,14 +1,10 @@
 {
-    "ts":  "2026-12-07T18:14:18",
-    "state":  "recording",
+    "ts":  "2026-12-10T03:00:44",
+    "state":  "paused_disk",
     "md":  true,
-    "free_gb":  7.51,
+    "free_gb":  4.18,
     "stats":  {
-                  "GCG7_mbo":  472312,
-                  "_hour":  "20261207_18",
-                  "ESZ6_mbo":  500048,
-                  "ESZ6_trade":  87649,
-                  "GCG7_trade":  32182
+
               },
-    "pid":  9120
+    "pid":  3636
 }

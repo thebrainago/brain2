@@ -4,12 +4,15 @@
 \HE2911-Watch State=Ready
 \HE-DailyReport State=Ready
 \HE-DailyReport-Watch State=Ready
+\Regime-Shadow State=Ready
 \USOCoreWorkerHealth State=Ready
 \VPS-Av2Daemon State=Running
-\VPS-Backup State=Ready
+\VPS-Backup State=Running
 \VPS-CfdQuotes State=Ready
 \VPS-EsFeed State=Ready
-\VPS-FxaLevels State=Running
+\VPS-FlowDailyZip State=Ready
+\VPS-FlowRec State=Running
+\VPS-FxaLevels State=Ready
 \VPS-FxaSupervisor State=Ready
 \VPS-GapNhoi-Real State=Disabled
 \VPS-GcFeed State=Ready
@@ -25,7 +28,7 @@
 \VPS-RithmicWatch State=Ready
 \VPS-Shadow13-ES State=Ready
 \VPS-Shadow13-GC State=Ready
-\VPS-TelegramSender State=Ready
+\VPS-TelegramSender State=Running
 \VPS-TelegramSender-ES State=Ready
 \VPS-TelegramSender-Shadow13-ES State=Ready
 \VPS-TelegramSender-Shadow13-GC State=Ready

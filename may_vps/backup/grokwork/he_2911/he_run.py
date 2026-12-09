@@ -11,6 +11,10 @@ import numpy as np, pandas as pd
 import se_signals as SG, se_sig_v3 as S3, se_table as T, se_feat as F, he_feat as HF, he_cfd as C
 from he_systems import SYSTEMS
 import he_layer as LY   # lop quan ly chung: tran lot + trailing theo symbol (02/12/2026)
+try:
+    import he_trail as TR   # trailing tung lenh (09/12/2026, config trail_pertrade, mode off/shadow/live)
+except Exception:
+    TR = None
 
 STATE_DIR = os.path.join(HERE, "state"); os.makedirs(STATE_DIR, exist_ok=True)
 STATE = os.path.join(STATE_DIR, "he_state.json"); STATUS = os.path.join(STATE_DIR, "status.json"); LOCK = os.path.join(STATE_DIR, "he_run.lock")
@@ -260,6 +264,9 @@ def main():
             cfd_quotes_write(c)
             try: LY.tick(c, C._m.get("m"))              # trailing chung theo symbol (~5 s), chi demo
             except Exception as e: log("layer loi: %s" % repr(e)[:200])
+            try:
+                if TR is not None: TR.tick(c, C._m.get("m"), LY)   # SL broker theo tung lenh (chi 5 he, khong re-entry)
+            except Exception as e: log("trail_pertrade loi: %s" % repr(e)[:200])
             rem = end - time.time()
             if rem <= 0: break
             time.sleep(min(5.0, rem))

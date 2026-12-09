@@ -1,0 +1,224 @@
+{
+    "ts":  "2026-12-08T18:12:17",
+    "sys":  "g2",
+    "symbol":  "XAUUSDm",
+    "deal_time_server":  "2026-12-08 11:12:16",
+    "dir":  "buy",
+    "volume":  0.05,
+    "price":  3786.189,
+    "position":  5233223467,
+    "er":  0.023,
+    "regime":  "range",
+    "mode":  "live",
+    "would_block":  false
+}
+{
+    "ts":  "2026-12-08T18:32:17",
+    "sys":  "g2",
+    "symbol":  "XAUUSDm",
+    "deal_time_server":  "2026-12-08 11:31:34",
+    "dir":  "buy",
+    "volume":  0.05,
+    "price":  3782.176,
+    "position":  5233322678,
+    "er":  0.023,
+    "regime":  "range",
+    "mode":  "live",
+    "would_block":  false
+}
+{
+    "ts":  "2026-12-08T21:35:19",
+    "sys":  "g2",
+    "symbol":  "XAUUSDm",
+    "deal_time_server":  "2026-12-08 14:35:12",
+    "dir":  "buy",
+    "volume":  0.05,
+    "price":  3786.9809999999998,
+    "position":  5234631197,
+    "er":  0.044,
+    "regime":  "range",
+    "mode":  "live",
+    "would_block":  false
+}
+{
+    "ts":  "2026-12-08T21:37:19",
+    "sys":  "x1",
+    "symbol":  "XAUUSDm",
+    "deal_time_server":  "2026-12-08 14:37:17",
+    "dir":  "sell",
+    "volume":  0.03,
+    "price":  3796.08,
+    "position":  5234692500,
+    "er":  0.044,
+    "regime":  "range",
+    "mode":  "live",
+    "would_block":  false
+}
+{
+    "ts":  "2026-12-08T22:07:18",
+    "sys":  "g2",
+    "symbol":  "XAUUSDm",
+    "deal_time_server":  "2026-12-08 15:07:17",
+    "dir":  "buy",
+    "volume":  0.05,
+    "price":  3786.346,
+    "position":  5235112608,
+    "er":  0.134,
+    "regime":  "range",
+    "mode":  "live",
+    "would_block":  false
+}
+{
+    "ts":  "2026-12-08T22:09:19",
+    "sys":  "g2",
+    "symbol":  "XAUUSDm",
+    "deal_time_server":  "2026-12-08 15:08:47",
+    "dir":  "buy",
+    "volume":  0.05,
+    "price":  3782.315,
+    "position":  5235124504,
+    "er":  0.134,
+    "regime":  "range",
+    "mode":  "live",
+    "would_block":  false
+}
+{
+    "ts":  "2026-12-08T22:15:18",
+    "sys":  "g2",
+    "symbol":  "XAUUSDm",
+    "deal_time_server":  "2026-12-08 15:14:54",
+    "dir":  "buy",
+    "volume":  0.05,
+    "price":  3776.6769999999997,
+    "position":  5235185592,
+    "er":  0.134,
+    "regime":  "range",
+    "mode":  "live",
+    "would_block":  false
+}
+{
+    "ts":  "2026-12-08T22:49:17",
+    "sys":  "x1",
+    "symbol":  "XAUUSDm",
+    "deal_time_server":  "2026-12-08 15:49:07",
+    "dir":  "sell",
+    "volume":  0.03,
+    "price":  3777.647,
+    "position":  5235509126,
+    "er":  0.134,
+    "regime":  "range",
+    "mode":  "live",
+    "would_block":  false
+}
+{
+    "ts":  "2026-12-09T08:08:18",
+    "sys":  "xs4",
+    "symbol":  "XAUUSDm",
+    "deal_time_server":  "2026-12-09 01:08:12",
+    "dir":  "buy",
+    "volume":  0.15,
+    "price":  3745.351,
+    "position":  5237395840,
+    "er":  0.091,
+    "regime":  "range",
+    "mode":  "live",
+    "would_block":  false
+}
+{
+    "ts":  "2026-12-09T20:01:17",
+    "sys":  "xs2",
+    "symbol":  "XAUUSDm",
+    "deal_time_server":  "2026-12-09 13:01:07",
+    "dir":  "buy",
+    "volume":  0.17,
+    "price":  3773.719,
+    "position":  5241673202,
+    "er":  0.032,
+    "regime":  "range",
+    "mode":  "live",
+    "would_block":  false
+}
+{
+    "ts":  "2026-12-09T21:17:17",
+    "sys":  "u2",
+    "symbol":  "US500m",
+    "deal_time_server":  "2026-12-09 14:17:07",
+    "dir":  "buy",
+    "volume":  1.99,
+    "price":  7256.98,
+    "position":  5242327119,
+    "er":  0.051,
+    "regime":  "range",
+    "mode":  "live",
+    "would_block":  false
+}
+{
+    "ts":  "2026-12-09T21:26:17",
+    "sys":  "u12",
+    "symbol":  "US500m",
+    "deal_time_server":  "2026-12-09 14:26:06",
+    "dir":  "sell",
+    "volume":  2.45,
+    "price":  7248.2,
+    "position":  5242389965,
+    "er":  0.051,
+    "regime":  "range",
+    "mode":  "live",
+    "would_block":  false
+}
+{
+    "ts":  "2026-12-09T22:16:18",
+    "sys":  "xs6",
+    "symbol":  "XAUUSDm",
+    "deal_time_server":  "2026-12-09 15:16:11",
+    "dir":  "buy",
+    "volume":  0.15,
+    "price":  3810.8399999999997,
+    "position":  5243047190,
+    "er":  0.122,
+    "regime":  "range",
+    "mode":  "live",
+    "would_block":  false
+}
+{
+    "ts":  "2026-12-09T22:17:18",
+    "sys":  "u2",
+    "symbol":  "US500m",
+    "deal_time_server":  "2026-12-09 15:17:06",
+    "dir":  "buy",
+    "volume":  1.99,
+    "price":  7289.599999999999,
+    "position":  5243060884,
+    "er":  0.174,
+    "regime":  "range",
+    "mode":  "live",
+    "would_block":  false
+}
+{
+    "ts":  "2026-12-09T22:56:17",
+    "sys":  "xs2",
+    "symbol":  "XAUUSDm",
+    "deal_time_server":  "2026-12-09 15:56:11",
+    "dir":  "buy",
+    "volume":  0.17,
+    "price":  3795.022,
+    "position":  5243469522,
+    "er":  0.122,
+    "regime":  "range",
+    "mode":  "live",
+    "would_block":  false
+}
+{
+    "ts":  "2026-12-10T02:00:18",
+    "sys":  "u13",
+    "symbol":  "US500m",
+    "deal_time_server":  "2026-12-09 19:00:03",
+    "dir":  "buy",
+    "volume":  3.34,
+    "price":  7232.76,
+    "position":  5244502157,
+    "er":  0.004,
+    "regime":  "range",
+    "mode":  "live",
+    "would_block":  false
+}

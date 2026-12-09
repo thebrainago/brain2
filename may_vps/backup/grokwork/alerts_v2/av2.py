@@ -14,6 +14,69 @@ import time
 import traceback
 
 BASE = os.environ.get("AV2_BASE", r"C:\GrokWork\alerts_v2")
+
+# 07/12/2026: TP/SL theo loai tin + khop lenh theo gia CFD + R (C:\GrokWork\common\tpsl_rules.json). Loi/thieu -> hanh vi cu.
+try:
+    import sys as _sys
+    _TPD = os.environ.get("TPSL_DIR", r"C:\GrokWork\common")
+    if _TPD not in _sys.path:
+        _sys.path.append(_TPD)
+    import tpsl_cfg as TPC
+except Exception:
+    TPC = None
+
+
+def _apply_rule(name, d):
+    """Doi d['sl'], d['tp'] theo luat name (tpsl_rules.json). -> True neu da ap dung."""
+    try:
+        if TPC is None or not d or d.get("sl") is None:
+            return False
+        r = TPC.adjust(name, d["side"], d["lo"], d["hi"], d["sl"])
+        if not r:
+            return False
+        d["sl0"], d["tp0"] = d.get("sl"), d.get("tp")
+        d["sl"], d["tp"] = r
+        d["rule"] = name
+        return True
+    except Exception:
+        return False
+
+
+def _rule_sync(tr, d, force=False):
+    """Lenh chua vao (PLAN/ARMED) hoac pha muc: so lenh = dung vung/SL/TP cua tin vua gui (R khop voi tin).
+    Lenh dang chay (ACTIVE/BE): giu nguyen muc cu cua lenh."""
+    if force or tr.get("status") in ("PLAN", "ARMED"):
+        tr["lo"], tr["hi"] = d["lo"], d["hi"]
+        tr["entry"] = (d["lo"] + d["hi"]) / 2.0
+        tr["sl"], tr["tp"] = d["sl"], d["tp"]
+    tr["rule"] = d.get("rule")
+    tr["updated"] = now().strftime("%Y-%m-%d %H:%M:%S")
+
+
+def _risk0(tr):
+    """Rui ro goc (dong bang khi lenh vao) - R luon tinh theo SL goc, khong theo SL bi tin sau ghi de."""
+    r0 = tr.get("risk0")
+    if not r0:
+        if tr.get("sl") is None or tr.get("entry") is None:
+            return None
+        r0 = abs(tr["entry"] - tr["sl"])
+    try:
+        mr = TPC.min_risk(tr["sym"]) if TPC is not None else 0.0
+    except Exception:
+        mr = 0.0
+    r0 = max(float(r0), mr)
+    return r0 if r0 > 0 else None
+
+
+def _capR(R, tr, why=""):
+    try:
+        cap = TPC.r_cap() if TPC is not None else None
+    except Exception:
+        cap = None
+    if R is None or not cap or abs(R) <= cap:
+        return R
+    log("R-cap %s %s %+.1fR -> %+.1fR %s" % (tr.get("id"), tr.get("sym"), R, cap if R > 0 else -cap, why))
+    return cap if R > 0 else -cap
 STATE = os.path.join(BASE, "state")
 PREV = os.path.join(BASE, "preview")
 MODE_FILE = os.path.join(BASE, "MODE")
@@ -716,11 +779,11 @@ CONF_WORD = {"TB": "trung bình", "tb": "trung bình", "cao": "cao", "trung bìn
 
 def _fl_R(tr, price):
     try:
-        risk = abs(tr["entry"] - tr["sl"]) if tr.get("sl") is not None else None
+        risk = _risk0(tr)
         if not risk or price is None or tr.get("unit", "CFD") != "CFD":
             return None
         sg = 1 if tr["side"] == "long" else -1
-        return sg * (price - tr["entry"]) / risk
+        return _capR(sg * (price - tr["entry"]) / risk, tr, "gia")
     except Exception:
         return None
 
@@ -829,7 +892,247 @@ def msg_resume(sym, new, flip, hm, b, price):
     return finish(L, ["🤖 BIAS|%s|%s|resume|since=%s" % (sym, new, hm)] + bots)
 
 
+
+# ---------------------------------------------------------------- M1 + delta GC (08/12/2026, tpsl_rules.json "m1")
+M1LOG = os.path.join(_TPD, "m1_shadow.jsonl")
+
+
+def _m1log(rec):
+    try:
+        rec["ts"] = now().strftime("%Y-%m-%d %H:%M:%S")
+        with open(M1LOG, "a", encoding="utf-8") as f:
+            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+    except Exception:
+        pass
+
+
+def _m1_virtual(tr, price, t):
+    """Lenh ao (che do shadow): sau khi M1 xac nhan ma M5 chua vao, theo doi SL/TP/8h bang gia CFD hien tai va ghi ket qua."""
+    v = tr.get("m1sh")
+    if not v or v.get("done"):
+        return False
+    sg = 1 if tr["side"] == "long" else -1
+    sl, tp, fp = tr.get("sl"), tr.get("tp"), v["px"]
+    ex = why = None
+    if sl is not None and sg * (price - sl) <= 0:
+        ex, why = sl, "SL"
+    elif tp is not None and sg * (price - tp) >= 0:
+        ex, why = tp, "TP"
+    elif t.timestamp() - v["ep"] > 480 * 60:
+        ex, why = price, "TIME"
+    if ex is None:
+        return False
+    r0 = max(float(v.get("r0") or 0), 1.0)
+    pnl = sg * (ex - fp) - 0.25
+    v["done"] = True
+    _m1log(dict(ev="m1_virtual_exit", id=tr.get("id"), side=tr["side"], fill=fp, exit=ex, why=why, pnl=round(pnl, 2), R=round(pnl / r0, 2),
+                m5_status=tr.get("status")))
+    return True
+
+
+def _m1_step(tr, sym, price, t, sg, sl, lo, hi, tol, ts):
+    """Goi moi chu ky khi lenh ARMED da cham vung. Nen M1 CFD tu mau gia (nhu M5). Khi nen M1 dong thoa:
+    dung chieu + trong dai vung + khong thung SL + delta GC cong don tu luc cham vung CUNG chieu -> xac nhan.
+    live: lenh ACTIVE ngay (tra True). shadow: ghi log + lenh ao, khong doi lenh that. Khong goi API, chi doc file tick local."""
+    mode = TPC.m1_mode() if TPC is not None else "off"
+    if mode == "off":
+        tr.pop("m1", None)
+        return False
+    k1 = int(t.timestamp() // 60)
+    m1 = tr.get("m1")
+    fired = False
+    if m1 and m1[0] != k1:
+        o, c, lo_, hi_ = m1[1], m1[2], m1[3], m1[4]
+        r0 = abs(tr["entry"] - sl) or 1.0
+        if sg > 0:
+            ok = c > o and lo - tol <= c <= hi + tol + 0.5 * r0 and lo_ > sl
+        else:
+            ok = c < o and lo - tol - 0.5 * r0 <= c <= hi + tol and hi_ < sl
+        if ok:
+            try:
+                import gc_bars as _G
+                t0 = int(dt.datetime.strptime(tr["touched_at"][:19], "%Y-%m-%d %H:%M:%S").timestamp()) // 60 * 60
+                d = _G.delta_since(t0, (m1[0] + 1) * 60)
+            except Exception:
+                d = None
+            if d is None or sg * d <= 0:
+                ok = False          # khong co delta GC (feed cu/loi) hoac delta khong dong thuan -> khong xac nhan
+        m1 = None
+        if ok:
+            fired = True
+            if mode == "live":
+                tr["status"], tr["activated_at"], tr["fill_px"] = "ACTIVE", ts, c
+                tr["risk0"] = abs(tr["entry"] - sl)
+                tr["r1"] = False
+                tr["route"] = "m1"
+                tr.pop("m5", None)
+                tr.pop("m1", None)
+                log("fill %s %s M1 xac nhan dong %s delta %+d" % (tr["id"], sym, g(c), d))
+                _m1log(dict(ev="m1_fill_live", id=tr["id"], side=tr["side"], px=c, delta=d))
+                return True
+            if not tr.get("m1sh"):
+                tr["m1sh"] = dict(px=c, ep=t.timestamp(), r0=abs(tr["entry"] - sl), delta=d)
+                _m1log(dict(ev="m1_fire", id=tr["id"], side=tr["side"], px=c, delta=d, sl=sl, tp=tr.get("tp"), m5_status=tr.get("status"),
+                            touched_at=tr.get("touched_at")))
+    if not m1 or m1[0] != k1:
+        m1 = [k1, price, price, price, price]
+    else:
+        m1[2], m1[3], m1[4] = price, min(m1[3], price), max(m1[4], price)
+    tr["m1"] = m1
+    return False
+
+
 def manager_events(b, sym, price):
+    """Theo doi lenh v2 (zone/break) bang gia CFD hien tai -> list(dict(tr, ev, R, text)). Khong bao lenh engine (engine tu bao).
+    07/12/2026 (tpsl_rules.json fill.enabled): vung ARMED phai CHAM gia CFD [lo-tol, hi+tol] roi co nen M5 dong xac nhan moi thanh ACTIVE;
+    chua xac nhan ma cham SL/TP/qua 8h -> HUY (giu luat cu). R = (thoat - vao)/rui ro goc, thoat TP/SL tinh tai muc, chan |R| <= cap.
+    Lenh da vao (ACTIVE/BE) -> luon bao dong lenh (moi do manh)."""
+    if TPC is None or not TPC.fill_on():
+        return _manager_events_old(b, sym, price)
+    out = []
+    t = now()
+    ts = t.strftime("%Y-%m-%d %H:%M:%S")
+    tol = TPC.fill_tol(sym)
+    m5c = TPC.m5_confirm()
+    since = str(TPC.cfg().get("plan_manage_since") or "")
+    dirty = False
+    for tr in list(b["trades"].values()):
+        if tr["sym"] != sym or tr.get("managed") != "v2" or tr.get("unit") != "CFD":
+            continue
+        if tr["kind"] not in ("star", "break", "dca"):
+            continue
+        try:
+            if _m1_virtual(tr, price, t):
+                dirty = True
+        except Exception:
+            pass
+        st = tr["status"]
+        plan_m = (st == "PLAN" and tr["kind"] == "star" and tr.get("sl") is not None and tr.get("tp") is not None
+                  and since and str(tr.get("created", "")) >= since)
+        if st not in ("ARMED", "ACTIVE", "BE") and not plan_m:
+            continue
+        sg = 1 if tr["side"] == "long" else -1
+        e, sl, tp = tr["entry"], tr.get("sl"), tr.get("tp")
+        loud = tr["kind"] in ("star", "break") or tr.get("strength") in ("Mạnh", "TB")
+        waiting = st in ("ARMED", "PLAN")
+        try:
+            t0 = tr.get("activated_at") if not waiting else None
+            age = (t - dt.datetime.strptime((t0 or tr.get("armed_at") or tr["created"])[:19], "%Y-%m-%d %H:%M:%S")).total_seconds() / 60
+        except Exception:
+            age = 0
+        ev = None
+        if waiting:
+            if not tr.get("touched") and tr["lo"] - tol <= price <= tr["hi"] + tol:
+                tr["touched"], tr["touched_at"] = True, ts
+                dirty = True
+            if tr.get("touched") and sl is not None:
+                k = int(t.timestamp() // 300)
+                m = tr.get("m5")
+                if m and m[0] != k:          # nen M5 truoc (tu luc cham vung) da dong
+                    o, c, lo_, hi_ = m[1], m[2], m[3], m[4]
+                    r0 = abs(e - sl) or 1.0
+                    if sg > 0:
+                        ok = c > o and tr["lo"] - tol <= c <= tr["hi"] + tol + 0.5 * r0 and lo_ > sl
+                    else:
+                        ok = c < o and tr["lo"] - tol - 0.5 * r0 <= c <= tr["hi"] + tol and hi_ < sl
+                    if not m5c:
+                        ok = sg * (c - sl) > 0
+                    m = None
+                    if ok:
+                        tr["status"], tr["activated_at"], tr["fill_px"] = "ACTIVE", ts, c
+                        tr["risk0"] = abs(e - sl)
+                        tr["r1"] = False
+                        waiting, st, age = False, "ACTIVE", 0
+                        log("fill %s %s M5 xac nhan dong %s" % (tr["id"], sym, g(c)))
+                        tr["route"] = "m5"
+                        tr.pop("m1", None)
+                        if TPC.m1_mode() != "off":
+                            _m1log(dict(ev="m5_fill", id=tr["id"], side=tr["side"], px=c, m1_fired=bool(tr.get("m1sh"))))
+                if waiting:
+                    try:
+                        if _m1_step(tr, sym, price, t, sg, sl, tr["lo"], tr["hi"], tol, ts):
+                            waiting, st, age = False, "ACTIVE", 0
+                            m = None
+                            tr["status"] = "ACTIVE"
+                    except Exception as _ex:
+                        log("m1_step %s: %s" % (tr.get("id"), _ex))
+                if waiting:
+                    if not m or m[0] != k:
+                        m = [k, price, price, price, price]
+                    else:
+                        m[2], m[3], m[4] = price, min(m[3], price), max(m[4], price)
+                    tr["m5"] = m
+                else:
+                    tr.pop("m5", None)
+                dirty = True
+        if waiting:
+            if tr.get("touched") and tp is not None and sg * (price - tp) >= 0:
+                ev = "CANCEL_TP"
+            elif tr.get("touched") and sl is not None and sg * (price - sl) <= 0:
+                ev = "CANCEL_SL"
+            elif age > 480:
+                ev = "CANCEL_TIME"
+            R = None
+        else:
+            risk = _risk0(tr)
+            R = None
+            if tp is not None and sg * (price - tp) >= 0:
+                ev, px_ = "TP", tp
+            elif st == "BE" and sg * (price - e) <= 0:
+                ev, px_ = "SL_BE", e
+            elif sl is not None and st != "BE" and sg * (price - sl) <= 0:
+                ev, px_ = "SL", sl
+            else:
+                px_ = price
+                Rp = (sg * (price - e) / risk) if risk else None
+                be_ok = not tr.get("rule") or bool(TPC.cfg().get("be_on_rule_trades"))   # luat TP/SL moi: 1 TP, khong doi SL hoa von
+                if be_ok and Rp is not None and Rp >= 1.0 and not tr.get("r1"):
+                    ev = "BE"
+                elif age > 480:
+                    ev = "TIME"
+            if ev and risk:
+                R = _capR(sg * (px_ - e) / risk, tr, ev)
+                if ev == "SL_BE":
+                    R = 0.0
+        if not ev:
+            continue
+        dirty = True
+        if ev == "BE":
+            tr["r1"] = True
+            tr["status"] = "BE"
+        else:
+            tr["status"] = "CLOSED"
+            tr["closed_by"] = ev
+            tr["closed_at"] = ts
+            if R is not None:
+                tr["R"] = round(R, 2)
+        if ev.startswith("CANCEL"):
+            if st == "PLAN" and not tr.get("touched"):
+                continue                     # ke hoach chua cham vung: dong im lang
+            if not (loud or tr.get("touched")):
+                continue
+        elif not (loud or (TPC.close_all() and tr.get("activated_at"))):
+            continue
+        if ev.startswith("CANCEL"):
+            why = {"CANCEL_TP": "giá đã chạy hết tới TP khi chưa có M5 xác nhận", "CANCEL_SL": "giá thủng SL khi chưa có M5 xác nhận",
+                   "CANCEL_TIME": "quá 8 giờ chưa có xác nhận"}[ev]
+            txt = r_followup(sym, tr, "CANCEL", None, t.strftime("%H:%M"), price, why, None)
+        elif ev == "SL_BE":
+            txt = r_followup(sym, dict(tr, sl=e), "SL", None, t.strftime("%H:%M"), price, None, R)
+            txt = txt.replace("cắt lỗ", "hòa vốn") if txt else txt
+        else:
+            txt = r_followup(sym, tr, ev, None, t.strftime("%H:%M"), price, None, R)
+        if txt:
+            out.append(dict(tr=tr, ev=ev, R=R, text=txt))
+    if dirty and not out:
+        try:
+            book_save(b)
+        except Exception:
+            pass
+    return out
+
+
+def _manager_events_old(b, sym, price):
     """Theo doi lenh v2 (zone/break) bang gia CFD hien tai -> list(dict(tr, ev, R, text)). Khong bao lenh engine (engine tu bao)."""
     out = []
     t = now()
@@ -984,12 +1287,16 @@ def _b_plan(sym, b, lines, body):
     n_new = 0
     if d["star"] and d["star"]["side"]:
         s = d["star"]
+        if sym == "US500" and _apply_rule("US500_session_plan", s):
+            s["single"] = True
         tr = find_trade(b, sym, s["side"], s["lo"], s["hi"], kinds=("star",), max_age_h=2)
         if not tr:
             tr = add_trade(b, sym, s["side"], "star", s["lo"], s["hi"], s["sl"], s["tp"], s.get("strength") or d.get("strength"), d.get("src"), d.get("score"), unit)
             n_new += 1
         else:
             update_trade(tr, sl=s["sl"], tp=s["tp"])
+        if s.get("rule"):
+            _rule_sync(tr, s)
         counter, neutral, hbb = ctx_flags(sym, s["side"])
         q = s.get("strength") or d.get("strength") or strength_from(d.get("src"))
         L.append("⭐ %s %s · Vào %s · SL %s · TP %s · %s%s" % (tr["id"], act(s["side"]), rng_txt(s["lo"], s["hi"]), g(s["sl"]), g(s["tp"]), q,
@@ -1056,6 +1363,7 @@ def _b_zone(sym, b, lines, body):
     if not d:
         return None
     kind = "star" if d["zk"] == "star" else "dca"
+    single = sym == "XAU" and _apply_rule("XAU_zone", d)
     parent = None
     if kind == "dca":
         ps = open_trades(b, sym, d["side"])
@@ -1072,9 +1380,11 @@ def _b_zone(sym, b, lines, body):
         pass
     tr["sent"] = (tr.get("sent", []) + ["zone"])[-6:]
     tr["armed_at"] = now().strftime("%Y-%m-%d %H:%M:%S")
+    if single:
+        _rule_sync(tr, d)
     text, meta = r_zone(sym, d, tr, parent)
     update_trade(tr, lot=meta["lot"])
-    return dict(text=text, type="zone", id=tr["id"], _book=True)
+    return dict(text=text, type="zone", id=tr["id"], _book=True, single_tp=bool(single))
 
 
 def _b_break(sym, b, lines, body):
@@ -1082,6 +1392,7 @@ def _b_break(sym, b, lines, body):
     if not d:
         return None
     lvl = d.get("level") or d["lo"]
+    single = sym == "XAU" and _apply_rule("XAU_break", d)
     dd = dict(d)
     tr = find_trade(b, sym, d["side"], lvl, lvl, kinds=("break",), max_age_h=14)
     if not tr:
@@ -1092,9 +1403,15 @@ def _b_break(sym, b, lines, body):
         tr["entry"] = (d["lo"] + d["hi"]) / 2.0
         tr["status"] = "ACTIVE"
     tr["sent"] = (tr.get("sent", []) + ["break"])[-6:]
+    if single:
+        _rule_sync(tr, d, force=True)
+    if TPC is not None and TPC.fill_on():   # lenh pha muc vao ngay: dong bang rui ro goc tu luc nay
+        tr["activated_at"] = now().strftime("%Y-%m-%d %H:%M:%S")
+        tr["risk0"] = abs(tr["entry"] - tr["sl"]) if tr.get("sl") is not None else None
+        tr["r1"] = False
     text, meta = r_break(sym, d, tr)
     update_trade(tr, lot=meta["lot"])
-    return dict(text=text, type="break", id=tr["id"], _book=True)
+    return dict(text=text, type="break", id=tr["id"], _book=True, single_tp=bool(single))
 
 
 def _b_engine(sym, b, lines, body):
@@ -1348,6 +1665,8 @@ def post(symbol, orig, res, kind="alert", body=None):
             elif txt:
                 res["text"] = txt
                 res["v2"] = out.get("id") or True
+                if out.get("single_tp"):
+                    res["single_tp"] = True
                 if out.get("nocfd"):
                     res["meta"] = {}
                     res["family"] = "nocfd"

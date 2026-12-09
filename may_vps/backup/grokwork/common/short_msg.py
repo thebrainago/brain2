@@ -8,6 +8,10 @@ Vi du:
 Khong ma lenh, khong dong may 🤖, khong liet ke nguon, khong thuat ngu, khong ngoac don.
 Ban day du cu (co dong may cho EA/demo) ghi vao C:\\GrokWork\\common\\tg_full.jsonl, KHONG gui Telegram."""
 import os, re, json, datetime as dt
+try:   # 07/12/2026: TP/SL theo loai tin (C:\GrokWork\common\tpsl_rules.json); loi -> nhu cu
+    import tpsl_cfg as TPC
+except Exception:
+    TPC = None
 
 NAME = {"XAU": "VÀNG", "US500": "SP500"}
 SESS = {"asia": "phiên Á", "eu": "phiên Âu", "us": "phiên Mỹ"}
@@ -38,6 +42,11 @@ def quote(sym, max_age=60):
 
 def r(x):
     return str(int(round(float(x))))
+
+def r1(x):
+    """1 so le cho SL/TP da chinh theo tpsl_rules (SL hep, lam tron so nguyen sai qua nhieu)."""
+    s_ = "%.1f" % float(x)
+    return s_[:-2] if s_.endswith(".0") else s_
 
 def rng(lo, hi):
     a, b = r(min(lo, hi)), r(max(lo, hi))
@@ -127,12 +136,18 @@ def groups(plan, b, P, sides=("sell", "buy"), sym="XAU"):
         tp1 = (max(tps) if g["side"] == "sell" else min(tps)) if tps else None
         opp = [x for x in lv if not (g["lo"] - 0.01 <= x <= g["hi"] + 0.01)]
         g["tp"] = near_tp(g["side"], g["lo"], g["hi"], g["sl"], tp1, opp)
+        if canon(sym) == "US500" and TPC is not None and g.get("sl") is not None:
+            try:
+                adj = TPC.adjust("US500_session_plan", g["side"], g["lo"], g["hi"], g["sl"])
+                if adj: g["sl"], g["tp"] = adj; g["rule"] = True
+            except Exception: pass
     return out
 
 def _zl(g):
     t = "%s %s %s" % (icon(g["side"]), word(g["side"]), rng(g["lo"], g["hi"]))
-    if g.get("sl") is not None: t += " · SL " + r(g["sl"])
-    if g.get("tp") is not None: t += " · TP " + r(g["tp"])
+    f_ = r1 if g.get("rule") else r
+    if g.get("sl") is not None: t += " · SL " + f_(g["sl"])
+    if g.get("tp") is not None: t += " · TP " + f_(g["tp"])
     return t
 
 def zone_lines(plan, b, P, sides=("sell", "buy"), star=True, max_z=3, sym="XAU"):
@@ -261,6 +276,7 @@ def flip_text(sym, text, direction):
     side = "sell" if direction == "short" else "buy"
     L = ["🔄 %s · đổi hướng sang %s · %s · giá %s" % (NAME[a], "GIẢM" if side == "sell" else "TĂNG", hm, r(px))]
     plan = _j(PLAN[a]); st = None
+    if TPC is not None and not TPC.flip_levels(): plan = None   # 07/12: tin doi huong khong kem muc vao rieng
     if plan:
         zl, st, _G = zone_lines(plan, b, px, sides=(side,), sym=a); L += zl[:2]
         if not st and zl:
@@ -306,7 +322,7 @@ def reason_line(body, lo, hi):
             return "Lý do: %s + nến M5 xác nhận" % txt
     return "Lý do: giá vào vùng đã báo %s + nến M5 xác nhận" % rng(lo, hi)
 
-def signal_text(sym, text, family, direction=None):
+def signal_text(sym, text, family, direction=None, single=False):
     """Tin VAO LENH / cham vung / pha muc: hanh dong, vung vao, SL, TP1/TP2, 1 dong ly do, 👉. Gia trong text da la CFD."""
     a = canon(sym); hm = dt.datetime.now().strftime("%H:%M"); body = str(text or "")
     if "KHÔNG CÓ giá CFD" in body: return no_cfd(a, hm, "tin này")
@@ -325,7 +341,8 @@ def signal_text(sym, text, family, direction=None):
     lo = float(m_e.group(1).replace(",", ".")); hi = float((m_e.group(2) or m_e.group(1)).replace(",", "."))
     sl = f(m_sl) if m_sl else None; tp_e = f(m_tp) if m_tp else None; tp2 = f(m_tp2) if m_tp2 else None
     tp1 = tp_e
-    if tp_e is not None and sl is not None:
+    if single: tp2 = None   # 07/12: 1 TP duy nhat theo tpsl_rules (dung muc so lenh quan ly)
+    if tp_e is not None and sl is not None and not single:
         try:
             p_ = fresh_plan(a, 240); _, b_ = quote(a)
             if p_ and b_ is not None:
@@ -333,13 +350,14 @@ def signal_text(sym, text, family, direction=None):
                 lv = [x for x in lv if not (lo - 0.01 <= x <= hi + 0.01)]
                 tp1 = near_tp(side, lo, hi, sl, tp_e, lv)
         except Exception: pass
-    if tp2 is None and tp_e is not None and tp1 is not None and abs(tp_e - tp1) >= 0.5: tp2 = tp_e
+    if not single and tp2 is None and tp_e is not None and tp1 is not None and abs(tp_e - tp1) >= 0.5: tp2 = tp_e
+    f_ = r1 if single else r
     kind = {"zone": "VÀO VÙNG", "watch": "VÀO VÙNG", "break": "PHÁ MỨC", "add": "VÀO THÊM", "pre_dca": "SẮP TỚI VÙNG", "event": "TIN TỨC"}.get(family, "VÀO LỆNH")
     L = ["⚡ %s · %s %s · %s%s" % (NAME[a], kind, word(side), hm, (" · giá " + r(px)) if px else "")]
-    L.append("%s %s %s%s" % (icon(side), word(side), rng(lo, hi), (" · SL " + r(sl)) if sl is not None else ""))
-    if tp1 is not None: L.append("🎯 TP1 %s%s" % (r(tp1), (" · TP2 " + r(tp2)) if tp2 is not None else ""))
+    L.append("%s %s %s%s" % (icon(side), word(side), rng(lo, hi), (" · SL " + f_(sl)) if sl is not None else ""))
+    if tp1 is not None: L.append("🎯 %s %s%s" % ("TP" if single else "TP1", f_(tp1), (" · TP2 " + r(tp2)) if tp2 is not None else ""))
     L.append(reason_line(body, lo, hi))
-    L.append("👉 %s quanh %s khi nến M5 xác nhận%s" % (word(side).capitalize(), rng(lo, hi), ("; sai thì cắt ở " + r(sl)) if sl is not None else ""))
+    L.append("👉 %s quanh %s khi nến M5 xác nhận%s" % (word(side).capitalize(), rng(lo, hi), ("; sai thì cắt ở " + f_(sl)) if sl is not None else ""))
     return _b("\n".join(L))
 
 def watch_text(sym, text, direction=None):
@@ -363,16 +381,19 @@ def follow_text(sym, text):
     gp = (" · giá " + r(px)) if px else ""
     def num(rx):
         m = re.search(rx, t); return r(m.group(1).replace(",", ".")) if m else None
+    mR = re.search(r"·\s*([+-]\d+(?:\.\d)?R)\b", t); rr = (" · " + mR.group(1)) if (mR and TPC is not None and TPC.cfg().get("enabled")) else ""   # 07/12: luon kem R khi dong lenh
     if "DỜI SL" in t:
         nsl = num(r"SL\s+" + NUM + r"\s*→\s*(" + NUM + ")"); tp = num(r"TP giữ\s+(" + NUM + ")")
-        L = ["🔄 %s · lệnh %s đang lãi · %s%s" % (NAME[a], side, hm, gp),
+        L = ["🔄 %s · lệnh %s đang lãi%s · %s%s" % (NAME[a], side, rr, hm, gp),
              "👉 Dời SL về %s hòa vốn%s; muốn khóa lãi thì chốt một nửa" % (nsl or "giá vào", (", giữ TP " + tp) if tp else "")]
     elif "chạm TP" in t:
-        L = ["✅ %s · lệnh %s chạm TP %s · %s%s" % (NAME[a], side, num(r"chạm TP\s+(" + NUM + ")") or "", hm, gp), "👉 Chốt lời, đóng lệnh"]
+        L = ["✅ %s · lệnh %s chạm TP %s%s · %s%s" % (NAME[a], side, num(r"chạm TP\s+(" + NUM + ")") or "", rr, hm, gp), "👉 Chốt lời, đóng lệnh"]
+    elif "chạm SL" in t and "hòa vốn" in t:
+        L = ["⚪ %s · lệnh %s về hòa vốn %s%s · %s%s" % (NAME[a], side, num(r"chạm SL\s+(" + NUM + ")") or "", rr or " · 0R", hm, gp), "👉 Đóng lệnh hòa vốn"]
     elif "chạm SL" in t:
-        L = ["❌ %s · lệnh %s chạm SL %s · %s%s" % (NAME[a], side, num(r"chạm SL\s+(" + NUM + ")") or "", hm, gp), "👉 Đóng lệnh, không vào lại vùng này ngay"]
+        L = ["❌ %s · lệnh %s chạm SL %s%s · %s%s" % (NAME[a], side, num(r"chạm SL\s+(" + NUM + ")") or "", rr, hm, gp), "👉 Đóng lệnh, không vào lại vùng này ngay"]
     elif "hết thời gian" in t or "cắt sớm" in t:
-        L = ["⏱ %s · lệnh %s hết thời gian chờ · %s%s" % (NAME[a], side, hm, gp), "👉 Chưa lãi thì đóng; đang lãi thì dời SL về hòa vốn"]
+        L = ["⏱ %s · lệnh %s hết thời gian chờ%s · %s%s" % (NAME[a], side, rr, hm, gp), "👉 Chưa lãi thì đóng; đang lãi thì dời SL về hòa vốn"]
     elif "CẢNH BÁO" in t:
         L = ["⚠️ %s · lệnh %s: lực ngược chiều · %s%s" % (NAME[a], side, hm, gp),
              "👉 Giữ SL %s, không vào thêm, có thể chốt một phần" % (num(r"giữ SL\s+(" + NUM + ")") or "cũ")]
@@ -423,7 +444,7 @@ def shorten(res, orig_text=""):
         elif fam in ("system", "status"):
             new = clean(full, 4)
         else:
-            new = signal_text(sym, full, fam, res.get("dir"))
+            new = signal_text(sym, full, fam, res.get("dir"), bool(res.get("single_tp")))
     except Exception as e:
         new = clean(full, 5); res["short_err"] = type(e).__name__
     if new is not None and kind != "v2_daily": new = _b(new)

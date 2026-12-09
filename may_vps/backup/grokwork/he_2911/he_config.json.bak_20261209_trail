@@ -1,0 +1,60 @@
+{
+    "mode":  "live",
+    "demo_login":  "__REDACTED__",
+    "symbols":  {
+                    "XAU":  "XAUUSDm",
+                    "US500":  "US500m"
+                },
+    "gc_contracts":  [
+                         "COMEX.GCZ6",
+                         "COMEX.GCG7"
+                     ],
+    "es_contracts":  [
+                         "CME.ESZ6",
+                         "CME.ESH7"
+                     ],
+    "tickdb":  null,
+    "window_days":  10,
+    "cfd_days":  10,
+    "poll_s":  10,
+    "fut_grace_s":  25,
+    "stale_s":  150,
+    "warmup_min":  1440,
+    "csv_subdir":  "he2911",
+    "lots_file":  "he_lots.json",
+    "lot_mult":  1.5,
+    "lot_ref_balance":  10000,
+    "min_free_mb":  300,
+    "max_commit_pct":  95,
+    "lot_override":  {
+                         "g2":  0.05,
+                         "x1":  0.03,
+                         "xs2":  0.17,
+                         "xs4":  0.15,
+                         "xs6":  0.15,
+                         "xs7":  0.22,
+                         "xs10":  0.22,
+                         "u13":  3.17,
+                         "u12":  2.45,
+                         "u2":  1.99,
+                         "up1":  2.67,
+                         "up2":  3.05
+                     },
+    "layer":  {
+                  "on":  true,
+                  "cap_XAU":  0.38,
+                  "cap_US500":  11.4,
+                  "arm_atr":  1.5,
+                  "giveback_atr":  1.0,
+                  "trail_on":  true,
+                  "magic_from":  2026112901,
+                  "magic_to":  2026112999
+              },
+    "m_demo":  {
+                   "m":  1.9,
+                   "dd_bao_thu_pct":  61.9,
+                   "dd_bang_8_3_pct":  67.5,
+                   "ngay":  "2026-12-06",
+                   "ghi_chu":  "lot = lot sim (lot_mult 1.5, ref 10000) x m, lam tron xuong 0,01; tran 0,20xm / 6xm"
+               }
+}

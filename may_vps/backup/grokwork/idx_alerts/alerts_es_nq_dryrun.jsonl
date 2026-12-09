@@ -1854,3 +1854,1132 @@
     "gate":  "ok",
     "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
 }
+{
+    "ts":  "2026-12-07 18:30:10",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: SHORT→LONG · trung bình · 18:30\nLý do: giá trên VWAP ; 2 nến M5 liên tiếp đóng trên VWAP, delta mua\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 MUA vào 7201.6 · SL 7196.6 · TP 7211.6",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-07 19:07:55",
+    "kind":  "plan_zone_skip",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 19:07\nVào 7295.9 · SL 7300.9 · TP 7285.9\nNguồn: VWAP/profile\nĐiểm 1/5 · 1 nguồn\n⚠️ ngược xu hướng",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z3",
+    "zone_kind":  "dca",
+    "price_fut":  7295.75,
+    "score":  1,
+    "nsrc":  1,
+    "would_send":  false,
+    "gate":  "thiếu nguồn độc lập"
+}
+{
+    "ts":  "2026-12-07 19:10:25",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: LONG→SHORT · trung bình · 19:10\nLý do: giá dưới VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 BÁN vào 7350.5 · SL 7355.5 · TP 7340.5",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-07 19:11:40",
+    "kind":  "plan_zone",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟥 BÁN · TB · 19:11\nVào 7293.9 · SL 7298.9 · TP 7283.9\nNguồn: VWAP/profile + dòng lệnh\nĐiểm 3/5 · 2 nguồn",
+    "sent":  true,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z2",
+    "zone_kind":  "dca",
+    "price_fut":  7293.0,
+    "score":  3,
+    "nsrc":  2,
+    "would_send":  true,
+    "gate":  "cửa sổ 14:00–20:00",
+    "send_via":  65
+}
+{
+    "kind":  "session_bias",
+    "session":  "us",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN MỸ · 19:30 · giá 7282.6\nSHORT · tin cậy trung bình · giá dưới VWAP+POC\nGốc ES 7280.25 · basis -2.37 · Exness US500m 19:30:03 vs gateway trade\n🔎 Vĩ mô · SPX tuần +2 · DIX mua · VIX contango · biến động SPX thường VIX 18,5 · DCA US500 biến động vừa · bước 30 · tối đa 5 tầng · TP 45 · dừng tổng trừ 150 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-07 19:30:03",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_plan",
+    "session":  "us",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📊 KẾ HOẠCH PHIÊN MỸ · 19:30\n⭐ MUA vào 7202.4 · SL 7197.4 · TP 7212.4 · Yếu · thiếu dòng lệnh\nVào sớm/DCA: BÁN 7296.1–7297.4 / 7301.6\nPhá 7301.6 đuổi LONG ⚠️ ngược xu hướng · Thủng 7281.6 đuổi SHORT\nNguồn: engine · fxa\n🔎 Vĩ mô · SPX tuần +2 · DIX mua · VIX contango · biến động SPX thường VIX 18,5 · DCA US500 biến động vừa · bước 30 · tối đa 5 tầng · TP 45 · dừng tổng trừ 150 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-07 19:30:03",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "ts":  "2026-12-07 21:35:11",
+    "kind":  "plan_break",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "SUPPRESS PHÁ MỨC: far: gia da qua muc 25.5 \u003e 15.0 diem",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "reason":  "far: gia da qua muc 25.5 \u003e 15.0 diem",
+    "id":  "B2",
+    "level":  7279.25,
+    "bar_t":  "2026-12-07 21:30",
+    "close_fut":  7253.75,
+    "plan_ts":  "2026-12-07 19:30:03",
+    "plan_session":  "us"
+}
+{
+    "ts":  "2026-12-07 23:55:18",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: SHORT→LONG · trung bình · 23:55\nLý do: giá trên VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 MUA vào 7200.1 · SL 7195.1 · TP 7210.1\n📐 Phá IB xuống lúc 22:48 · IB 7241.4–7277.1 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "ib_line":  "📐 Phá IB xuống lúc 22:48 · IB 7241.4–7277.1 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-08 00:25:04",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: LONG→SHORT · trung bình · 00:25\nLý do: giá dưới VWAP ; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 KHÔNG CÓ vùng vào trong tầm scalp\n📐 Phá IB xuống lúc 22:48 · IB 7243.4–7279.1 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "ib_line":  "📐 Phá IB xuống lúc 22:48 · IB 7243.4–7279.1 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-08 01:43:04",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: SHORT→LONG · trung bình · 01:43\nLý do: giá trên VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 MUA vào 7201.8 · SL 7196.8 · TP 7211.8\n📐 Phá IB xuống lúc 22:48 · IB 7243.1–7278.8 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "ib_line":  "📐 Phá IB xuống lúc 22:48 · IB 7243.1–7278.8 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-08 01:55:04",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: LONG→SHORT · trung bình · 01:55\nLý do: giá dưới VWAP ; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 KHÔNG CÓ vùng vào trong tầm scalp\n📐 Phá IB xuống lúc 22:48 · IB 7243.1–7278.8 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "ib_line":  "📐 Phá IB xuống lúc 22:48 · IB 7243.1–7278.8 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-08 04:08:50",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: SHORT→LONG · trung bình · 04:08\nLý do: giá trên VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 MUA vào 7201 · SL 7196 · TP 7211",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-08 04:15:05",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: LONG→SHORT · trung bình · 04:15\nLý do: giá dưới VWAP ; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 KHÔNG CÓ vùng vào trong tầm scalp",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "kind":  "session_bias",
+    "session":  "asia",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN Á · 06:30 · giá 7231\nSHORT · tin cậy trung bình · giá dưới VWAP+POC\nGốc ES 7230.25 · basis -0.75 · Exness US500m 06:29:56 vs gateway trade\n🔎 Vĩ mô · SPX tuần +2 · DIX mua · VIX contango · biến động SPX cao · VIX cao 21,7 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-08 06:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_plan",
+    "session":  "asia",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📊 KẾ HOẠCH PHIÊN Á · 06:30\n⭐ MUA vào 7200.8 · SL 7195.8 · TP 7210.8 · Yếu · thiếu dòng lệnh\nVào sớm/DCA: MUA 7211 ⚠️ ngược xu hướng · BÁN 7232.5–7233 / 7234.8\nPhá 7234.8 đuổi LONG ⚠️ ngược xu hướng · Thủng 7230.5 đuổi SHORT\nNguồn: engine · fxa\n🔎 Vĩ mô · SPX tuần +2 · DIX mua · VIX contango · biến động SPX cao · VIX cao 21,7 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-08 06:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "ts":  "2026-12-08 06:30:05",
+    "kind":  "plan_zone_skip",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 06:30\nVào 7233.5–7234 · SL 7238.5 · TP 7224.2\nNguồn: VWAP/profile\nĐiểm 2/5 · 1 nguồn",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z3",
+    "zone_kind":  "dca",
+    "price_fut":  7231.25,
+    "score":  2,
+    "nsrc":  1,
+    "would_send":  false,
+    "gate":  "thiếu nguồn độc lập"
+}
+{
+    "ts":  "2026-12-08 06:35:05",
+    "kind":  "plan_break_skip",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n⚡ PHÁ 7231.8 · đuổi SHORT · TB · 06:35\nVào 7224.8 · SL 7236.8 · TP 7212.2\nNguồn: VWAP/profile + dòng lệnh\nĐiểm 3/5 · 2 nguồn",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "level":  7229.75,
+    "price_fut":  7222.75,
+    "score":  3,
+    "nsrc":  2,
+    "would_send":  false,
+    "gate":  "ngoài cửa sổ 14:00–20:00, điểm 3/5"
+}
+{
+    "ts":  "2026-12-08 07:20:05",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: SHORT→LONG · trung bình · 07:20\nLý do: giá trên VWAP ; 2 nến M5 liên tiếp đóng trên VWAP, delta mua\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 MUA vào 7200.9 · SL 7195.9 · TP 7210.9",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-08 07:33:21",
+    "kind":  "plan_zone_skip",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 07:33\nVào 7232.9–7233.4 · SL 7237.9 · TP 7223.7\nNguồn: VWAP/profile\nĐiểm 1/5 · 1 nguồn\n⚠️ ngược xu hướng",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z3",
+    "zone_kind":  "dca",
+    "price_fut":  7229.75,
+    "score":  1,
+    "nsrc":  1,
+    "would_send":  false,
+    "gate":  "thiếu nguồn độc lập"
+}
+{
+    "ts":  "2026-12-08 07:38:20",
+    "kind":  "plan_zone_skip",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 07:38\nVào 7236.2 · SL 7241.2 · TP 7226.2\nNguồn: VWAP/profile\nĐiểm 1/5 · 1 nguồn\n⚠️ ngược xu hướng",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z4",
+    "zone_kind":  "dca",
+    "price_fut":  7233.0,
+    "score":  1,
+    "nsrc":  1,
+    "would_send":  false,
+    "gate":  "thiếu nguồn độc lập"
+}
+{
+    "ts":  "2026-12-08 07:52:51",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: LONG→SHORT · trung bình · 07:52\nLý do: giá dưới VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 KHÔNG CÓ vùng vào trong tầm scalp",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-08 08:12:21",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: SHORT→LONG · trung bình · 08:12\nLý do: giá trên VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 MUA vào 7200.7 · SL 7195.7 · TP 7210.7",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-08 08:21:21",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: LONG→SHORT · trung bình · 08:21\nLý do: giá dưới VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 KHÔNG CÓ vùng vào trong tầm scalp",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-08 08:55:06",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: SHORT→LONG · trung bình · 08:55\nLý do: giá trên VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 MUA vào 7201.2 · SL 7196.2 · TP 7211.2",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-08 09:00:36",
+    "kind":  "plan_zone_skip",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 09:00\nVào 7233–7233.5 · SL 7238 · TP 7223.7\nNguồn: VWAP/profile\nĐiểm 1/5 · 1 nguồn\n⚠️ ngược xu hướng",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z3",
+    "zone_kind":  "dca",
+    "price_fut":  7230.5,
+    "score":  1,
+    "nsrc":  1,
+    "would_send":  false,
+    "gate":  "thiếu nguồn độc lập"
+}
+{
+    "ts":  "2026-12-08 09:07:06",
+    "kind":  "plan_zone_skip",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 09:07\nVào 7235.5 · SL 7240.5 · TP 7225.5\nNguồn: VWAP/profile\nĐiểm 1/5 · 1 nguồn\n⚠️ ngược xu hướng",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z4",
+    "zone_kind":  "dca",
+    "price_fut":  7233.5,
+    "score":  1,
+    "nsrc":  1,
+    "would_send":  false,
+    "gate":  "thiếu nguồn độc lập"
+}
+{
+    "ts":  "2026-12-08 09:10:06",
+    "kind":  "plan_break_skip",
+    "direction":  "long",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n⚡ PHÁ 7235.2 · đuổi LONG · TB · 09:10\nVào 7238.2 · SL 7230.2 · TP 7254.2\nNguồn: VWAP/profile + dòng lệnh\nĐiểm 3/5 · 2 nguồn",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "level":  7234.02,
+    "price_fut":  7237.0,
+    "score":  3,
+    "nsrc":  2,
+    "would_send":  false,
+    "gate":  "ngoài cửa sổ 14:00–20:00, điểm 3/5"
+}
+{
+    "ts":  "2026-12-08 09:45:06",
+    "kind":  "plan_zone_skip",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟥 BÁN · TB · 09:45\nVào 7235.8 · SL 7240.8 · TP 7225.8\nNguồn: VWAP/profile + dòng lệnh\nĐiểm 2/5 · 2 nguồn\n⚠️ ngược xu hướng",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z4",
+    "zone_kind":  "dca",
+    "price_fut":  7235.5,
+    "score":  2,
+    "nsrc":  2,
+    "would_send":  false,
+    "gate":  "ngoài cửa sổ 14:00–20:00, điểm 2/5"
+}
+{
+    "kind":  "session_bias",
+    "session":  "eu",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN ÂU · 14:00 · giá 7262\nLONG · tin cậy trung bình · giá trên VWAP+POC ; 2 nến M5 liên tiếp đóng trên VWAP, delta mua\nGốc ES 7260.0 · basis -2.01 · Exness US500m 14:00:00 vs gateway trade\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 21,7 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-08 14:00:03",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_plan",
+    "session":  "eu",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📊 KẾ HOẠCH PHIÊN ÂU · 14:00\n⭐ MUA vào 7260.3 · SL 7255.3 · TP 7270.3 · Yếu · thiếu dòng lệnh\nVào sớm/DCA: MUA 7247 / 7241.5\nThủng 7247 đuổi SHORT ⚠️ ngược xu hướng\nNguồn: engine · fxa\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 21,7 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-08 14:00:03",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "us",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN MỸ · 19:30 · giá 7265.1\nLONG · tin cậy trung bình · giá trên VWAP+POC\nGốc ES 7264.0 · basis -1.07 · Exness US500m 19:29:56 vs gateway trade\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 21,7 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-08 19:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_plan",
+    "session":  "us",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📊 KẾ HOẠCH PHIÊN MỸ · 19:30\n⭐ BÁN vào 7316.1 · SL 7321.1 · TP 7306.1 · Yếu · thiếu dòng lệnh\nVào sớm/DCA: MUA 7258.6–7259.3 / 7248.2 · BÁN 7320 ⚠️ ngược xu hướng\nPhá 7267.6 đuổi LONG · Thủng 7248.2 đuổi SHORT ⚠️ ngược xu hướng\nNguồn: engine · fxa\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 21,7 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-08 19:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "ts":  "2026-12-08 20:37:00",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: LONG→SHORT · trung bình · 20:37\nLý do: giá dưới VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 BÁN vào 7316.3 · SL 7321.3 · TP 7306.3",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-08 21:15:45",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: SHORT→LONG · trung bình · 21:15\nLý do: giá trên VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 MUA vào 7201.1 · SL 7196.1 · TP 7211.1",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-08 21:30:01",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: LONG→SHORT · trung bình · 21:30\nLý do: giá dưới VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 BÁN vào 7316 · SL 7321 · TP 7306.6",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-08 21:45:01",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: SHORT→LONG · trung bình · 21:45\nLý do: giá trên VWAP ; 2 nến M5 liên tiếp đóng trên VWAP, delta mua\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 MUA vào 7199.1 · SL 7194.1 · TP 7209.1",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-08 22:05:01",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: LONG→SHORT · trung bình · 22:05\nLý do: giá dưới VWAP ; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 BÁN vào 7307.5 · SL 7312.5 · TP 7297.5",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-08 22:45:01",
+    "kind":  "plan_break",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "SUPPRESS PHÁ MỨC: far: gia da qua muc 26.8 \u003e 15.0 diem\n📐 Phá IB xuống lúc 22:37 · IB 7237.6–7279.3 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "reason":  "far: gia da qua muc 26.8 \u003e 15.0 diem",
+    "id":  "B2",
+    "level":  7247.09,
+    "bar_t":  "2026-12-08 22:40",
+    "close_fut":  7220.25,
+    "plan_ts":  "2026-12-08 19:30:02",
+    "plan_session":  "us",
+    "ib_line":  "📐 Phá IB xuống lúc 22:37 · IB 7237.6–7279.3 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm"
+}
+{
+    "ts":  "2026-12-09 00:01:48",
+    "kind":  "plan_zone_skip",
+    "direction":  "long",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟩 MUA · Yếu · thiếu dòng lệnh · 00:01\nVào 7246.7 · SL 7241.7 · TP 7256.7\nNguồn: VWAP/profile\nĐiểm 2/5 · 1 nguồn\n📐 Phá IB xuống lúc 22:37 · IB 7235.3–7277.1 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z3",
+    "zone_kind":  "dca",
+    "price_fut":  7246.0,
+    "score":  2,
+    "nsrc":  1,
+    "would_send":  false,
+    "gate":  "thiếu nguồn độc lập",
+    "ib_line":  "📐 Phá IB xuống lúc 22:37 · IB 7235.3–7277.1 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm"
+}
+{
+    "ts":  "2026-12-09 00:41:48",
+    "kind":  "plan_zone_skip",
+    "direction":  "long",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟩 MUA · Yếu · thiếu dòng lệnh · 00:41\nVào 7248.2 · SL 7243.2 · TP 7258.2\nNguồn: VWAP/profile\nĐiểm 2/5 · 1 nguồn\n📐 Phá IB xuống lúc 22:37 · IB 7236.8–7278.6 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z3",
+    "zone_kind":  "dca",
+    "price_fut":  7245.5,
+    "score":  2,
+    "nsrc":  1,
+    "would_send":  false,
+    "gate":  "thiếu nguồn độc lập",
+    "ib_line":  "📐 Phá IB xuống lúc 22:37 · IB 7236.8–7278.6 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm"
+}
+{
+    "ts":  "2026-12-09 00:56:33",
+    "kind":  "plan_zone_skip",
+    "direction":  "long",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟩 MUA · Yếu · thiếu dòng lệnh · 00:56\nVào 7258.1–7258.8 · SL 7253.8 · TP 7267.1\nNguồn: VWAP/profile\nĐiểm 2/5 · 1 nguồn\n📐 Phá IB xuống lúc 22:37 · IB 7236.3–7278.1 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z2",
+    "zone_kind":  "dca",
+    "price_fut":  7256.0,
+    "score":  2,
+    "nsrc":  1,
+    "would_send":  false,
+    "gate":  "thiếu nguồn độc lập",
+    "ib_line":  "📐 Phá IB xuống lúc 22:37 · IB 7236.3–7278.1 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm"
+}
+{
+    "ts":  "2026-12-09 01:20:03",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: SHORT→LONG · trung bình · 01:20\nLý do: giá trên VWAP ; 2 nến M5 liên tiếp đóng trên VWAP, delta mua\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 MUA vào 7201.3 · SL 7196.3 · TP 7211.3\n📐 Phá IB xuống lúc 22:37 · IB 7237.1–7278.8 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "ib_line":  "📐 Phá IB xuống lúc 22:37 · IB 7237.1–7278.8 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-09 02:32:04",
+    "kind":  "plan_zone_skip",
+    "direction":  "long",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟩 MUA · Yếu · thiếu dòng lệnh · 02:32\nVào 7260–7260.7 · SL 7255.7 · TP 7269\nNguồn: VWAP/profile\nĐiểm 2/5 · 1 nguồn\n📐 Phá IB xuống lúc 22:37 · IB 7238.2–7280 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z2",
+    "zone_kind":  "dca",
+    "price_fut":  7259.75,
+    "score":  2,
+    "nsrc":  1,
+    "would_send":  false,
+    "gate":  "thiếu nguồn độc lập",
+    "ib_line":  "📐 Phá IB xuống lúc 22:37 · IB 7238.2–7280 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm"
+}
+{
+    "ts":  "2026-12-09 03:10:04",
+    "kind":  "plan_break_skip",
+    "direction":  "long",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n⚡ PHÁ KHÔNG CÓ · đuổi LONG · TB · 03:10\nVào KHÔNG CÓ · SL KHÔNG CÓ · TP KHÔNG CÓ\nNguồn: VWAP/profile + dòng lệnh\nĐiểm 3/5 · 2 nguồn\nKHÔNG CÓ basis CFD\n📐 Phá IB xuống lúc 22:37 · IB KHÔNG CÓ giá CFD · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "level":  7266.5,
+    "price_fut":  7270.0,
+    "score":  3,
+    "nsrc":  2,
+    "would_send":  false,
+    "gate":  "ngoài cửa sổ 14:00–20:00, điểm 3/5",
+    "ib_line":  "📐 Phá IB xuống lúc 22:37 · IB KHÔNG CÓ giá CFD · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm"
+}
+{
+    "ts":  "2026-12-09 04:00:19",
+    "kind":  "plan_zone_skip",
+    "direction":  "long",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟩 MUA · TB · 04:00\nVào 7259.5–7260.2 · SL 7255.2 · TP 7268.5\nNguồn: VWAP/profile + dòng lệnh\nĐiểm 3/5 · 2 nguồn",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z2",
+    "zone_kind":  "dca",
+    "price_fut":  7259.0,
+    "score":  3,
+    "nsrc":  2,
+    "would_send":  false,
+    "gate":  "ngoài cửa sổ 14:00–20:00, điểm 3/5"
+}
+{
+    "ts":  "2026-12-09 06:00:35",
+    "kind":  "plan_zone_skip",
+    "direction":  "long",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟩 MUA · Yếu · thiếu dòng lệnh · 06:00\nVào 7250 · SL 7245 · TP 7260\nNguồn: VWAP/profile\nĐiểm 1/5 · 1 nguồn",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z3",
+    "zone_kind":  "dca",
+    "price_fut":  7248.0,
+    "score":  1,
+    "nsrc":  1,
+    "would_send":  false,
+    "gate":  "thiếu nguồn độc lập"
+}
+{
+    "ts":  "2026-12-09 06:10:05",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: LONG→SHORT · trung bình · 06:10\nLý do: giá dưới VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 BÁN vào 7337.9 · SL 7342.9 · TP 7327.9",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "kind":  "session_bias",
+    "session":  "asia",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN Á · 06:30 · giá 7242.9\nSHORT · tin cậy trung bình · giá dưới VWAP+POC\nGốc ES 7240.0 · basis -2.91 · Exness US500m 06:30:02 vs gateway trade\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 23,3 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-09 06:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_plan",
+    "session":  "asia",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📊 KẾ HOẠCH PHIÊN Á · 06:30\n⭐ MUA vào 7202.9 · SL 7197.9 · TP 7212.9 · Yếu · thiếu dòng lệnh\nVào sớm/DCA: BÁN 7243.4 / 7246.4–7247.7\nPhá 7247.7 đuổi LONG ⚠️ ngược xu hướng · Thủng 7242.9 đuổi SHORT\nNguồn: engine · fxa\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 23,3 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-09 06:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "ts":  "2026-12-09 06:30:05",
+    "kind":  "plan_zone_skip",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟥 BÁN · TB · 06:30\nVào 7243.6 · SL 7248.6 · TP 7233.6\nNguồn: VWAP/profile + dòng lệnh\nĐiểm 3/5 · 2 nguồn",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z2",
+    "zone_kind":  "dca",
+    "price_fut":  7239.75,
+    "score":  3,
+    "nsrc":  2,
+    "would_send":  false,
+    "gate":  "ngoài cửa sổ 14:00–20:00, điểm 3/5"
+}
+{
+    "ts":  "2026-12-09 07:05:50",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: SHORT→LONG · trung bình · 07:05\nLý do: giá trên VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 MUA vào 7202.9 · SL 7197.9 · TP 7212.9",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-09 07:15:05",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: LONG→SHORT · trung bình · 07:15\nLý do: giá dưới VWAP ; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 BÁN vào 7338.1 · SL 7343.1 · TP 7328.1",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-09 07:25:05",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: SHORT→LONG · trung bình · 07:25\nLý do: giá trên VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 MUA vào 7202.9 · SL 7197.9 · TP 7212.9",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-09 07:55:20",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: LONG→SHORT · trung bình · 07:55\nLý do: giá dưới VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 BÁN vào 7337.9 · SL 7342.9 · TP 7327.9",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-09 08:05:05",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: SHORT→LONG · trung bình · 08:05\nLý do: giá trên VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 MUA vào 7203.4 · SL 7198.4 · TP 7213.4",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-09 08:15:05",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: LONG→SHORT · trung bình · 08:15\nLý do: giá dưới VWAP ; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 BÁN vào 7337.4 · SL 7342.4 · TP 7327.4",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-09 09:00:05",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: SHORT→LONG · trung bình · 09:00\nLý do: giá trên VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 MUA vào 7202.7 · SL 7197.7 · TP 7212.7",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-09 10:00:06",
+    "kind":  "plan_break",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "SUPPRESS PHÁ MỨC: far: gia da qua muc 19.2 \u003e 15.0 diem",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "reason":  "far: gia da qua muc 19.2 \u003e 15.0 diem",
+    "id":  "B2",
+    "level":  7240.0,
+    "bar_t":  "2026-12-09 09:55",
+    "close_fut":  7220.75,
+    "plan_ts":  "2026-12-09 06:30:02",
+    "plan_session":  "asia"
+}
+{
+    "ts":  "2026-12-09 10:25:06",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: LONG→SHORT · trung bình · 10:25\nLý do: giá dưới VWAP ; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 BÁN vào 7312.9 · SL 7317.9 · TP 7302.9",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "kind":  "session_bias",
+    "session":  "eu",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN ÂU · 14:00 · giá 7219.7\nTRUNG LẬP · tin cậy thấp · KHÔNG CÓ đủ dữ liệu cùng hướng\nGốc ES 7216.75 · basis -2.91 · Exness US500m 14:00:05 vs gateway trade\n🔎 Vĩ mô · SPX tuần -2 · DIX bán · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 23,3 · VIX đảo kỳ hạn · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-09 14:00:04",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_plan",
+    "session":  "eu",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📊 KẾ HOẠCH PHIÊN ÂU · 14:00\n⭐ MUA vào 7152.9 · SL 7147.9 · TP 7162.9 · Yếu · thiếu dòng lệnh\nVào sớm/DCA: MUA 7215.4 · BÁN 7232.4 / 7240.4\nPhá 7240.4 đuổi LONG · Thủng 7215.4 đuổi SHORT\nNguồn: engine · fxa\n🔎 Vĩ mô · SPX tuần -2 · DIX bán · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 23,3 · VIX đảo kỳ hạn · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-09 14:00:04",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "ts":  "2026-12-09 15:52:53",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: SHORT→LONG · trung bình · 15:52\nLý do: giá trên VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 MUA vào 7153.3 · SL 7148.3 · TP 7163.3",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-09 16:10:08",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: LONG→SHORT · trung bình · 16:10\nLý do: giá dưới VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 BÁN vào 7312.4 · SL 7317.4 · TP 7302.4",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "kind":  "session_bias",
+    "session":  "us",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN MỸ · 19:30 · giá 7222.8\nSHORT · tin cậy trung bình · giá dưới VWAP+POC\nGốc ES 7219.75 · basis -3.03 · Exness US500m 19:30:01 vs gateway trade\n🔎 Vĩ mô · SPX tuần -2 · DIX bán · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 23,3 · VIX đảo kỳ hạn · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-09 19:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_plan",
+    "session":  "us",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📊 KẾ HOẠCH PHIÊN MỸ · 19:30\n⭐ MUA vào 7153 · SL 7148 · TP 7163 · Yếu · thiếu dòng lệnh\nVào sớm/DCA: BÁN 7224 / 7230.1\nPhá 7230.1 đuổi LONG ⚠️ ngược xu hướng · Thủng 7217 đuổi SHORT\nNguồn: engine · fxa\n🔎 Vĩ mô · SPX tuần -2 · DIX bán · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 23,3 · VIX đảo kỳ hạn · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-09 19:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "ts":  "2026-12-09 19:45:09",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: SHORT→LONG · trung bình · 19:45\nLý do: giá trên VWAP ; 2 nến M5 liên tiếp đóng trên VWAP, delta mua\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 MUA vào 7153.1 · SL 7148.1 · TP 7163.1",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-09 20:10:09",
+    "kind":  "plan_break",
+    "direction":  "long",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "SUPPRESS PHÁ MỨC: far: gia da qua muc 22.5 \u003e 15.0 diem",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "reason":  "far: gia da qua muc 22.5 \u003e 15.0 diem",
+    "id":  "B1",
+    "level":  7227.04,
+    "bar_t":  "2026-12-09 20:05",
+    "close_fut":  7249.5,
+    "plan_ts":  "2026-12-09 19:30:02",
+    "plan_session":  "us"
+}
+{
+    "ts":  "2026-12-09 23:55:12",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: LONG→SHORT · trung bình · 23:55\nLý do: giá dưới VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 BÁN vào 7308.3 · SL 7313.3 · TP 7298.3",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-10 01:33:28",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: SHORT→LONG · trung bình · 01:33\nLý do: giá trên VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 MUA vào 7202.5 · SL 7197.5 · TP 7212.5",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-10 02:00:29",
+    "kind":  "plan_zone_skip",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 02:00\nVào 7228.1 · SL 7233.1 · TP 7222\nNguồn: VWAP/profile\nĐiểm 2/5 · 1 nguồn",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z3",
+    "zone_kind":  "dca",
+    "price_fut":  7227.0,
+    "score":  2,
+    "nsrc":  1,
+    "would_send":  false,
+    "gate":  "thiếu nguồn độc lập"
+}
+{
+    "ts":  "2026-12-10 02:01:28",
+    "kind":  "plan_zone_skip",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 02:01\nVào 7223.5 · SL 7228.5 · TP 7216.5\nNguồn: VWAP/profile\nĐiểm 2/5 · 1 nguồn\n📐 Phá IB xuống lúc 02:01 · IB 7240–7297.8 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z2",
+    "zone_kind":  "dca",
+    "price_fut":  7222.75,
+    "score":  2,
+    "nsrc":  1,
+    "would_send":  false,
+    "gate":  "thiếu nguồn độc lập",
+    "ib_line":  "📐 Phá IB xuống lúc 02:01 · IB 7240–7297.8 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm"
+}
+{
+    "ts":  "2026-12-10 02:10:14",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: LONG→SHORT · trung bình · 02:10\nLý do: giá dưới VWAP ; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 BÁN vào 7338 · SL 7343 · TP 7328\n📐 Phá IB xuống lúc 02:01 · IB 7240.5–7298.3 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "ib_line":  "📐 Phá IB xuống lúc 02:01 · IB 7240.5–7298.3 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-10 02:15:14",
+    "kind":  "plan_break_skip",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n⚡ PHÁ 7217.3 · đuổi SHORT · TB · 02:15\nVào 7205 · SL 7222.3 · TP 7170.5\nNguồn: VWAP/profile + dòng lệnh\nĐiểm 3/5 · 2 nguồn\n📐 Phá IB xuống lúc 02:01 · IB 7240.8–7298.5 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "level":  7214.0,
+    "price_fut":  7201.75,
+    "score":  3,
+    "nsrc":  2,
+    "would_send":  false,
+    "gate":  "ngoài cửa sổ 14:00–20:00, điểm 3/5",
+    "ib_line":  "📐 Phá IB xuống lúc 02:01 · IB 7240.8–7298.5 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm"
+}
+{
+    "ts":  "2026-12-10 02:38:00",
+    "kind":  "plan_zone_skip",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟥 BÁN · TB · 02:38\nVào 7218.4 · SL 7223.4 · TP 7211.4\nNguồn: VWAP/profile + dòng lệnh\nĐiểm 3/5 · 2 nguồn\n📐 Phá IB xuống lúc 02:01 · IB 7234.9–7292.7 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z2",
+    "zone_kind":  "dca",
+    "price_fut":  7220.75,
+    "score":  3,
+    "nsrc":  2,
+    "would_send":  false,
+    "gate":  "ngoài cửa sổ 14:00–20:00, điểm 3/5",
+    "ib_line":  "📐 Phá IB xuống lúc 02:01 · IB 7234.9–7292.7 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm"
+}
+{
+    "ts":  "2026-12-10 02:58:16",
+    "kind":  "plan_zone_skip",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 02:58\nVào 7230.1 · SL 7235.1 · TP 7224\nNguồn: VWAP/profile\nĐiểm 2/5 · 1 nguồn\n📐 Phá IB xuống lúc 02:01 · IB 7240.5–7298.3 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z3",
+    "zone_kind":  "dca",
+    "price_fut":  7226.75,
+    "score":  2,
+    "nsrc":  1,
+    "would_send":  false,
+    "gate":  "thiếu nguồn độc lập",
+    "ib_line":  "📐 Phá IB xuống lúc 02:01 · IB 7240.5–7298.3 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm"
+}

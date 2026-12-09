@@ -1,0 +1,155 @@
+{
+    "ts":  "2026-12-09 23:33:46",
+    "ev":  "news",
+    "event":  "FOMC rate decision + SEP",
+    "time_utc7":  "2026-12-10 02:00",
+    "time_utc":  "2026-12-09 19:00",
+    "presser_utc7":  "02:30",
+    "note":  "CPI Nov is 10/12 20:30 UTC+7 (not tonight)"
+}
+{
+    "ts":  "2026-12-09 23:33:46",
+    "ev":  "dry_run_order_check",
+    "results":  [
+                    [
+                        1,
+                        0,
+                        "Done"
+                    ],
+                    [
+                        0,
+                        0,
+                        "Done"
+                    ]
+                ],
+    "ask":  3788.317,
+    "sl":  3782.317,
+    "lots":  0.05
+}
+{
+    "ts":  "2026-12-09 23:33:46",
+    "ev":  "levels",
+    "range_high":  3816.944,
+    "trigger":  3817.944,
+    "sl0":  3811.944,
+    "basis":  "range_high_3h",
+    "bid":  3788.117,
+    "ask":  3788.317,
+    "spread_max":  0.6,
+    "frozen_at":  "01:55 UTC+7 10/12"
+}
+{
+    "ts":  "2026-12-09 23:35:19",
+    "ev":  "stopped_by_file"
+}
+{
+    "ts":  "2026-12-09 23:37:18",
+    "ev":  "dry_run_order_check",
+    "results":  [
+                    [
+                        1,
+                        10016,
+                        "Invalid stops"
+                    ],
+                    [
+                        0,
+                        10016,
+                        "Invalid stops"
+                    ]
+                ],
+    "price":  3801.7,
+    "sl":  3795.5,
+    "lots":  0.05,
+    "live_ask":  3787.592,
+    "live_spread":  0.2
+}
+{
+    "ts":  "2026-12-09 23:37:18",
+    "ev":  "error",
+    "what":  "dry_run_failed",
+    "results":  [
+                    [
+                        1,
+                        10016,
+                        "Invalid stops"
+                    ],
+                    [
+                        0,
+                        10016,
+                        "Invalid stops"
+                    ]
+                ]
+}
+{
+    "ts":  "2026-12-09 23:37:38",
+    "ev":  "dry_run_order_check",
+    "results":  [
+                    [
+                        1,
+                        0,
+                        "Done"
+                    ],
+                    [
+                        0,
+                        0,
+                        "Done"
+                    ]
+                ],
+    "price":  3788.263,
+    "sl":  3782.263,
+    "lots":  0.05,
+    "live_ask":  3788.263,
+    "live_spread":  0.2
+}
+{
+    "ts":  "2026-12-09 23:37:38",
+    "ev":  "levels_v2",
+    "trigger":  3801.5,
+    "sl0":  3795.5,
+    "ext_cap":  10.0,
+    "spread_max":  0.6,
+    "lots":  0.05,
+    "entry_until":  "04:00 UTC+7 10/12",
+    "note":  "fixed trigger, no range refresh, no freeze"
+}
+{
+    "ts":  "2026-12-09 23:48:10",
+    "ev":  "stopped_by_file"
+}
+{
+    "ts":  "2026-12-09 23:48:46",
+    "ev":  "dry_run_order_check",
+    "results":  [
+                    [
+                        1,
+                        0,
+                        "Done"
+                    ],
+                    [
+                        0,
+                        0,
+                        "Done"
+                    ]
+                ],
+    "price":  3788.474,
+    "sl":  3782.474,
+    "lots":  0.05,
+    "live_ask":  3788.474,
+    "live_spread":  0.2
+}
+{
+    "ts":  "2026-12-09 23:48:46",
+    "ev":  "state_resumed",
+    "version":  2,
+    "trigger":  3801.5,
+    "entries":  0,
+    "max_entries":  2,
+    "cur_ticket":  null,
+    "cur_closed":  false,
+    "loss_rearm_pending":  false,
+    "second_armed":  false,
+    "gap_mode":  false,
+    "gap_rearm_used":  false,
+    "pre02_high":  3788.933,
+    "phase":  "armed"
+}

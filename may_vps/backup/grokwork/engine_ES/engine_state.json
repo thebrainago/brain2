@@ -1,5 +1,5 @@
 {
-    "updated_local":  "2026-12-07 18:14:46",
+    "updated_local":  "2026-12-10 03:00:36",
     "tz":  "UTC+7",
     "engine":  "1.4.1-idx",
     "alert_window":  [
@@ -7,71 +7,71 @@
                          "23:00"
                      ],
     "gc_1m_close":  {
-                        "2026-12-07 17:45":  7296.25,
-                        "2026-12-07 17:46":  7296.75,
-                        "2026-12-07 17:47":  7297.5,
-                        "2026-12-07 17:48":  7298.5,
-                        "2026-12-07 17:49":  7298.5,
-                        "2026-12-07 17:50":  7298.0,
-                        "2026-12-07 17:51":  7298.5,
-                        "2026-12-07 17:52":  7299.25,
-                        "2026-12-07 17:53":  7299.25,
-                        "2026-12-07 17:54":  7297.5,
-                        "2026-12-07 17:55":  7297.5,
-                        "2026-12-07 17:56":  7299.0,
-                        "2026-12-07 17:57":  7296.25,
-                        "2026-12-07 17:58":  7296.75,
-                        "2026-12-07 17:59":  7294.0,
-                        "2026-12-07 18:00":  7293.5,
-                        "2026-12-07 18:01":  7295.5,
-                        "2026-12-07 18:02":  7297.25,
-                        "2026-12-07 18:03":  7298.5,
-                        "2026-12-07 18:04":  7300.0,
-                        "2026-12-07 18:05":  7300.0,
-                        "2026-12-07 18:06":  7298.5,
-                        "2026-12-07 18:07":  7299.25,
-                        "2026-12-07 18:08":  7296.5,
-                        "2026-12-07 18:09":  7297.75,
-                        "2026-12-07 18:10":  7296.0,
-                        "2026-12-07 18:11":  7297.0,
-                        "2026-12-07 18:12":  7297.25,
-                        "2026-12-07 18:13":  7296.25,
-                        "2026-12-07 18:14":  7298.25
+                        "2026-12-10 02:31":  7194.75,
+                        "2026-12-10 02:32":  7206.25,
+                        "2026-12-10 02:33":  7207.0,
+                        "2026-12-10 02:34":  7204.5,
+                        "2026-12-10 02:35":  7188.75,
+                        "2026-12-10 02:36":  7199.25,
+                        "2026-12-10 02:37":  7220.25,
+                        "2026-12-10 02:38":  7221.5,
+                        "2026-12-10 02:39":  7223.0,
+                        "2026-12-10 02:40":  7226.0,
+                        "2026-12-10 02:41":  7217.0,
+                        "2026-12-10 02:42":  7213.0,
+                        "2026-12-10 02:43":  7216.25,
+                        "2026-12-10 02:44":  7219.75,
+                        "2026-12-10 02:45":  7218.5,
+                        "2026-12-10 02:46":  7210.5,
+                        "2026-12-10 02:47":  7210.25,
+                        "2026-12-10 02:48":  7203.0,
+                        "2026-12-10 02:49":  7207.75,
+                        "2026-12-10 02:50":  7212.5,
+                        "2026-12-10 02:51":  7210.5,
+                        "2026-12-10 02:52":  7217.5,
+                        "2026-12-10 02:53":  7221.75,
+                        "2026-12-10 02:54":  7214.5,
+                        "2026-12-10 02:55":  7239.25,
+                        "2026-12-10 02:56":  7233.0,
+                        "2026-12-10 02:57":  7226.5,
+                        "2026-12-10 02:58":  7229.5,
+                        "2026-12-10 02:59":  7231.5,
+                        "2026-12-10 03:00":  7220.0
                     },
     "status":  "LIVE",
     "symbol":  "ESZ6.CME",
     "price_units":  "ESZ6.CME futures",
-    "last_tick_local":  "2026-12-07 18:14:44",
-    "data_age_sec":  1.8,
-    "last_price":  7298.25,
-    "session":  "LONDON",
-    "trading_day":  "2026-12-07",
+    "last_tick_local":  "2026-12-10 03:00:36",
+    "data_age_sec":  0.1,
+    "last_price":  7220.0,
+    "session":  "NY",
+    "trading_day":  "2026-12-09",
     "today":  {
-                  "open":  7300.0,
-                  "high":  7331.0,
-                  "low":  7264.0,
-                  "volume":  115056,
-                  "cvd":  -2612,
-                  "poc":  7299.25,
-                  "vah":  7311.25,
-                  "val":  7277.25,
-                  "vwap":  7294.47,
-                  "vwap_sd":  14.55,
+                  "open":  7253.5,
+                  "high":  7295.25,
+                  "low":  7185.0,
+                  "volume":  747618,
+                  "cvd":  -4750,
+                  "poc":  7246.5,
+                  "vah":  7262.5,
+                  "val":  7194.0,
+                  "vwap":  7242.24,
+                  "vwap_sd":  26.93,
                   "vwap_bands":  {
-                                     "+1":  7309.03,
-                                     "-1":  7279.92,
-                                     "+2":  7323.58,
-                                     "-2":  7265.36
+                                     "+1":  7269.18,
+                                     "-1":  7215.31,
+                                     "+2":  7296.11,
+                                     "-2":  7188.37
                                  }
               },
     "prior_day":  {
-                      "trading_day":  "2026-12-04",
-                      "poc":  7306.25,
-                      "vah":  7345.75,
-                      "val":  7293.75,
-                      "high":  7420.25,
-                      "low":  7278.25,
-                      "close":  7300.25
+                      "trading_day":  "2026-12-08",
+                      "poc":  7260.0,
+                      "vah":  7270.0,
+                      "val":  7240.5,
+                      "high":  7277.5,
+                      "low":  7212.25,
+                      "close":  7251.25
                   },
     "naked_pocs":  {
 
@@ -82,20 +82,22 @@
                                              "15:00",
                                              "16:00"
                                          ],
-                              "high":  7303.75,
-                              "low":  7291.0
+                              "high":  7231.25,
+                              "low":  7220.5
                           },
                "ny":  {
                           "window":  [
                                          "21:30",
                                          "22:30"
                                      ],
-                          "high":  null,
-                          "low":  null
+                          "high":  7295.25,
+                          "low":  7237.5
                       }
            },
     "unfinished_auctions":  {
-
+                                "side":  "H",
+                                "price":  7295.25,
+                                "trading_day":  "2026-12-09"
                             },
     "walls":  {
                   "source":  "",
@@ -108,291 +110,286 @@
               },
     "levels_above":  [
                          {
-                             "name":  "POC",
-                             "price":  7299.25,
-                             "dist":  1.0
+                             "name":  "IB_LONDON_L",
+                             "price":  7220.5,
+                             "dist":  0.5
                          },
                          {
                              "name":  "IB_LONDON_H",
-                             "price":  7303.75,
-                             "dist":  5.5
+                             "price":  7231.25,
+                             "dist":  11.25
                          },
                          {
-                             "name":  "PD_POC",
-                             "price":  7306.25,
-                             "dist":  8.0
+                             "name":  "IB_NY_L",
+                             "price":  7237.5,
+                             "dist":  17.5
                          },
                          {
-                             "name":  "VWAP+1SD",
-                             "price":  7309.0,
-                             "dist":  10.75
+                             "name":  "PD_VAL",
+                             "price":  7240.5,
+                             "dist":  20.5
                          },
                          {
-                             "name":  "VAH",
-                             "price":  7311.25,
-                             "dist":  13.0
+                             "name":  "VWAP",
+                             "price":  7242.25,
+                             "dist":  22.25
                          },
                          {
-                             "name":  "VWAP+2SD",
-                             "price":  7323.5,
-                             "dist":  25.25
+                             "name":  "POC",
+                             "price":  7246.5,
+                             "dist":  26.5
                          }
                      ],
     "levels_below":  [
                          {
-                             "name":  "VWAP",
-                             "price":  7294.5,
-                             "dist":  -3.75
-                         },
-                         {
-                             "name":  "PD_VAL",
-                             "price":  7293.75,
-                             "dist":  -4.5
-                         },
-                         {
-                             "name":  "IB_LONDON_L",
-                             "price":  7291.0,
-                             "dist":  -7.25
-                         },
-                         {
                              "name":  "VWAP-1SD",
-                             "price":  7280.0,
-                             "dist":  -18.25
+                             "price":  7215.25,
+                             "dist":  -4.75
                          },
                          {
                              "name":  "PD_LOW",
-                             "price":  7278.25,
-                             "dist":  -20.0
+                             "price":  7212.25,
+                             "dist":  -7.75
                          },
                          {
                              "name":  "VAL",
-                             "price":  7277.25,
-                             "dist":  -21.0
+                             "price":  7194.0,
+                             "dist":  -26.0
+                         },
+                         {
+                             "name":  "VWAP-2SD",
+                             "price":  7188.25,
+                             "dist":  -31.75
+                         },
+                         {
+                             "name":  "SESSION_LOW",
+                             "price":  7185.0,
+                             "dist":  -35.0
                          }
                      ],
-    "levels_at_price":  "POC",
+    "levels_at_price":  "IB_LONDON_L",
     "last_bars_5m":  [
                          {
-                             "t":  "2026-12-07 17:40:00",
-                             "o":  7294.75,
-                             "h":  7298.25,
-                             "l":  7292.5,
-                             "c":  7293.75,
-                             "vol":  737,
-                             "delta":  -5,
-                             "cvd":  -2280
+                             "t":  "2026-12-10 02:30:00",
+                             "o":  7191.5,
+                             "h":  7211.0,
+                             "l":  7190.5,
+                             "c":  7204.5,
+                             "vol":  13576,
+                             "delta":  -570,
+                             "cvd":  -5252
                          },
                          {
-                             "t":  "2026-12-07 17:45:00",
-                             "o":  7293.75,
-                             "h":  7300.75,
-                             "l":  7293.75,
-                             "c":  7298.5,
-                             "vol":  890,
-                             "delta":  -134,
-                             "cvd":  -2414
+                             "t":  "2026-12-10 02:35:00",
+                             "o":  7204.5,
+                             "h":  7237.75,
+                             "l":  7186.0,
+                             "c":  7223.0,
+                             "vol":  36347,
+                             "delta":  503,
+                             "cvd":  -4749
                          },
                          {
-                             "t":  "2026-12-07 17:50:00",
-                             "o":  7298.5,
-                             "h":  7300.0,
-                             "l":  7296.5,
-                             "c":  7297.5,
-                             "vol":  486,
-                             "delta":  -84,
-                             "cvd":  -2498
+                             "t":  "2026-12-10 02:40:00",
+                             "o":  7223.0,
+                             "h":  7233.75,
+                             "l":  7209.75,
+                             "c":  7219.75,
+                             "vol":  22965,
+                             "delta":  -347,
+                             "cvd":  -5096
                          },
                          {
-                             "t":  "2026-12-07 17:55:00",
-                             "o":  7297.5,
-                             "h":  7299.25,
-                             "l":  7294.0,
-                             "c":  7294.0,
-                             "vol":  637,
-                             "delta":  -51,
-                             "cvd":  -2549
+                             "t":  "2026-12-10 02:45:00",
+                             "o":  7219.5,
+                             "h":  7223.75,
+                             "l":  7200.5,
+                             "c":  7207.75,
+                             "vol":  14436,
+                             "delta":  260,
+                             "cvd":  -4836
                          },
                          {
-                             "t":  "2026-12-07 18:00:00",
-                             "o":  7293.75,
-                             "h":  7300.5,
-                             "l":  7293.0,
-                             "c":  7300.0,
-                             "vol":  776,
-                             "delta":  2,
-                             "cvd":  -2547
+                             "t":  "2026-12-10 02:50:00",
+                             "o":  7207.75,
+                             "h":  7225.5,
+                             "l":  7206.0,
+                             "c":  7214.5,
+                             "vol":  10880,
+                             "delta":  -4,
+                             "cvd":  -4840
                          },
                          {
-                             "t":  "2026-12-07 18:05:00",
-                             "o":  7300.0,
-                             "h":  7300.75,
-                             "l":  7295.5,
-                             "c":  7297.75,
-                             "vol":  555,
-                             "delta":  -49,
-                             "cvd":  -2596
+                             "t":  "2026-12-10 02:55:00",
+                             "o":  7214.25,
+                             "h":  7243.5,
+                             "l":  7212.25,
+                             "c":  7231.5,
+                             "vol":  21423,
+                             "delta":  201,
+                             "cvd":  -4639
                          }
                      ],
     "signals":  [
                     {
-                        "time":  "2026-12-05 04:46:04",
+                        "time":  "2026-12-10 02:00:13",
                         "type":  "BIG_TRADE_SELL",
                         "dir":  "short",
-                        "price":  7291.5,
-                        "strength":  "strong",
-                        "detail":  "505 lots aggressive sell"
-                    },
-                    {
-                        "time":  "2026-12-05 04:46:04",
-                        "type":  "SETUP_SHORT",
-                        "dir":  "short",
-                        "price":  7291.5,
+                        "price":  7229.5,
                         "strength":  "medium",
-                        "detail":  "BIG_TRADE_SELL at VAL"
+                        "detail":  "105 lots aggressive sell"
                     },
                     {
-                        "time":  "2026-12-05 04:46:04",
+                        "time":  "2026-12-10 02:05:21",
+                        "type":  "BIG_TRADE_SELL",
+                        "dir":  "short",
+                        "price":  7220.0,
+                        "strength":  "strong",
+                        "detail":  "223 lots aggressive sell"
+                    },
+                    {
+                        "time":  "2026-12-10 02:05:24",
+                        "type":  "BIG_TRADE_SELL",
+                        "dir":  "short",
+                        "price":  7219.0,
+                        "strength":  "strong",
+                        "detail":  "257 lots aggressive sell"
+                    },
+                    {
+                        "time":  "2026-12-10 02:05:26",
+                        "type":  "BIG_TRADE_SELL",
+                        "dir":  "short",
+                        "price":  7220.0,
+                        "strength":  "medium",
+                        "detail":  "100 lots aggressive sell"
+                    },
+                    {
+                        "time":  "2026-12-10 02:05:40",
                         "type":  "BIG_TRADE_BUY",
                         "dir":  "long",
-                        "price":  7287.5,
+                        "price":  7219.25,
                         "strength":  "medium",
-                        "detail":  "102 lots aggressive buy"
+                        "detail":  "134 lots aggressive buy"
                     },
                     {
-                        "time":  "2026-12-07 06:00:00",
+                        "time":  "2026-12-10 02:05:55",
                         "type":  "BIG_TRADE_SELL",
                         "dir":  "short",
-                        "price":  7300.0,
+                        "price":  7216.0,
                         "strength":  "medium",
-                        "detail":  "145 lots aggressive sell"
+                        "detail":  "139 lots aggressive sell"
                     },
                     {
-                        "time":  "2026-12-07 06:34:53",
-                        "type":  "DELTA_DIV_BEAR",
-                        "dir":  "short",
-                        "price":  7321.0,
-                        "strength":  "strong",
-                        "detail":  "new session high, bar delta -60, cvd -177 vs -141"
-                    },
-                    {
-                        "time":  "2026-12-07 06:54:58",
-                        "type":  "DELTA_DIV_BEAR",
-                        "dir":  "short",
-                        "price":  7331.0,
-                        "strength":  "strong",
-                        "detail":  "new session high, bar delta -4, cvd 86 vs 90"
-                    },
-                    {
-                        "time":  "2026-12-07 06:54:58",
-                        "type":  "SETUP_SHORT",
-                        "dir":  "short",
-                        "price":  7331.0,
-                        "strength":  "medium",
-                        "detail":  "DELTA_DIV_BEAR at VWAP+2SD"
-                    },
-                    {
-                        "time":  "2026-12-07 07:59:59",
-                        "type":  "DELTA_DIV_BULL",
-                        "dir":  "long",
-                        "price":  7286.75,
-                        "strength":  "medium",
-                        "detail":  "new session low, bar delta -103, cvd -125 vs -215"
-                    },
-                    {
-                        "time":  "2026-12-07 07:59:59",
-                        "type":  "SETUP_LONG",
-                        "dir":  "long",
-                        "price":  7286.75,
-                        "strength":  "medium",
-                        "detail":  "DELTA_DIV_BULL at VWAP-2SD"
-                    },
-                    {
-                        "time":  "2026-12-07 08:04:59",
-                        "type":  "DELTA_DIV_BULL",
-                        "dir":  "long",
-                        "price":  7273.75,
-                        "strength":  "strong",
-                        "detail":  "new session low, bar delta 55, cvd -70 vs -125"
-                    },
-                    {
-                        "time":  "2026-12-07 08:05:37",
+                        "time":  "2026-12-10 02:06:02",
                         "type":  "BIG_TRADE_SELL",
                         "dir":  "short",
-                        "price":  7270.0,
+                        "price":  7214.25,
                         "strength":  "medium",
-                        "detail":  "193 lots aggressive sell"
+                        "detail":  "105 lots aggressive sell"
                     },
                     {
-                        "time":  "2026-12-07 08:09:59",
+                        "time":  "2026-12-10 02:06:15",
+                        "type":  "BIG_TRADE_BUY",
+                        "dir":  "long",
+                        "price":  7206.5,
+                        "strength":  "medium",
+                        "detail":  "131 lots aggressive buy"
+                    },
+                    {
+                        "time":  "2026-12-10 02:06:15",
+                        "type":  "BIG_TRADE_BUY",
+                        "dir":  "long",
+                        "price":  7206.5,
+                        "strength":  "medium",
+                        "detail":  "118 lots aggressive buy"
+                    },
+                    {
+                        "time":  "2026-12-10 02:09:59",
                         "type":  "UNFINISHED_LOW",
                         "dir":  "magnet_down",
-                        "price":  7265.5,
+                        "price":  7205.75,
                         "strength":  "weak",
-                        "detail":  "bid 2 x ask 1 at session low"
+                        "detail":  "bid 26 x ask 5 at session low"
                     },
                     {
-                        "time":  "2026-12-07 08:19:25",
+                        "time":  "2026-12-10 02:10:04",
                         "type":  "BIG_TRADE_BUY",
                         "dir":  "long",
-                        "price":  7276.5,
+                        "price":  7220.0,
                         "strength":  "medium",
-                        "detail":  "113 lots aggressive buy"
+                        "detail":  "174 lots aggressive buy"
                     },
                     {
-                        "time":  "2026-12-07 14:49:59",
-                        "type":  "STACKED_IMB_BUY",
+                        "time":  "2026-12-10 02:14:06",
+                        "type":  "BIG_TRADE_SELL",
+                        "dir":  "short",
+                        "price":  7206.75,
+                        "strength":  "medium",
+                        "detail":  "132 lots aggressive sell"
+                    },
+                    {
+                        "time":  "2026-12-10 02:19:59",
+                        "type":  "DELTA_DIV_BULL",
                         "dir":  "long",
-                        "price":  7297.0,
+                        "price":  7185.0,
                         "strength":  "strong",
-                        "detail":  "5 levels 7297.0-7298.0"
+                        "detail":  "new session low, bar delta 1800, cvd -3948 vs -5748"
                     },
                     {
-                        "time":  "2026-12-07 15:37:35",
-                        "type":  "BIG_TRADE_SELL",
-                        "dir":  "short",
-                        "price":  7300.25,
-                        "strength":  "medium",
-                        "detail":  "118 lots aggressive sell"
-                    },
-                    {
-                        "time":  "2026-12-07 15:39:59",
-                        "type":  "ABSORPTION_BUY",
-                        "dir":  "long",
-                        "price":  7296.5,
-                        "strength":  "medium",
-                        "detail":  "vol 1542 (2.36x avg), delta -238 but close high in bar"
-                    },
-                    {
-                        "time":  "2026-12-07 15:39:59",
-                        "type":  "SETUP_LONG",
-                        "dir":  "long",
-                        "price":  7296.5,
-                        "strength":  "medium",
-                        "detail":  "ABSORPTION_BUY at POC"
-                    },
-                    {
-                        "time":  "2026-12-07 16:14:59",
-                        "type":  "IB_BREAK_UP",
-                        "dir":  "long",
-                        "price":  7305.5,
-                        "strength":  "medium",
-                        "detail":  "london IB high 7303.75 broken, delta 55"
-                    },
-                    {
-                        "time":  "2026-12-07 16:19:07",
-                        "type":  "BIG_TRADE_SELL",
-                        "dir":  "short",
-                        "price":  7308.25,
-                        "strength":  "medium",
-                        "detail":  "109 lots aggressive sell"
-                    },
-                    {
-                        "time":  "2026-12-07 16:19:18",
+                        "time":  "2026-12-10 02:21:32",
                         "type":  "BIG_TRADE_BUY",
                         "dir":  "long",
-                        "price":  7310.0,
+                        "price":  7196.5,
                         "strength":  "medium",
-                        "detail":  "102 lots aggressive buy"
+                        "detail":  "104 lots aggressive buy"
+                    },
+                    {
+                        "time":  "2026-12-10 02:38:13",
+                        "type":  "BIG_TRADE_BUY",
+                        "dir":  "long",
+                        "price":  7225.0,
+                        "strength":  "medium",
+                        "detail":  "132 lots aggressive buy"
+                    },
+                    {
+                        "time":  "2026-12-10 02:39:21",
+                        "type":  "BIG_TRADE_BUY",
+                        "dir":  "long",
+                        "price":  7229.25,
+                        "strength":  "medium",
+                        "detail":  "136 lots aggressive buy"
+                    },
+                    {
+                        "time":  "2026-12-10 02:47:37",
+                        "type":  "BIG_TRADE_BUY",
+                        "dir":  "long",
+                        "price":  7208.5,
+                        "strength":  "medium",
+                        "detail":  "136 lots aggressive buy"
+                    },
+                    {
+                        "time":  "2026-12-10 02:48:46",
+                        "type":  "BIG_TRADE_BUY",
+                        "dir":  "long",
+                        "price":  7205.75,
+                        "strength":  "medium",
+                        "detail":  "108 lots aggressive buy"
+                    },
+                    {
+                        "time":  "2026-12-10 02:55:29",
+                        "type":  "BIG_TRADE_BUY",
+                        "dir":  "long",
+                        "price":  7234.25,
+                        "strength":  "medium",
+                        "detail":  "126 lots aggressive buy"
+                    },
+                    {
+                        "time":  "2026-12-10 02:55:34",
+                        "type":  "BIG_TRADE_BUY",
+                        "dir":  "long",
+                        "price":  7239.0,
+                        "strength":  "medium",
+                        "detail":  "144 lots aggressive buy"
                     }
                 ],
     "alerts":  [
@@ -443,12 +440,99 @@
                        "parent_id":  "",
                        "add_status":  "",
                        "add_reason":  ""
+                   },
+                   {
+                       "id":  "20261207225319_short_E_SCORE4",
+                       "time":  "2026-12-07 22:53:19",
+                       "dir":  "short",
+                       "price":  7242.75,
+                       "score":  4,
+                       "state":  "WATCH_SHORT",
+                       "levels":  [
+                                      "VAL",
+                                      "IB_NY_L"
+                                  ],
+                       "signals":  [
+                                       "BIG_TRADE_SELL",
+                                       "IB_BREAK_DOWN"
+                                   ],
+                       "alert_type":  "E_SCORE4",
+                       "in_window":  1,
+                       "sl":  7259.0,
+                       "tp":  7210.25,
+                       "risk_pts":  16.25,
+                       "parent_id":  "",
+                       "add_status":  "",
+                       "add_reason":  ""
+                   },
+                   {
+                       "id":  "20261208224748_short_E_SCORE4",
+                       "time":  "2026-12-08 22:47:48",
+                       "dir":  "short",
+                       "price":  7229.25,
+                       "score":  4,
+                       "state":  "WATCH_SHORT",
+                       "levels":  "PD_POC",
+                       "signals":  [
+                                       "BIG_TRADE_SELL",
+                                       "IB_BREAK_DOWN"
+                                   ],
+                       "alert_type":  "E_SCORE4",
+                       "in_window":  1,
+                       "sl":  7247.25,
+                       "tp":  7193.25,
+                       "risk_pts":  18.0,
+                       "parent_id":  "",
+                       "add_status":  "",
+                       "add_reason":  ""
+                   },
+                   {
+                       "id":  "20261208225959_short_C_BREAKOUT",
+                       "time":  "2026-12-08 22:59:59",
+                       "dir":  "short",
+                       "price":  7219.0,
+                       "score":  1,
+                       "state":  "C_BREAKOUT",
+                       "levels":  "IB_NY_L",
+                       "signals":  "STACKED_IMB_SELL 3 levels 7220.75-7221.25",
+                       "alert_type":  "C_BREAKOUT",
+                       "in_window":  1,
+                       "sl":  7243.0,
+                       "tp":  7171.0,
+                       "risk_pts":  24.0,
+                       "parent_id":  "20261208224748_short_E_SCORE4",
+                       "add_status":  "ADD",
+                       "add_reason":  "breakout bộ C (IB_NY_L); tín hiệu mới: STACKED_IMB_SELL"
+                   },
+                   {
+                       "id":  "20261209221514_short_E_SCORE4",
+                       "time":  "2026-12-09 22:15:14",
+                       "dir":  "short",
+                       "price":  7291.5,
+                       "score":  4,
+                       "state":  "WATCH_SHORT",
+                       "levels":  [
+                                      "POC",
+                                      "VAH"
+                                  ],
+                       "signals":  [
+                                       "BIG_TRADE_SELL",
+                                       "DELTA_DIV_BEAR"
+                                   ],
+                       "alert_type":  "E_SCORE4",
+                       "in_window":  0,
+                       "sl":  7296.75,
+                       "tp":  7281.0,
+                       "risk_pts":  5.25,
+                       "parent_id":  "",
+                       "add_status":  "",
+                       "add_reason":  "ngược VWAP ngày: chỉ ghi log"
                    }
                ],
     "trades_open":  {
 
                     },
-    "last_alert_id":  "20261207161922_long_E_SCORE4",
+    "last_alert_id":  "20261209221514_short_E_SCORE4",
     "confluence":  {
                        "state":  "AT_LEVEL_NO_CONFIRMATION",
                        "long":  {

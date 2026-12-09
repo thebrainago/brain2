@@ -1,22 +1,18 @@
 {
-    "t":  "2026-12-07 18:13:17",
+    "t":  "2026-12-10 02:59:17",
     "market_open":  true,
-    "problems":  {
-
-                 },
-    "actions":  {
-
-                },
+    "problems":  "mbo_rec_not_recording",
+    "actions":  "hold mbo_rec_wedged cho 5 phut",
     "api_alive":  true,
     "api_pids":  11460,
     "sockets":  5,
     "port9001":  true,
     "flow_age_s":  {
                        "GC":  0,
-                       "ES":  7
+                       "ES":  1
                    },
-    "mbo_status_age_s":  29,
-    "mbo_state":  "recording",
+    "mbo_status_age_s":  3,
+    "mbo_state":  "paused_disk",
     "mbo_md":  true,
-    "ok":  true
+    "ok":  false
 }

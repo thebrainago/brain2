@@ -1,0 +1,14 @@
+{
+    "version":  2,
+    "trigger":  3801.5,
+    "entries":  0,
+    "max_entries":  2,
+    "cur_ticket":  null,
+    "cur_closed":  false,
+    "loss_rearm_pending":  false,
+    "second_armed":  false,
+    "gap_mode":  false,
+    "gap_rearm_used":  false,
+    "pre02_high":  3792.793,
+    "phase":  "armed"
+}

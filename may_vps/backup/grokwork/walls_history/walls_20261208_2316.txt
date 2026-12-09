@@ -1,0 +1,5 @@
+# FXA Data 2026-12-08 23:11:48 UTC+7 | GC 3799.60 | NetGEX +107.23M FXA wall-gex | source FXAURUM | gia GC
+CALLWALL,3800.0,medium,FXA call GEX +123.86M
+PUTWALL,3700.0,medium,FXA put GEX -16.62M
+MAXPAIN,3750.0,medium,FXA max pain
+GAMMAFLIP,3722.81,medium,FXA gamma flip

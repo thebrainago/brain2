@@ -1,12 +1,12 @@
 {
-    "ts":  "2026-12-07 18:14:40",
-    "raw":  "LONG",
+    "ts":  "2026-12-10 03:00:46",
+    "raw":  "SHORT",
     "conf":  "trung bình",
-    "reason":  "giá trên VWAP",
-    "price":  7298.5,
+    "reason":  "giá dưới VWAP",
+    "price":  7220.75,
     "held":  "SHORT",
     "votes":  {
-                  "PRF":  1
+                  "PRF":  -1
               },
     "cfd":  "US500"
 }

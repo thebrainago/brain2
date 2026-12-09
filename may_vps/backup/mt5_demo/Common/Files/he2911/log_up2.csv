@@ -38,3 +38,8 @@ thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
 thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
 2026.12.05 20:15;US500m;tong_ket;0;0;0;0;0;0;0;0;so_ro=0 tang_max=0 tp=0 trailing=0 khoa=0 go=0 cat_lo=0 het_gio=0 hedging=co csv=51/51 bo_tre=0 bo_co_ro=0 tach=0 loc_regime=0 loc_tin=0
 thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
+2026.12.07 15:48;US500m;vao;3.05;7242.17000;7242.17000;7242.57000;40;0.00;0.00;0.00;XL_S#0
+2026.12.07 16:02;US500m;dong_ro_ban;0;0;7233.93000;7234.33000;40;0;0;0;tp
+2026.12.07 16:02;US500m;ra;3.05;7234.33000;7233.93000;7234.33000;40;0.00;0.00;23.91;
+2026.12.08 04:57;US500m;tong_ket;0;0;0;0;0;0;0;0;so_ro=1 tang_max=1 tp=1 trailing=0 khoa=0 go=0 cat_lo=0 het_gio=0 hedging=co csv=52/52 bo_tre=0 bo_co_ro=0 tach=0 loc_regime=0 loc_tin=0
+thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu

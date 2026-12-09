@@ -1,7 +1,7 @@
 ﻿public_staging secret-free export
-when=2026-12-07 18:15:18 +07:00
-ram_free_mb=915
-files=1763 bytes=9389699
+when=2026-12-10 03:09:03 +07:00
+ram_free_mb=587
+files=2809 bytes=82254002
 excluded=BAN_GIAO_PRIVATE.md,tg_*.jsonl sends/full/final/blocked,logs,feeds,zips/gz,mbo sent+data,daily_report/out
 masked=chat_id/file_id CSV columns, JSON secret keys, account numbers, emails, -100 chat IDs
 secret_scan_hits=0

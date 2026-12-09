@@ -1,0 +1,176 @@
+{
+    "updated_local":  "2026-12-09 00:01:55",
+    "tz":  "UTC+7",
+    "price_units":  "ESZ6.CME futures",
+    "open":  0,
+    "trades":  [
+                   {
+                       "id":  "20261207225319_short_E_SCORE4",
+                       "alert_type":  "E_SCORE4",
+                       "dir":  "short",
+                       "sg":  -1,
+                       "entry_t":  28971,
+                       "sl_t":  29036,
+                       "tp_t":  28841,
+                       "risk_t":  65,
+                       "ref_t":  28980,
+                       "entry_us":  4005820399413292,
+                       "entry_local":  "2026-12-07 22:53:19",
+                       "levels":  "VAL|IB_NY_L",
+                       "status":  "CLOSED",
+                       "last_us":  4005827662720902,
+                       "last_t":  28841,
+                       "mfe_t":  130,
+                       "mae_t":  40,
+                       "keys":  [
+                                    "reclaim",
+                                    "be",
+                                    "big"
+                                ],
+                       "big_against":  4005826869079414,
+                       "last_nf_us":  4005822877290952,
+                       "pending":  {
+
+                                   },
+                       "events":  [
+                                      [
+                                          "2026-12-07 22:54:59",
+                                          "WARN",
+                                          -3.75
+                                      ],
+                                      [
+                                          "2026-12-07 23:27:28",
+                                          "BE",
+                                          16.25
+                                      ],
+                                      [
+                                          "2026-12-07 23:34:37",
+                                          "WARN",
+                                          16.0
+                                      ],
+                                      [
+                                          "2026-12-08 00:54:22",
+                                          "TP",
+                                          32.5
+                                      ]
+                                  ],
+                       "result":  "TP",
+                       "closed_local":  "2026-12-08 00:54:22",
+                       "signals":  [
+                                       "BIG_TRADE_SELL",
+                                       "IB_BREAK_DOWN"
+                                   ],
+                       "score":  4,
+                       "parent":  null,
+                       "children":  {
+
+                                    },
+                       "dup_keys":  "E_SCORE4|4|BIG_TRADE_SELL,IB_BREAK_DOWN|không có bằng chứng mới"
+                   },
+                   {
+                       "id":  "20261208224748_short_E_SCORE4",
+                       "alert_type":  "E_SCORE4",
+                       "dir":  "short",
+                       "sg":  -1,
+                       "entry_t":  28917,
+                       "sl_t":  28989,
+                       "tp_t":  28773,
+                       "risk_t":  72,
+                       "ref_t":  28927,
+                       "entry_us":  4005906468715596,
+                       "entry_local":  "2026-12-08 22:47:48",
+                       "levels":  "PD_POC",
+                       "status":  "CLOSED",
+                       "last_us":  4005910911660017,
+                       "last_t":  28989,
+                       "mfe_t":  66,
+                       "mae_t":  72,
+                       "keys":  [
+                                    "hold",
+                                    "reclaim"
+                                ],
+                       "big_against":  4005906817614104,
+                       "last_nf_us":  4005910499927429,
+                       "pending":  {
+
+                                   },
+                       "events":  [
+                                      [
+                                          "2026-12-08 22:59:59",
+                                          "HOLD",
+                                          10.25
+                                      ],
+                                      [
+                                          "2026-12-08 23:54:59",
+                                          "WARN",
+                                          -10.0
+                                      ],
+                                      [
+                                          "2026-12-09 00:01:51",
+                                          "SL",
+                                          -18.0
+                                      ]
+                                  ],
+                       "result":  "SL",
+                       "closed_local":  "2026-12-09 00:01:51",
+                       "signals":  [
+                                       "BIG_TRADE_SELL",
+                                       "IB_BREAK_DOWN"
+                                   ],
+                       "score":  4,
+                       "parent":  null,
+                       "children":  "20261208225959_short_C_BREAKOUT",
+                       "dup_keys":  "E_SCORE4|4|BIG_TRADE_SELL,IB_BREAK_DOWN|không có bằng chứng mới"
+                   },
+                   {
+                       "id":  "20261208225959_short_C_BREAKOUT",
+                       "alert_type":  "C_BREAKOUT",
+                       "dir":  "short",
+                       "sg":  -1,
+                       "entry_t":  28876,
+                       "sl_t":  28972,
+                       "tp_t":  28684,
+                       "risk_t":  96,
+                       "ref_t":  28943,
+                       "entry_us":  4005907199984743,
+                       "entry_local":  "2026-12-08 22:59:59",
+                       "levels":  "IB_NY_L",
+                       "status":  "CLOSED",
+                       "last_us":  4005910816110565,
+                       "last_t":  28972,
+                       "mfe_t":  25,
+                       "mae_t":  96,
+                       "keys":  "reclaim",
+                       "big_against":  {
+
+                                       },
+                       "last_nf_us":  4005910499927429,
+                       "pending":  {
+
+                                   },
+                       "events":  [
+                                      [
+                                          "2026-12-08 23:54:59",
+                                          "WARN",
+                                          -20.25
+                                      ],
+                                      [
+                                          "2026-12-09 00:00:16",
+                                          "SL",
+                                          -24.0
+                                      ]
+                                  ],
+                       "result":  "SL",
+                       "closed_local":  "2026-12-09 00:00:16",
+                       "signals":  "STACKED_IMB_SELL 3 levels 7220.75-7221.25",
+                       "score":  1,
+                       "parent":  "20261208224748_short_E_SCORE4",
+                       "children":  {
+
+                                    },
+                       "dup_keys":  {
+
+                                    }
+                   }
+               ]
+}

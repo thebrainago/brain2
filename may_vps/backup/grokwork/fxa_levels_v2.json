@@ -2,431 +2,365 @@
     "symbols":  {
                     "GC":  {
                                "ok":  true,
-                               "spot":  3793.6000000000004,
-                               "n_items":  672,
-                               "n_oi":  377,
-                               "n_two_sided":  648,
+                               "spot":  3787.7,
+                               "n_items":  576,
+                               "n_oi":  292,
+                               "n_two_sided":  534,
                                "n_stale_only":  8,
-                               "n_iv_ok":  329,
-                               "n_iv_rej":  22,
-                               "n_iv_fixed":  1,
-                               "expiries":  [
-                                                {
-                                                    "exp":  "20261207",
-                                                    "T_days":  0.304,
-                                                    "n":  120,
-                                                    "n_oi":  105,
-                                                    "oi_calls":  1897.0,
-                                                    "oi_puts":  1600.0,
-                                                    "used":  "zero_dte_separate"
-                                                },
-                                                {
-                                                    "exp":  "20261208",
-                                                    "T_days":  1.304,
-                                                    "n":  120,
-                                                    "n_oi":  90,
-                                                    "oi_calls":  2068.0,
-                                                    "oi_puts":  1356.0,
-                                                    "used":  "main"
-                                                },
-                                                {
-                                                    "exp":  "20261209",
-                                                    "T_days":  2.304,
-                                                    "n":  120,
-                                                    "n_oi":  63,
-                                                    "oi_calls":  2301.0,
-                                                    "oi_puts":  1124.0,
-                                                    "used":  "main"
-                                                },
-                                                {
-                                                    "exp":  "20261210",
-                                                    "T_days":  3.304,
-                                                    "n":  120,
-                                                    "n_oi":  35,
-                                                    "oi_calls":  1763.0,
-                                                    "oi_puts":  1285.0,
-                                                    "used":  "main"
-                                                },
-                                                {
-                                                    "exp":  "20261211",
-                                                    "T_days":  4.304,
-                                                    "n":  120,
-                                                    "n_oi":  23,
-                                                    "oi_calls":  3087.0,
-                                                    "oi_puts":  1066.0,
-                                                    "used":  "main"
-                                                },
-                                                {
-                                                    "exp":  "20261214",
-                                                    "T_days":  7.304,
-                                                    "n":  24,
-                                                    "n_oi":  20,
-                                                    "oi_calls":  608.0,
-                                                    "oi_puts":  136.0,
-                                                    "used":  "main"
-                                                },
-                                                {
-                                                    "exp":  "20261215",
-                                                    "T_days":  8.304,
-                                                    "n":  24,
-                                                    "n_oi":  22,
-                                                    "oi_calls":  467.0,
-                                                    "oi_puts":  240.0,
-                                                    "used":  "main"
-                                                },
-                                                {
-                                                    "exp":  "20261216",
-                                                    "T_days":  9.304,
-                                                    "n":  24,
-                                                    "n_oi":  19,
-                                                    "oi_calls":  396.0,
-                                                    "oi_puts":  138.0,
-                                                    "used":  "main"
-                                                }
-                                            ],
-                               "call_wall":  3750.0,
-                               "put_wall":  3700.0,
-                               "call_wall_gex":  67117135,
-                               "put_wall_gex":  -29165705,
-                               "call_wall_above":  3800.0,
-                               "put_wall_below":  3700.0,
-                               "net_gex_at_spot":  224469933,
-                               "gamma_flip":  3491.71,
-                               "flip_note":  null,
-                               "regime":  "positive_gamma",
-                               "zero_dte":  {
-                                                "exps":  "20261207",
-                                                "call_wall":  3800.0,
-                                                "put_wall":  3800.0
-                                            },
-                               "oi_clusters":  [
-                                                   {
-                                                       "k":  3750.0,
-                                                       "oi":  1954,
-                                                       "call_oi":  1557,
-                                                       "put_oi":  397,
-                                                       "share":  0.29
-                                                   },
-                                                   {
-                                                       "k":  3800.0,
-                                                       "oi":  1683,
-                                                       "call_oi":  1242,
-                                                       "put_oi":  441,
-                                                       "share":  0.25
-                                                   },
-                                                   {
-                                                       "k":  3825.0,
-                                                       "oi":  969,
-                                                       "call_oi":  918,
-                                                       "put_oi":  51,
-                                                       "share":  0.144
-                                                   },
-                                                   {
-                                                       "k":  3850.0,
-                                                       "oi":  878,
-                                                       "call_oi":  813,
-                                                       "put_oi":  65,
-                                                       "share":  0.13
-                                                   },
-                                                   {
-                                                       "k":  3775.0,
-                                                       "oi":  793,
-                                                       "call_oi":  653,
-                                                       "put_oi":  140,
-                                                       "share":  0.118
-                                                   },
-                                                   {
-                                                       "k":  3735.0,
-                                                       "oi":  53,
-                                                       "call_oi":  0,
-                                                       "put_oi":  53,
-                                                       "share":  0.008
-                                                   }
-                                               ],
-                               "volume":  {
-                                              "available":  true,
-                                              "n_with_v":  672,
-                                              "n_items":  672,
-                                              "top_day_volume":  [
-                                                                     {
-                                                                         "k":  3800.0,
-                                                                         "vol":  370
-                                                                     },
-                                                                     {
-                                                                         "k":  3850.0,
-                                                                         "vol":  268
-                                                                     },
-                                                                     {
-                                                                         "k":  3825.0,
-                                                                         "vol":  195
-                                                                     },
-                                                                     {
-                                                                         "k":  3750.0,
-                                                                         "vol":  171
-                                                                     },
-                                                                     {
-                                                                         "k":  3775.0,
-                                                                         "vol":  126
-                                                                     },
-                                                                     {
-                                                                         "k":  3830.0,
-                                                                         "vol":  96
-                                                                     }
-                                                                 ],
-                                              "top_delta_since_prev":  [
-                                                                           {
-                                                                               "k":  3800.0,
-                                                                               "dvol":  40
-                                                                           },
-                                                                           {
-                                                                               "k":  3820.0,
-                                                                               "dvol":  10
-                                                                           },
-                                                                           {
-                                                                               "k":  3815.0,
-                                                                               "dvol":  4
-                                                                           },
-                                                                           {
-                                                                               "k":  3735.0,
-                                                                               "dvol":  1
-                                                                           }
-                                                                       ],
-                                              "total_v":  3265
-                                          },
-                               "ts":  "2026-12-07 18:12:40",
-                               "v1":  {
-                                          "call_wall":  3825.0,
-                                          "put_wall":  3700.0,
-                                          "gamma_flip":  3522.2556,
-                                          "max_pain":  3750.0,
-                                          "put_wall_gex":  -11542604.96,
-                                          "call_wall_gex":  53361114.01,
-                                          "dte_window_days":  7
-                                      },
-                               "calc_s":  0.06
-                           },
-                    "ES":  {
-                               "ok":  true,
-                               "spot":  7297.125,
-                               "n_items":  1842,
-                               "n_oi":  1464,
-                               "n_two_sided":  1831,
-                               "n_stale_only":  0,
-                               "n_iv_ok":  910,
-                               "n_iv_rej":  22,
+                               "n_iv_ok":  285,
+                               "n_iv_rej":  2,
                                "n_iv_fixed":  0,
                                "expiries":  [
                                                 {
-                                                    "exp":  "20261207",
-                                                    "T_days":  0.417,
-                                                    "n":  200,
-                                                    "n_oi":  192,
-                                                    "oi_calls":  22836.0,
-                                                    "oi_puts":  29898.0,
+                                                    "exp":  "20261210",
+                                                    "T_days":  0.947,
+                                                    "n":  120,
+                                                    "n_oi":  74,
+                                                    "oi_calls":  1953.0,
+                                                    "oi_puts":  1684.0,
                                                     "used":  "zero_dte_separate"
                                                 },
                                                 {
-                                                    "exp":  "20261208",
-                                                    "T_days":  1.417,
-                                                    "n":  200,
-                                                    "n_oi":  189,
-                                                    "oi_calls":  14355.0,
-                                                    "oi_puts":  25057.0,
-                                                    "used":  "main"
-                                                },
-                                                {
-                                                    "exp":  "20261209",
-                                                    "T_days":  2.417,
-                                                    "n":  200,
-                                                    "n_oi":  190,
-                                                    "oi_calls":  10931.0,
-                                                    "oi_puts":  9182.0,
-                                                    "used":  "main"
-                                                },
-                                                {
-                                                    "exp":  "20261210",
-                                                    "T_days":  3.417,
-                                                    "n":  200,
-                                                    "n_oi":  170,
-                                                    "oi_calls":  5918.0,
-                                                    "oi_puts":  8514.0,
-                                                    "used":  "main"
-                                                },
-                                                {
                                                     "exp":  "20261211",
-                                                    "T_days":  4.417,
-                                                    "n":  200,
-                                                    "n_oi":  195,
-                                                    "oi_calls":  22755.0,
-                                                    "oi_puts":  36738.0,
+                                                    "T_days":  1.947,
+                                                    "n":  120,
+                                                    "n_oi":  82,
+                                                    "oi_calls":  3888.0,
+                                                    "oi_puts":  1843.0,
                                                     "used":  "main"
                                                 },
                                                 {
                                                     "exp":  "20261214",
-                                                    "T_days":  7.417,
-                                                    "n":  200,
-                                                    "n_oi":  107,
-                                                    "oi_calls":  2210.0,
-                                                    "oi_puts":  6262.0,
+                                                    "T_days":  4.947,
+                                                    "n":  120,
+                                                    "n_oi":  32,
+                                                    "oi_calls":  731.0,
+                                                    "oi_puts":  726.0,
                                                     "used":  "main"
                                                 },
                                                 {
                                                     "exp":  "20261215",
-                                                    "T_days":  8.417,
-                                                    "n":  200,
-                                                    "n_oi":  98,
-                                                    "oi_calls":  1561.0,
-                                                    "oi_puts":  2211.0,
+                                                    "T_days":  5.947,
+                                                    "n":  120,
+                                                    "n_oi":  23,
+                                                    "oi_calls":  558.0,
+                                                    "oi_puts":  291.0,
                                                     "used":  "main"
                                                 },
                                                 {
                                                     "exp":  "20261216",
-                                                    "T_days":  9.417,
-                                                    "n":  200,
-                                                    "n_oi":  96,
-                                                    "oi_calls":  2253.0,
-                                                    "oi_puts":  2902.0,
+                                                    "T_days":  6.947,
+                                                    "n":  24,
+                                                    "n_oi":  19,
+                                                    "oi_calls":  396.0,
+                                                    "oi_puts":  142.0,
                                                     "used":  "main"
                                                 },
                                                 {
                                                     "exp":  "20261217",
-                                                    "T_days":  10.417,
-                                                    "n":  120,
-                                                    "n_oi":  105,
-                                                    "oi_calls":  3394.0,
-                                                    "oi_puts":  3908.0,
+                                                    "T_days":  7.947,
+                                                    "n":  24,
+                                                    "n_oi":  22,
+                                                    "oi_calls":  751.0,
+                                                    "oi_puts":  392.0,
                                                     "used":  "main"
                                                 },
                                                 {
                                                     "exp":  "20261218",
-                                                    "T_days":  11.417,
-                                                    "n":  122,
-                                                    "n_oi":  122,
-                                                    "oi_calls":  69636.0,
-                                                    "oi_puts":  120582.0,
+                                                    "T_days":  8.947,
+                                                    "n":  24,
+                                                    "n_oi":  20,
+                                                    "oi_calls":  2081.0,
+                                                    "oi_puts":  637.0,
+                                                    "used":  "main"
+                                                },
+                                                {
+                                                    "exp":  "20261221",
+                                                    "T_days":  11.947,
+                                                    "n":  24,
+                                                    "n_oi":  20,
+                                                    "oi_calls":  308.0,
+                                                    "oi_puts":  102.0,
+                                                    "used":  "main"
+                                                }
+                                            ],
+                               "call_wall":  3900.0,
+                               "put_wall":  3700.0,
+                               "call_wall_gex":  50633826,
+                               "put_wall_gex":  -22912571,
+                               "call_wall_above":  3900.0,
+                               "put_wall_below":  3700.0,
+                               "net_gex_at_spot":  148248057,
+                               "gamma_flip":  3530.07,
+                               "flip_note":  null,
+                               "regime":  "positive_gamma",
+                               "zero_dte":  {
+                                                "exps":  "20261210",
+                                                "call_wall":  3750.0,
+                                                "put_wall":  3800.0
+                                            },
+                               "oi_clusters":  [
+                                                   {
+                                                       "k":  3800.0,
+                                                       "oi":  1166,
+                                                       "call_oi":  835,
+                                                       "put_oi":  331,
+                                                       "share":  0.298
+                                                   },
+                                                   {
+                                                       "k":  3750.0,
+                                                       "oi":  1050,
+                                                       "call_oi":  602,
+                                                       "put_oi":  448,
+                                                       "share":  0.268
+                                                   },
+                                                   {
+                                                       "k":  3775.0,
+                                                       "oi":  832,
+                                                       "call_oi":  559,
+                                                       "put_oi":  273,
+                                                       "share":  0.213
+                                                   },
+                                                   {
+                                                       "k":  3825.0,
+                                                       "oi":  452,
+                                                       "call_oi":  401,
+                                                       "put_oi":  51,
+                                                       "share":  0.115
+                                                   },
+                                                   {
+                                                       "k":  3735.0,
+                                                       "oi":  78,
+                                                       "call_oi":  0,
+                                                       "put_oi":  78,
+                                                       "share":  0.02
+                                                   },
+                                                   {
+                                                       "k":  3740.0,
+                                                       "oi":  56,
+                                                       "call_oi":  2,
+                                                       "put_oi":  54,
+                                                       "share":  0.014
+                                                   }
+                                               ],
+                               "volume":  {
+                                              "available":  true,
+                                              "n_with_v":  576,
+                                              "n_items":  576,
+                                              "top_day_volume":  [
+                                                                     {
+                                                                         "k":  3800.0,
+                                                                         "vol":  1698
+                                                                     },
+                                                                     {
+                                                                         "k":  3750.0,
+                                                                         "vol":  930
+                                                                     },
+                                                                     {
+                                                                         "k":  3810.0,
+                                                                         "vol":  481
+                                                                     },
+                                                                     {
+                                                                         "k":  3775.0,
+                                                                         "vol":  338
+                                                                     },
+                                                                     {
+                                                                         "k":  3825.0,
+                                                                         "vol":  311
+                                                                     },
+                                                                     {
+                                                                         "k":  3730.0,
+                                                                         "vol":  304
+                                                                     }
+                                                                 ],
+                                              "top_delta_since_prev":  null,
+                                              "total_v":  14525
+                                          },
+                               "ts":  "2026-12-10 02:46:01",
+                               "v1":  {
+                                          "call_wall":  3900.0,
+                                          "put_wall":  3700.0,
+                                          "gamma_flip":  3672.5274,
+                                          "max_pain":  3750.0,
+                                          "put_wall_gex":  -17427928.77,
+                                          "call_wall_gex":  40179821.11,
+                                          "dte_window_days":  7
+                                      },
+                               "calc_s":  0.11
+                           },
+                    "ES":  {
+                               "ok":  true,
+                               "spot":  7214.125,
+                               "n_items":  1400,
+                               "n_oi":  1064,
+                               "n_two_sided":  1389,
+                               "n_stale_only":  5,
+                               "n_iv_ok":  700,
+                               "n_iv_rej":  0,
+                               "n_iv_fixed":  0,
+                               "expiries":  [
+                                                {
+                                                    "exp":  "20261210",
+                                                    "T_days":  1.05,
+                                                    "n":  200,
+                                                    "n_oi":  187,
+                                                    "oi_calls":  7816.0,
+                                                    "oi_puts":  15307.0,
+                                                    "used":  "main"
+                                                },
+                                                {
+                                                    "exp":  "20261211",
+                                                    "T_days":  2.05,
+                                                    "n":  200,
+                                                    "n_oi":  199,
+                                                    "oi_calls":  21874.0,
+                                                    "oi_puts":  47869.0,
+                                                    "used":  "main"
+                                                },
+                                                {
+                                                    "exp":  "20261214",
+                                                    "T_days":  5.05,
+                                                    "n":  200,
+                                                    "n_oi":  169,
+                                                    "oi_calls":  6860.0,
+                                                    "oi_puts":  10943.0,
+                                                    "used":  "main"
+                                                },
+                                                {
+                                                    "exp":  "20261215",
+                                                    "T_days":  6.05,
+                                                    "n":  200,
+                                                    "n_oi":  148,
+                                                    "oi_calls":  3306.0,
+                                                    "oi_puts":  4147.0,
+                                                    "used":  "main"
+                                                },
+                                                {
+                                                    "exp":  "20261216",
+                                                    "T_days":  7.05,
+                                                    "n":  200,
+                                                    "n_oi":  127,
+                                                    "oi_calls":  3894.0,
+                                                    "oi_puts":  4297.0,
+                                                    "used":  "main"
+                                                },
+                                                {
+                                                    "exp":  "20261217",
+                                                    "T_days":  8.05,
+                                                    "n":  200,
+                                                    "n_oi":  114,
+                                                    "oi_calls":  4416.0,
+                                                    "oi_puts":  5258.0,
+                                                    "used":  "main"
+                                                },
+                                                {
+                                                    "exp":  "20261218",
+                                                    "T_days":  9.05,
+                                                    "n":  200,
+                                                    "n_oi":  120,
+                                                    "oi_calls":  61640.0,
+                                                    "oi_puts":  128713.0,
                                                     "used":  "main"
                                                 }
                                             ],
                                "call_wall":  7400.0,
                                "put_wall":  7200.0,
-                               "call_wall_gex":  553183670,
-                               "put_wall_gex":  -1106045538,
+                               "call_wall_gex":  412455473,
+                               "put_wall_gex":  -903555443,
                                "call_wall_above":  7400.0,
                                "put_wall_below":  7200.0,
-                               "net_gex_at_spot":  -3690721193,
-                               "gamma_flip":  7455.13,
-                               "flip_note":  null,
+                               "net_gex_at_spot":  -4813022202,
+                               "gamma_flip":  null,
+                               "flip_note":  "no_zero_crossing_within_15pct (net GEX negative everywhere)",
                                "regime":  "negative_gamma",
-                               "zero_dte":  {
-                                                "exps":  "20261207",
-                                                "call_wall":  7350.0,
-                                                "put_wall":  7200.0
-                                            },
                                "oi_clusters":  [
                                                    {
-                                                       "k":  7300.0,
-                                                       "oi":  24301,
-                                                       "call_oi":  7974,
-                                                       "put_oi":  16327,
-                                                       "share":  0.47
+                                                       "k":  7200.0,
+                                                       "oi":  23231,
+                                                       "call_oi":  5585,
+                                                       "put_oi":  17646,
+                                                       "share":  0.383
                                                    },
                                                    {
-                                                       "k":  7325.0,
-                                                       "oi":  4976,
-                                                       "call_oi":  1573,
-                                                       "put_oi":  3403,
-                                                       "share":  0.096
+                                                       "k":  7250.0,
+                                                       "oi":  15977,
+                                                       "call_oi":  3623,
+                                                       "put_oi":  12354,
+                                                       "share":  0.263
                                                    },
                                                    {
-                                                       "k":  7275.0,
-                                                       "oi":  4932,
-                                                       "call_oi":  1039,
-                                                       "put_oi":  3893,
-                                                       "share":  0.095
+                                                       "k":  7225.0,
+                                                       "oi":  4350,
+                                                       "call_oi":  1272,
+                                                       "put_oi":  3078,
+                                                       "share":  0.072
                                                    },
                                                    {
-                                                       "k":  7280.0,
-                                                       "oi":  3401,
-                                                       "call_oi":  838,
-                                                       "put_oi":  2563,
-                                                       "share":  0.066
+                                                       "k":  7175.0,
+                                                       "oi":  3595,
+                                                       "call_oi":  510,
+                                                       "put_oi":  3085,
+                                                       "share":  0.059
                                                    },
                                                    {
-                                                       "k":  7290.0,
-                                                       "oi":  2279,
-                                                       "call_oi":  1007,
-                                                       "put_oi":  1272,
-                                                       "share":  0.044
+                                                       "k":  7230.0,
+                                                       "oi":  2366,
+                                                       "call_oi":  862,
+                                                       "put_oi":  1504,
+                                                       "share":  0.039
                                                    },
                                                    {
-                                                       "k":  7260.0,
-                                                       "oi":  2063,
-                                                       "call_oi":  370,
-                                                       "put_oi":  1693,
-                                                       "share":  0.04
+                                                       "k":  7240.0,
+                                                       "oi":  2297,
+                                                       "call_oi":  1050,
+                                                       "put_oi":  1247,
+                                                       "share":  0.038
                                                    }
                                                ],
                                "volume":  {
                                               "available":  true,
-                                              "n_with_v":  1842,
-                                              "n_items":  1842,
+                                              "n_with_v":  1400,
+                                              "n_items":  1400,
                                               "top_day_volume":  [
                                                                      {
-                                                                         "k":  7300.0,
-                                                                         "vol":  3564
+                                                                         "k":  7200.0,
+                                                                         "vol":  6910
                                                                      },
                                                                      {
-                                                                         "k":  7310.0,
-                                                                         "vol":  2196
+                                                                         "k":  7250.0,
+                                                                         "vol":  3732
                                                                      },
                                                                      {
-                                                                         "k":  7320.0,
-                                                                         "vol":  1586
+                                                                         "k":  7225.0,
+                                                                         "vol":  2140
                                                                      },
                                                                      {
-                                                                         "k":  7290.0,
-                                                                         "vol":  1428
+                                                                         "k":  7240.0,
+                                                                         "vol":  1747
                                                                      },
                                                                      {
-                                                                         "k":  7275.0,
-                                                                         "vol":  1371
+                                                                         "k":  7220.0,
+                                                                         "vol":  1439
                                                                      },
                                                                      {
-                                                                         "k":  7325.0,
-                                                                         "vol":  1369
+                                                                         "k":  7175.0,
+                                                                         "vol":  1327
                                                                      }
                                                                  ],
-                                              "top_delta_since_prev":  [
-                                                                           {
-                                                                               "k":  7285.0,
-                                                                               "dvol":  67
-                                                                           },
-                                                                           {
-                                                                               "k":  7330.0,
-                                                                               "dvol":  52
-                                                                           },
-                                                                           {
-                                                                               "k":  7325.0,
-                                                                               "dvol":  50
-                                                                           },
-                                                                           {
-                                                                               "k":  7300.0,
-                                                                               "dvol":  50
-                                                                           }
-                                                                       ],
-                                              "total_v":  81301
+                                              "top_delta_since_prev":  null,
+                                              "total_v":  141945
                                           },
-                               "ts":  "2026-12-07 18:00:02",
+                               "ts":  "2026-12-10 02:48:33",
                                "v1":  {
-                                          "call_wall":  7400.0,
+                                          "call_wall":  7450.0,
                                           "put_wall":  7200.0,
-                                          "gamma_flip":  7347.6592,
-                                          "max_pain":  7350.0,
-                                          "put_wall_gex":  -558801811.94,
-                                          "call_wall_gex":  73331057.51,
+                                          "gamma_flip":  7378.8438,
+                                          "max_pain":  7325.0,
+                                          "put_wall_gex":  -326130284.21,
+                                          "call_wall_gex":  31396552.89,
                                           "dte_window_days":  3
                                       },
-                               "calc_s":  0.42
+                               "calc_s":  0.2
                            },
                     "NQ":  {
                                "ok":  true,
@@ -635,6 +569,6 @@
                                "calc_s":  0.22
                            }
                 },
-    "updated_local":  "2026-12-07 18:12:40",
+    "updated_local":  "2026-12-10 02:48:33",
     "note":  "SHADOW v2 - not used by scoring/alerts"
 }

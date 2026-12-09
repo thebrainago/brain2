@@ -523,6 +523,18 @@ function Get-TgRouteIdx([string]$Symbol) {
     return $out
 }
 
+# 07/12/2026: ghi moi lan gui TRUC TIEP (Scalp Bot) vao tg_sends.jsonl cung file voi tg_route - KHONG ghi chat_id / token / noi dung tin
+$TgSendsLog = 'C:\GrokWork\common\tg_sends.jsonl'
+function Write-TgSendLog([bool]$ok, $resp, [string]$err, [int]$textLen) {
+    try {
+        $mid = $null; if ($resp -and $resp.result) { $mid = $resp.result.message_id }
+        $knd = 'scalp'; if ($Shadow13) { $knd = 'scalp_shadow13' }
+        $t = Get-Date; if (Get-Command Get-LocalNow -ErrorAction SilentlyContinue) { $t = Get-LocalNow }
+        $rec = [ordered]@{ symbol = [string]($AlertFmtSym); kind = $knd; mode = 'direct_ps'; dry_run = $false; text_len = $textLen; ok = $ok; error = $err; message_id = $mid; sender = 'tg_sender_idx.ps1'; ts = $t.ToString('yyyy-MM-dd HH:mm:ss') }
+        [System.IO.File]::AppendAllText($TgSendsLog, (($rec | ConvertTo-Json -Compress) + "`n"), (New-Object System.Text.UTF8Encoding $false))
+    } catch {}
+}
+
 function Send-Telegram([string]$token, [string]$chatId, [string]$text) {
     $uri = "https://api.telegram.org/bot$token/sendMessage"
     if ($text.StartsWith('[NOPREFIX]')) { $text = $text.Substring(10).TrimStart() } else { $text = "$VerTag | $text" }
@@ -555,9 +567,11 @@ function Send-Telegram([string]$token, [string]$chatId, [string]$text) {
     try {
         $resp = Invoke-RestMethod -Uri $uri -Method Post -Body $bytes -ContentType 'application/json; charset=utf-8'
         if ($resp.ok) { Complete-AlertFmt $fx $resp }
+        Write-TgSendLog ([bool]$resp.ok) $resp $null $text.Length
         return @{ Ok = [bool]$resp.ok; Response = $resp; Error = $null }
     } catch {
         $safe = Protect-Secret ($_.Exception.Message + ' ' + $_) $token
+        Write-TgSendLog $false $null ([string]$safe).Substring(0, [Math]::Min(300, ([string]$safe).Length)) $text.Length
         return @{ Ok = $false; Response = $null; Error = $safe }
     }
 }

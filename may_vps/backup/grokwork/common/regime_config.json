@@ -1,0 +1,25 @@
+{
+    "mode":  "live",
+    "_mode_help":  "shadow = log only (default); off = do nothing; live = also write block flag files to MT5 Common\\Files\\regime\\ (only takes effect after the EA patch in REVERT/LIVE steps)",
+    "timeframe":  "H1",
+    "er_n":  24,
+    "er_th":  0.30,
+    "rules":  [
+                  {
+                      "sys":  "V19",
+                      "magic":  20261219,
+                      "symbol":  "XAUUSDm",
+                      "block_when":  "range",
+                      "apply_in_live":  true,
+                      "note":  "proposed: neg expectancy in range in both halves, DD -60%"
+                  },
+                  {
+                      "sys":  "IBS_US500",
+                      "magic":  20261220,
+                      "symbol":  "US500m",
+                      "block_when":  "trend",
+                      "apply_in_live":  false,
+                      "note":  "watch only: passes rule at base params but fragile, n=23"
+                  }
+              ]
+}

@@ -1,0 +1,17 @@
+{
+    "ts":  "2026-12-10T03:00:32",
+    "state":  "recording",
+    "md":  true,
+    "free_gb":  4.24,
+    "fronts":  [
+                   "GCG7",
+                   "ESZ6"
+               ],
+    "stats":  {
+                  "ES_iceberg":  9414,
+                  "GC_iceberg":  7135,
+                  "GC_liquidity":  8255,
+                  "ES_liquidity":  23594
+              },
+    "pid":  13128
+}

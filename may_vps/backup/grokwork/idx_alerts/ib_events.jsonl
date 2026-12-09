@@ -94,3 +94,127 @@
     "fut_now":  7305.0,
     "move_pts_dir":  2.5
 }
+{
+    "type":  "ib_set",
+    "day":  "2026-12-07",
+    "ib_hi":  7277.0,
+    "ib_lo":  7241.25,
+    "nbars":  39,
+    "ts_local":  "2026-12-07 22:30:11"
+}
+{
+    "type":  "ib_break",
+    "id":  "2026-12-07_down",
+    "dir":  -1,
+    "ts_local":  "2026-12-07 22:48:00",
+    "fut":  7240.0,
+    "ib_hi":  7277.0,
+    "ib_lo":  7241.25,
+    "basis":  -2.25,
+    "basis_real":  true,
+    "cfd_px":  7242.25
+}
+{
+    "type":  "outcome",
+    "event_id":  "2026-12-07_down",
+    "h_min":  15,
+    "ts_local":  "2026-12-07 23:03:13",
+    "fut_now":  7233.25,
+    "move_pts_dir":  6.75
+}
+{
+    "type":  "outcome",
+    "event_id":  "2026-12-07_down",
+    "h_min":  30,
+    "ts_local":  "2026-12-07 23:18:12",
+    "fut_now":  7234.5,
+    "move_pts_dir":  5.5
+}
+{
+    "type":  "outcome",
+    "event_id":  "2026-12-07_down",
+    "h_min":  60,
+    "ts_local":  "2026-12-07 23:48:03",
+    "fut_now":  7229.5,
+    "move_pts_dir":  10.5
+}
+{
+    "type":  "ib_set",
+    "day":  "2026-12-08",
+    "ib_hi":  7277.5,
+    "ib_lo":  7235.75,
+    "nbars":  12,
+    "ts_local":  "2026-12-08 22:30:01"
+}
+{
+    "type":  "ib_break",
+    "id":  "2026-12-08_down",
+    "dir":  -1,
+    "ts_local":  "2026-12-08 22:37:00",
+    "fut":  7234.75,
+    "ib_hi":  7277.5,
+    "ib_lo":  7235.75,
+    "basis":  -1.2,
+    "basis_real":  true,
+    "cfd_px":  7235.95
+}
+{
+    "type":  "outcome",
+    "event_id":  "2026-12-08_down",
+    "h_min":  15,
+    "ts_local":  "2026-12-08 22:52:01",
+    "fut_now":  7228.75,
+    "move_pts_dir":  6.0
+}
+{
+    "type":  "outcome",
+    "event_id":  "2026-12-08_down",
+    "h_min":  30,
+    "ts_local":  "2026-12-08 23:07:01",
+    "fut_now":  7220.75,
+    "move_pts_dir":  14.0
+}
+{
+    "type":  "outcome",
+    "event_id":  "2026-12-08_down",
+    "h_min":  60,
+    "ts_local":  "2026-12-08 23:37:02",
+    "fut_now":  7220.25,
+    "move_pts_dir":  14.5
+}
+{
+    "type":  "ib_set",
+    "day":  "2026-12-09",
+    "ib_hi":  7295.25,
+    "ib_lo":  7237.5,
+    "nbars":  20,
+    "ts_local":  "2026-12-09 22:30:08"
+}
+{
+    "type":  "ib_break",
+    "id":  "2026-12-09_down",
+    "dir":  -1,
+    "ts_local":  "2026-12-10 02:01:00",
+    "fut":  7224.25,
+    "ib_hi":  7295.25,
+    "ib_lo":  7237.5,
+    "basis":  -3.41,
+    "basis_real":  true,
+    "cfd_px":  7227.66
+}
+{
+    "type":  "outcome",
+    "event_id":  "2026-12-09_down",
+    "h_min":  15,
+    "ts_local":  "2026-12-10 02:16:00",
+    "fut_now":  7200.5,
+    "move_pts_dir":  23.75
+}
+{
+    "type":  "outcome",
+    "event_id":  "2026-12-09_down",
+    "h_min":  30,
+    "ts_local":  "2026-12-10 02:31:00",
+    "fut_now":  7192.25,
+    "move_pts_dir":  32.0
+}

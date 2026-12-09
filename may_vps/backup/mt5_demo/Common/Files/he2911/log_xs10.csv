@@ -43,3 +43,5 @@ thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu
 2026.12.07 01:42;XAUUSDm;vao;0.22;3758.26700;3758.06700;3758.26700;200;0.00;0.00;0.00;XL_B#0
 2026.12.07 02:06;XAUUSDm;dong_ro_mua;0;0;3776.54700;3776.74700;200;0;0;0;tp
 2026.12.07 02:06;XAUUSDm;ra;0.22;3776.54700;3776.54700;3776.74700;200;0.00;0.00;402.16;
+2026.12.08 04:57;XAUUSDm;tong_ket;0;0;0;0;0;0;0;0;so_ro=1 tang_max=1 tp=1 trailing=0 khoa=0 go=0 cat_lo=0 het_gio=0 hedging=co csv=89/89 bo_tre=0 bo_co_ro=0 tach=0 loc_regime=0 loc_tin=0
+thoi_gian;ma;su_kien;khoi_luong;gia;bid;ask;spread_point;swap;hoa_hong;loi;phu

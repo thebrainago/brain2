@@ -1,0 +1,99 @@
+{
+    "ts":  "2026-12-09 10:06:32",
+    "ev":  "config",
+    "mode":  "shadow",
+    "magics":  [
+                   2026112902,
+                   2026112908,
+                   2026112909,
+                   2026112911,
+                   2026112912
+               ],
+    "arm_atr":  1.0,
+    "back_atr":  0.2
+}
+{
+    "ts":  "2026-12-09 10:06:32",
+    "ev":  "shadow_close",
+    "ticket":  5208598879,
+    "sys":  "u13",
+    "sym":  "US500m",
+    "side":  "BUY",
+    "vol":  3.34,
+    "open":  7318.23,
+    "peak":  7348.32,
+    "atr":  21.094,
+    "prof_atr":  -4.36,
+    "best_atr":  1.43,
+    "armed":  true,
+    "sl":  0.0,
+    "sl_new":  7344.1
+}
+{
+    "ts":  "2026-12-09 10:06:32",
+    "ev":  "shadow_close",
+    "ticket":  5227378151,
+    "sys":  "u13",
+    "sym":  "US500m",
+    "side":  "BUY",
+    "vol":  3.34,
+    "open":  7234.33,
+    "peak":  7278.63,
+    "atr":  21.094,
+    "prof_atr":  -0.39,
+    "best_atr":  2.1,
+    "armed":  true,
+    "sl":  0.0,
+    "sl_new":  7274.41
+}
+{
+    "ts":  "2026-12-09 10:06:32",
+    "ev":  "status",
+    "mode":  "shadow",
+    "n":  3,
+    "positions":  [
+                      {
+                          "ticket":  5208193399,
+                          "sys":  "u13",
+                          "sym":  "US500m",
+                          "side":  "BUY",
+                          "vol":  3.34,
+                          "open":  7377.86,
+                          "peak":  7380.82,
+                          "atr":  21.094,
+                          "prof_atr":  -7.19,
+                          "best_atr":  0.14,
+                          "armed":  false,
+                          "sl":  0.0
+                      },
+                      {
+                          "ticket":  5208598879,
+                          "sys":  "u13",
+                          "sym":  "US500m",
+                          "side":  "BUY",
+                          "vol":  3.34,
+                          "open":  7318.23,
+                          "peak":  7348.32,
+                          "atr":  21.094,
+                          "prof_atr":  -4.36,
+                          "best_atr":  1.43,
+                          "armed":  true,
+                          "sl":  0.0
+                      },
+                      {
+                          "ticket":  5227378151,
+                          "sys":  "u13",
+                          "sym":  "US500m",
+                          "side":  "BUY",
+                          "vol":  3.34,
+                          "open":  7234.33,
+                          "peak":  7278.63,
+                          "atr":  21.094,
+                          "prof_atr":  -0.39,
+                          "best_atr":  2.1,
+                          "armed":  true,
+                          "sl":  0.0
+                      }
+                  ],
+    "err_n":  0
+}
