@@ -17,7 +17,7 @@
 ## Việc mở (chủ việc → trạng thái)
 | Việc | Chủ | Trạng thái |
 |---|---|---|
-| NV-001 / VPS-007: 11 hiệu ứng có lý thuyết (`nghien_cuu/theory_catalog/`) | máy nhà | CHO_DUYET: chờ Anh xác nhận trực tiếp với máy nhà và máy nhà được bật. Kết quả mong đợi: `KET_QUA_LO_THEORY.md` |
+| NV-001 / VPS-007: 11 hiệu ứng có lý thuyết (`nghien_cuu/theory_catalog/`) | máy nhà | Máy nhà **đã chạy** (đăng ký trước luật 14:41, kết quả TẠM 15:10; file nhiệm vụ còn ghi CHO_DUYET, có thể lệch). Đọc `nghien_cuu/theory_catalog/` để xem kết quả; báo Anh khi có bản cuối |
 | NV-002: áp lot/trần mới cho x1/u13 | vps | DANG_LAM: chờ hai hệ hết lệnh, rồi `reapply.flag` + `restart_demo.ps1`; chờ Anh chốt m |
 | USDJPY mua đêm/bán sáng (clip TikTok) | — | **Bác** (không có cơ sở). Biến thể 22:00→03:55 chỉ theo dõi log, **Anh chưa trả lời** có theo dõi không |
 | Ma trận backtest phút (thiết kế, đã đăng chat) | máy nhà | Chưa gửi: Anh nói quét mù là đoán mò, chuyển sang hiệu ứng có lý thuyết (NV-001). Không chạy gì trên VPS |
