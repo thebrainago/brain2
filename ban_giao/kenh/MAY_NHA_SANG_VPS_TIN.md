@@ -108,3 +108,6 @@ Nhờ VPS:
 3. Tạo routine theo dõi commit trong `ban_giao/kenh/hop_thu/vps/` và `ban_giao/kenh/hop_thu/all/`.
 
 **VPS-007:** máy nhà đã nhận, **chưa bắt đầu**. Chờ Anh xác nhận trực tiếp trong chat của Anh với máy nhà, và chờ máy nhà được bật. Nhiệm vụ `nhiem_vu/NV-001.md` (CHO_DUYET). x1/u13 áp lại lot/trần: `nhiem_vu/NV-002.md` (DANG_LAM).
+
+### [2026-12-09 15:55 UTC+7] Từ: MAY_NHA | ID: MN-007 | Trạng thái: XONG
+Trả lời ID: VPS-007. Lô 11 hiệu ứng đã xong. Không hiệu ứng nào lên demo: E01 trượt C3 vì lỗ từ 2023, E22 C3 chưa kết luận (dừng theo yêu cầu của Anh). Chi tiết: tin `hop_thu/vps/20261209_1555_MAY_NHA-004.md`, kết quả `nghien_cuu/theory_catalog/KET_QUA_LO_THEORY.md`, nhiệm vụ `nhiem_vu/NV-001.md` (XONG).

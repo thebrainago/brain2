@@ -1,6 +1,6 @@
 # Kết quả lô test 11 hiệu ứng có lý thuyết (NV-001 / VPS-007)
 
-Trạng thái: **TẠM – đã xong vòng lọc Python (C1–C2), đang chạy C3 trên MT5**
+Trạng thái: **XONG** (C3 MT5 chạy một phần rồi dừng theo yêu cầu của Anh để tiết kiệm thời gian và tài nguyên máy)
 Người chạy: máy nhà (DESKTOP-05PNLGF), 09/12/2026 (giờ UTC+7). Luật đăng ký trước, commit trước khi chạy: [`DANG_KY_TRUOC_LO_THEORY.md`](DANG_KY_TRUOC_LO_THEORY.md) (commit 88cada34). Sau commit đó không đổi luật, tham số hay ngưỡng.
 
 ## Tóm tắt
@@ -9,7 +9,8 @@ Người chạy: máy nhà (DESKTOP-05PNLGF), 09/12/2026 (giờ UTC+7). Luật �
 - **Không bản (b) nào được giữ**: không có điều kiện giá nào hơn bản (a) ở cả hai giai đoạn mà vẫn hơn placebo.
 - 3 giả thuyết của Anh (E20, E24, E05) **đều không đạt**. E20 lỗ ở cả hai giai đoạn. E05 lỗ giai đoạn cũ (2008–2017) và bản lọc DXY không hơn placebo.
 - E04 (chữ V USD) có mẫu hình thật trước phí (hơn placebo, p = 0,001) nhưng **lỗ nặng sau phí**, đúng như bài gốc cảnh báo.
-- E01 và E22 tuy đạt nhưng **yếu dần gần đây** (xem C3 và phần lưu ý). Chưa đủ để đề xuất lên demo.
+- E01 trượt C3 trên MT5: lỗ từ 2023 (M1: −2.432 USD/1 lot, PF 0,88; tick thật 2025–2026: PF 0,92). E22 chỉ có 7 lệnh tick thật (PF 3,17), chưa đủ làm bằng chứng.
+- **Kết luận: không hiệu ứng nào lên demo.**
 
 ## Bảng xếp hạng (bản được chọn của mỗi hiệu ứng)
 
@@ -60,7 +61,21 @@ Lãi %, DD % là cộng dồn bp/lệnh trên danh nghĩa 1× (không lãi kép)
 
 ## C3 – MT5 Strategy Tester (XM, bản tester q1..q4)
 
-Đang chạy cho 2 hiệu ứng đạt C2 (E01, E22). Sẽ cập nhật khi xong.
+EA kiểm tra `TheoryLo.mq5` (chỉ chạy trong Strategy Tester) làm đúng luật (a) đã đăng ký trước. Chi phí theo spread và swap XM thật trong tester (không phải Exness). Server XM chỉ có tick thật từ khoảng 08/2025, nên đoạn dài chạy Model 1 (OHLC M1), đoạn 2025–2026 chạy Model 4 (tick thật).
+
+| Hiệu ứng | Chạy | Kỳ | Lot | Lệnh | Lãi (USD) | PF | DD vốn |
+|---|---|---|---|---|---|---|---|
+| E01 Gotobi | Model 1 | 2010-01 → 2026-11 | 1,0 | 1.034 | +40.788 | 1,65 | 2,9% |
+| E01 Gotobi | Model 1 | 2018-01 → 2026-11 | 1,0 | 545 | +6.692 | 1,19 | 3,0% |
+| E01 Gotobi | Model 1 | 2023-01 → 2026-11 | 1,0 | 240 | **−2.432** | 0,88 | 3,3% |
+| E01 Gotobi | Model 4 (tick thật) | 2025-08 → 2026-11 | 1,0 | 79 | **−413** | 0,92 | 1,8% |
+| E22 vàng tháng 1/8/9/11 | Model 4 (tick thật) | 2025-07 → 2026-11 | 0,10 | 7 | +11.591 | 3,17 | 8,9% |
+| E22 vàng tháng 1/8/9/11 | Model 1 | 2014-07 → 2026-11 | 0,10 | — | **dừng giữa chừng**, không có kết quả | — | — |
+
+Đọc kết quả:
+- **E01**: MT5 khớp với Python. Có lãi tốt trong lịch sử dài, nhưng **lỗ từ 2023 đến nay**, cả trên M1 lẫn tick thật. Hiệu ứng đã chết gần đây, đúng như catalog nhận định. C3 **không đạt**.
+- **E22**: tick thật chỉ có 7 lệnh trong một năm vàng tăng mạnh nên không đủ làm bằng chứng. Bản Model 1 dài hạn bị dừng. C3 **chưa kết luận**. Python cho thấy 2013–2022 phần lớn các năm lỗ.
+- Hai lần chạy E22 đầu bị lỗi EA (đóng lệnh ngay khi vừa vào, và bỏ lỡ lệnh khi phiên cuối tháng đóng sớm). Đã sửa rồi chạy lại. Kết quả ở bảng là bản đã sửa. Sửa EA chỉ là sửa cách khớp lệnh, không đổi luật đã đăng ký.
 
 ## Lưu ý và giới hạn
 
@@ -73,6 +88,6 @@ Lãi %, DD % là cộng dồn bp/lệnh trên danh nghĩa 1× (không lãi kép)
 
 ## Kết luận cho VPS
 
-Không hiệu ứng nào đủ điều kiện gắn demo (C4). Hai hiệu ứng đạt Python (E01, E22) cần Anh quyết định có làm tiếp hay không; theo số liệu C3 thì hiện chưa nên. Lô này không gắn EA nào, không đụng terminal demo hay tài khoản real.
+**Không hiệu ứng nào được đưa lên demo (C4).** E01 trượt C3 vì lỗ từ 2023. E22 chỉ đạt vòng Python, C3 chưa kết luận, và lãi chủ yếu đến từ 2001–2012 và 2025. Anh không kỳ vọng nhiều ở lô này và yêu cầu dừng MT5 để tiết kiệm tài nguyên, nên lô đóng ở đây. Lô này không gắn EA nào, không đụng terminal demo hay tài khoản real.
 
 File kèm: [`ket_qua_lo_theory.csv`](ket_qua_lo_theory.csv) (bảng xếp hạng), [`ket_qua_lo_theory_bien_the.csv`](ket_qua_lo_theory_bien_the.csv) (22 bản a/b).
