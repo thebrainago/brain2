@@ -31,3 +31,8 @@ Yêu cầu của Anh (09/12 16:12): tìm mảng còn chưa khai thác để thê
 
 ## Không test lại (đã loại trước đây)
 Giờ trong ngày H1 (file 15), ORB London vàng (V15/V16), qua đêm US500 (file 15, E10), gap fill, TOM, FOMC, Donchian/TSMOM/MA/Bollinger/RSI2 trên mã mới, cặp vàng/bạc, lead-lag liên thị trường, ML, VIX/COT, lọc chế độ cho IBS, lớp quản lý chung/trần/trailing/chia lot/vol-target (file 09, 10, 14), 11 hiệu ứng lô theory.
+
+
+## Bổ sung sau lần chạy đầu (09/12/2026, commit trước khi chạy H3c)
+- Lần chạy đầu cho thấy luật H3 (a)/(b) ở trên đặt **sai thời điểm** so với bài gốc: nó giữ lệnh qua ngày lễ và ăn lợi nhuận **ngày sau lễ**, chứ không phải ngày trước lễ. H3 (a)/(b) vẫn báo cáo đúng như đăng ký (không sửa).
+- Thêm đúng một phép thử **H3c** đúng định nghĩa bài gốc: mua 15:55 NY ngày giao dịch liền trước ngày trước lễ, bán 15:55 NY ngày trước lễ (giữ 1 đêm, có swap). Placebo: cùng số lệnh giữ 1 ngày vào ngày thường ngẫu nhiên. Cổng như cũ, Holm tính lại trên **7** phép thử. Không có bản (b) cho H3c.
