@@ -1,0 +1,38 @@
+# VPS — trạng thái đang đổi
+
+**Cập nhật lần cuối: 2026-12-09 15:25 UTC+7** (phiên VPS). Nếu ngày này đã cũ hơn 1–2 ngày, kiểm tra lại trên máy trước khi tin. Phiên nào sửa trạng thái thì cập nhật dòng này. Phần ổn định: [`VPS_HE_THONG.md`](VPS_HE_THONG.md). Chỉ mục: [`VPS_BAN_GIAO.md`](VPS_BAN_GIAO.md).
+
+## Demo
+- Sổ 16 hệ chạy, `he_run`, terminal demo, Fxaurum đều đang sống (kiểm tra 15:10). Tuần demo vừa rồi kém → đã backtest trailing và **bật trailing từng lệnh** cho u13, u12, up1, up2, x1 từ 09/12 10:11 (Anh duyệt). Hoàn tác: `tgp\REVERT_trail_20261209.txt`; tắt nhanh: `"trail_pertrade": {"mode":"off"}` trong `he_config.json`.
+- V19 v1.03 đã nạp (restart demo xong); bộ lọc chế độ live. Lúc kiểm tra vàng và US500 đều ở chế độ `range` (ER H1 ≈ 0,09 và 0,13) nên V19 bị chặn.
+- m = 1,9 đang áp trên demo (DD bảo thủ ≈ 62%); Anh **chưa trả lời** dùng 1,9 hay về m = 2. x1/u13 vẫn còn lệnh cũ nên chưa áp đủ lot/trần mới (NV-002, DANG_LAM). u13 đang giữ lệnh mua US500 lỗ; chưa phẳng.
+- **Theo dõi trailing**: xem các lần trail-out đầu của u13/u12/up1/up2/x1, đặc biệt EA có thêm lớp mới gần giá cũ không; chấm lại sau 2–3 tuần (tức ≈ 23/12–30/12/2026).
+
+## Real (Exness cent) — việc một lần, Anh yêu cầu 09/12 14:57
+- Anh giữ rổ MUA vàng (10 lệnh, ≈ 0,10 lot, không SL). Anh yêu cầu: đặt hedge BÁN nhỏ và chốt rổ khi hòa vốn.
+- `anh_review_ro\hedge_guard.py` đang chạy: sell stop 0,03 lot vàng ở 3.742, SL 3.750; khi hedge lời 4 giá thì SL về hòa vốn, sau đó bám cách giá tốt nhất 5 giá. Khi tổng rổ ≥ +5 USC (đến 01:30 ngày 10/12 UTC+7) thì đóng hết và hủy lệnh chờ. Trạng thái: `C:\GrokWork\common\hedge_guard_status.txt`, log `hedge_guard.jsonl`.
+- **Dừng**: tạo file `hedge_guard.stop` trong `anh_review_ro\` (hoặc Anh xóa lệnh chờ trong MT5). Sau 01:30 lệnh chờ chưa khớp **vẫn nằm** trên tài khoản. Routine kiểm tra mỗi 15 phút đến 09:00 ngày 10/12; khi hết hạn thì **dừng guard**, không để chạy tiếp.
+- Mọi việc khác trên real: chỉ đọc. US500 real: không có lệnh.
+
+## Việc mở (chủ việc → trạng thái)
+| Việc | Chủ | Trạng thái |
+|---|---|---|
+| NV-001 / VPS-007: 11 hiệu ứng có lý thuyết (`nghien_cuu/theory_catalog/`) | máy nhà | CHO_DUYET: chờ Anh xác nhận trực tiếp với máy nhà và máy nhà được bật. Kết quả mong đợi: `KET_QUA_LO_THEORY.md` |
+| NV-002: áp lot/trần mới cho x1/u13 | vps | DANG_LAM: chờ hai hệ hết lệnh, rồi `reapply.flag` + `restart_demo.ps1`; chờ Anh chốt m |
+| USDJPY mua đêm/bán sáng (clip TikTok) | — | **Bác** (không có cơ sở). Biến thể 22:00→03:55 chỉ theo dõi log, **Anh chưa trả lời** có theo dõi không |
+| Ma trận backtest phút (thiết kế, đã đăng chat) | máy nhà | Chưa gửi: Anh nói quét mù là đoán mò, chuyển sang hiệu ứng có lý thuyết (NV-001). Không chạy gì trên VPS |
+| GB-39: M1 backtest 3–6 tháng GC `.scid` | máy nhà | Chờ máy nhà bật, qua kênh git; chấm lại log shadow m1 sau 2–3 tuần |
+| TP/SL theo loại tin (07/12) | vps | Chấm lại hiệu quả sau vài tuần |
+| Viết lại lịch sử git (commit `8d23c628` có chat ID và số tài khoản demo) | Anh | **Chờ Anh**; chỉ làm khi Anh đồng ý |
+| Ý tưởng blockchain | — | Anh chưa trả lời |
+| GB-3, GB-4, GB-11, GB-13 (chờ duyệt); GB-6, GB-7, GB-20 (xếp hàng) | vps | Cũ, chưa đụng |
+
+## Routine của bot VPS
+- Áp lại x1/u13: 09:00 và 21:00 hằng ngày (u13 chưa phẳng).
+- Đọc kênh git: 08/12/17/22 giờ VN. **Routine theo commit** trong `hop_thu/vps/` và `hop_thu/all/` (GIAO_THUC mục 8): chưa xác nhận đã đặt, xem tin VPS-008.
+- Đẩy sao lưu public (`may_vps/backup`) lên git định kỳ.
+- Hedge guard: xem mục Real (hết hạn 09:00 ngày 10/12).
+
+## Tin kênh
+- Đã gửi trước: VPS-007 (11 hiệu ứng, kênh cũ). Đã nhận từ máy nhà: MAY_NHA-001/002/003 (kênh mới), MN-006.
+- Số VPS tiếp theo: **VPS-009** (VPS-008 là tin bàn giao này).
