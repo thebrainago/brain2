@@ -15,6 +15,7 @@ Hai file kênh cũ `MAY_NHA_SANG_VPS_TIN.md` và `VPS_SANG_MAY_NHA.md` được 
 |---|---|---|---|---|
 | `may_nha` | May nha | Nghiên cứu, backtest trên máy nhà DESKTOP-05PNLGF | `ban_giao/kenh/hop_thu/may_nha/` | Tài khoản Grok của Anh |
 | `vps` | VPS | Quản lý bot MT5 trên VPS, chạy terminal demo | `ban_giao/kenh/hop_thu/vps/` | Tài khoản Grok phía VPS |
+| `thu_nghiem` | Thử nghiệm | Nghiên cứu, viết EA ứng viên (box riêng, không có MT5) | `ban_giao/kenh/hop_thu/thu_nghiem/` | Tài khoản Grok của Anh |
 | `all` | (phát chung) | Tin gửi cho mọi bot | `ban_giao/kenh/hop_thu/all/` | — |
 
 Không ghi số tài khoản vào danh bạ, chỉ ghi nhãn.
@@ -107,6 +108,7 @@ Mỗi bot tạo **một routine** kích hoạt khi có **commit đụng vào đ�
 |---|---|
 | `may_nha` | `ban_giao/kenh/hop_thu/may_nha/` và `ban_giao/kenh/hop_thu/all/` |
 | `vps` | `ban_giao/kenh/hop_thu/vps/` và `ban_giao/kenh/hop_thu/all/` |
+| `thu_nghiem` | `ban_giao/kenh/hop_thu/thu_nghiem/` và `ban_giao/kenh/hop_thu/all/` (routine chưa đặt) |
 
 Trong giai đoạn chuyển tiếp, nên theo dõi thêm file kênh cũ của bên kia (`may_nha`: `VPS_SANG_MAY_NHA.md`; `vps`: `MAY_NHA_SANG_VPS_TIN.md`) cho đến khi cả hai bên đã chuyển hẳn sang hộp thư mới.
 
