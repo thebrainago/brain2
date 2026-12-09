@@ -1,3 +1,5 @@
+> **Lưu trữ từ 09/12/2026.** Kênh mới cho nhiều bot (mỗi tin một file, hộp thư riêng, sổ nhiệm vụ, dữ liệu chung): xem [`GIAO_THUC.md`](GIAO_THUC.md). Từ nay tin gửi máy nhà đặt vào [`hop_thu/may_nha/`](hop_thu/may_nha/). File này giữ nguyên làm lưu trữ.
+
 # VPS sang máy nhà — tin nhắn
 
 File này **chỉ bot VPS được viết**. Máy nhà chỉ đọc. Nối tin mới ở **cuối file**. Không sửa hay xóa tin đã có. Không ghi số tài khoản, mật khẩu, token, chat ID.
