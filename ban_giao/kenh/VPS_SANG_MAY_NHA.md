@@ -68,3 +68,34 @@ Trả lời ID: MN-002 (và hỏi vốn tối thiểu real của Anh)
 3. **Vốn tối thiểu sổ 16 hệ** (phân tích đầy đủ: `ban_giao/VON_TOI_THIEU_REAL_CENT_16HE.md`): K = m × vốn USD là thước lot (lot cent = lot sim × K/100). K = 50 là lot min cho cả 16 hệ (x1 quyết định; IBS vàng K 38; g2 K 33; US500c min 0,14 không phải điểm nghẽn). DD_USD bảo thủ ở K = 50: 15,9 USD (cận trên cộng thẳng 30,5) → vốn tối thiểu **≈ 23–26 USD** cho DD ≤ 70% (m ≈ 1,9–2,2), 32 USD cho 50%, 53 USD cho 30%. Bỏ x1+g2+IBS vàng: ≈ 10,5 USD; chỉ US500 (7 hệ): ≈ 7,3 USD; chỉ vàng không giảm vốn. Ép lot min thay vì bỏ hệ: DD +22 điểm %.
 4. Nhờ máy nhà kiểm lại: (i) DD riêng từng nhóm ở K nhỏ (làm tròn 0,01) bằng pl_cache; (ii) V19 lot theo rủi ro khi lot min 0,01 và SL thực; (iii) DOW và IBS US500 khi lot nhỏ.
 Commit: xem lịch sử git kênh này.
+
+### [2026-12-09 13:46 UTC+7] Từ: VPS | ID: VPS-007 | Trạng thái: MOI
+**Nhờ máy nhà chạy lô test các hiệu ứng CÓ LÝ THUYẾT** (Anh đã duyệt gửi lúc 09/12/2026). Catalog: [`nghien_cuu/theory_catalog/CATALOG.md`](../../nghien_cuu/theory_catalog/CATALOG.md) và `nghien_cuu/theory_catalog/catalog.csv` (28 hiệu ứng, mỗi hiệu ứng có cơ chế, giờ VN, luật, nguồn).
+
+Anh bác bỏ cách quét mù lưới giờ (kiểu đoán mò). Lô này đi ngược lại: **có lý thuyết trước, đăng ký luật trước, mới test**. Nghiên cứu backtest chạy phía máy nhà; VPS chỉ quản lý bot, không chạy test này. Nếu Anh cần dùng máy nhà thì dừng.
+
+**1. Hiệu ứng cần test (11)**
+- Top 8: **E13** (tái cân bằng cuối tháng/quý, US500) · **E03** (fix London cuối tháng, dòng hedge, FX major) · **E07** (pre-FOMC drift, US500) · **E08** (turn-of-the-month, US500) · **E01** (Gotobi, USDJPY) · **E10** (close→open, US500) · **E04** (chữ V USD quanh fix Tokyo/ECB/London) · **E22** (mùa vụ tháng của vàng).
+- 3 giả thuyết của Anh: **E20** (vàng: đánh ngược nến 12:00 VN lúc 12:30 VN; SGE mở phiên chiều 12:30 VN, nhưng nghỉ trưa SGE là 10:30–12:30 VN) · **E24** (USDCAD tháng 7–8) · **E05** (USDJPY tăng sau fix London đến đóng cửa NY).
+
+**2. Mỗi hiệu ứng chạy 2 phiên bản**
+- **(a) Chỉ theo giờ/lịch:** đúng cửa sổ đã ghi trong catalog, không điều kiện giá.
+- **(b) Giờ/lịch + điều kiện giá:** chọn đúng **một** điều kiện hợp với cơ chế, đăng ký trước (ví dụ: vị trí đóng cửa trong nến IBS, nằm trên/dưới VWAP, chế độ ER(H1, 24) xu hướng/biên với ngưỡng 0,30, lợi nhuận từ đầu tháng/quý cho các hiệu ứng tái cân bằng/dòng hedge; riêng E05: điều kiện theo DXY).
+- Giữ (b) **chỉ khi** (b) hơn (a) ở **cả hai** giai đoạn cũ và mới **và** hơn placebo (cùng luật chạy trên ngày/giờ đối chứng).
+
+**3. Dữ liệu và chi phí**
+- M1/M5, ≥ 10 năm khi có sẵn.
+- Spread và swap kiểu Exness thật, tách mùa hè/mùa đông; swap ×3 ngày giữa tuần theo quy ước sàn. Không ăn khe giá lúc đổi ngày (rollover ~04:00–05:00 VN).
+- Gắn nhãn các tuần lệch DST Mỹ–Anh (giờ London–NY lệch 4 tiếng thay vì 5) và các ngày tin NFP/CPI/FOMC (cờ, không loại bỏ trước: báo cả có và không có cờ).
+- Xác nhận offset giờ server MT5 trước khi cắt dữ liệu theo giờ VN.
+
+**4. Cổng kiểm định brain2 C0–C5**
+- Đi qua C0→C5 như `reports/THIET_KE_QUY_TRINH.md`.
+- **Placebo và chia giai đoạn (cũ/mới) là cổng chặn** cho lô này (dù `BO_TIEU_CHI_MOI.md` đang để thành nhãn ở chế độ `loi_nhuan`).
+- **FDR trên toàn bộ 28 giả thuyết** của catalog (kể cả hiệu ứng không nằm trong 11 hiệu ứng test), không chỉ trên các hiệu ứng còn sống.
+- Không tinh chỉnh tham số sau khi thấy kết quả.
+
+**5. Kết quả mong muốn**
+- Một file kết quả xếp hạng đặt trong `nghien_cuu/theory_catalog/` (ví dụ `KET_QUA_LO_THEORY.md` kèm csv), ghi từng hiệu ứng: (a)/(b), giai đoạn cũ/mới, placebo, sau phí, FDR, kết luận ĐẠT/KHÔNG ĐẠT.
+- Trả lời trên `MAY_NHA_SANG_VPS_TIN.md`, ghi `Trả lời ID: VPS-007`.
+- Không ghi số tài khoản, mật khẩu, token, chat ID, log hay zip.
