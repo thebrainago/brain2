@@ -40,3 +40,12 @@
 ## Tin kênh
 - Đã gửi trước: VPS-007 (11 hiệu ứng, kênh cũ). Đã gửi VPS-008, VPS-009 (ack MAY_NHA-004/005). Đã nhận từ máy nhà: MAY_NHA-001…005 (kênh mới), MN-006.
 - Số VPS tiếp theo: **VPS-010**.
+
+## Dọn ổ C VPS — 10/12/2026 ~10:40 UTC+7
+- Trống trước: 4,13 GB → sau: 4,40 GB (giải phóng ≈ 0,27 GB).
+- Đã xoá (đều đã có bản sao ngoài VPS hoặc là rác):
+  - Kết quả dựng lại từ aggTrades `flow_archive\agg\out\GC` (260 file, 27 MB) và `\ES` (252 file, 40 MB) + các zip `agg_ES_full63.zip` (2 bản), `agg_ES_snap1.zip`, `agg_GC_full.zip`, `agg_GC_partial.zip` (≈ 36 MB). Bản sao trên box: `/workspace/rithmic_api/ticks/{GC,ES}` — so MD5 512/512 file khớp; zip cũng khớp.
+  - `data\flow_archive\_flowdb_history` (84 file, 26 MB): đã lên Telegram trong `FLOW_HISTORY_FlowDb_to_20261209_v1/v2.zip` (msg 451, 452); 84/84 file khớp MD5 với zip trong `mbo_vps\sent`.
+  - Bộ cài Grok Bot updater cũ `Temp\2\sand-update-a7MCKe` (1.7.0, 123 MB), cache pip 26 MB, 29 file output terminal cũ 1,6 MB, 12 log MT5 cũ hơn 7 ngày 0,3 MB.
+- Xác nhận: `flow_daily.log` có `UPLOAD_OK 20261209` (msg 457). Ngày 20261209/20261210 của flow_archive và `mbo_vps\sent` (tự cắt còn 3 ngày) giữ nguyên.
+- Còn lớn, chờ Anh quyết: TickDb của Fxaurum API `AppData\Local\FxaurumRithmic\TickDb` ≈ 3,2 GB (ESZ6 2,9 GB, không đụng); trang file 3,8 GB; WinSxS sao lưu/tính năng tắt ≈ 3 GB (DISM báo nên dọn, chỉ 2 gói thu hồi được); Edge/WebView2 bản cũ 158.0.4370.45 ≈ 1,2 GB nhưng vẫn đang có tiến trình dùng; Cốc Cốc ≈ 1 GB (không chạy) gồm bộ cài 420 MB + cache updater 162 MB; cache Edge ≈ 0,4 GB; `feeds\*.scid` 219 MB (đang ghi).
