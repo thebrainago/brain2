@@ -235,3 +235,6 @@ Chỉ biết đỉnh và giá hiện tại (không có M1 sau 07:43 trên box) �
 
 ## 11. File
 `cuoi_tuan/quan_ly_theo_diem/`: `pts_params.py` (ô → tham số, chạy được không cần numba), `pts_core.py` (mô phỏng M1: từng lệnh, rổ, danh mục), `pts_cells.py` (lưới), `pts_run1.py` (lưới từng lệnh), `pts_run5.py` (tổ hợp), `pts_run3.py` (rổ + danh mục), `pts_run4.py` (IBS), `pts_final2.py` (so sánh nhóm), `pts_replay.py`, `tick_pts.py` (máy nhà, tick; tham số: trễ thoát, trễ cập nhật SL, JSON ô thêm), `pts_tick_an.py`, `pts_doc.py` + các CSV kết quả (`pts_*.csv`). Dữ liệu thô và ma trận tick không đưa lên repo.
+
+## Bổ sung 11/12/2026 22:53 — kích hoạt theo đỉnh (arm_source=peak)
+Trên demo, `he_trail.py` nay kích hoạt khi đỉnh lãi từ lúc mở (nến M1 + tick) ≥ ngưỡng arm, giống backtest dựa tick/M1-high, thay vì chỉ lãi tại thời điểm poll 5 giây. Giá đã dưới SL mục tiêu thì đóng market chỉ khi còn lãi ≥ `sl_buf_pts`; cờ `dry_run` để chạy thử chỉ ghi log. Chi tiết: `ban_giao/VPS_TRANG_THAI.md`.

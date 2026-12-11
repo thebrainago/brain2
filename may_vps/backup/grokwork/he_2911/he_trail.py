@@ -8,13 +8,16 @@ Cau hinh: he_config.json -> 'trail_pertrade': {mode: off|shadow|live, magics:[..
 shadow = chi ghi log C:\\GrokWork\\common\\trail_pertrade.jsonl, khong gui lenh.
 SUA 11/12/2026 (Anh duyet, loi dong lenh u13 -745 USD luc 15:00): (1) ATR dong bang theo tung lenh (ATR H1 luc mo lenh, tinh lai tu nen H1 neu duoc, khong tinh lai nua; luu trong state\\trail_pertrade_state.json), dung cho ca muc kich hoat lan khoang trail;
 (2) chi KICH HOAT khi loi HIEN TAI >= arm x ATR (khong kich hoat nguoc tu lich su); da kich hoat thi giu (latch); (3) chi DONG/dat SL khi gia hien tai da vuot gia vao theo huong loi (BUY bid > gia vao, SELL ask < gia vao) - khong bao gio dong lenh dang lo.
+SUA 11/12/2026 22:45 (Anh duyet t649u): arm_source="peak" -> KICH HOAT khi DINH loi (bid cao nhat tu nen M1 + tick, SELL: day ask) tu luc mo >= nguong arm (nhu backtest), khong chi loi tai thoi diem poll; dinh luu state va chi tang.
+SL muc tieu = dinh -/+ dist (hoac giveback USD quy ra gia). Neu gia hien tai da cham/vuot muc SL muc tieu (broker khong nhan SL): DONG market CHI khi loi hien tai >= sl_buf_pts x point (giong lenh stop bi cham trong backtest); neu khong thi bo qua (khong co SL hop le va co loi). Neu SL nam trong stops level: dat SL xa nhat hop le con loi (>= vao + buf), sau do keo dan.
+dry_run=true: chi ghi log (ev dry_*), khong gui lenh. arm_source="current" = kieu cu.
 Moi lenh sua SL kiem login + trade_mode demo (he_layer.demo_ok) truoc khi gui. Khong in/ghi so tai khoan."""
 import os, re, json, time, datetime as dt
 HERE = os.path.dirname(os.path.abspath(__file__))
 CFG = os.path.join(HERE, "he_config.json")
 OUT = os.environ.get("HE_TRAIL_OUT") or r"C:\GrokWork\common\trail_pertrade.jsonl"
 DEF = dict(mode="off", magics=[2026112902, 2026112908, 2026112909, 2026112911, 2026112912], arm_atr=1.0, back_atr=0.2, min_step_atr=0.03,
-           period_s=5, comment_re=r"^XL_[BS]#\d+", status_every_s=300, atr_n=14, err_backoff_s=30, systems=None, sl_buf_pts=2)
+           period_s=5, comment_re=r"^XL_[BS]#\d+", status_every_s=300, atr_n=14, err_backoff_s=30, systems=None, sl_buf_pts=2, arm_source="current", dry_run=False)
 DOC_PTS = ("11/12/2026 21:51 VN Anh duyet (t644u) bo REC theo DIEM/USD (brain2 cuoi_tuan/23_QUAN_LY_THEO_DIEM.md): per-system 'systems' trong trail_pertrade: "
            "mode points (arm_pts, dist_pts: don vi GIA, vd vang 5 = 5 USD gia, US500 30 = 30 diem), usd (arm_usd, giveback_usd tren TUNG VI THE, quy ra gia bang volume x tick_value/tick_size), atr (nhu cu). "
            "Khong co 'systems' -> kieu cu (magics + arm_atr/back_atr). SL chi tang, khong bao gio dat/dong o muc lo (SL >= vao + sl_buf_pts x point).")
@@ -71,13 +74,13 @@ def conf():
             c = json.load(open(CFG, encoding="utf-8")).get("trail_pertrade") or {}
             d = dict(DEF); d.update(c); d["mode"] = str(d.get("mode", "off")).lower()
             if isinstance(d.get("systems"), dict) and d["systems"]: d["magics"] = [int(k) for k in d["systems"].keys()]
-            if d != _S["cfg"]: _jl(dict(ev="config", mode=d["mode"], magics=d["magics"], arm_atr=d["arm_atr"], back_atr=d["back_atr"], systems=d.get("systems")))
+            if d != _S["cfg"]: _jl(dict(ev="config", mode=d["mode"], magics=d["magics"], arm_atr=d["arm_atr"], back_atr=d["back_atr"], arm_source=d.get("arm_source"), dry_run=d.get("dry_run"), systems=d.get("systems")))
             _S["cfg"] = d
         except Exception as e:
             if t - _S["errt"].get("cfg", 0) > 300: _S["errt"]["cfg"] = t; _jl(dict(ev="loi_doc_config", err=repr(e)[:200]))
     return _S["cfg"]
 
-def decide(side, entry, peak, atr, bid, ask, sl_cur, arm, back, min_step, armed=None):
+def decide(side, entry, peak, atr, bid, ask, sl_cur, arm, back, min_step, armed=None, buf=0.0):
     """Thuan tuy (test duoc). side +1 BUY / -1 SELL. peak = dinh bid (BUY) / day ask (SELL) ke tu khi theo doi. atr = ATR DONG BANG cua lenh.
     armed: None -> suy ra tu peak (kieu cu, chi de test); True/False -> trang thai kich hoat do nguoi goi giu (kich hoat theo loi HIEN TAI).
     Tra (armed, sl_target, action) voi action: None | 'set' | 'close'. 'close' chi khi gia thoat da vuot gia vao theo huong loi."""
@@ -90,11 +93,11 @@ def decide(side, entry, peak, atr, bid, ask, sl_cur, arm, back, min_step, armed=
     px = bid if side > 0 else ask                     # gia thoat
     if side > 0:
         if px <= tgt:                                  # da cham muc trail (SL khong dat duoc vi nam tren gia)
-            return True, tgt, ("close" if (px > entry and tgt > entry) else None)   # khong bao gio dong lenh dang lo
+            return True, tgt, ("close" if (px - entry > 0 and px - entry >= buf and tgt > entry) else None)   # chi dong khi loi >= buf (khong bao gio dong lenh lo)
         if sl_cur and sl_cur > 0 and tgt < sl_cur + min_step * atr: return True, tgt, None
     else:
         if px >= tgt:
-            return True, tgt, ("close" if (px < entry and tgt < entry) else None)
+            return True, tgt, ("close" if (entry - px > 0 and entry - px >= buf and tgt < entry) else None)
         if sl_cur and sl_cur > 0 and tgt > sl_cur - min_step * atr: return True, tgt, None
     return True, tgt, "set"
 
@@ -128,6 +131,9 @@ def _peak(m, p, si, side, now_srv, pt, atr, back):   # atr = ATR dong bang (chi 
         v = float(t.bid) if side > 0 else float(t.ask)
         pk = v if pk is None else (max(pk, v) if side > 0 else min(pk, v))
     if rec.get("peak") != pk: _S["dirty"] = True
+    old = rec.get("peak")
+    if old is not None and pk is not None:    # dinh chi tang (BUY) / day chi giam (SELL)
+        pk = max(pk, old) if side > 0 else min(pk, old)
     rec["peak"] = pk
     return pk
 
@@ -178,6 +184,9 @@ def distances(cf, sc, m, si, p, rec):
     a = float(sc.get("arm_atr", cf["arm_atr"])); b = float(sc.get("back_atr", cf["back_atr"])); st = float(sc.get("min_step_atr", cf["min_step_atr"]))
     return a * atr, b * atr, st * atr, dict(arm_atr=a, back_atr=b, atr0=round(atr, 3), arm_pts=round(a * atr, 3), dist_pts=round(b * atr, 3))
 
+def dry_status(cf):
+    return bool(cf.get("dry_run"))
+
 def tick(c, m, LY):
     cf = conf()
     if _S["t_start"] is None:
@@ -191,7 +200,7 @@ def tick(c, m, LY):
     t = time.time()
     if t - _S["last"] < float(cf["period_s"]): return
     _S["last"] = t
-    live = cf["mode"] == "live"; rx = re.compile(cf["comment_re"]); mags = set(int(x) for x in cf["magics"])
+    dry = bool(cf.get("dry_run")); live = cf["mode"] == "live" and not dry; rx = re.compile(cf["comment_re"]); mags = set(int(x) for x in cf["magics"])
     try: ps = m.positions_get() or ()
     except Exception: return
     cand = [p for p in ps if int(p.magic) in mags and p.symbol in c["symbols"].values() and rx.match(p.comment or "")]
@@ -226,11 +235,13 @@ def tick(c, m, LY):
             if arm_d <= 0 or back_d <= 0: continue
             cur = float(tk.bid) if side > 0 else float(tk.ask)
             cur_fav = (cur - float(p.price_open)) if side > 0 else (float(p.price_open) - cur)
-            if not rec.get("armed") and cur_fav >= arm_d:    # kich hoat chi khi loi HIEN TAI dat nguong, theo thoi gian thuc
+            best0 = ((pk - float(p.price_open)) if side > 0 else (float(p.price_open) - pk))
+            fav_ref = best0 if str(cf.get("arm_source", "current")).lower() == "peak" else cur_fav   # peak: dinh loi tu luc mo (nen M1 + tick); current: loi hien tai (cu)
+            if not rec.get("armed") and fav_ref >= arm_d:
                 rec["armed"] = True; _S["dirty"] = True; _save_state(True)
-                _jl(dict(ev="armed", ticket=int(p.ticket), sys=sysn, mode_sys=mode, open=float(p.price_open), cur=cur, peak=round(pk, 3), mode=cf["mode"], **info))
+                _jl(dict(ev="armed", ticket=int(p.ticket), sys=sysn, mode_sys=mode, open=float(p.price_open), cur=cur, peak=round(pk, 3), best_pts=round(best0, 3), arm_source=cf.get("arm_source"), dry_run=dry, mode=cf["mode"], **info))
             # decide() dung atr=1.0: arm/back/step da la khoang cach GIA
-            armed, tgt, act = decide(side, float(p.price_open), pk, 1.0, float(tk.bid), float(tk.ask), float(p.sl), arm_d, back_d, step_d, armed=bool(rec.get("armed")))
+            armed, tgt, act = decide(side, float(p.price_open), pk, 1.0, float(tk.bid), float(tk.ask), float(p.sl), arm_d, back_d, step_d, armed=bool(rec.get("armed")), buf=float(cf.get("sl_buf_pts", 2)) * pt)
             best = ((pk - p.price_open) if side > 0 else (p.price_open - pk))
             row = dict(ticket=int(p.ticket), sys=sysn, mode_sys=mode, sym=p.symbol, side="BUY" if side > 0 else "SELL", vol=float(p.volume), open=float(p.price_open),
                        peak=round(pk, 3), cur=cur, prof_pts=round(cur_fav, 3), best_pts=round(best, 3), arm_pts=round(arm_d, 3), dist_pts=round(back_d, 3), armed=armed, sl=float(p.sl))
@@ -242,12 +253,18 @@ def tick(c, m, LY):
             tgt_r = round(tgt, int(si.digits))
             if act == "set":
                 lvl = float(si.trade_stops_level) * pt; dist = (float(tk.bid) - tgt_r) if side > 0 else (tgt_r - float(tk.ask))
-                if dist < lvl + 2 * pt: _jl(dict(ev="skip_stops_level", **row, sl_new=tgt_r, dist=round(dist, 3), level=round(lvl, 3))); continue
+                if dist < lvl + 2 * pt:    # muc tieu nam trong stops level: dat SL xa nhat hop le con loi (>= vao + buf), sau do keo dan
+                    alt = round((float(tk.bid) - lvl - 3 * pt) if side > 0 else (float(tk.ask) + lvl + 3 * pt), int(si.digits))
+                    okalt = ((side > 0 and alt >= float(p.price_open) + buf and alt < tgt_r) or (side < 0 and alt <= float(p.price_open) - buf and alt > tgt_r))
+                    if okalt and (not (p.sl and float(p.sl) > 0) or (side > 0 and alt > float(p.sl)) or (side < 0 and alt < float(p.sl))):
+                        _jl(dict(ev="alt_stops_level", **row, sl_tgt=tgt_r, sl_new=alt, dist=round(dist, 3), level=round(lvl, 3))); tgt_r = alt
+                    else:
+                        _jl(dict(ev="skip_stops_level", **row, sl_new=tgt_r, dist=round(dist, 3), level=round(lvl, 3))); continue
                 if p.sl and float(p.sl) > 0 and ((side > 0 and tgt_r <= float(p.sl)) or (side < 0 and tgt_r >= float(p.sl))): continue   # chi siet, khong noi long
             key = (p.ticket, act)
             if t - _S["errt"].get(key, 0) < float(cf["err_backoff_s"]): continue
             if not live:
-                if _S["lastlog"].get(p.ticket) != (act, tgt_r): _S["lastlog"][p.ticket] = (act, tgt_r); _jl(dict(ev="shadow_" + act, **row, sl_new=tgt_r))
+                if _S["lastlog"].get(p.ticket) != (act, tgt_r): _S["lastlog"][p.ticket] = (act, tgt_r); _jl(dict(ev=("dry_" if dry else "shadow_") + act, **row, sl_new=tgt_r, arm_source=cf.get("arm_source")))
                 continue
             if act == "set":
                 r, why = _send_sl(c, m, p, si, tgt_r, LY)
@@ -269,7 +286,7 @@ def tick(c, m, LY):
             if t - g > 600: _S["pk"].pop(k, None); _S["lastlog"].pop(k, None); _S["dirty"] = True
     _save_state()
     if t - _S["laststatus"] >= float(cf["status_every_s"]):
-        _S["laststatus"] = t; _jl(dict(ev="status", mode=cf["mode"], n=len(cand), positions=rows, err_n=_S["err_n"]))
+        _S["laststatus"] = t; _jl(dict(ev="status", mode=cf["mode"], dry_run=dry_status(cf), arm_source=cf.get("arm_source"), n=len(cand), positions=rows, err_n=_S["err_n"]))
 
 if __name__ == "__main__":
     # test logic thuan (khong gui lenh)
@@ -291,5 +308,14 @@ if __name__ == "__main__":
     a, tg, ac = decide(-1, 100, 75, 20, 90, 90.4, 0, 1.0, 0.2, 0.03, armed=True); assert ac == "close"
     # armed nhung gia roi xuong duoi gia vao (BUY) -> khong close
     a, tg, ac = decide(1, 100, 125, 20, 99, 99.4, 0, 1.0, 0.2, 0.03, armed=True); assert ac is None
+    # --- bo test 11/12/2026 22:45 (arm_source=peak): lenh u13 5261907725 BUY 7068.06, dinh 7092.27, upp 3.34
+    upp = 3.34; arm_d = 80 / upp; back_d = 10 / upp; entry = 7068.06; pkx = 7092.27; buf = 2 * 0.01
+    assert abs(arm_d - 23.952) < 1e-3 and (pkx - entry) >= arm_d                       # dinh 24.21 >= 23.952 -> kich hoat theo peak
+    a, tg, ac = decide(1, entry, pkx, 1.0, 7082.02, 7082.4, 0, arm_d, back_d, 0.25 * back_d, armed=True, buf=buf)
+    assert a and abs(tg - (pkx - back_d)) < 1e-9 and ac == "close"                     # gia (7082) < SL muc tieu (7089.28) va con loi 13.96 >= buf -> dong market
+    a, tg, ac = decide(1, entry, pkx, 1.0, 7068.05, 7068.4, 0, arm_d, back_d, 0.25 * back_d, armed=True, buf=buf); assert ac is None     # gia duoi gia vao: khong dong lo
+    a, tg, ac = decide(1, entry, pkx, 1.0, 7068.07, 7068.4, 0, arm_d, back_d, 0.25 * back_d, armed=True, buf=buf); assert ac is None     # loi 0.01 < buf 0.02: khong dong
+    a, tg, ac = decide(1, entry, pkx, 1.0, 7090.5, 7090.9, 0, arm_d, back_d, 0.25 * back_d, armed=True, buf=buf); assert ac == "set"      # gia tren SL muc tieu -> dat SL
+    a, tg, ac = decide(-1, 100, 75, 1.0, 90.0, 90.4, 0, 20, 4, 1, armed=True, buf=0.02); assert ac == "close"
+    a, tg, ac = decide(-1, 100, 75, 1.0, 99.99, 100.4, 0, 20, 4, 1, armed=True, buf=0.02); assert ac is None
     print("he_trail logic OK")
-
