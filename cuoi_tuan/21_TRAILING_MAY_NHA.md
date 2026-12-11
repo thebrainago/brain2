@@ -25,8 +25,14 @@ Bảng đủ 50 cấu hình: [`trailing_may_nha/v19_grid.csv`](trailing_may_nha/
 
 **Kết luận V19:** không cấu hình nào thắng gốc về lãi ở cả hai nửa. Về hòa vốn sớm (0,3–0,5 ATR) giảm DD mạnh (3.819 → 925–1.394) nhưng mất 45–57% lãi; tỷ lệ lãi/DD tốt hơn ở nửa 1 nhưng kém hơn ở nửa 2 (BE0,5: 1,79 so với gốc 1,94) → không ổn định. Trailing ATR và giveback đều kém gốc. **Đề xuất: giữ V19 không quản lý thêm** (khớp kết quả cũ: BE +0,3R lỗ 965). Lệnh SELL 11/12 (đỉnh 0,66R rồi chạm SL) là trường hợp BE sẽ cứu, nhưng trên 205 lệnh thì BE làm mất nhiều lệnh chạy dài hơn.
 
-## B1. IBS vàng, DOW — chưa chạy
-Thiếu thời gian tối 11/12. Có sẵn trên máy nhà: deals IBS `D:\cuoi_tuan\ea_ibs_r6\`, `D:\cuoi_tuan\ghep\ibs_*_deals.csv` (IBS US500), DOW `D:\cuoi_tuan\mo_rong\dow_retest\`; tick Exness `E:\exness_ticks` (10,7 GB, định dạng .bin cần bộ đọc). Có thể làm tiếp bằng cùng mã `v19grid.py` khi có deals IBS vàng/DOW + M5.
+## B1. IBS vàng — lưới quản lý lệnh (đã chạy)
+- Lệnh sinh lại từ luật IBS vàng (IBS nến D1 trước < 0,25, Close > SMA50, thoát mở cửa khi Close > Close trước hoặc giữ 3 ngày; spread 0,20; 0,1 lot; **chưa tính swap**) trên D1 dựng từ HistData M5 (giờ server) 03/2024 → 09/2026: **71 lệnh**. Quản lý trên M5, cùng quy tắc như V19 (ATR H1 đóng băng lúc vào, SL không bao giờ ở mức lỗ). Chia đôi tại 07/04/2025.
+- Gốc: lãi 16.541, PF 3,79, DD 1.399 (nửa 1: 3.313; nửa 2: 13.227).
+- Tốt nhất sau gốc: giveback đỉnh ≥2 ATR còn <70% → 15.578 (DD như gốc); BE +1 ATR → 13.565, DD 1.119; trail 1,5/0,1 → 12.469, DD 1.119.
+- **Không cấu hình nào thắng gốc ở cả hai nửa** → giữ lối thoát gốc của IBS vàng (giống IBS US500). Bảng: [`trailing_may_nha/ibsvang_grid.csv`](trailing_may_nha/ibsvang_grid.csv), mã `ibsvang_grid.py`. Lưu ý: chỉ 71 lệnh, 2,5 năm, gần như toàn giai đoạn vàng tăng mạnh.
+
+## B1. DOW — chưa chạy
+Thiếu deals DOW trên box và thiếu thời gian. Có trên máy nhà: `D:\cuoi_tuan\mo_rong\dow_retest\`; tick Exness `E:\exness_ticks` (10,7 GB, định dạng .bin cần bộ đọc).
 
 ## B2/B3 + NV-006 (12 hệ r5L trên tick dài) — chưa chạy
 Kết quả box (M1 06–11/2026) vẫn là mốc: gốc 32.870/DD 1.401; đề xuất walk-forward 37.901/1.188. Chưa có tick dài hơn trước 06/2026 cho 12 hệ (cần chạy lại Tester Model 4 trên máy nhà — nhiều giờ).
