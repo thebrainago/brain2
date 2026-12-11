@@ -49,6 +49,13 @@ Bộ ghép A mạnh trên M1 vì M1 không thấy đường giá bên trong nế
 
 **Kết luận: chưa có cách thoát mới nào hơn bộ điểm khuyến nghị một cách bền vững. Giữ REC.**
 
+## Kiểm thêm: tick không trễ (lag 0)
+- REC đạt 45.516 USD (06–08: 23.382 / 09–11: 22.134).
+- Bộ bền vững B gồm x1 TP 5 điểm và u2 TP 3 ATR, đạt 45.701 (+185). Qua lớp chung được 38.543 (+243), qua M1 được 44.206 (+342).
+- **x1 TP 5 điểm chỉ thắng khi SL/TP cập nhật tức thì.** Với độ trễ 5 giây, x1 TP 5 điểm thua REC ở 09–11 (−136). Vì vậy chưa nên dùng.
+- Muốn dùng thì phải đặt TP sẵn trên server (lệnh limit) thay vì để EA chốt. Đây là ứng viên duy nhất đáng thử demo sau này.
+- File: `ex_grid_tick0.csv`, `ex_pick_tick0.csv`, `ex_final_sets_lag0.csv`.
+
 ## Phát lại 2 lệnh hôm nay
 Giả định giá đi thẳng lên đỉnh rồi quay về. Chỉ biết đỉnh, không biết thứ tự thời gian, nên không phát lại được dừng theo thời gian.
 
