@@ -17,12 +17,12 @@
   "u13": "ATR 0.05/0.7/0.2"
  },
  "DIEM maximin": {
-  "g2": "PTS arm5 dist1",
-  "x1": "PTS arm5 dist1",
-  "u13": "PTS arm25 dist3",
-  "u12": "PTS arm20 dist3",
-  "u2": "PTS arm30 dist2",
-  "up1": "PTS arm30 dist2",
+  "g2": "PTS arm3 dist0.5",
+  "x1": "PTS arm5 dist0.5",
+  "u13": "PTS arm25 dist1",
+  "u12": "PTS arm30 dist1",
+  "u2": "PTS arm30 dist1",
+  "up1": "PTS arm30 dist1",
   "up2": "PTS arm30 dist2"
  },
  "USD maximin": {

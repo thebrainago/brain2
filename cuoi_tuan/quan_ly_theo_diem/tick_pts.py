@@ -24,26 +24,27 @@ def window(a, t0, t1):
         if i1 > i0: out.append(np.array(mm[i0:i1]))
     return np.concatenate(out) if out else None
 CH = 50000
-def run_cell(fav, msc, arm, lock, dist, frac, lat, lag=0):
-    """tra fav tai tick thoat (khung gia tick) hoac None"""
-    if not np.isfinite(arm) or arm <= 0: return None
-    pk = np.maximum.accumulate(fav)
-    j0 = int(np.searchsorted(pk, arm, side='left'))
-    if j0 >= len(fav): return None
-    s = j0 + 1
-    while s < len(fav):
-        e = min(s + CH, len(fav))
+def run_cell(fav, msc, arm, lock, dist, frac, lat, lag=0, arm1=np.inf, lock1=0.0):
+    """tra fav tai tick thoat (khung gia tick) hoac None. Bac 1: dinh>=arm1 -> SL>=lock1; bac 2: dinh>=arm -> max(lock, frac*dinh, dinh-dist)."""
+    pk = np.maximum.accumulate(fav); N = len(fav)
+    j0 = int(np.searchsorted(pk, arm, side='left')) if (np.isfinite(arm) and arm > 0) else N
+    j1 = int(np.searchsorted(pk, arm1, side='left')) if np.isfinite(arm1) else N
+    jm = min(j0, j1)
+    if jm >= N: return None
+    s = jm + 1
+    while s < N:
+        e = min(s + CH, N); ks = np.arange(s - 1, e - 1)
         if lag > 0:
-            kl = np.searchsorted(msc, msc[s-1:e-1] - lag, side='right') - 1
-            pkk = pk[np.clip(kl, 0, None)]
-            sl = np.where(kl >= j0, np.maximum(lock, np.maximum(frac * pkk, (pkk - dist) if dist > 0 else -1e18)), -1e18)
+            kl = np.searchsorted(msc, msc[ks] - lag, side='right') - 1; pkk = pk[np.clip(kl, 0, None)]; v0 = kl >= j0; v1 = kl >= j1
         else:
-            sl = np.maximum(lock, np.maximum(frac * pk[s-1:e-1], (pk[s-1:e-1] - dist) if dist > 0 else -1e18))
+            pkk = pk[ks]; v0 = ks >= j0; v1 = ks >= j1
+        sl2 = np.where(v0, np.maximum(lock, np.maximum(frac * pkk, (pkk - dist) if dist > 0 else -1e18)), -1e18)
+        sl = np.maximum(np.where(v1, lock1, -1e18), sl2)
         hit = np.flatnonzero(fav[s:e] <= sl)
         if len(hit):
             k = s + int(hit[0])
             if lat > 0:
-                k2 = int(np.searchsorted(msc, msc[k] + lat, side='left')); k = min(k2, len(fav) - 1)
+                k2 = int(np.searchsorted(msc, msc[k] + lat, side='left')); k = min(k2, N - 1)
             return fav[k]
         s = e
     return None
@@ -62,8 +63,8 @@ def work(args):
         fav = (w['bid'] - pin) if d > 0 else (pin - w['ask']); msc = w['msc']
         vol = float(r['vol'])
         for fam, c, lab, ci in cells_by_ast[a]:
-            arm, lock, dist, frac, step = cell_params(fam, c, np.array([u]), np.array([vol]), PV[a], 1)
-            px = run_cell(fav, msc, float(arm[0]), float(lock[0]), float(dist[0]), float(frac[0]), lat, lag)
+            arm, lock, dist, frac, step, arm1, lock1 = cell_params(fam, c, np.array([u]), np.array([vol]), PV[a], 1, np.array([float(r.get('ratio', 1.0))]))
+            px = run_cell(fav, msc, float(arm[0]), float(lock[0]), float(dist[0]), float(frac[0]), lat, lag, float(arm1[0]), float(lock1[0]))
             if px is not None:
                 out[ci] = px * vol * PV[a] - (SWB[a] * nights * vol if d > 0 else 0.0)
         res.append((r['i'], out))
@@ -75,9 +76,13 @@ if __name__ == '__main__':
     P = pd.read_csv(sys.argv[1]); P['i'] = range(len(P)); recs = P.to_dict('records')
     nw = int(sys.argv[3]) if len(sys.argv) > 3 else 18; lat = int(sys.argv[4]) if len(sys.argv) > 4 else 0; lag = int(sys.argv[5]) if len(sys.argv) > 5 else 0
     cols = []; cba = {}
+    extra = {0: [], 1: []}; only = len(sys.argv) > 7 and sys.argv[7] == 'only'
+    if len(sys.argv) > 6 and sys.argv[6] != '-':
+        import json
+        for a_, fam_, c_, lab_ in json.load(open(sys.argv[6])): extra[int(a_)].append((fam_, tuple(c_) if fam_ != 'CMB' else tuple(c_), lab_))
     for a in (0, 1):
         cba[a] = []
-        for fam, c, lab in grid(a):
+        for fam, c, lab in (([] if only else list(grid(a))) + extra[a]):
             key = f'{a}|{lab}'
             if key not in cols: cols.append(key)
             cba[a].append((fam, c, lab, cols.index(key)))

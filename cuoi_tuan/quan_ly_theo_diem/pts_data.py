@@ -11,6 +11,8 @@ def load(split='2026-09-01'):
     d['op'] = np.hstack([d['cl'][:, :1], d['cl'][:, :-1]])
     d['day'] = (d['tmin'] // 1440).astype(np.int64)
     d['atr_e'] = d['atr'][d['ast'], d['ent']]
+    a20 = np.vstack([pd.Series(d['atr'][a]).rolling(20 * 1380, min_periods=3 * 1380).mean().values for a in (0, 1)])
+    d['ratio'] = d['atr_e'] / a20[d['ast'], d['ent']]          # ATR luc vao / TB 20 phien (NaN = chua du du lieu)
     d['S'] = int(np.searchsorted(idx, pd.Timestamp(split)))
     d['T'] = len(idx)
     return d

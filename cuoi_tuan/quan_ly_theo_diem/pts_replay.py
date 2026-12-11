@@ -7,7 +7,7 @@ T = {'u13 BUY 3.34 @7068.06 (18:43)': dict(lots=3.34, atr=24.70, peak=18.46, now
      'IBS BUY 1.9 @7037.5 (07:00)':   dict(lots=1.9,  atr=41.67, peak=49.0,  now_usd=23.0)}
 SLIP = 0.2
 def replay(t, fam, c):
-    arm, lock, dist, frac, step = [float(x[0]) for x in cell_params(fam, c, np.array([t['atr']]), np.array([t['lots'] / LOTX]), 1.0, 1)]
+    arm, lock, dist, frac, step = [float(x[0]) for x in cell_params(fam, c, np.array([t['atr']]), np.array([t['lots'] / LOTX]), 1.0, 1)[:5]]
     now = t['now_usd'] / t['lots']
     if t['peak'] < arm: return dict(armed=0, pts=now, usd=t['now_usd'], note='chua kich hoat')
     sl = max(lock, frac * t['peak'], (t['peak'] - dist) if dist > 0 else -1e9)

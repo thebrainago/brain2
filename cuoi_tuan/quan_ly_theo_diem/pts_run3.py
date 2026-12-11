@@ -28,13 +28,13 @@ for nm in NAMES:
 # --- cat lo u13 chi tiet ---
 print(B[(B.sys == 'u13') & (B.arm == 0)][['cell', 'net', 'IS', 'OOS', 'DD', 'fired']].round(0).to_string(index=False))
 # --- danh muc ---
-prop = json.load(open('pts_sets.json'))
+prop = json.load(open('pts_final_sets.json'))
 tests = {'BASE': {}, 'DE XUAT ATR': {s: prop['DE XUAT ATR (doc 22)'][NAMES[s]] for s in range(12) if NAMES[s] in prop['DE XUAT ATR (doc 22)']},
-         'DIEM maximin': {s: prop['DIEM maximin'][NAMES[s]] for s in range(12) if NAMES[s] in prop['DIEM maximin']}}
+         'DIEM ben vung': {s: prop['DIEM ben vung'][NAMES[s]] for s in range(12) if NAMES[s] in prop['DIEM ben vung']}}
 prow = []
 for k, a in tests.items():
     ex, net = apply_set(a)
-    for x in (0, 1, 1.5, 2, 3, 5, 8):
+    for x in (0, 1, 1.5, 2, 3, 5, 8, 12, 16, 20):
         for blk in ((1, 0) if x else (1,)):
             r, _, _, _ = port(ex, net, None, x, blk); r.update(set=k, x_pct=x, block=blk); prow.append(r)
 P = pd.DataFrame(prow); P.to_csv('pts_portfolio.csv', index=False)

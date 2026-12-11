@@ -9,8 +9,8 @@ for s, nm in enumerate(NAMES):
     m = d['sys'] == s; ids = np.where(m)[0].astype(np.int64); ast = int(d['ast'][m][0])
     b = stats(d['net'][m], d['ex'][m], d['ent'][m], S); rows.append(dict(sys=nm, fam='BASE', cell='BASE', hits=0, **b))
     for fam, c, lab in grid(ast):
-        arm, lock, dist, frac, step = cell_params(fam, c, d['atr_e'], d['vol'], pvp, n)
-        ex, net, mfe, hit = mgx(ids, arm, lock, dist, frac, step, SLIP, PESS, d['hi'], d['lo'], d['op'], d['av'], d['ent'], d['ex'], d['dir'], d['vol'], d['pin'], d['net'], d['ast'], d['day'], SPR, PV, SWB)
+        arm, lock, dist, frac, step, arm1, lock1 = cell_params(fam, c, d['atr_e'], d['vol'], pvp, n)
+        ex, net, mfe, hit = mgx(ids, arm, lock, dist, frac, step, arm1, lock1, SLIP, PESS, d['hi'], d['lo'], d['op'], d['av'], d['ent'], d['ex'], d['dir'], d['vol'], d['pin'], d['net'], d['ast'], d['day'], SPR, PV, SWB)
         st = stats(net[m], ex[m], d['ent'][m], S); rows.append(dict(sys=nm, fam=fam, cell=lab, hits=int(hit[m].sum()), params=json.dumps(c), **st))
     print(nm, flush=True)
 df = pd.DataFrame(rows); df.to_csv(f'pts_pos_grid_slip{SLIP}_p{PESS}.csv', index=False); print(len(df))

@@ -10,13 +10,13 @@ PV = np.array([100.0, 1.0]); SPR = np.array([0.25, 0.6]); SWB = np.array([46.92,
 NAMES = ['g2','x1','xs2','xs4','xs6','xs7','xs10','u13','u12','u2','up1','up2']
 
 @njit(cache=True)
-def mgx(idxs, arm, lock, dist, frac, step, slip, pess, hi, lo, op, av, ent, ex, p_dir, p_vol, p_pin, p_net, p_ast, day, SPR, PV, SWB):
+def mgx(idxs, arm, lock, dist, frac, step, arm1, lock1, slip, pess, hi, lo, op, av, ent, ex, p_dir, p_vol, p_pin, p_net, p_ast, day, SPR, PV, SWB):
     n = p_dir.shape[0]; T = hi.shape[1]
     exo = ex.copy(); net = p_net.copy(); hit = np.zeros(n, np.bool_); mfe = np.zeros(n)
     for ii in range(idxs.shape[0]):
         q = idxs[ii]; a = p_ast[q]; d = p_dir[q]
         if not np.isfinite(arm[q]) or arm[q] <= 0: continue
-        pin = p_pin[q]; pk = 0.0; trig = False; sl = -1e18
+        pin = p_pin[q]; pk = 0.0; trig = False; st1 = False; sl = -1e18
         end = min(ex[q], T)
         for t in range(ent[q] + 1, end):
             if not av[a, t]: continue
@@ -24,15 +24,19 @@ def mgx(idxs, arm, lock, dist, frac, step, slip, pess, hi, lo, op, av, ent, ex, 
                 fav = hi[a, t] - pin; adv = lo[a, t] - pin; fo = op[a, t] - pin
             else:
                 fav = pin - (lo[a, t] + SPR[a]); adv = pin - (hi[a, t] + SPR[a]); fo = pin - (op[a, t] + SPR[a])
-            if trig and adv <= sl:
+            if (trig or st1) and adv <= sl:
                 xx = min(sl, fo) - slip
                 nights = day[t] - day[ent[q]]
                 net[q] = xx * p_vol[q] * PV[a] - (SWB[a] * nights * p_vol[q] if d > 0 else 0.0)
                 exo[q] = t; hit[q] = True; break
             if fav > pk: pk = fav
+            if (not st1) and pk >= arm1[q]:
+                st1 = True
+                if lock1[q] > sl: sl = lock1[q]
             if not trig:
                 if pk >= arm[q]:
-                    trig = True; sl = lock[q]
+                    trig = True
+                    if lock[q] > sl: sl = lock[q]
                     c = frac[q] * pk
                     if c > sl: sl = c
                     if dist[q] > 0:
@@ -42,7 +46,7 @@ def mgx(idxs, arm, lock, dist, frac, step, slip, pess, hi, lo, op, av, ent, ex, 
                 c = frac[q] * pk
                 if dist[q] > 0 and pk - dist[q] > c: c = pk - dist[q]
                 if c >= sl + step[q]: sl = c
-            if pess and trig and adv <= sl:      # kich ban xau: cao truoc, thap sau trong cung bar M1
+            if pess and (trig or st1) and adv <= sl:      # kich ban xau: cao truoc, thap sau trong cung bar M1
                 nights = day[t] - day[ent[q]]
                 net[q] = (sl - slip) * p_vol[q] * PV[a] - (SWB[a] * nights * p_vol[q] if d > 0 else 0.0)
                 exo[q] = t; hit[q] = True; break

@@ -15,8 +15,8 @@ def apply_set(assign, slip=0.2, pess=0):
     for s, lab in assign.items():
         if lab is None: continue
         fam, c = CELLS[(sys_ast[s], lab)]; ids = np.where(d['sys'] == s)[0].astype(np.int64)
-        arm, lock, dist, frac, step = cell_params(fam, c, d['atr_e'], d['vol'], pvp, n)
-        e, nt, _, _ = mgx(ids, arm, lock, dist, frac, step, slip, pess, d['hi'], d['lo'], d['op'], d['av'], d['ent'], d['ex'], d['dir'], d['vol'], d['pin'], d['net'], d['ast'], d['day'], SPR, PV, SWB)
+        arm, lock, dist, frac, step, arm1, lock1 = cell_params(fam, c, d['atr_e'], d['vol'], pvp, n)
+        e, nt, _, _ = mgx(ids, arm, lock, dist, frac, step, arm1, lock1, slip, pess, d['hi'], d['lo'], d['op'], d['av'], d['ent'], d['ex'], d['dir'], d['vol'], d['pin'], d['net'], d['ast'], d['day'], SPR, PV, SWB)
         m = d['sys'] == s; ex[m] = e[m]; net[m] = nt[m]
     return ex, net
 ORDER = np.argsort(d['ent'], kind='stable').astype(np.int64)

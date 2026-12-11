@@ -45,8 +45,8 @@ def run(D, split, slip=0.2, pess=0):
     for a in (40, 50, 60, 80):
         for dd in (10, 15, 20, 30): X.append(('PTS', (a, dd, 0), f'PTS arm{a} dist{dd}'))
     for fam, c, lab in X:
-        arm, lock, dist, frac, step = cell_params(fam, c, D['atr'], D['vol'], 1.0, n)
-        e, nt, _, h = mgx(ids, arm, lock, dist, frac, step, slip, pess, D['hi'], D['lo'], D['op'], D['av'], D['ent'], D['ex'], D['dir'], D['vol'], D['pin'], D['net'], D['ast'], D['day'], SPR1, PV1, SWB1)
+        arm, lock, dist, frac, step, arm1, lock1 = cell_params(fam, c, D['atr'], D['vol'], 1.0, n)
+        e, nt, _, h = mgx(ids, arm, lock, dist, frac, step, arm1, lock1, slip, pess, D['hi'], D['lo'], D['op'], D['av'], D['ent'], D['ex'], D['dir'], D['vol'], D['pin'], D['net'], D['ast'], D['day'], SPR1, PV1, SWB1)
         rows.append(dict(cell=lab, fam=fam, hits=int(h.sum()), **st(nt, e)))
     return pd.DataFrame(rows)
 if __name__ == '__main__':

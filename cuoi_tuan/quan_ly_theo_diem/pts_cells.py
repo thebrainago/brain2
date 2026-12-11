@@ -21,3 +21,22 @@ def grid(ast):
             if A >= B: continue
             for K in (0,0.1,0.2,0.3,0.5): C.append(('ATR', (A,B,K), f'ATR {A}/{B}/{K}'))
     return C
+
+def combo_grid(ast, regime=((1, 1),)):
+    """To hop linh hoat (gioi han ~120 o/he). A: arm=min(ATR,diem,%TK), dist=clip(K*ATR,san,tran). B: bac thang 2 muc. regime = ((hiM,loM),...)"""
+    C = []
+    if ast == 1: Ps = (0, 15, 25); fl = 2; caps = (0, 6); l1s = (1, 3); T2s = (0.7, 1.0); T1s = (0.3, 0.5); Bs = (0.7, 1.0); Qs = (0, 0.5, 0.75)
+    else:        Ps = (0, 3, 6);   fl = 0.5; caps = (0, 2); l1s = (0.3, 0.6); T2s = (0.5, 1.0); T1s = (0.2, 0.3); Bs = (0.3, 0.5); Qs = (0, 0.25, 0.5)
+    for hi, lo in regime:
+        rg = '' if (hi, lo) == (1, 1) else f' R({hi},{lo})'
+        for B in Bs:
+            for P in Ps:
+                for Q in Qs:
+                    for K in (0.1, 0.2):
+                        for cp in caps: C.append(('CMB', ('A', B, P, Q, K, fl, cp, hi, lo), f'CMB-A B{B} P{P} Q{Q} K{K} cap{cp}{rg}'))
+        for T1 in T1s:
+            for l1 in l1s:
+                for T2 in T2s:
+                    for K2 in (0.1, 0.2, 0.3):
+                        for fr in (0, 0.6): C.append(('CMB', ('B', T1, l1, T2, K2, fr, hi, lo), f'CMB-B T1{T1} L{l1} T2{T2} K{K2} f{fr}{rg}'))
+    return C
