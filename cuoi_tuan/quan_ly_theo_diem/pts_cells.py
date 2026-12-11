@@ -2,8 +2,8 @@ import itertools
 def grid(ast):
     """ast=0 vang, 1 US500. Tra list (fam, tuple, nhan)."""
     C = []
-    if ast == 1: arms = [5,8,10,12,15,20,25,30]; dists = [2,3,5,8,10]; locks = [1,3,5]; hp = [10,15,20,30]
-    else:        arms = [2,3,5,8,10,15];        dists = [1,2,3,5,8];  locks = [0.5,1,2]; hp = [3,5,8,10]
+    if ast == 1: arms = [5,8,10,12,15,20,25,30,40,50]; dists = [1,2,3,5,8,10]; locks = [1,3,5]; hp = [10,15,20,30]
+    else:        arms = [2,3,5,8,10,15];        dists = [0.5,1,2,3,5,8];  locks = [0.5,1,2]; hp = [3,5,8,10]
     for a in arms:
         for d in dists: C.append(('PTS', (a, d, 0), f'PTS arm{a} dist{d}'))
         for l in locks: C.append(('PTS', (a, 0, l), f'PTS arm{a} lock{l}'))

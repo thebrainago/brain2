@@ -1,0 +1,64 @@
+{
+ "BASE": {},
+ "LIVE ATR 1/0.2": {
+  "x1": "ATR 0/1.0/0.2",
+  "u13": "ATR 0/1.0/0.2",
+  "u12": "ATR 0/1.0/0.2",
+  "up1": "ATR 0/1.0/0.2",
+  "up2": "ATR 0/1.0/0.2"
+ },
+ "DE XUAT ATR (doc 22)": {
+  "g2": "ATR 0.2/0.3/0.2",
+  "x1": "ATR 0.05/0.5/0.2",
+  "u12": "ATR 0.05/1.0/0.2",
+  "u2": "ATR 0/1.0/0.2",
+  "up1": "ATR 0.05/0.7/0.2",
+  "up2": "ATR 0.05/1.0/0.2",
+  "u13": "ATR 0.05/0.7/0.2"
+ },
+ "DIEM maximin": {
+  "g2": "PTS arm5 dist1",
+  "x1": "PTS arm5 dist1",
+  "u13": "PTS arm25 dist3",
+  "u12": "PTS arm20 dist3",
+  "u2": "PTS arm30 dist2",
+  "up1": "PTS arm30 dist2",
+  "up2": "PTS arm30 dist2"
+ },
+ "USD maximin": {
+  "g2": "USD arm20 khoa70%",
+  "x1": "USD arm20 khoa70%",
+  "u13": "USD arm80 giveback10",
+  "u12": "USD arm50 giveback10",
+  "u2": "USD arm50 giveback10",
+  "up1": "USD arm80 giveback10",
+  "up2": "USD arm80 giveback10"
+ },
+ "%TK maximin": {
+  "g2": "PCT arm0.25% khoa70%",
+  "x1": "PCT arm0.25% khoa70%",
+  "u13": "PCT arm0.75% giveback0.1%",
+  "u12": "PCT arm0.5% giveback0.1%",
+  "u2": "PCT arm0.5% khoa70%",
+  "up1": "PCT arm0.75% giveback0.1%",
+  "up2": "PCT arm0.75% giveback0.1%"
+ },
+ "ATR luoi maximin": {
+  "g2": "ATR 0/0.3/0.1",
+  "x1": "ATR 0/0.3/0.1",
+  "u13": "ATR 0.2/0.7/0.3",
+  "u12": "ATR 0.2/1.0/0.2",
+  "u2": "ATR 0.2/1.5/0.1",
+  "up1": "ATR 0.2/1.0/0.1",
+  "up2": "ATR 0.2/1.0/0.2"
+ },
+ "HYBRID maximin": {
+  "g2": "HYB min(0.5ATR,3pt) trail0.2ATR",
+  "x1": "HYB min(0.5ATR,5pt) trail0.2ATR",
+  "u13": "HYB min(0.7ATR,20pt) trail0.2ATR",
+  "u12": "HYB min(1.0ATR,20pt) trail0.2ATR",
+  "u2": "HYB min(1.0ATR,30pt) trail0.2ATR",
+  "up1": "HYB min(1.0ATR,20pt) trail0.2ATR",
+  "up2": "HYB min(1.0ATR,30pt) trail0.2ATR"
+ }
+}
