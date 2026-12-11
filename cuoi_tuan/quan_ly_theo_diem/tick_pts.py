@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Xac nhan tren TICK that Exness (bid/ask): luoi quan ly tung lenh theo DIEM/USD/%/ATR/hybrid. Chay tren may nha (Windows), multiprocessing, uu tien thap.
-Dung: python tick_pts.py pos12.csv out.csv [workers] [latency_ms]"""
+Dung: python tick_pts.py pos12.csv out.csv [workers] [latency_ms thoat tre] [lag_ms cap nhat SL tre]"""
 import os, sys, numpy as np, pandas as pd
 from multiprocessing import Pool
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -8,7 +8,7 @@ from pts_params import cell_params
 from pts_cells import grid
 TK = r'E:\exness_ticks'; DT = [('msc','<i8'),('bid','<f8'),('ask','<f8')]
 SYM = {0:'XAUUSDm', 1:'US500m'}; PV = {0:100.0, 1:1.0}; SWB = {0:46.92, 1:1.578}
-LAT = 0
+LAG = 0     # tre cap nhat SL (ms): SL dua tren dinh cu cach day LAG ms
 _mm = {}
 def ticks(a, y, m):
     k = (a, y, m)
@@ -24,7 +24,7 @@ def window(a, t0, t1):
         if i1 > i0: out.append(np.array(mm[i0:i1]))
     return np.concatenate(out) if out else None
 CH = 50000
-def run_cell(fav, msc, arm, lock, dist, frac, lat):
+def run_cell(fav, msc, arm, lock, dist, frac, lat, lag=0):
     """tra fav tai tick thoat (khung gia tick) hoac None"""
     if not np.isfinite(arm) or arm <= 0: return None
     pk = np.maximum.accumulate(fav)
@@ -33,7 +33,12 @@ def run_cell(fav, msc, arm, lock, dist, frac, lat):
     s = j0 + 1
     while s < len(fav):
         e = min(s + CH, len(fav))
-        sl = np.maximum(lock, np.maximum(frac * pk[s-1:e-1], (pk[s-1:e-1] - dist) if dist > 0 else -1e18))
+        if lag > 0:
+            kl = np.searchsorted(msc, msc[s-1:e-1] - lag, side='right') - 1
+            pkk = pk[np.clip(kl, 0, None)]
+            sl = np.where(kl >= j0, np.maximum(lock, np.maximum(frac * pkk, (pkk - dist) if dist > 0 else -1e18)), -1e18)
+        else:
+            sl = np.maximum(lock, np.maximum(frac * pk[s-1:e-1], (pk[s-1:e-1] - dist) if dist > 0 else -1e18))
         hit = np.flatnonzero(fav[s:e] <= sl)
         if len(hit):
             k = s + int(hit[0])
@@ -43,7 +48,7 @@ def run_cell(fav, msc, arm, lock, dist, frac, lat):
         s = e
     return None
 def work(args):
-    recs, cells_by_ast, cols, lat = args
+    recs, cells_by_ast, cols, lat, lag = args
     res = []
     for r in recs:
         a = int(r['asset']); d = int(r['dir']); u = float(r['atr_e'])
@@ -58,7 +63,7 @@ def work(args):
         vol = float(r['vol'])
         for fam, c, lab, ci in cells_by_ast[a]:
             arm, lock, dist, frac, step = cell_params(fam, c, np.array([u]), np.array([vol]), PV[a], 1)
-            px = run_cell(fav, msc, float(arm[0]), float(lock[0]), float(dist[0]), float(frac[0]), lat)
+            px = run_cell(fav, msc, float(arm[0]), float(lock[0]), float(dist[0]), float(frac[0]), lat, lag)
             if px is not None:
                 out[ci] = px * vol * PV[a] - (SWB[a] * nights * vol if d > 0 else 0.0)
         res.append((r['i'], out))
@@ -68,7 +73,7 @@ if __name__ == '__main__':
         import ctypes; ctypes.windll.kernel32.SetPriorityClass(ctypes.windll.kernel32.GetCurrentProcess(), 0x4000)
     except Exception: pass
     P = pd.read_csv(sys.argv[1]); P['i'] = range(len(P)); recs = P.to_dict('records')
-    nw = int(sys.argv[3]) if len(sys.argv) > 3 else 18; lat = int(sys.argv[4]) if len(sys.argv) > 4 else 0
+    nw = int(sys.argv[3]) if len(sys.argv) > 3 else 18; lat = int(sys.argv[4]) if len(sys.argv) > 4 else 0; lag = int(sys.argv[5]) if len(sys.argv) > 5 else 0
     cols = []; cba = {}
     for a in (0, 1):
         cba[a] = []
@@ -76,7 +81,7 @@ if __name__ == '__main__':
             key = f'{a}|{lab}'
             if key not in cols: cols.append(key)
             cba[a].append((fam, c, lab, cols.index(key)))
-    chunks = [(recs[k::72], cba, cols, lat) for k in range(72)]
+    chunks = [(recs[k::72], cba, cols, lat, lag) for k in range(72)]
     with Pool(nw) as pool:
         R = [x for part in pool.imap_unordered(work, chunks) for x in part]
     R.sort(key=lambda x: x[0])
