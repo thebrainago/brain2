@@ -1,9 +1,10 @@
 # VPS — trạng thái đang đổi
 
-**Cập nhật lần cuối: 2026-12-09 23:10 UTC+7** (phiên VPS). Nếu ngày này đã cũ hơn 1–2 ngày, kiểm tra lại trên máy trước khi tin. Phiên nào sửa trạng thái thì cập nhật dòng này. Phần ổn định: [`VPS_HE_THONG.md`](VPS_HE_THONG.md). Chỉ mục: [`VPS_BAN_GIAO.md`](VPS_BAN_GIAO.md).
+**Cập nhật lần cuối: 2026-12-11 15:50 UTC+7** (phiên VPS). Nếu ngày này đã cũ hơn 1–2 ngày, kiểm tra lại trên máy trước khi tin. Phiên nào sửa trạng thái thì cập nhật dòng này. Phần ổn định: [`VPS_HE_THONG.md`](VPS_HE_THONG.md). Chỉ mục: [`VPS_BAN_GIAO.md`](VPS_BAN_GIAO.md).
 
 ## Demo
 - Sổ 16 hệ chạy, `he_run`, terminal demo, Fxaurum đều đang sống (kiểm tra 15:10). Tuần demo vừa rồi kém → đã backtest trailing và **bật trailing từng lệnh** cho u13, u12, up1, up2, x1 từ 09/12 10:11 (Anh duyệt). Hoàn tác: `tgp\REVERT_trail_20261209.txt`; tắt nhanh: `"trail_pertrade": {"mode":"off"}` trong `he_config.json`.
+- **11/12 15:45 — đã sửa `he_trail.py` (Anh duyệt, lỗi đóng u13 −745 USD lúc 15:00):** ATR đóng băng theo từng lệnh (ATR H1 lúc mở lệnh, lưu `he_2911\state\trail_pertrade_state.json`); chỉ kích hoạt khi lãi HIỆN TẠI ≥ 1 ATR (đã kích hoạt thì giữ); chỉ đóng khi giá hiện tại đã qua giá vào theo hướng lãi, không bao giờ đóng lệnh đang lỗ. Tham số, phạm vi (u13, u12, up1, up2, x1), lớp chung và EA không đổi. Chạy lại live từ 15:45:31 (chỉ khởi động lại `he_run`). Hoàn tác: chép `he_2911\he_trail.py.bak_20261211_1539` đè `he_trail.py`, xoá `state\trail_pertrade_state.json`, khởi động lại `he_run` (kill `he_run.py` rồi `Start-ScheduledTask HE2911-Run`); tắt nhanh: `"trail_pertrade": {"mode":"off"}`. Chi tiết: `cuoi_tuan/trailing_16he/sl_1112.md`.
 - V19 v1.03 đã nạp (restart demo xong); bộ lọc chế độ live. Lúc kiểm tra vàng và US500 đều ở chế độ `range` (ER H1 ≈ 0,09 và 0,13) nên V19 bị chặn.
 - m = 1,9 đang áp trên demo (DD bảo thủ ≈ 62%); Anh **chưa trả lời** dùng 1,9 hay về m = 2. x1/u13 vẫn còn lệnh cũ nên chưa áp đủ lot/trần mới (NV-002, DANG_LAM). u13 đang giữ lệnh mua US500 lỗ; chưa phẳng.
 - **Theo dõi trailing**: xem các lần trail-out đầu của u13/u12/up1/up2/x1, đặc biệt EA có thêm lớp mới gần giá cũ không; chấm lại sau 2–3 tuần (tức ≈ 23/12–30/12/2026).
