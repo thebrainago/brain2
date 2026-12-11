@@ -31,8 +31,11 @@ Bảng đủ 50 cấu hình: [`trailing_may_nha/v19_grid.csv`](trailing_may_nha/
 - Tốt nhất sau gốc: giveback đỉnh ≥2 ATR còn <70% → 15.578 (DD như gốc); BE +1 ATR → 13.565, DD 1.119; trail 1,5/0,1 → 12.469, DD 1.119.
 - **Không cấu hình nào thắng gốc ở cả hai nửa** → giữ lối thoát gốc của IBS vàng (giống IBS US500). Bảng: [`trailing_may_nha/ibsvang_grid.csv`](trailing_may_nha/ibsvang_grid.csv), mã `ibsvang_grid.py`. Lưu ý: chỉ 71 lệnh, 2,5 năm, gần như toàn giai đoạn vàng tăng mạnh.
 
-## B1. DOW — chưa chạy
-Thiếu deals DOW trên box và thiếu thời gian. Có trên máy nhà: `D:\cuoi_tuan\mo_rong\dow_retest\`; tick Exness `E:\exness_ticks` (10,7 GB, định dạng .bin cần bộ đọc).
+## B1. DOW US500 — lưới quản lý lệnh (đã chạy)
+- Lệnh sinh lại từ luật DOW (mua thứ Hai nến đầu tiên từ 00:05 giờ server, giữ 24 giờ, danh nghĩa 10.000, spread 0,40; **chưa tính swap**) trên HistData SPXUSD M5 01/2024 → 10/2026: **144 lệnh** (nhiều hơn 64 lệnh tick thật của `R_dow_mon24_deals.csv`). Lưu ý: HistData mở phiên thứ Hai lúc 01:00–02:00 server nên giờ vào trễ hơn EA ~1–2 giờ. Quản lý trên M5 như V19 (ATR H1 đóng băng lúc vào, SL không ở mức lỗ). Chia đôi tại 26/05/2025.
+- Gốc: lãi 3.707, PF 2,46, thắng 65%, DD 426 (nửa 1: 1.034 / DD 426; nửa 2: 2.673 / DD 140).
+- Gần nhất: giveback đỉnh ≥2 ATR còn <70% → 3.182; **BE +1 ATR khóa 0,1 ATR → 3.085, PF 3,01, DD 278** (nửa 1: 922 / 278; nửa 2: 2.163 / 85); trail 2,0/0,1 → 3.036.
+- **Không cấu hình nào thắng gốc ở cả hai nửa** → giữ DOW gốc. Nếu muốn giảm DD: BE +1 ATR khóa 0,1 giảm DD 35% nhưng mất 17% lãi (chỉ là lựa chọn, không đề xuất). Bảng: [`trailing_may_nha/dow_grid.csv`](trailing_may_nha/dow_grid.csv).
 
 ## B2/B3 + NV-006 (12 hệ r5L trên tick dài) — chưa chạy
 Kết quả box (M1 06–11/2026) vẫn là mốc: gốc 32.870/DD 1.401; đề xuất walk-forward 37.901/1.188. Chưa có tick dài hơn trước 06/2026 cho 12 hệ (cần chạy lại Tester Model 4 trên máy nhà — nhiều giờ).
