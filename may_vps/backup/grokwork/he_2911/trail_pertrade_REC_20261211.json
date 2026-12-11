@@ -1,0 +1,64 @@
+{
+ "mode": "live",
+ "systems": {
+  "2026112901": {
+   "name": "g2",
+   "mode": "points",
+   "arm_pts": 5,
+   "dist_pts": 1
+  },
+  "2026112902": {
+   "name": "x1",
+   "mode": "points",
+   "arm_pts": 5,
+   "dist_pts": 1
+  },
+  "2026112908": {
+   "name": "u13",
+   "mode": "usd",
+   "arm_usd": 80,
+   "giveback_usd": 10
+  },
+  "2026112909": {
+   "name": "u12",
+   "mode": "points",
+   "arm_pts": 25,
+   "dist_pts": 2
+  },
+  "2026112910": {
+   "name": "u2",
+   "mode": "points",
+   "arm_pts": 30,
+   "dist_pts": 2
+  },
+  "2026112911": {
+   "name": "up1",
+   "mode": "points",
+   "arm_pts": 30,
+   "dist_pts": 2
+  },
+  "2026112912": {
+   "name": "up2",
+   "mode": "points",
+   "arm_pts": 30,
+   "dist_pts": 2
+  }
+ },
+ "magics": [
+  2026112901,
+  2026112902,
+  2026112908,
+  2026112909,
+  2026112910,
+  2026112911,
+  2026112912
+ ],
+ "arm_atr": 1.0,
+ "back_atr": 0.2,
+ "min_step_atr": 0.03,
+ "period_s": 5,
+ "comment_re": "^XL_[BS]#\\d+",
+ "status_every_s": 300,
+ "sl_buf_pts": 2,
+ "_ghi_chu": "Chi la mau phan trail_pertrade trong he_config.json (khong co tai khoan). Don vi points = GIA."
+}
