@@ -88,3 +88,36 @@ Phần lớn chênh lệch đến từ **một lệnh rổ cũ** (5208598879 @73
 
 ## 8. File
 `cuoi_tuan/luoi_3_truc/`: `r5l_luoi_12he.csv` (2.604 dòng: từng ô × hệ, có Δ, ok, stab), `r5l_so_12he.csv` (các bộ cấu hình), `v19_ibs_luoi.csv`, `picks.json`, `replay_tuan*.csv`, mã `mg2.py` (bộ quản lý lệnh), `r5l.py`, `combo.py`, `ibsv19.py`, `replay.py`, `trail_sim.py`, `run_lib.py`.
+
+
+## 8. Kiểm lại trên TICK thật (máy nhà, tối 11/12/2026, bot VPS chạy)
+**Dữ liệu dài hơn 06/2026: không làm được.** Tester máy nhà (bản `E:\mt5_tester\q1`, EA `BRAIN_XuLiLenh_r5`) đọc tín hiệu vào lệnh từ CSV `brain2\<bộ>_mt5.csv` (ví dụ g2: 273 lệnh 01/06–26/11/2026). Tín hiệu r5L dựng từ dữ liệu dòng lệnh GC/ES chỉ có từ 06/2026, nên chạy 01/08/2025–01/06/2026 cho **0 lệnh** (đã thử g2: `csv=0/273`). Tick thật XM trong tester cũng chỉ có từ 11/08/2025. Muốn có giai đoạn trước 06/2026 phải dựng lại tín hiệu từ dữ liệu dòng lệnh cũ (không có).
+
+**Thay vào đó: chạy lại lưới 3 trục trên tick thật Exness (bid/ask)** cho đúng 2.847 vị thế 12 hệ (06–11/2026, `pl_cache_positions.csv`). Tick `E:\exness_ticks` (XAUUSDm, US500m, 160 triệu tick trong các cửa sổ giữ lệnh). Giờ lệnh khớp tick sau khi kiểm lệch giá: vàng trung vị 0,05, MAD 0,19 điểm; US500 lệch nền ~8 điểm (XM vs Exness), MAD 2,7 → dùng giá vào theo tick Exness, đo lãi tương đối. ATR(H1,14) lúc vào lấy từ cache M1. SL đặt từ tick trước, kiểm từ tick sau, thoát ở giá tick thật (có thể trượt qua SL khi gap). Không mô phỏng bước tối thiểu S (dời SL liên tục). Lưới rút gọn 75 ô: A 0/0,05/0,2 × B 0,3/0,5/0,7/1,0/1,5 × K 0/0,1/0,2/0,3/0,5. Chạy 18 tiến trình song song ưu tiên thấp, ~2 phút. Mã: `luoi_3_truc/tick_grid.py`, `ana_tick.py`; bảng `luoi_3_truc/tick_grid_12he.csv`. IS < 01/09/2026, OOS từ 01/09.
+
+### Từng hệ (riêng hệ, không lớp chung) — tick vs M1
+| Hệ | Gốc (tick) | Ô bộ an toàn | Tick: lãi (IS/OOS), DD | M1 (box): lãi (IS/OOS) | Ô ok / 75 |
+|---|---|---|---|---|---|
+| g2 | 2.396 | 0,2/0,3/0,2 | 2.965 (1.440/1.525), DD 12 | 2.774 (1.394/1.380) | 31 |
+| x1 | 3.159, DD 334 | 0,05/0,5/0,2 | 4.288 (2.199/2.089), DD 241 | 4.341 (2.259/2.082) | 56 |
+| u13 | 3.119, DD 196 | 0,05/0,7/0,2 | 4.529 (2.245/2.285), DD 89 | 4.757 (2.361/2.396) | 62 |
+| u12 | 2.172, DD 104 | 0,05/1,0/0,2 | 3.080 (1.464/1.615), DD 52 | 3.116 (1.519/1.597) | 42 |
+| u2 | 1.724, DD 437 | 0,05/1,5/0,2 | 3.433 (1.567/1.866), DD 255 | 3.687 (1.715/1.971) | 54 |
+| up1 | 2.993, DD 102 | 0,05/0,7/0,2 | 4.353 (2.218/2.135), DD 41 | 4.325 (2.275/2.051) | 48 |
+| up2 | 2.351, DD 130 | 0,05/1,0/0,2 | 3.900 (1.715/2.185), DD 106 | 3.837 (1.670/2.167) | 54 |
+| xs2 / xs4 / xs6 / xs7 / xs10 | 3.305 / 2.596 / 2.701 / 2.350 / 4.056 | không quản lý | ô ok: 3 / 0 / 3 / 0 / 0 trên 75; 1/0,2 làm xs10 −327, xs7 −78 | | |
+
+- Tất cả 7 ô bộ an toàn (u13 dùng 0,7/0,2) đều **ok trên tick** (hơn gốc cả IS và OOS, DD không tăng); lệch so với M1 chỉ −5% đến +7%.
+- u2: ô 1/0,2 trên tick còn tốt hơn ô an toàn 1,5/0,2 (3.572, DD 149 so với 3.433, DD 255).
+- Ô K = 0,1 (bộ "tốt nhất") vẫn cao hơn một ít trên tick (g2 0/0,3/0,1: 3.112; x1 0/0,3/0,1: 4.719), không sụp như lo ngại — nhưng chưa tính trễ khớp lệnh thật.
+- xs: gần như không ô nào hơn gốc → **giữ không quản lý** (khớp kết luận M1).
+
+### Cả 12 hệ cộng thẳng (không lớp chung, lot gốc — không so trực tiếp DD với số sổ 32.870/1.401)
+| Bộ | Lãi | PF | DD | IS | OOS |
+|---|---|---|---|---|---|
+| Gốc | 32.923 | 2,01 | 815 | 16.972 | 15.951 |
+| Đang chạy 1/0,2 (5 hệ) | 39.290 | 2,39 | 825 | 19.779 | 19.511 |
+| Đề xuất 20_TRAILING | 40.294 | 2,46 | 841 | 20.327 | 19.967 |
+| **Bộ an toàn + u13 0,7/0,2** | **41.557** | 2,58 | 841 | 20.865 | 20.692 |
+
+**Kết luận:** trên tick thật, thứ tự giữ nguyên như M1 (gốc < đang chạy < 20_TRAILING < bộ an toàn). **Đề xuất ở mục 7 vẫn đứng** (bộ an toàn cho g2, x1, u12, u2, up1, up2; u13 0,7/0,2; không quản lý xs, V19, IBS, DOW). Hạn chế còn lại: chỉ 6 tháng, không có giai đoạn ngoài mẫu trước 06/2026; chưa chạy qua lớp chung trên tick.
