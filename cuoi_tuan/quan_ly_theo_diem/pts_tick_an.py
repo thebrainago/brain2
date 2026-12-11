@@ -7,6 +7,9 @@ def summarize(path, out):
     lab_fam = {}
     for a in (0, 1):
         for fam, c, lab in grid(a): lab_fam[(a, lab)] = (fam, c)
+    import os
+    if os.path.exists('/workspace/pts/cmb_cells.json'):
+        for a_, fam_, c_, lab_ in json.load(open('/workspace/pts/cmb_cells.json')): lab_fam[(int(a_), lab_)] = ((('CMB-' + c_[0] + ('R' if ' R(' in lab_ else '')) if fam_ == 'CMB' else fam_), tuple(c_))
     def st(net, tin, tout):
         o = np.argsort(tout.values, kind='stable'); n = net.values[o]; eq = np.cumsum(n); dd = float((np.maximum.accumulate(np.r_[0, eq])[1:] - eq).max())
         gl = -n[n < 0].sum(); isn = net[tin < split].sum()
@@ -15,7 +18,9 @@ def summarize(path, out):
         a = int(g.asset.iloc[0]); rows.append(dict(sys=nm, fam='BASE', cell='BASE', hits=0, **st(g.net, g.tin, g.tout)))
         for (aa, lab), (fam, c) in lab_fam.items():
             if aa != a: continue
-            col = f'{a}|{lab}'; net = g[col]
+            col = f'{a}|{lab}'
+            if col not in g.columns: continue
+            net = g[col]
             rows.append(dict(sys=nm, fam=fam, cell=lab, hits=int((abs(net - g.net) > 1e-9).sum()), params=json.dumps(c), **st(net, g.tin, g.tout)))
     pd.DataFrame(rows).to_csv(out, index=False); return len(rows)
 if __name__ == '__main__': print(summarize(sys.argv[1], sys.argv[2]))

@@ -8,6 +8,9 @@ GR = pd.read_csv('pts_pos_grid_slip0.2_p0.csv')
 CELLS = {}; 
 for a in (0, 1):
     for fam, c, lab in grid(a): CELLS[(a, lab)] = (fam, c)
+import os
+if os.path.exists('/workspace/pts/cmb_cells.json'):
+    for a_, fam_, c_, lab_ in json.load(open('/workspace/pts/cmb_cells.json')): CELLS[(int(a_), lab_)] = (fam_, tuple(c_))
 sys_ast = {s: int(d['ast'][d['sys'] == s][0]) for s in range(12)}
 def apply_set(assign, slip=0.2, pess=0):
     """assign: {sys_idx: label|None}. Tra ex, net (mang day du)."""
@@ -15,7 +18,7 @@ def apply_set(assign, slip=0.2, pess=0):
     for s, lab in assign.items():
         if lab is None: continue
         fam, c = CELLS[(sys_ast[s], lab)]; ids = np.where(d['sys'] == s)[0].astype(np.int64)
-        arm, lock, dist, frac, step, arm1, lock1 = cell_params(fam, c, d['atr_e'], d['vol'], pvp, n)
+        arm, lock, dist, frac, step, arm1, lock1 = cell_params(fam, c, d['atr_e'], d['vol'], pvp, n, d['ratio'])
         e, nt, _, _ = mgx(ids, arm, lock, dist, frac, step, arm1, lock1, slip, pess, d['hi'], d['lo'], d['op'], d['av'], d['ent'], d['ex'], d['dir'], d['vol'], d['pin'], d['net'], d['ast'], d['day'], SPR, PV, SWB)
         m = d['sys'] == s; ex[m] = e[m]; net[m] = nt[m]
     return ex, net

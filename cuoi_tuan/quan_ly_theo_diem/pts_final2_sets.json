@@ -1,0 +1,181 @@
+{
+ "BASE": {},
+ "LIVE ATR 1/0.2": {
+  "x1": "ATR 0/1.0/0.2",
+  "u13": "ATR 0/1.0/0.2",
+  "u12": "ATR 0/1.0/0.2",
+  "up1": "ATR 0/1.0/0.2",
+  "up2": "ATR 0/1.0/0.2"
+ },
+ "DE XUAT ATR (doc 22)": {
+  "g2": "ATR 0.2/0.3/0.2",
+  "x1": "ATR 0.05/0.5/0.2",
+  "u12": "ATR 0.05/1.0/0.2",
+  "u2": "ATR 0/1.0/0.2",
+  "up1": "ATR 0.05/0.7/0.2",
+  "up2": "ATR 0.05/1.0/0.2",
+  "u13": "ATR 0.05/0.7/0.2"
+ },
+ "A | DIEM": {
+  "g2": "PTS arm3 dist0.5",
+  "x1": "PTS arm5 dist0.5",
+  "u13": "PTS arm25 dist3",
+  "u12": "PTS arm30 dist2",
+  "u2": "PTS arm25 dist2",
+  "up1": "PTS arm25 dist2",
+  "up2": "PTS arm30 dist1"
+ },
+ "A | USD": {
+  "g2": "USD arm20 khoa70%",
+  "x1": "USD arm20 khoa70%",
+  "u13": "USD arm80 giveback10",
+  "u12": "USD arm50 khoa70%",
+  "u2": "USD arm50 giveback10",
+  "up1": "USD arm80 giveback10",
+  "up2": "USD arm80 giveback10"
+ },
+ "A | %TK": {
+  "g2": "PCT arm0.25% khoa70%",
+  "x1": "PCT arm0.25% khoa70%",
+  "u13": "PCT arm0.75% giveback0.1%",
+  "u12": "PCT arm0.5% khoa70%",
+  "u2": "PCT arm0.5% khoa70%",
+  "up1": "PCT arm0.5% giveback0.1%",
+  "up2": "PCT arm0.75% giveback0.1%"
+ },
+ "A | ATR": {
+  "g2": "ATR 0/0.3/0.1",
+  "x1": "ATR 0/0.3/0.1",
+  "u13": "ATR 0.2/0.7/0.3",
+  "u12": "ATR 0.2/1.0/0.2",
+  "u2": "ATR 0.2/1.5/0.1",
+  "up1": "ATR 0.2/1.0/0.2",
+  "up2": "ATR 0.2/1.0/0.2"
+ },
+ "A | HYB": {
+  "g2": "HYB min(0.5ATR,3pt) trail0.2ATR",
+  "x1": "HYB min(0.5ATR,5pt) trail0.2ATR",
+  "u13": "HYB min(0.7ATR,20pt) trail0.2ATR",
+  "u12": "HYB min(1.0ATR,20pt) trail0.2ATR",
+  "u2": "HYB min(1.0ATR,30pt) trail0.2ATR",
+  "up1": "HYB min(1.0ATR,20pt) trail0.2ATR",
+  "up2": "HYB min(1.0ATR,15pt) trail0.2ATR"
+ },
+ "A | TOHOP-A": {
+  "g2": "CMB-A B0.5 P3 Q0.25 K0.1 cap2 R(1,0.8)",
+  "x1": "CMB-A B0.5 P6 Q0 K0.1 cap2 R(0.8,1.3)",
+  "u13": "CMB-A B1.0 P0 Q0.5 K0.2 cap6 R(0.8,1.3)",
+  "u12": "CMB-A B1.0 P25 Q0.75 K0.2 cap0 R(1.3,1)",
+  "u2": "CMB-A B1.0 P25 Q0.75 K0.2 cap0 R(0.8,1.3)",
+  "up1": "CMB-A B1.0 P25 Q0.75 K0.2 cap6 R(1.3,1)",
+  "up2": "CMB-A B1.0 P0 Q0.5 K0.1 cap0 R(0.8,1.3)"
+ },
+ "A | TOHOP-B": {
+  "g2": "CMB-B T10.2 L0.6 T20.5 K0.1 f0 R(1,0.8)",
+  "x1": "CMB-B T10.3 L0.6 T20.5 K0.1 f0",
+  "u13": "CMB-B T10.5 L3 T20.7 K0.3 f0.6 R(1.3,1)",
+  "u12": "CMB-B T10.5 L3 T20.7 K0.2 f0.6",
+  "u2": "CMB-B T10.5 L3 T20.7 K0.2 f0.6",
+  "up1": "CMB-B T10.5 L1 T20.7 K0.2 f0.6 R(0.8,1.3)",
+  "up2": "CMB-B T10.5 L1 T21.0 K0.2 f0 R(0.8,1.3)"
+ },
+ "A | TOHOP (A+B)": {
+  "g2": "CMB-A B0.5 P3 Q0.25 K0.1 cap2 R(1.3,0.8)",
+  "x1": "CMB-A B0.5 P6 Q0 K0.1 cap2 R(0.8,1.3)",
+  "u13": "CMB-A B1.0 P0 Q0.5 K0.2 cap6 R(0.8,1.3)",
+  "u12": "CMB-A B1.0 P25 Q0.75 K0.2 cap0 R(1.3,1)",
+  "u2": "CMB-A B1.0 P25 Q0.75 K0.2 cap0 R(0.8,1.3)",
+  "up1": "CMB-A B1.0 P25 Q0.75 K0.2 cap6 R(1.3,1)",
+  "up2": "CMB-A B1.0 P0 Q0.5 K0.1 cap0 R(0.8,1.3)"
+ },
+ "B | DIEM": {
+  "g2": "PTS arm3 dist0.5",
+  "x1": "PTS arm5 dist0.5",
+  "u13": "PTS arm20 dist1",
+  "u12": "PTS arm30 dist1",
+  "u2": "PTS arm30 dist1",
+  "up1": "PTS arm30 dist1",
+  "up2": "PTS arm30 dist2"
+ },
+ "B | USD": {
+  "g2": "USD arm20 khoa70%",
+  "x1": "USD arm20 khoa70%",
+  "u13": "USD arm80 giveback10",
+  "u12": "USD arm50 giveback10",
+  "u2": "USD arm50 giveback10",
+  "up1": "USD arm80 giveback10",
+  "up2": "USD arm80 giveback10"
+ },
+ "B | %TK": {
+  "g2": "PCT arm0.25% khoa70%",
+  "x1": "PCT arm0.25% giveback0.1%",
+  "u13": "PCT arm0.75% giveback0.1%",
+  "u12": "PCT arm0.5% giveback0.1%",
+  "u2": "PCT arm0.5% giveback0.1%",
+  "up1": "PCT arm0.5% giveback0.1%",
+  "up2": "PCT arm0.75% giveback0.1%"
+ },
+ "B | ATR": {
+  "g2": "ATR 0/0.3/0.1",
+  "x1": "ATR 0/0.3/0.1",
+  "u13": "ATR 0.2/1.5/0.1",
+  "u12": "ATR 0.2/1.0/0.2",
+  "u2": "ATR 0.2/1.5/0.1",
+  "up1": "ATR 0.2/1.0/0.1",
+  "up2": "ATR 0.2/1.0/0.1"
+ },
+ "B | HYB": {
+  "g2": "HYB min(0.5ATR,3pt) trail0.2ATR",
+  "x1": "HYB min(0.5ATR,5pt) trail0.2ATR",
+  "u13": "HYB min(1.0ATR,20pt) trail0.2ATR",
+  "u12": "HYB min(1.0ATR,20pt) trail0.2ATR",
+  "u2": "HYB min(1.0ATR,30pt) trail0.2ATR",
+  "up1": "HYB min(1.0ATR,20pt) trail0.2ATR",
+  "up2": "HYB min(1.0ATR,30pt) trail0.2ATR"
+ },
+ "B | TOHOP-A": {
+  "g2": "CMB-A B0.3 P0 Q0.25 K0.1 cap2",
+  "x1": "CMB-A B0.5 P6 Q0 K0.1 cap2 R(0.8,1.3)",
+  "u13": "CMB-A B1.0 P0 Q0.5 K0.2 cap6 R(1.3,1)",
+  "u12": "CMB-A B1.0 P0 Q0 K0.2 cap0",
+  "u2": "CMB-A B1.0 P25 Q0 K0.1 cap6",
+  "up1": "CMB-A B1.0 P25 Q0.75 K0.1 cap0",
+  "up2": "CMB-A B1.0 P25 Q0.5 K0.1 cap0"
+ },
+ "B | TOHOP-B": {
+  "g2": "CMB-B T10.2 L0.6 T20.5 K0.1 f0 R(1,0.8)",
+  "x1": "CMB-B T10.3 L0.6 T20.5 K0.1 f0",
+  "u13": "CMB-B T10.5 L3 T20.7 K0.3 f0.6 R(1.3,1)",
+  "u12": "CMB-B T10.5 L3 T21.0 K0.3 f0",
+  "u2": "CMB-B T10.5 L3 T20.7 K0.2 f0.6",
+  "up1": "CMB-B T10.5 L1 T20.7 K0.2 f0.6 R(1.3,1)",
+  "up2": "CMB-B T10.5 L1 T21.0 K0.2 f0.6"
+ },
+ "B | TOHOP (A+B)": {
+  "g2": "CMB-A B0.3 P0 Q0.25 K0.1 cap2",
+  "x1": "CMB-A B0.5 P6 Q0 K0.1 cap2 R(0.8,1.3)",
+  "u13": "CMB-A B1.0 P0 Q0.5 K0.2 cap6 R(1.3,1)",
+  "u12": "CMB-A B1.0 P0 Q0 K0.2 cap0",
+  "u2": "CMB-A B1.0 P25 Q0 K0.1 cap0",
+  "up1": "CMB-A B1.0 P25 Q0.75 K0.1 cap0",
+  "up2": "CMB-A B1.0 P0 Q0.5 K0.1 cap0"
+ },
+ "A | TAT CA (chon tren IS)": {
+  "g2": "PTS arm3 dist0.5",
+  "x1": "CMB-A B0.5 P6 Q0 K0.1 cap2 R(0.8,1.3)",
+  "u13": "PTS arm25 dist3",
+  "u12": "PTS arm30 dist2",
+  "u2": "PTS arm25 dist2",
+  "up1": "PTS arm25 dist2",
+  "up2": "PTS arm30 dist1"
+ },
+ "B | TAT CA (ben vung)": {
+  "g2": "PTS arm3 dist0.5",
+  "x1": "CMB-A B0.5 P6 Q0 K0.1 cap2 R(0.8,1.3)",
+  "u13": "USD arm80 giveback10",
+  "u12": "PTS arm30 dist1",
+  "u2": "PTS arm30 dist1",
+  "up1": "PTS arm30 dist1",
+  "up2": "PTS arm30 dist2"
+ }
+}
