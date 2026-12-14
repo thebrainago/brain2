@@ -1,0 +1,6 @@
+{
+  "muse_repo": "OWNER/muse",
+  "brain2_dir": "/workspace/brain2_muse",
+  "deny_strings": [],
+  "ghi_chu": "Điền muse_repo = tên-tài-khoản-github/muse sau khi tạo repo. deny_strings: các chuỗi cấm xuất hiện trong kết quả (ví dụ mật khẩu Scribd) — điền trên box, KHÔNG commit."
+}

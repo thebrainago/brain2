@@ -1,0 +1,6 @@
+launchers/
+accounts.csv
+secrets/
+scribd*
+*.token
+__pycache__/
