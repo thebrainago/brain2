@@ -1,5 +1,7 @@
 # VPS — hệ thống và sự thật ổn định
 
+> **14/12/2026:** bảng hệ thống đầy đủ (magic, lot, trailing, task), cây thư mục và hướng dẫn dựng lại nay nằm ở [`VPS_BANG_HE_THONG.md`](VPS_BANG_HE_THONG.md), [`VPS_DUNG_LAI_MAY_MOI.md`](VPS_DUNG_LAI_MAY_MOI.md) và [`VPS_VAN_HANH_HANG_NGAY.md`](VPS_VAN_HANH_HANG_NGAY.md). Khi mâu thuẫn, ưu tiên ba file đó và `he_config.json` trên VPS (lot u13 hiện 3,17).
+
 Ít đổi. Trạng thái nhanh đổi nằm ở [`VPS_TRANG_THAI.md`](VPS_TRANG_THAI.md). Chỉ mục: [`VPS_BAN_GIAO.md`](VPS_BAN_GIAO.md). Chi tiết hơn (link, không chép): [`../may_vps/he_2911/README.md`](../may_vps/he_2911/README.md) (luồng he_run, bảng lot), [`../may_vps/tele_vps/README.md`](../may_vps/tele_vps/README.md) (Telegram), [`../may_nha/VAN_HANH_MAY_NHA.md`](../may_nha/VAN_HANH_MAY_NHA.md), [`MAY_NHA_SANG_VPS.md`](MAY_NHA_SANG_VPS.md), [`VON_TOI_THIEU_REAL_CENT_16HE.md`](VON_TOI_THIEU_REAL_CENT_16HE.md).
 
 ## 1. Sổ demo (Exness-MT5Trial7, chỉ DEMO): 16 hệ
@@ -9,7 +11,7 @@
   - **IBS vàng** (EA IBS trên XAUUSDm; tên/magic chính xác xem launcher `he2911\HE2911_Launcher` trong terminal demo).
   - **IBS US500** (magic 20261220): vào theo IBS, thoát khi D1 đóng cao hơn, tối đa 5 ngày.
   - **DOW** (`BRAIN_DOW`, US500m H1, magic 20261230, nhập `InpThu=1`, giữ 24 giờ).
-- Magic cần nhớ: u13 = 2026112908, x1 = 2026112902 (lớp XL_B/XL_S, comment `XL_[BS]#n`). EA13 v2 (20261214) đã gỡ.
+- Magic: g2…up2 = 2026112901…2026112912 (xem bảng ở `VPS_BANG_HE_THONG.md`); V19 20261219, IBS US500 20261220, IBS vàng 20261222, DOW 20261230 (giá trị trong `he_2911\sets\*.tpl`). Lớp XL_B/XL_S, comment `XL_[BS]#n`. EA13 v2 (20261214) đã gỡ.
 - **Trailing từng lệnh — bộ THEO ĐIỂM/USD từ 11/12/2026 22:00** (thay bộ ATR 1/0,2; Anh duyệt t644u, nguồn brain2 `cuoi_tuan/23_QUAN_LY_THEO_DIEM.md`): `trail_pertrade.systems` = {magic: {mode points|usd|atr, ...}}. g2 (…01), x1 (…02): points arm 5 / dist 1 (đơn vị GIÁ); u13 (…08): usd arm 80 / giveback 10 trên từng vị thế; u12 (…09): points 25/2; u2 (…10), up1 (…11), up2 (…12): points 30/2. Magic không có trong `systems` (xs, V19, IBS, DOW) không bị chạm. Bỏ khóa `systems` → quay về kiểu ATR cũ (`magics` + `arm_atr/back_atr`). SL chỉ siết, không đặt/đóng ở mức lỗ (SL ≥ vào + `sl_buf_pts`×point). Tắt nhanh `mode:"off"`; backup `*.bak_20261211_2200`; mẫu `may_vps/backup/grokwork/he_2911/trail_pertrade_REC_20261211.json`.
 - (Cũ, đã thay) **Trailing từng lệnh** (`he_trail.py`, bật từ 09/12/2026 10:11 UTC+7, chỉ demo): áp cho x1, u13, u12, up1, up2 (không u2). Khi lệnh lời ≥ 1,0 ATR(H1) thì SL bám cách giá tốt nhất 0,2 ATR; SL chỉ siết, không bao giờ đặt ở mức lỗ, không vào lại. Cấu hình `trail_pertrade` trong `he_config.json` (`off|shadow|live`, đọc lại mỗi ~20 s); log `C:\GrokWork\common\trail_pertrade.jsonl`; hoàn tác: `C:\Users\Administrator\tgp\REVERT_trail_20261209.txt`.
 - Hoàn tác khác cùng thư mục `tgp\`: `REVERT_regime_20261208.txt` (bộ lọc V19), `REVERT_m1_20261208.txt` (M1 + delta GC, shadow), `REVERT_tpsl_20261207.txt` (TP/SL theo loại tin). Sao lưu sửa file: hậu tố `.bak_<ngày>_<việc>` cạnh file gốc.

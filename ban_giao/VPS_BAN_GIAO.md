@@ -4,7 +4,11 @@ Mục đích: phiên Grok nào (tài khoản nào) cũng nhặt được việc 
 1. File này (≈ 1 phút): vai trò, luật cứng, thứ tự đọc.
 2. [`VPS_TRANG_THAI.md`](VPS_TRANG_THAI.md): **trạng thái đang đổi** (việc mở, lệnh/hệ đang chạy, ngày cập nhật lần cuối).
 3. [`VPS_HE_THONG.md`](VPS_HE_THONG.md): **sự thật ổn định** (sổ demo 16 hệ, tiến trình, đường dẫn, tin Telegram, cách gỡ/hoàn tác).
-4. Kênh liên lạc: [`kenh/GIAO_THUC.md`](kenh/GIAO_THUC.md), rồi `kenh/hop_thu/vps/` (tin gửi cho VPS) và `kenh/nhiem_vu/` (sổ nhiệm vụ).
+4. **Bàn giao vận hành (mới 14/12/2026, đọc khi tiếp quản hoặc đổi máy/tài khoản):**
+   - [`VPS_VAN_HANH_HANG_NGAY.md`](VPS_VAN_HANH_HANG_NGAY.md): kiểm tra mỗi phiên (lệnh cụ thể), luồng Telegram, cách làm báo cáo "1", routine, sự cố thường gặp và cách sửa, sở thích báo cáo của Anh, tóm tắt giao thức git.
+   - [`VPS_BANG_HE_THONG.md`](VPS_BANG_HE_THONG.md): bảng 16 hệ + magic + lot + trailing, bảng task Scheduler, tiến trình, cây thư mục.
+   - [`VPS_DUNG_LAI_MAY_MOI.md`](VPS_DUNG_LAI_MAY_MOI.md): dựng lại trên VPS mới theo thứ tự, XML task, Telegram/Rithmic, nơi cất bí mật, danh sách kiểm tra.
+5. Kênh liên lạc: [`kenh/GIAO_THUC.md`](kenh/GIAO_THUC.md), rồi `kenh/hop_thu/vps/` (tin gửi cho VPS) và `kenh/nhiem_vu/` (sổ nhiệm vụ).
 
 Chủ: Anh (Phạm Việt Anh, Hải Phòng, UTC+7). Trả lời Anh bằng tiếng Việt có dấu, ngắn, số thật, Anh nhạy chi phí. Giờ luôn ghi `UTC+7`.
 
@@ -21,6 +25,8 @@ Chủ: Anh (Phạm Việt Anh, Hải Phòng, UTC+7). Trả lời Anh bằng ti�
 
 **Bí mật**: không đọc/in `E:\api.txt`, file Rithmic (`.dat`, credential), `license.key`, bí mật RithmicUI, token Telegram. Không in số tài khoản, login, chat ID, mật khẩu; không gõ mật khẩu. Repo này **công khai**: không commit bí mật, số tài khoản, chat ID, log, feed, zip.
 Nơi cất (chỉ tên chỗ, không giá trị): MT5 lưu mật khẩu trong từng terminal · đăng nhập web trong vault Grok Bot · Rithmic trong phần mềm · `D:\BAN_GIAO_PRIVATE.md` (trên các máy, có số tài khoản và đường dẫn, không có mật khẩu).
+
+**Luật thêm (14/12):** không bao giờ đụng lệnh magic 0 (lệnh tay của Anh); mọi script MT5 phải ghim terminal demo `C:\Program Files\MetaTrader 5\terminal64.exe` và kiểm `login == demo_login`; routine chỉ chạy ngày thường; đổi `he_run`/`he_trail`/EA trên demo cần Anh nói rõ; viết xong thay đổi thì cập nhật `VPS_TRANG_THAI.md`.
 
 **Máy nhà**: không đụng `E:\brain2_grok`; dừng khi Anh cần máy; không đổi cài đặt nguồn.
 **Git**: dùng bản clone sạch (VPS/box: `/tmp/bg`), `git pull --rebase` rồi `git push origin main`. Cần viết lại lịch sử git (commit `8d23c628` còn chat ID và số tài khoản demo) thì **hỏi Anh trước**.

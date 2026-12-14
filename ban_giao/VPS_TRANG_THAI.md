@@ -1,6 +1,25 @@
 # VPS — trạng thái đang đổi
 
-**Cập nhật lần cuối: 2026-12-11 22:58 UTC+7** (phiên VPS). Nếu ngày này đã cũ hơn 1–2 ngày, kiểm tra lại trên máy trước khi tin. Phiên nào sửa trạng thái thì cập nhật dòng này. Phần ổn định: [`VPS_HE_THONG.md`](VPS_HE_THONG.md). Chỉ mục: [`VPS_BAN_GIAO.md`](VPS_BAN_GIAO.md).
+**Cập nhật lần cuối: 2026-12-14 23:50 UTC+7** (phiên VPS, kiểm kê chỉ đọc để bàn giao). Nếu ngày này đã cũ hơn 1–2 ngày, kiểm tra lại trên máy trước khi tin. Phiên nào sửa trạng thái thì cập nhật dòng này. Phần ổn định: [`VPS_HE_THONG.md`](VPS_HE_THONG.md). Bảng hệ thống: [`VPS_BANG_HE_THONG.md`](VPS_BANG_HE_THONG.md). Vận hành hằng ngày: [`VPS_VAN_HANH_HANG_NGAY.md`](VPS_VAN_HANH_HANG_NGAY.md). Dựng máy mới: [`VPS_DUNG_LAI_MAY_MOI.md`](VPS_DUNG_LAI_MAY_MOI.md). Chỉ mục: [`VPS_BAN_GIAO.md`](VPS_BAN_GIAO.md).
+
+## ⚠️ Tình trạng 14/12/2026 23:30 UTC+7 (kiểm kê chỉ đọc; chưa sửa gì)
+Các mục dưới đây **đè lên** phần cũ phía sau nếu mâu thuẫn.
+1. **Mất dữ liệu futures từ 21:34 (GC) và Fxaurum Rithmic API không còn chạy.** `watch\state.json`: `last_tick` 21:34:25, `stale_since` cùng giờ; `gateway.log` dòng cuối 21:57:43; không có tiến trình API và **cổng 9001 không mở**; `tg_full.jsonl` cuối là tin "FEED · hệ thống đang mù" 21:43; bias "KHÔNG CÓ". Hệ quả: `he_run` không mở lệnh mới (futures quá 150 s). `he_run` và terminal demo vẫn sống (dòng `LAYER` 23:24; u13 US500 đang giữ lệnh lỗ, dòng LAYER cho F ≈ −1.7xx). **Chờ Anh quyết** mở lại API (đăng nhập Rithmic/Fxaurum tay).
+2. **WMI/CIM treo** (`Get-CimInstance` quá 15 s): `fxa\supervisor.log` đầy `TimeoutExpired` từ 21:58; `rithmic_watch`/`watchdog` ngừng cập nhật từ ~21:57; công cụ Shell trên VPS đôi lúc trả trống. Đây là lý do các giám sát tự phục hồi không bật lại được API. Sửa: `Restart-Service winmgmt` (cần Anh đồng ý).
+3. **Ổ C: chỉ còn 1,12 GB / 29,9 GB**: `flow_rec` và MBO ở `paused_disk` (dừng ghi dưới 3 GB) (đã `paused_disk` lúc 21:55); backup/ghi tạm có thể lỗi. Chờ Anh quyết các mục lớn (TickDb ≈ 3,2 GB…).
+4. **VPS-Backup lỗi 267014**: lần chạy 14/12 03:00 làm mới `public_staging` nhưng `last_backup.json` và `last_secret_scan.txt` đứng ở **11/12 03:01 (lần tốt cuối, 2.507 file, ok)**. Nghi: `Get-FreeMB` (WMI) ở cuối `export_public.ps1` treo tới hết 20 phút. Bản staging 12–14/12 **chưa được quét bí mật** — không đẩy lên git cho tới khi quét lại. Cách sửa: [`VPS_VAN_HANH_HANG_NGAY.md`](VPS_VAN_HANH_HANG_NGAY.md) mục 5.4.
+5. Edge **không chạy** lúc kiểm tra (13 tiến trình WebView2, không có `msedge`); Grok Bot ×9, UltraViewer, 2 `terminal64`, 20 `pythonw` đang chạy.
+6. `he_config.json` hiện: u13 lot **3,17** (không phải 3,34), m = 1,9, `trail_pertrade` live với `arm_source: peak`, `dry_run: false`. Task `VPS-GapNhoi-Real` vẫn **Disabled**.
+7. Lot x1/u13 (NV-002) và chốt m: vẫn chờ Anh.
+8. Các routine của tài khoản Grok cũ lỗi từ 14/12 do hết hạn mức đến 22:14; tài khoản mới phải tạo lại (mục 4 của [`VPS_VAN_HANH_HANG_NGAY.md`](VPS_VAN_HANH_HANG_NGAY.md)).
+
+## Kết quả rà soát 14/12
+*(Chỗ trống: bot điều phối sẽ điền kết quả rà soát dữ liệu, backtest tín hiệu và chẩn đoán trailing của 14/12. Giữ đề mục này; điền ngày giờ UTC+7 và người làm.)*
+
+- Rà soát dữ liệu: _chờ điền_
+- Backtest tín hiệu: _chờ điền_
+- Chẩn đoán trailing: _chờ điền_
+
 
 ## Demo
 - Sổ 16 hệ chạy, `he_run`, terminal demo, Fxaurum đều đang sống (kiểm tra 15:10). Tuần demo vừa rồi kém → đã backtest trailing và **bật trailing từng lệnh** cho u13, u12, up1, up2, x1 từ 09/12 10:11 (Anh duyệt). Hoàn tác: `tgp\REVERT_trail_20261209.txt`; tắt nhanh: `"trail_pertrade": {"mode":"off"}` trong `he_config.json`.
