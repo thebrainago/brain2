@@ -1,6 +1,6 @@
 # VPS — trạng thái đang đổi
 
-**Cập nhật lần cuối: 2026-12-14 23:50 UTC+7** (phiên VPS, kiểm kê chỉ đọc để bàn giao). Nếu ngày này đã cũ hơn 1–2 ngày, kiểm tra lại trên máy trước khi tin. Phiên nào sửa trạng thái thì cập nhật dòng này. Phần ổn định: [`VPS_HE_THONG.md`](VPS_HE_THONG.md). Bảng hệ thống: [`VPS_BANG_HE_THONG.md`](VPS_BANG_HE_THONG.md). Vận hành hằng ngày: [`VPS_VAN_HANH_HANG_NGAY.md`](VPS_VAN_HANH_HANG_NGAY.md). Dựng máy mới: [`VPS_DUNG_LAI_MAY_MOI.md`](VPS_DUNG_LAI_MAY_MOI.md). Chỉ mục: [`VPS_BAN_GIAO.md`](VPS_BAN_GIAO.md).
+**Cập nhật lần cuối: 2026-12-15 00:15 UTC+7** (phiên VPS, kiểm kê chỉ đọc để bàn giao). Nếu ngày này đã cũ hơn 1–2 ngày, kiểm tra lại trên máy trước khi tin. Phiên nào sửa trạng thái thì cập nhật dòng này. Phần ổn định: [`VPS_HE_THONG.md`](VPS_HE_THONG.md). Bảng hệ thống: [`VPS_BANG_HE_THONG.md`](VPS_BANG_HE_THONG.md). Vận hành hằng ngày: [`VPS_VAN_HANH_HANG_NGAY.md`](VPS_VAN_HANH_HANG_NGAY.md). Dựng máy mới: [`VPS_DUNG_LAI_MAY_MOI.md`](VPS_DUNG_LAI_MAY_MOI.md). Chỉ mục: [`VPS_BAN_GIAO.md`](VPS_BAN_GIAO.md).
 
 ## ⚠️ Tình trạng 14/12/2026 23:30 UTC+7 (kiểm kê chỉ đọc; chưa sửa gì)
 Các mục dưới đây **đè lên** phần cũ phía sau nếu mâu thuẫn.
@@ -14,12 +14,56 @@ Các mục dưới đây **đè lên** phần cũ phía sau nếu mâu thuẫn.
 8. Các routine của tài khoản Grok cũ lỗi từ 14/12 do hết hạn mức đến 22:14; tài khoản mới phải tạo lại (mục 4 của [`VPS_VAN_HANH_HANG_NGAY.md`](VPS_VAN_HANH_HANG_NGAY.md)).
 
 ## Kết quả rà soát 14/12
-*(Chỗ trống: bot điều phối sẽ điền kết quả rà soát dữ liệu, backtest tín hiệu và chẩn đoán trailing của 14/12. Giữ đề mục này; điền ngày giờ UTC+7 và người làm.)*
+*Điền 2026-12-15 ~00:15 UTC+7, bot thực thi phía VPS. Kiểm tra chỉ đọc (không sửa, không khởi động lại gì). Giờ ghi theo UTC+7.*
 
-- Rà soát dữ liệu: _chờ điền_
-- Backtest tín hiệu: _chờ điền_
-- Chẩn đoán trailing: _chờ điền_
+- **Feed Rithmic GC đã nối lại khoảng 00:05 ngày 15/12** (file `feeds\*.scid` GC/ES cập nhật 00:08). Anh cho biết gói Rithmic có thể hết hạn, nên cần kiểm tra feed còn chạy không trước khi tin tín hiệu.
+- **Sự cố trong lúc rà soát:** khoảng 23:25–00:00 ngày 14/12, các lệnh kiểm tra để lại ~35 PowerShell treo và ~15 python rác; VPS hết bộ nhớ (commit 99% lúc 23:58). Đến 00:05 tất cả đã tự thoát, RAM trống ~1,5 GB, commit 65%.
 
+**1. Rà soát dữ liệu** (ổ C: 29,9 GB, còn trống 1,01 GB; ổ E: không có trên VPS)
+
+| Nguồn | Cập nhật cuối | Tình trạng | Đề xuất |
+|---|---|---|---|
+| Tick futures GC/ES (`feeds\*.scid`) | 15/12 00:08 | Mất từ ~21:34 14/12, nối lại ~00:05 15/12 | Giữ |
+| flow_rec (dòng lệnh) và mbo_rec | Dữ liệu cuối 12/12 00:00 | `paused_disk` (ổ trống dưới ngưỡng) | Giữ; dọn ổ để ghi lại |
+| Options: `walls.txt`, `fxa_levels*.json`, GEX, tường | 14/12 21:56 | Đứng ~2 giờ 18 phút; fxa_levels chạy lại 00:13 nhưng `walls.txt` chưa cập nhật | Sửa/theo dõi |
+| Bias `alerts_v2\state\bias_*.json` | 15/12 00:08 | Chạy; vàng SHORT từ 08:30 14/12, SP500 SHORT từ 22:30 10/12 | Giữ |
+| `common\tg_full.jsonl` | 15/12 00:05 | Tốt | Giữ |
+| Giá CFD demo (`idx_alerts\mt5_quotes.json`) | 15/12 00:13 | Tốt | Giữ |
+| `macro_filter` | 14/12 13:01 | Chạy 1 lần/ngày, bình thường | Giữ |
+| `regime` | 13/12 | Chạy thử, không hệ live nào dùng | Có thể bỏ |
+
+Chỗ tốn ổ: `tmp_b2` ~825 MB (9.957 file), `vps_backup` ~722 MB (13.234 file).
+
+**2. Backtest tín hiệu Telegram 07/12–14/12** (kết quả theo tin ĐÓNG của hệ thống, đã tính dời SL về hoà vốn; đối chiếu nến M1 terminal demo)
+
+| Nhóm | Lệnh | TP | SL | Hoà vốn | Thắng | Điểm | R |
+|---|---|---|---|---|---|---|---|
+| Tất cả | 37 | 18 | 17 | 2 | 49% | +31,4 | +6,7 |
+| Vàng | 34 | 16 | 16 | 2 | 47% | +15,2 | +4,5 |
+| SP500 | 3 | 2 | 1 | 0 | 67% | +16,2 (2 lệnh) | +2,2 |
+| Phiên Á 06–14h | 10 | 5 | 5 | 0 | 50% | +2,0 | 0,0 |
+| Phiên Âu 14–19h | 11 | 7 | 2 | 2 | 64% | +35,2 | +8,3 |
+| Phiên Mỹ 19–06h | 16 | 6 | 10 | 0 | 38% | −5,8 | −1,6 |
+| Vào vùng | 14 | 6 | 6 | 2 | 43% | +12,0 | +3,6 |
+| Phá mức | 20 | 11 | 9 | 0 | 55% | +16,8 | +3,0 |
+| Engine | 2 | 1 | 1 | 0 | 50% | +2,6 | +1,1 |
+
+- Yếu nhất: vàng phiên Mỹ, 15 lệnh, thắng 33%, −15,8 điểm.
+- Một lệnh SP500 (S0812-06) chỉ có tin đóng, không có giá vào/SL nên không tính điểm.
+- Ngoài ra: 37 tin huỷ, 43 tin CANH; 5 lệnh vào vùng không có tin đóng/huỷ (tự tính theo M1: 2 TP, 3 SL).
+- 4 lệnh vào vùng (X0812-04, X0812-06, X0912-05, X1212-01) hệ thống báo SL nhưng M1 chạm TP trước; chưa rõ nguyên nhân (có thể do chờ M5 xác nhận hoặc khác nguồn giá).
+- Bias đổi hướng: vàng 19 lần, SP500 14 lần; thêm 8 lần báo đứng ngoài/bias rõ lại.
+
+**3. Vì sao demo chưa thấy trailing**
+- Trailing vẫn chạy: `he_run` (khởi động 11/12 22:48) gọi `he_trail` mỗi 5 s; cấu hình đúng như duyệt (live, `dry_run` false, `arm_source` peak, 7 hệ). Lần đặt SL thành công gần nhất 11/12 23:24 (retcode 10009); sau đó không có lần sửa SL nào được gửi nên cũng không có lỗi.
+- Chỉ còn 3 lệnh u13 (magic …08), đều chưa đủ điều kiện kích hoạt (ngưỡng ≈ 23,95 điểm ≈ 80 USD):
+  - mở 7377,86 (04/12): lãi lớn nhất 2,96 điểm;
+  - mở 7318,23 (04/12): lãi lớn nhất 30,09 điểm lúc 23:58 04/12, tức trước khi có trailing và trước lần khởi động lại 11/12; code cố ý chỉ tính đỉnh từ lúc khởi động;
+  - mở 7116,06 (11/12): lãi lớn nhất 21,78 điểm (đỉnh 7137,84 lúc 15:08 14/12).
+- Từ 12/12 không có lệnh mới thuộc hệ có trailing: tín hiệu u2/u12/up1/up2 bị bỏ vì trần lot (10,02 lot lệnh bán phòng hộ u13 + lot mới > 11,40), tổng 116 lần (up1 87, u2 16, up2 9, u12 4). Lệnh mới duy nhất là xs6 (00:12 15/12), không thuộc danh sách trailing.
+- **Kết luận:** không phải lỗi code. Muốn thấy trailing thì phải xử lý trần lot đang chặn lệnh mới; đó là thay đổi quản lý demo, cần Anh quyết.
+
+**Đề xuất (chưa làm, cần duyệt):** (1) dọn `tmp_b2` và bản sao cũ trong `vps_backup` để C: trống trên ~2 GB; (2) theo dõi `walls.txt` có cập nhật lại không, nếu không thì kiểm tra `fxa_levels.py`; (3) trailing: không sửa code, Anh quyết về trần lot.
 
 ## Demo
 - Sổ 16 hệ chạy, `he_run`, terminal demo, Fxaurum đều đang sống (kiểm tra 15:10). Tuần demo vừa rồi kém → đã backtest trailing và **bật trailing từng lệnh** cho u13, u12, up1, up2, x1 từ 09/12 10:11 (Anh duyệt). Hoàn tác: `tgp\REVERT_trail_20261209.txt`; tắt nhanh: `"trail_pertrade": {"mode":"off"}` trong `he_config.json`.
