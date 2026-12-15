@@ -16,10 +16,11 @@ Cập nhật 14/12/2026 (UTC+7). Anh xác nhận các tài khoản dự án đ�
 | VPS WIN-2A331NBQ5CQ (Remote Desktop) | Anh | Anh giữ (nhà cung cấp VPS); bot vào qua app Grok cài trên VPS |
 | UltraViewer (máy nhà) | Anh | Anh giữ |
 | ai-box.vn (API dịch EA, đang tắt) | máy nhà | file cấu hình trên máy nhà `config/qwen.json` (không commit khóa) |
-| Muse AI (muse.ai, mua qua bot Telegram AI-SHOP, ~5.000đ/acc, dùng rồi bỏ) | VPS bot | file trên box `/workspace/muse/` (không in); 2FA trong file đó; **không dùng mã khôi phục** |
-| VPN cho Muse (VPNGate/ProtonVPN/Tor) | VPS bot | box `/workspace/vpn/auth*.txt`; chạy `/workspace/vpn/browser_vpn.sh <url>` |
+| Muse AI (muse.ai, mua qua bot Telegram @AISHOPKu_Bot, ~5.000đ/acc, dùng rồi bỏ) | VPS bot | sổ `/home/box/muse_factory/accounts.csv`, từng tài khoản `/home/box/muse_factory/secrets/museNN.txt` (bản cũ `/workspace/muse/`); mã 2FA lấy bằng `/2fa` ở bot; **không dùng mã khôi phục**. Vận hành: [`MUSE_VAN_HANH.md`](MUSE_VAN_HANH.md) |
+| VPN cho Muse (VPN Gate) | VPS bot | box `/workspace/vpn/auth*.txt`; chạy `/workspace/vpn/browser_vpn.sh <url> <profile>` (không dùng Tor) |
+| Khóa deploy của từng tài khoản Muse (đẩy `muse`, đọc `muse-inbox`) | VPS bot | `/home/box/muse_factory/secrets/<alias>_push`, `<alias>_inbox_read`; bảng + link gist: `secrets/keys_index.md` |
 | Bản bàn giao riêng có số tài khoản, mã máy | mọi bot giao dịch | VPS `C:\GrokWork\BAN_GIAO_PRIVATE.md`, box `/workspace/handover/BAN_GIAO_PRIVATE.md`, máy nhà `D:\BAN_GIAO_PRIVATE.md` |
-| Scribd Premium (Anh định dùng để tải sách OCR) | — | Anh giữ; chỉ dùng bản Anh có quyền đọc, không dùng trang tải lậu |
+| Scribd Premium (tài khoản mới 15/12, chỉ Chrome thường của box, đăng nhập một lần, nhập mật khẩu tối đa một lần) | VPS bot | `/home/box/muse_factory/secrets/scribd2.txt`; tài khoản cũ `/home/box/muse_factory/scribd.txt` đã bị khóa. **Muse không bao giờ đăng nhập Scribd** |
 
 ## Lưu ý box mới
 Box của acc mới là **máy khác**: các file trên box cũ (`/workspace/muse/`, `/workspace/vpn/`, `/workspace/handover/`) **không tự sang**. Trước khi bỏ acc cũ, Anh cần tự chép các file đó (hoặc mua acc Muse mới). Vault cũng không sang.

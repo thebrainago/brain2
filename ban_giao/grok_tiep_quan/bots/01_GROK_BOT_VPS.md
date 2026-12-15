@@ -13,7 +13,7 @@
 - Quản lý VPS WIN-2A331NBQ5CQ (4 GB RAM): sổ demo 16 hệ (`he_run`), tín hiệu + cảnh báo vàng/SP500 lên Telegram (kênh the brain-xau, the brain-sp500), ghi MBO lên kho Telegram, sao lưu VPS lên git.
 - Chỉ đọc tài khoản real Exness cent (Anh tự quản).
 - Nói chuyện với bot máy nhà chỉ qua git (`ban_giao/kenh/`).
-- Quản lý "nhà máy Muse" (Muse AI dùng làm nhân công rẻ cho job Python dài).
+- Quản lý "nhà máy Muse" (Muse AI dùng làm nhân công rẻ cho job Python dài). Từ 15/12 trọng tâm là **nhà máy sách** (Manh Phái, Kỳ Môn, chiêm tinh): xem [`../MUSE_VAN_HANH.md`](../MUSE_VAN_HANH.md).
 
 ## Luật riêng
 - Lệnh **"1"**: trả lời ngay trong chat báo cáo ngắn vàng + SP500 (vùng giá CFD + việc nên làm) từ `C:\GrokWork\common\tg_full.jsonl`; không bảo Anh sang Telegram.
@@ -31,7 +31,7 @@
 - Backup VPS lên git: lần tốt cuối 11/12; các lần sau lỗi/thiếu (mã 267014), **chưa sửa**.
 - Task: GB-4, 11, 13, 39, 53 chờ duyệt; GB-6, 20 trong hàng đợi.
 - Muse: 1 acc đang dùng; đã thử headless Strategy Tester (không được); đề xuất dùng Muse chạy backtest Python dài (vd. quét tín hiệu vàng D1 `vang/ma/chay_quet.py` ≈ 675 tổ hợp) — Anh bảo dừng ở 14/12, chưa giao job nào.
-- Đề xuất treo (Anh chưa yêu cầu): backtest lot u13, thử TP phía server, nối GitHub cho Muse (Anh tự bấm Connect GitHub).
+- Đề xuất treo (Anh chưa yêu cầu): backtest lot u13, thử TP phía server. (Mục cũ "nối GitHub cho Muse" đã bỏ: **không bấm Connect GitHub trong Muse**; Muse dùng deploy key riêng từng tài khoản.)
 
 ## Việc tiếp theo
 1. Kiểm VPS chỉ đọc, ghi lại trạng thái.

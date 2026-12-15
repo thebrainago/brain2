@@ -66,6 +66,7 @@ Acc Grok **đầu tiên** (trước acc này) có bố cục khác (Bot mới đ
 | Toàn Thân Giải Số | 10/11 gom 3 bài × 5 môn; 26/11 luận tình duyên 3 năm (một người nữ Anh hay hỏi và Anh) | xuất file các bài tổng hợp khi Anh cần; giữ quy tắc tổng hợp tầng cuối |
 
 ## 7. Link nhanh
+- Nhà máy sách Muse (vận hành, quy tắc VPN, tài khoản, Auto-review, trạng thái 15/12): [`MUSE_VAN_HANH.md`](MUSE_VAN_HANH.md)
 - Repo công khai: https://github.com/thebrainago/brain2 · bàn giao VPS: [`../VPS_BAN_GIAO.md`](../VPS_BAN_GIAO.md), [`../VPS_HE_THONG.md`](../VPS_HE_THONG.md), [`../VPS_TRANG_THAI.md`](../VPS_TRANG_THAI.md) · kênh git máy nhà ↔ VPS: [`../kenh/GIAO_THUC.md`](../kenh/GIAO_THUC.md)
 - Bàn giao cũ (tham khảo): [`../../BAN_GIAO_ACC_MOI.md`](../../BAN_GIAO_ACC_MOI.md) (05/12), [`../PROMPT_TONG_2026_12_05.md`](../PROMPT_TONG_2026_12_05.md), [`../BAN_GIAO_GROKBOT_2026-11-10.md`](../BAN_GIAO_GROKBOT_2026-11-10.md), [`../BAN_GIAO_SP500_VANG_2026-11-27.md`](../BAN_GIAO_SP500_VANG_2026-11-27.md), `may_nha/VAN_HANH_MAY_NHA.md`
 - Riêng tư: https://github.com/thebrainago/grok-bots-backup (`acc_2026-12/`), https://github.com/thebrainago/huyen-hoc (`docs/ban-giao/` = bàn giao từng môn), https://github.com/thebrainago/khach

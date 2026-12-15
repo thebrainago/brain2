@@ -1,5 +1,7 @@
 # Sổ tay vận hành trên box (dành cho Grok bot)
 
+> **Cập nhật 15/12/2026:** cách vận hành hiện tại (đề bài trong repo riêng `muse-inbox/jobs/`, deploy key từng tài khoản thay token, Muse không đăng nhập Scribd, không bấm Connect GitHub, nhiều profile Chrome VPN) xem [`ban_giao/grok_tiep_quan/MUSE_VAN_HANH.md`](../ban_giao/grok_tiep_quan/MUSE_VAN_HANH.md). Khi khác nhau, file đó đúng hơn.
+
 ## A. VPN và trình duyệt (Muse CHỈ mở qua đây)
 Các script nằm ở `/workspace/vpn/` (chỉ trên box, không thuộc git; bản `browser_vpn.sh` mới có copy ở `tools/box/`):
 | Script | Việc |

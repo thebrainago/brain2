@@ -1,5 +1,7 @@
 # Việc Anh phải tự làm (từng bước)
 
+> **Cập nhật 15/12/2026:** cách vận hành hiện tại (đề bài trong repo riêng `muse-inbox/jobs/`, deploy key từng tài khoản thay token, Muse không đăng nhập Scribd, không bấm Connect GitHub, nhiều profile Chrome VPN) xem [`ban_giao/grok_tiep_quan/MUSE_VAN_HANH.md`](../ban_giao/grok_tiep_quan/MUSE_VAN_HANH.md). Khi khác nhau, file đó đúng hơn.
+
 Grok bot làm được mọi thứ còn lại. Chỉ những bước dưới đây cần Anh (tiền, mật khẩu, mã 2FA, quyền GitHub).
 
 ## 1. Tạo tài khoản GitHub riêng cho Muse (một lần, ~10 phút)
