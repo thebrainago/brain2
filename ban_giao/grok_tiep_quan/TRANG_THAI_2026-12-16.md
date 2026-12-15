@@ -50,3 +50,19 @@ Các đề ca thật mới bắt buộc nhận định nhị phân đăng ký tr
 - muse06–muse09: thu kết quả J0087–J0099 và dữ liệu module 2 J0100–J0104 (ở /work/out của từng tài khoản) trong một lượt đọc gộp khoảng 03–05h ngày 16/12, rồi chạy lại phân tích module 2 trên dữ liệu đủ.
 - Còn thiếu: J0078A, J0071, các tệp J0064–J0067. muse07 còn câu hỏi về J0070 chưa trả lời.
 - Việc chờ Anh quyết: như mục 5 của TRANG_THAI_2026-12-15 (nhật ký sự kiện niêm phong, xóa mục VPS ~3 GB, ứng viên 3/4/6 và trần lot, nạp tiền Muse, ghi chú Vedic bản quyền, "Zebra").
+
+## 5. Cập nhật lượt 03:15 và 03:41 ngày 16/12 (UTC+7)
+- **Lượt 03:15:** gộp J0105–J0114 vào huyen-hoc, commit `e33210a` (127/127 tệp khớp muse và MANIFEST). Soạn đề J0115–J0124 vào muse-inbox, commit `f2a473f`; bản để dán ở `/workspace/muse_paste/NIGHT2_J0115_muse01..05.txt`.
+- **Lượt 03:41:** gộp 13 kết quả muse06–09 (J0087–J0099, 281 tệp) vào huyen-hoc, commit `5025c7a`. 281/281 tệp khớp bản tải; so 12 từ liên tiếp không thấy nguyên văn sách; không có PDF hay khóa.
+  - J0087–J0096 chiêm tinh phương Tây (Tetrabiblos, Lilly, Raphael, tổng hợp) vào `chiem-tinh/boc-tach/muse/`.
+  - J0097 Kỳ Môn: 24 sự kiện, 11/19 ca đoán được = 57,9%; nền hướng phổ biến 75,0%.
+  - J0098 Manh Phái: 17 người, 60/102 = 58,8%; nền 5 loại nhị phân 81,2% (suy ra từ nhận định và điểm chấm).
+  - J0099 Vedic: 16 người, 33/96 = 34,4%; nền 81,2%.
+  - Cả ba ca thật đều không có hoán vị, không có nhận định đăng ký trước, đều là hồi tố. G1 vẫn chưa đạt. G2 và G4 đạt; G3 chưa chốt.
+  - Lưu ý chất lượng: J0091 và J0092 có Stage B mỏng. J0093 (chiêm tinh Tây ca thật) không mù, không có nền, không có nhận định trượt nào. J0094 (thế sự) trúng 9/24 năm sự kiện. MANIFEST của muse06–09 gần như không ghi sha256 từng tệp, nên mỗi thư mục đã gộp có thêm SHA256SUMS.txt lập từ bản tải.
+- J0100–J0104 (module 2) do executor khác xử lý.
+- J0115–J0124 đang gửi cho muse01–05 lúc ~03:45.
+- Cách gom muse06–09 mới: nén `/work/out/<jobs>` thành `<alias>_bundle.zip` rồi tải một file.
+- Bài học: computerUse bấm nhầm chip gợi ý ở chat chính của muse08; phải dặn chỉ bấm vào ô soạn tin.
+- Sao lưu VPS 3 ngày/lần lúc 03:29 ngày 16/12 bị bỏ qua vì bản sao lưu VPS mới nhất là 11/12 03:01, quá cũ; cần xem lại.
+- Mục 3 ở trên ("CHƯA gửi") đã cũ: J0105–J0114 đã gửi và đã gộp. Mục 4 ở trên: muse06–09 đã thu.

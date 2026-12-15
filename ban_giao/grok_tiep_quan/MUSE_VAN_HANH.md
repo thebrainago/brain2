@@ -155,3 +155,11 @@ Sổ và bí mật (chỉ trên box, không commit):
 - Đề mới J0105–J0114 cho muse01–muse05 đã soạn trong muse-inbox (commit `3eb93be`) nhưng **chưa gửi**. Tin nhắn: `launchers/NIGHT_J0105_muse0N_MSG.md`.
 - muse06–muse09: kết quả J0087–J0099 và J0100–J0104 chưa thu; thu gộp khoảng 03–05h.
 - Chi tiết: [`TRANG_THAI_2026-12-16.md`](TRANG_THAI_2026-12-16.md).
+
+## 10. Cập nhật lượt đêm 16/12/2026 (~03:45 UTC+7)
+- J0105–J0114: đã gửi, đã nộp và đã gộp vào huyen-hoc (commit `e33210a`).
+- J0115–J0124: đã soạn trong muse-inbox (commit `f2a473f`), đang gửi cho muse01–muse05 lúc ~03:45.
+- muse06–muse09: 13 kết quả J0087–J0099 đã gộp vào huyen-hoc (commit `5025c7a`). Chiêm tinh phương Tây J0087–J0096 vào `chiem-tinh/boc-tach/muse/`; ca thật J0097 Kỳ Môn, J0098 Manh Phái, J0099 Vedic. G1 vẫn chưa đạt: không job nào vượt nền.
+- **Cách gom mới cho muse06–09:** nhắn mỗi tài khoản nén `/work/out/<jobs>` thành `<alias>_bundle.zip`, rồi tải về đúng một file. Nhanh hơn nhiều so với tải từng tệp.
+- **Bài học:** computerUse đã bấm nhầm chip gợi ý trong chat chính của muse08. Khi giao việc phải dặn chỉ bấm vào ô soạn tin.
+- **Sao lưu VPS:** lần đẩy sao lưu VPS 3 ngày/lần lúc 03:29 ngày 16/12 bị bỏ qua, vì bản sao lưu VPS mới nhất là 11/12 03:01, quá cũ. Việc này cần xem lại.
