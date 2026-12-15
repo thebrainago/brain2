@@ -8,6 +8,7 @@ Mục đích: phiên Grok nào (tài khoản nào) cũng nhặt được việc 
    - [`VPS_VAN_HANH_HANG_NGAY.md`](VPS_VAN_HANH_HANG_NGAY.md): kiểm tra mỗi phiên (lệnh cụ thể), luồng Telegram, cách làm báo cáo "1", routine, sự cố thường gặp và cách sửa, sở thích báo cáo của Anh, tóm tắt giao thức git.
    - [`VPS_BANG_HE_THONG.md`](VPS_BANG_HE_THONG.md): bảng 16 hệ + magic + lot + trailing, bảng task Scheduler, tiến trình, cây thư mục.
    - [`VPS_DUNG_LAI_MAY_MOI.md`](VPS_DUNG_LAI_MAY_MOI.md): dựng lại trên VPS mới theo thứ tự, XML task, Telegram/Rithmic, nơi cất bí mật, danh sách kiểm tra.
+   - [`VPS_KINH_NGHIEM_VAN_HANH.md`](VPS_KINH_NGHIEM_VAN_HANH.md): kinh nghiệm vận hành VPS (mới 15/12/2026): hiện trạng, quy tắc dọn ổ, đưa dữ liệu ra ngoài, ngưỡng mua thêm, quản lý phiên, hệ remix, quy tắc Muse, Auto-review. Bản rút gọn trên VPS: `C:\OPERATIONS.txt`.
 5. Kênh liên lạc: [`kenh/GIAO_THUC.md`](kenh/GIAO_THUC.md), rồi `kenh/hop_thu/vps/` (tin gửi cho VPS) và `kenh/nhiem_vu/` (sổ nhiệm vụ).
 
 Chủ: Anh (Phạm Việt Anh, Hải Phòng, UTC+7). Trả lời Anh bằng tiếng Việt có dấu, ngắn, số thật, Anh nhạy chi phí. Giờ luôn ghi `UTC+7`.
