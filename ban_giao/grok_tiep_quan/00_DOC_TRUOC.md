@@ -4,6 +4,8 @@ Cập nhật: 14/12/2026 23:30 (UTC+7), phiên cuối của acc Grok cũ (acc th
 
 Chủ: **Phạm Việt Anh** (Vanh, Anh nagi; trong video thầy Đoàn đổi tên thành Lê Việt Anh), nam, sinh 01/07/1999 03:50 GMT+7, Hải Phòng (tài liệu ghi 03:55 là sai). Làm ở công ty xây dựng. GitHub `thebrainago`. Múi giờ Asia/Saigon (UTC+7). Anh viết tiếng Việt, thường không dấu. Bot trả lời tiếng Việt **có dấu**, gọi "anh", ngắn (báo cáo 3–8 dòng), chỉ số liệu thật, tiết kiệm token.
 
+> **MỚI NHẤT (15/12/2026 ~23:00 UTC+7, đêm cuối acc Grok hiện tại): đọc [`TRANG_THAI_2026-12-15.md`](TRANG_THAI_2026-12-15.md) ngay sau file này.** Trong đó có: đội 9 tài khoản Muse muse01–muse09 và usage 20:28, token phụ ~1B không hết hạn (chạm 100% hạn mức tuần vẫn chạy tiếp), quy tắc Muse, bản đồ job J0004–J0078 và lô mới từ J0079, kết quả J0073 và kế hoạch lệnh Telegram vào demo, kho huyen-hoc (không push) và yêu cầu luận lá số mới, việc chờ Anh quyết, demo 21:05. Các mục bên dưới lập 14/12 nên bảng đội Muse và trạng thái huyền học đã cũ hơn.
+
 ## 1. Thứ tự tiếp quản (làm đúng thứ tự)
 1. **Đăng nhập acc Grok mới** → nối connector (mục 3) → trên box chạy `gh auth login` (tài khoản thebrainago) và `git config --global user.name thebrainago`, email noreply `324151981+thebrainago@users.noreply.github.com`.
 2. Bot chính (Grok Bot mặc định) đọc **file này** → [`TAI_KHOAN_VA_MAT_KHAU.md`](TAI_KHOAN_VA_MAT_KHAU.md) → [`SO_DO_THU_MUC.md`](SO_DO_THU_MUC.md) → repo riêng `grok-bots-backup/acc_2026-12/`.
@@ -66,7 +68,8 @@ Acc Grok **đầu tiên** (trước acc này) có bố cục khác (Bot mới đ
 | Toàn Thân Giải Số | 10/11 gom 3 bài × 5 môn; 26/11 luận tình duyên 3 năm (một người nữ Anh hay hỏi và Anh) | xuất file các bài tổng hợp khi Anh cần; giữ quy tắc tổng hợp tầng cuối |
 
 ## 7. Link nhanh
-- Nhà máy sách Muse (vận hành, quy tắc VPN, tài khoản, Auto-review, trạng thái 15/12): [`MUSE_VAN_HANH.md`](MUSE_VAN_HANH.md)
+- Trạng thái cuối 15/12/2026 (Muse 9 tài khoản, job, huyen-hoc, việc chờ Anh): [`TRANG_THAI_2026-12-15.md`](TRANG_THAI_2026-12-15.md)
+- Nhà máy sách Muse (vận hành, quy tắc VPN, tài khoản, Auto-review, trạng thái 15/12 sáng): [`MUSE_VAN_HANH.md`](MUSE_VAN_HANH.md)
 - Repo công khai: https://github.com/thebrainago/brain2 · bàn giao VPS: [`../VPS_BAN_GIAO.md`](../VPS_BAN_GIAO.md), [`../VPS_HE_THONG.md`](../VPS_HE_THONG.md), [`../VPS_TRANG_THAI.md`](../VPS_TRANG_THAI.md) · kênh git máy nhà ↔ VPS: [`../kenh/GIAO_THUC.md`](../kenh/GIAO_THUC.md)
 - Bàn giao cũ (tham khảo): [`../../BAN_GIAO_ACC_MOI.md`](../../BAN_GIAO_ACC_MOI.md) (05/12), [`../PROMPT_TONG_2026_12_05.md`](../PROMPT_TONG_2026_12_05.md), [`../BAN_GIAO_GROKBOT_2026-11-10.md`](../BAN_GIAO_GROKBOT_2026-11-10.md), [`../BAN_GIAO_SP500_VANG_2026-11-27.md`](../BAN_GIAO_SP500_VANG_2026-11-27.md), `may_nha/VAN_HANH_MAY_NHA.md`
 - Riêng tư: https://github.com/thebrainago/grok-bots-backup (`acc_2026-12/`), https://github.com/thebrainago/huyen-hoc (`docs/ban-giao/` = bàn giao từng môn), https://github.com/thebrainago/khach
