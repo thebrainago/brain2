@@ -4,6 +4,8 @@ Cập nhật: 14/12/2026 23:30 (UTC+7), phiên cuối của acc Grok cũ (acc th
 
 Chủ: **Phạm Việt Anh** (Vanh, Anh nagi; trong video thầy Đoàn đổi tên thành Lê Việt Anh), nam, sinh 01/07/1999 03:50 GMT+7, Hải Phòng (tài liệu ghi 03:55 là sai). Làm ở công ty xây dựng. GitHub `thebrainago`. Múi giờ Asia/Saigon (UTC+7). Anh viết tiếng Việt, thường không dấu. Bot trả lời tiếng Việt **có dấu**, gọi "anh", ngắn (báo cáo 3–8 dòng), chỉ số liệu thật, tiết kiệm token.
 
+> **MỚI NHẤT (16/12/2026 ~04:45 UTC+7): đọc [`TRANG_THAI_2026-12-16.md`](TRANG_THAI_2026-12-16.md) mục 6 trước — J0115–J0124 đã gộp (`0285155`), muse06–09 đang làm J0125–J0131, job trống kế tiếp J0132, cổng G1–G4, việc chờ Anh.**
+>
 > **MỚI NHẤT (16/12/2026 ~01:50 UTC+7): đọc [`TRANG_THAI_2026-12-16.md`](TRANG_THAI_2026-12-16.md) trước — gộp 17 kết quả Muse đêm 16/12, cổng G1–G4, việc J0105–J0114 đã soạn chưa gửi.**
 >
 > **Trước đó (15/12/2026 ~23:00 UTC+7, đêm cuối acc Grok hiện tại): đọc [`TRANG_THAI_2026-12-15.md`](TRANG_THAI_2026-12-15.md) ngay sau file này.** Trong đó có: đội 9 tài khoản Muse muse01–muse09 và usage 20:28, token phụ ~1B không hết hạn (chạm 100% hạn mức tuần vẫn chạy tiếp), quy tắc Muse, bản đồ job J0004–J0078 và lô mới từ J0079, kết quả J0073 và kế hoạch lệnh Telegram vào demo, kho huyen-hoc (không push) và yêu cầu luận lá số mới, việc chờ Anh quyết, demo 21:05. Các mục bên dưới lập 14/12 nên bảng đội Muse và trạng thái huyền học đã cũ hơn.

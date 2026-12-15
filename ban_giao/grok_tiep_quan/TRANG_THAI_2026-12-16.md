@@ -66,3 +66,57 @@ Các đề ca thật mới bắt buộc nhận định nhị phân đăng ký tr
 - Bài học: computerUse bấm nhầm chip gợi ý ở chat chính của muse08; phải dặn chỉ bấm vào ô soạn tin.
 - Sao lưu VPS 3 ngày/lần lúc 03:29 ngày 16/12 bị bỏ qua vì bản sao lưu VPS mới nhất là 11/12 03:01, quá cũ; cần xem lại.
 - Mục 3 ở trên ("CHƯA gửi") đã cũ: J0105–J0114 đã gửi và đã gộp. Mục 4 ở trên: muse06–09 đã thu.
+
+## 6. Cập nhật sáng 16/12/2026 (~04:45 UTC+7) — trạng thái mới nhất
+
+### 6.1 Muse — 9 tài khoản đang hoạt động
+- **muse01–05:** đã nhận J0115–J0124 và **đã nộp đủ 10 job** lên repo thebrainago/muse, `runs/<alias>/<job>/` (origin/main `8b67d83`, 04:18). Đã gộp vào huyen-hoc, xem 6.3.
+- **muse06–09:** đang làm J0125–J0131 (muse-inbox commit `c8e5000`), kết quả nằm trong /work/out của từng tài khoản, chưa thu:
+
+| Tài khoản | Job |
+|---|---|
+| muse06 | J0125 chấm lại J0097; J0126 Bonatti 146 Considerations |
+| muse07 | J0127 chấm lại J0098; J0128 chấm lại J0099 |
+| muse08 | J0129 viết lại Stage B của J0091/J0092; J0131 đối chứng J0094 |
+| muse09 | J0130 đối chứng hoán vị J0093 |
+
+- **Cách gom muse06–09:** nhắn mỗi tài khoản nén `/work/out/<các job>` thành `/work/out/<alias>_bundle2.zip`, rồi tải về đúng một file (không tải từng tệp). Trước khi tải chạy `touch /workspace/muse_collect/.stamp`; sau khi tải chạy `/workspace/muse_collect/gather.sh <alias> BUNDLE2` (chuyển tệp mới trong thư mục Downloads vào `/workspace/muse_collect/<alias>/BUNDLE2/`). Sau đó giải nén, kiểm tra, gộp vào huyen-hoc như J0087–J0099.
+- **Số job trống kế tiếp: J0132.**
+- muse07 còn câu hỏi về J0070 chưa trả lời (cố ý để vậy). Còn thiếu: J0078A, J0071, các tệp J0064–J0067.
+- VPN: box đi qua VPN Gate, máy chủ Nhật (JP); lúc 04:45 kiểm tra nước thoát = JP. Chỉ mở Muse bằng `/workspace/vpn/browser_vpn.sh <url> <profile>`; không bao giờ từ IP Việt Nam.
+
+### 6.2 Kết quả kiểm định chính
+- **Module 2** chạy lại ngoài mẫu (huyen-hoc `a8a4a0c`): không quy tắc năm can chi / cục Kỳ Môn nào vượt nền sau hiệu chỉnh BH/Holm. Bính Ngọ bị loại (ngoài mẫu 1500–1699: năm nặng 0/3, nền 27,5%). Chỉ còn nghi ngờ: Kỳ Môn âm 1 (20/45 so nền 26,3%, p 0,010, q 0,135).
+- **Ca thật dưới nền:** J0106 Kỳ Môn 51,1% so 63,6%; J0107 Manh Phái 53,9% so 72,3%; J0109 Vedic 49,2% so 71,7%.
+- **J0117 (tiền cứu ứng kỳ J0084, 27 người ít nổi tiếng):** gộp 20/92 = 21,7% so nền chéo 15,8%, p 0,055 → **không lặp lại** tín hiệu J0084 (25/30, p 0,001). Riêng U2 biến cố bất lợi 9/27 = 33,3% so 10,5%, p 0,003 (hậu kiểm, cần phép thử mới).
+- **Cổng:** G1 chưa đạt · G2 đạt · G3 chưa chốt · G4 đạt. **Chưa bắt đầu luận lại lá số của Anh.**
+
+### 6.3 Các lượt gộp đêm 16/12 vào huyen-hoc (riêng tư)
+`259a490` (17 job đêm) · `d0d8fe2` (module 2 lần đầu) · `e33210a` (J0105–J0114) · `5025c7a` (J0087–J0099) · `a8a4a0c` (module 2 chạy lại) · `0285155` (J0115–J0124, lượt 04:40).
+Lượt `0285155`: 154 tệp, 154/154 khớp repo muse, 144/144 khớp sha256 MANIFEST, không PDF, so 12 từ 0%.
+- J0115 武備志: phần Độn Giáp không nói cung mệnh; cổ thư nghiêng can năm. Mỏng.
+- J0116 partial: 0/8 phụ đề YouTube (timeout). Mỏng.
+- J0118 đảng thế định lượng (112 người): 0/3 giả thuyết vượt nền (55,4/80,4; 51,8/65,2; 53,6/71,4%).
+- J0119 Kỳ Môn luận mệnh 24 người, can năm theo Lập Xuân: A 54,2%, B 61,7%, nền 80,0%.
+- J0120 bốn chi tiết can năm: mỏng (15 giây).
+- J0121 Vedic dasha tiền cứu: 12/89 = 13,5% so 16,7%, p 0,897.
+- J0122 J0112 mở rộng 40 + 40: AUC 0,527 và 0,473.
+- J0123 hôn nhân/lục thân tiền cứu: 14/94 = 14,9% so 15,9%, p 0,656.
+- J0124 đảng thế đại vận: 84/155 = 54,2% so 61,9%, p 0,274.
+- Cờ: J0121, J0123, J0124 dùng người nổi tiếng (không mù thật). Cả 7 bộ có số đều đăng ký trước, có nền và hoán vị; file nhận định đóng băng không đổi sau khi chấm; số tính lại khớp SUMMARY.
+
+### 6.4 Việc tiếp theo cho phiên sau
+1. Thu bundle2 của muse06–09 (J0125–J0131), soát chất lượng, gộp vào huyen-hoc, cập nhật MANIFEST.
+2. Nếu giao việc mới: bắt đầu từ J0132; việc cần khóa chỉ giao muse01–05.
+3. Kiểm tra routine 5h/7h đọc kênh git; cập nhật bàn giao nếu có thay đổi.
+4. Sao lưu VPS cũ (mới nhất 11/12 03:01) cần xem lại.
+
+### 6.5 Việc chờ Anh quyết
+- Nhật ký sự kiện đời Anh dạng niêm phong.
+- Có xóa địa chỉ gmail trong `00_DOC_TRUOC.md` không.
+- Xóa khoảng 3 GB trên VPS; sao lưu VPS cũ (lần cuối 11/12); phương án GB-53.
+- Đồng ý sửa 3, 4, 6 và quyết định trần lot / u13.
+- Nạp tiền cho thêm 5 tài khoản Muse.
+- Giữ hay bỏ ghi chú Vedic lấy từ bản dịch có bản quyền.
+- "Zebra" là gì.
+- Cũ hơn: winmgmt, mật khẩu XM, ảnh chụp Uptrend.

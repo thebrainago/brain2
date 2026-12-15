@@ -163,3 +163,10 @@ Sổ và bí mật (chỉ trên box, không commit):
 - **Cách gom mới cho muse06–09:** nhắn mỗi tài khoản nén `/work/out/<jobs>` thành `<alias>_bundle.zip`, rồi tải về đúng một file. Nhanh hơn nhiều so với tải từng tệp.
 - **Bài học:** computerUse đã bấm nhầm chip gợi ý trong chat chính của muse08. Khi giao việc phải dặn chỉ bấm vào ô soạn tin.
 - **Sao lưu VPS:** lần đẩy sao lưu VPS 3 ngày/lần lúc 03:29 ngày 16/12 bị bỏ qua, vì bản sao lưu VPS mới nhất là 11/12 03:01, quá cũ. Việc này cần xem lại.
+
+## 11. Cập nhật sáng 16/12/2026 (~04:45 UTC+7)
+- 9 tài khoản đang hoạt động. muse01–05 đã nộp đủ J0115–J0124 lên thebrainago/muse (origin/main `8b67d83`); đã gộp vào huyen-hoc commit `0285155`. Kết quả: cả 7 bộ nghiệm lý có số đều không vượt nền; J0117 không lặp lại tín hiệu ứng kỳ J0084.
+- muse06–09 đang làm J0125–J0131 (muse-inbox `c8e5000`). Gom bằng `<alias>_bundle2.zip` như mục 10, rồi `gather.sh <alias> BUNDLE2`.
+- Số job trống kế tiếp: J0132.
+- Lưu ý repo muse trên box: `/tmp/muse_chk` đang ở HEAD tách rời, nên `git pull` không cập nhật. Dùng `git fetch` rồi `git checkout --detach origin/main` (hoặc `git log origin/main`) trước khi xem kết quả mới.
+- VPN thoát ra JP lúc 04:45. Chi tiết: [`TRANG_THAI_2026-12-16.md`](TRANG_THAI_2026-12-16.md) mục 6.
