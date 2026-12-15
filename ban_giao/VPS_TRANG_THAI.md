@@ -2,6 +2,18 @@
 
 **Cập nhật lần cuối: 2026-12-15 00:15 UTC+7** (phiên VPS, kiểm kê chỉ đọc để bàn giao). Nếu ngày này đã cũ hơn 1–2 ngày, kiểm tra lại trên máy trước khi tin. Phiên nào sửa trạng thái thì cập nhật dòng này. Phần ổn định: [`VPS_HE_THONG.md`](VPS_HE_THONG.md). Bảng hệ thống: [`VPS_BANG_HE_THONG.md`](VPS_BANG_HE_THONG.md). Vận hành hằng ngày: [`VPS_VAN_HANH_HANG_NGAY.md`](VPS_VAN_HANH_HANG_NGAY.md). Dựng máy mới: [`VPS_DUNG_LAI_MAY_MOI.md`](VPS_DUNG_LAI_MAY_MOI.md). Chỉ mục: [`VPS_BAN_GIAO.md`](VPS_BAN_GIAO.md).
 
+## 📌 Quan sát tín hiệu Telegram — ghi 15/12/2026 22:46 UTC+7 (theo dõi tiếp, CHƯA áp dụng)
+
+Kết quả backtest J0073 (Muse, chỉ dùng log demo/Telegram đã làm sạch, 01–15/12):
+- Baseline dựng lại: 62 lệnh, WR 46.8%, +70.5 điểm, MaxDD −18.4 (tính theo close_level; đề bài cũ 61 lệnh, 52%, +64.8 là định nghĩa WR khác).
+- Bỏ vàng phiên Mỹ: 43 lệnh, WR 53.5%, +89.4 điểm, MaxDD −12.3. Riêng 19 lệnh XAU phiên Mỹ: WR 31.6%, −18.9 điểm. Chỉ bỏ lệnh ngược bias thì chỉ +3.3 điểm, vậy vấn đề nằm ở cả phiên.
+- Điểm/lệnh: dca 2.19, zone⭐+dca 1.97, zone⭐ 1.70, breakout 0.54, engine_E 0.52. Không bỏ breakout, chỉ ưu tiên lot cho vùng ⭐ và dca.
+- Mẫu mới có 2 tuần, phải quan sát thêm. Chi tiết: repo thebrainago/muse, runs/muse01/J0073/KET_QUA.md.
+
+Kế hoạch Anh chốt 15/12: **sau tuần này (từ khoảng 21/12) cho đánh lệnh Telegram vào demo**, dùng **một số lot riêng làm ký hiệu** để sau này bóc tách lệnh Telegram khỏi các hệ khác. Lot ký hiệu chọn lúc triển khai, phải khác mọi lot của x1, u13 và các hệ khác, và phải ghi vào đây. Chưa sửa gì trên demo.
+
+Demo 15/12 21:05: 3 lệnh US500, tổng 10.02/11.40 lot (6×1.67, lot cũ của u13), thả nổi khoảng −2,393 USD. x1/u13 chưa nhận được lot mới. Vụ trần lot/u13 đang chờ Anh quyết.
+
 ## ⚠️ Tình trạng 14/12/2026 23:30 UTC+7 (kiểm kê chỉ đọc; chưa sửa gì)
 Các mục dưới đây **đè lên** phần cũ phía sau nếu mâu thuẫn.
 1. **Mất dữ liệu futures từ 21:34 (GC) và Fxaurum Rithmic API không còn chạy.** `watch\state.json`: `last_tick` 21:34:25, `stale_since` cùng giờ; `gateway.log` dòng cuối 21:57:43; không có tiến trình API và **cổng 9001 không mở**; `tg_full.jsonl` cuối là tin "FEED · hệ thống đang mù" 21:43; bias "KHÔNG CÓ". Hệ quả: `he_run` không mở lệnh mới (futures quá 150 s). `he_run` và terminal demo vẫn sống (dòng `LAYER` 23:24; u13 US500 đang giữ lệnh lỗ, dòng LAYER cho F ≈ −1.7xx). **Chờ Anh quyết** mở lại API (đăng nhập Rithmic/Fxaurum tay).
