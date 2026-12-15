@@ -149,3 +149,9 @@ Sổ và bí mật (chỉ trên box, không commit):
 - `muse_factory/brief/LAUNCHER.md`, `VAN_HANH_BOX.md` mục B: launcher cũ có token/mật khẩu Scribd, Muse tự đăng nhập Scribd → **bỏ**; nay dùng đề trong `muse-inbox/jobs/` + deploy key.
 - `muse_factory/ANH_LAM.md`: tạo tài khoản GitHub riêng + token → đã thay bằng repo `thebrainago/muse` + deploy key từng tài khoản; mục "Anh tự bấm Connect GitHub" → **không bấm Connect**.
 - `TAI_KHOAN_VA_MAT_KHAU.md`: đường dẫn Muse `/workspace/muse/` là chỗ cũ; sổ và bí mật hiện ở `/home/box/muse_factory/`.
+
+## 9. Cập nhật đêm 16/12/2026 (~01:50 UTC+7)
+- muse01–muse05 đã nộp xong chuỗi J0079–J0086, J0009 và 8 phần Vedic; 17 kết quả đã gộp vào huyen-hoc (commit `259a490`).
+- Đề mới J0105–J0114 cho muse01–muse05 đã soạn trong muse-inbox (commit `3eb93be`) nhưng **chưa gửi**. Tin nhắn: `launchers/NIGHT_J0105_muse0N_MSG.md`.
+- muse06–muse09: kết quả J0087–J0099 và J0100–J0104 chưa thu; thu gộp khoảng 03–05h.
+- Chi tiết: [`TRANG_THAI_2026-12-16.md`](TRANG_THAI_2026-12-16.md).
