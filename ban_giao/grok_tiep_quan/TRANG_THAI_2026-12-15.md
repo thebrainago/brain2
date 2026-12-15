@@ -69,7 +69,7 @@ Repo kết quả `thebrainago/muse`: lần đẩy cuối 18:00 ngày 15/12, sau 
 - Anh chốt 15/12: **sau tuần này (từ khoảng 21/12) cho đánh lệnh Telegram vào demo**, dùng **một số lot riêng làm ký hiệu** để sau bóc tách. Lot ký hiệu chọn lúc triển khai, khác mọi lot đang chạy, rồi ghi vào `VPS_TRANG_THAI.md`. Chưa sửa gì trên demo. Áp dụng "bỏ vàng phiên Mỹ" cần Anh OK.
 
 ## 4. Kho huyền học (huyen-hoc)
-- Repo **local** `/workspace/huyen-hoc`: **KHÔNG BAO GIỜ push** (nội dung sách; repo có remote nhưng không được đẩy).
+- Repo `/workspace/huyen-hoc` (remote thebrainago/huyen-hoc, **riêng tư**): từ 15/12 22:52 Anh cho phép push (`git pull --rebase --autostash` rồi push). Vẫn không đưa PDF hay chữ gốc của sách lên.
 - Gộp 15/12 chiều: 42 job mới chép, xếp theo môn (Manh Phái/Bát Tự 8, Kỳ Môn 10, Vedic 16, Tượng pháp 12; tính cả 4 job có từ trước là 46). Bảng job → thư mục: `tong-hop-lien-mon/MANIFEST.md`.
 - Tổng kết lý thuyết: `bat-tu/LY_THUYET_MANH_PHAI.md`, `ky-mon/LY_THUYET_KY_MON.md`, `vedic/LY_THUYET_VEDIC.md`, `tuong-phap/LY_THUYET_TUONG_PHAP.md`; `chiem-tinh/LY_THUYET_CHIEM_TINH.md` ghi chiêm tinh Tây **chưa có nguồn Muse**.
 - 6 phần Vedic chiều nay (J0037, J0038, J0042, J0043, J0047, J0048) đã chép vào `vedic/boc-tach/muse/` và đưa vào `LY_THUYET_VEDIC.md` nhưng **chưa commit** lúc 23:00.
