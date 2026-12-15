@@ -151,7 +151,9 @@ Nguồn: [\`grok_tiep_quan/MUSE_VAN_HANH.md\`](grok_tiep_quan/MUSE_VAN_HANH.md),
 - Giao theo chuỗi: một tin nhắn chứa cả hàng đợi của tài khoản.
 - Mọi đề phải ghi rõ **đẩy kết quả không cần xác nhận**.
 - Muse hỏi quyền mạng: chọn "Always allow". Cài đặt Muse: Outbound SSH và Other TCP bật.
-- Trong Cài đặt Muse, bật các chế độ tăng tốc/dung lượng nếu có: xem \`<<MUSE_MODES>>\`.
+- Cài đặt Muse (kiểm 15/12/2026, cả 9 tài khoản Free): KHÔNG có chế độ tăng tốc, dung lượng, context hay chọn model nào để bật (không fast mode, extended thinking, model picker). General chỉ có Usage + Appearance; Data controls chỉ có "Help improve our AI models" (để nguyên). Không bấm Upgrade.
+- Chỉ cần đảm bảo Outbound SSH và Other TCP đang BẬT (đã bật sẵn ở cả 9 tài khoản).
+- Nút thắt thật là hạn mức tuần (reset 21–22/12): khi usage 100% job bị chặn hoặc báo Interrupted. Chia job theo % usage còn lại; tài khoản gần 100% thì không giao thêm.
 
 **Chấm điểm**
 - Các tài khoản chấm chéo nhau. Điểm ≥ 80 → đạt mức bóc tách (dùng làm bước bóc tách đầu); 65–79 → bản nháp, Grok rà lại; < 65 → chỉ dùng OCR thô.
