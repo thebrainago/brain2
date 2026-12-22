@@ -1,9 +1,9 @@
 {
-    "ts":  "2026-12-10 03:00:47",
+    "ts":  "2026-12-22 10:58:14",
     "tz":  "UTC+7",
     "source":  "Exness demo __REDACTED_ACCOUNT__",
     "writer":  "he_run",
-    "pid":  5816,
+    "pid":  5996,
     "connected":  true,
     "server":  "Exness-MT5Trial7",
     "quotes":  {
@@ -11,27 +11,27 @@
                                "ok":  true,
                                "symbol":  "XAUUSDm",
                                "src":  "Exness XAUUSDm",
-                               "px":  3784.727,
-                               "bid":  3784.627,
-                               "ask":  3784.827,
+                               "px":  3611.28,
+                               "bid":  3611.18,
+                               "ask":  3611.38,
                                "last":  0.0,
-                               "t":  "2026-12-10 03:00:48",
-                               "minute":  "2026-12-10 03:00",
-                               "age_s":  -0.9,
-                               "broker_tick_time":  1796846448
+                               "t":  "2026-12-22 10:58:15",
+                               "minute":  "2026-12-22 10:58",
+                               "age_s":  -0.3,
+                               "broker_tick_time":  1797911895
                            },
                    "US500":  {
                                  "ok":  true,
                                  "symbol":  "US500m",
                                  "src":  "Exness US500m",
-                                 "px":  7224.65,
-                                 "bid":  7224.45,
-                                 "ask":  7224.85,
+                                 "px":  7364.01,
+                                 "bid":  7363.81,
+                                 "ask":  7364.21,
                                  "last":  0.0,
-                                 "t":  "2026-12-10 03:00:48",
-                                 "minute":  "2026-12-10 03:00",
-                                 "age_s":  -0.9,
-                                 "broker_tick_time":  1796846448
+                                 "t":  "2026-12-22 10:58:08",
+                                 "minute":  "2026-12-22 10:58",
+                                 "age_s":  5.9,
+                                 "broker_tick_time":  1797911888
                              }
                },
     "resolved":  {
@@ -40,24 +40,20 @@
                  },
     "basis":  {
                   "XAU":  {
-                              "ok":  true,
-                              "src":  "Exness XAUUSDm 03:00:48",
-                              "fut":  3808.8,
-                              "fut_t":  "2026-12-10 03:00:47",
+                              "ok":  false,
+                              "src":  "KHÔNG CÓ",
+                              "fut":  3635.6,
+                              "fut_t":  "2026-12-16 23:23:37",
                               "fut_sym":  "GCG7",
-                              "basis":  24.07,
-                              "cfd":  3784.727,
-                              "t":  "2026-12-10 03:00:48"
+                              "reason":  "lech gio futures/CFD"
                           },
                   "US500":  {
-                                "ok":  true,
-                                "src":  "Exness US500m 03:00:48",
-                                "fut":  7221.75,
-                                "fut_t":  "2026-12-10 03:00:48",
-                                "fut_sym":  "ESZ6",
-                                "basis":  -2.9,
-                                "cfd":  7224.65,
-                                "t":  "2026-12-10 03:00:48"
+                                "ok":  false,
+                                "src":  "KHÔNG CÓ",
+                                "fut":  6967.25,
+                                "fut_t":  "2026-12-16 23:23:38",
+                                "fut_sym":  "ESH7",
+                                "reason":  "lech gio futures/CFD"
                             }
               }
 }

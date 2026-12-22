@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Fxaurum Rithmic — WebSocket API Reference</title>
+<style>
+  :root{ --bg:#0e1116; --panel:#161b22; --panel2:#1b222c; --bd:#283041; --txt:#c9d1d9; --sub:#8b949e;
+         --acc:#2f81f7; --grn:#26a69a; --red:#ef5350; --yel:#e3b341; --code:#0b0f14; }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.65 -apple-system,Segoe UI,Roboto,Arial,sans-serif}
+  /* chuyển ngôn ngữ: mặc định hiện VI */
+  body.lang-en .vi{display:none} body.lang-vi .en{display:none}
+  .wrap{display:grid;grid-template-columns:250px 1fr;max-width:1180px;margin:0 auto;gap:0}
+  nav{position:sticky;top:0;align-self:start;height:100vh;overflow:auto;padding:24px 14px;border-right:1px solid var(--bd);background:var(--panel)}
+  nav h1{font-size:15px;color:#fff;margin:0 0 4px}
+  nav .v{color:var(--sub);font-size:12px;margin-bottom:14px}
+  nav a{display:block;color:var(--sub);text-decoration:none;padding:4px 8px;border-radius:6px;font-size:13.5px}
+  nav a:hover{background:var(--panel2);color:var(--txt)}
+  nav .grp{color:#fff;font-size:12px;text-transform:uppercase;letter-spacing:.04em;margin:16px 0 4px 8px}
+  .langsw{display:flex;gap:0;margin-bottom:16px;border:1px solid var(--bd);border-radius:8px;overflow:hidden;width:fit-content}
+  .langsw button{background:transparent;color:var(--sub);border:0;padding:5px 14px;cursor:pointer;font:inherit;font-size:13px}
+  .langsw button.on{background:var(--acc);color:#fff}
+  main{padding:32px 40px;min-width:0}
+  h2{font-size:24px;color:#fff;border-bottom:1px solid var(--bd);padding-bottom:8px;margin-top:40px}
+  h3{font-size:18px;color:#fff;margin-top:28px}
+  h2:first-child{margin-top:0}
+  code{background:var(--panel2);padding:2px 6px;border-radius:5px;font-family:Consolas,Menlo,monospace;font-size:13.5px;color:#e6edf3}
+  pre{background:var(--code);border:1px solid var(--bd);border-radius:10px;padding:14px 16px;overflow:auto;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.5}
+  pre code{background:none;padding:0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:14px}
+  th,td{border:1px solid var(--bd);padding:8px 11px;text-align:left;vertical-align:top}
+  th{background:var(--panel2);color:#fff;font-weight:600}
+  td code{white-space:nowrap}
+  .tag{display:inline-block;padding:1px 8px;border-radius:20px;font-size:12px;font-weight:600}
+  .req{background:rgba(47,129,247,.18);color:#6cb0ff} .strm{background:rgba(38,166,154,.18);color:#3fd9c7}
+  .note{background:var(--panel);border-left:3px solid var(--acc);padding:10px 14px;border-radius:0 8px 8px 0;margin:14px 0;color:var(--sub)}
+  .note.warn{border-left-color:var(--yel)}
+  .b{color:var(--grn);font-weight:600}.s{color:var(--red);font-weight:600}
+  a.h{color:var(--acc);text-decoration:none}
+  hr{border:0;border-top:1px solid var(--bd);margin:30px 0}
+  .run{background:var(--acc);color:#fff;border:0;border-radius:6px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer;margin:0 0 4px}
+  .run::before{content:"▶ "} .run:hover{filter:brightness(1.12)} .run:disabled{opacity:.55;cursor:default}
+  .out{display:none;background:#0b0f14;border:1px solid var(--bd);border-radius:8px;padding:10px 12px;margin:0 0 16px;max-height:220px;overflow:auto;font-family:Consolas,Menlo,monospace;font-size:12.5px;line-height:1.5;color:var(--grn);white-space:pre-wrap;word-break:break-word}
+  .trybar input{background:var(--code);color:var(--txt);border:1px solid var(--bd);border-radius:6px;padding:3px 7px;font:inherit;font-size:13px}
+  @media(max-width:820px){.wrap{grid-template-columns:1fr}nav{position:static;height:auto;border-right:0;border-bottom:1px solid var(--bd)}}
+</style>
+</head>
+<body class="lang-vi">
+<div class="wrap">
+<nav>
+  <h1>Rithmic WS API</h1>
+  <div class="v">Fxaurum gateway · Binance-style</div>
+  <div class="langsw"><button data-l="vi">Tiếng Việt</button><button data-l="en">English</button></div>
+  <a href="#overview"><span class="vi">Tổng quan</span><span class="en">Overview</span></a>
+  <a href="#rawmap"><span class="vi">→ gọi raw nào</span><span class="en">→ which raw</span></a>
+  <a href="#connect"><span class="vi">Kết nối</span><span class="en">Connecting</span></a>
+  <a href="#lifecycle"><span class="vi">Vòng đời / nối lại</span><span class="en">Lifecycle &amp; reconnect</span></a>
+  <a href="#envelope"><span class="vi">Định dạng message</span><span class="en">Message format</span></a>
+  <div class="grp">Requests</div>
+  <a href="#klines">klines</a>
+  <a href="#aggtrades">aggTrades</a>
+  <a href="#bigtrades">bigTrades</a>
+  <a href="#volumeprofile">volumeProfile</a>
+  <a href="#volumeprofilerange">volumeProfileRange</a>
+  <a href="#continuousinfo">continuousInfo</a>
+  <a href="#syncticks">syncTicks</a>
+  <a href="#tickinfo">tickInfo</a>
+  <a href="#syncstatus">syncStatus</a>
+  <a href="#synchistory">syncHistory</a>
+  <a href="#rawticks">rawTicks</a>
+  <a href="#instrumentinfo">instrumentInfo</a>
+  <a href="#searchsymbol">searchSymbol</a>
+  <a href="#instrumentbyunderlying">instrumentByUnderlying</a>
+  <a href="#optionchain">optionChain</a>
+  <a href="#chainsub">chainSub / chainUnsub</a>
+  <a href="#optionrecord">optionRecordSet / Status</a>
+  <a href="#optionhistory">optionHistory</a>
+  <a href="#ping">ping</a>
+  <a href="#subscribe">SUBSCRIBE / UNSUBSCRIBE</a>
+  <a href="#trading"><span class="vi">Diagnostics (connections)</span><span class="en">Diagnostics (connections)</span></a>
+  <div class="grp">Streams</div>
+  <a href="#s-trade">@trade</a>
+  <a href="#s-book">@bookTicker</a>
+  <a href="#s-depth">@depth</a>
+  <a href="#s-depthraw">@depthraw</a>
+  <a href="#s-mbo">@mbo</a>
+  <a href="#s-mbo-raw">@mboraw</a>
+  <a href="#s-kline">@kline</a>
+  <a href="#s-bigtrade">@bigTrade</a>
+  <a href="#s-flow">@sweeps/@stops/@iceberg/@absorption/@liquidity</a>
+  <a href="#s-heartbeat">heartbeat</a>
+  <div class="grp">Reference</div>
+  <a href="#intervals"><span class="vi">Khung thời gian</span><span class="en">Intervals</span></a>
+  <a href="#errors"><span class="vi">Lỗi</span><span class="en">Errors</span></a>
+  <a href="#notes"><span class="vi">Lưu ý</span><span class="en">Notes &amp; gotchas</span></a>
+  <a href="#changelog"><span class="vi">Lịch sử phiên bản</span><span class="en">Changelog</span></a>
+  <div class="grp"><span class="vi">Ví dụ</span><span class="en">Examples</span></div>
+  <a href="#examples"><span class="vi">Ví dụ (9 ngôn ngữ)</span><span class="en">Examples (9 langs)</span></a>
+  <hr>
+  <a href="index.html" class="h"><span class="vi">🏠 Mục lục tài liệu</span><span class="en">🏠 All docs</span></a>
+  <a href="api.md" class="h" target="_blank"><span class="vi">↓ api.md (Markdown cho AI)</span><span class="en">↓ api.md (Markdown for AI)</span></a>
+  <a href="footprint.html" class="h"><span class="vi">→ Hướng dẫn Footprint</span><span class="en">→ Footprint guide</span></a>
+  <a href="bigtrades.html" class="h"><span class="vi">→ Big trades (parity ATAS)</span><span class="en">→ Big trades (ATAS parity)</span></a>
+  <a href="recipes.html" class="h"><span class="vi">→ Cookbook chỉ báo (Recipes)</span><span class="en">→ Indicator cookbook (Recipes)</span></a>
+  <a href="dom.html" class="h"><span class="vi">→ DOM (order book ladder)</span><span class="en">→ DOM (order book ladder)</span></a>
+  <a href="heatmap.html" class="h"><span class="vi">→ Heatmap (Bookmap)</span><span class="en">→ Heatmap (Bookmap)</span></a>
+  <a href="volumeprofile.html" class="h"><span class="vi">→ Volume Profile (VPOC/VA)</span><span class="en">→ Volume Profile (VPOC/VA)</span></a>
+  <a href="continuous.html" class="h"><span class="vi">→ Hợp đồng liên tục (continuous)</span><span class="en">→ Continuous contract</span></a>
+  <a href="options.html" class="h"><span class="vi">→ Options · GEX · 0DTE</span><span class="en">→ Options · GEX · 0DTE</span></a>
+  <a href="storage.html" class="h"><span class="vi">→ Lưu trữ &amp; tối ưu API</span><span class="en">→ Storage &amp; API tuning</span></a>
+  <a href="raw.html" class="h"><span class="vi">→ Raw R|API+ (mọi callback ra socket)</span><span class="en">→ Raw R|API+ (every callback as a socket)</span></a>
+  <a href="examples.html" class="h"><span class="vi">→ Code 9 ngôn ngữ</span><span class="en">→ Code (9 languages)</span></a>
+</nav>
+<main>
+
+<h2 id="overview"><span class="vi">Tổng quan</span><span class="en">Overview</span></h2>
+<p><span class="vi">Đây là <b>WebSocket API kiểu Binance</b> trên một endpoint duy nhất, phát dữ liệu thị trường
+futures (live + lịch sử) từ <b>Rithmic (R|API+)</b>. Client subscribe đúng stream nào thì chỉ nhận stream đó —
+không cần tự lọc.</span>
+<span class="en">This is a <b>Binance-style WebSocket API</b> over a single endpoint that streams live and historical
+futures market data from <b>Rithmic (R|API+)</b>. A client subscribes to exactly the streams it wants and
+receives only those — no client-side filtering needed.</span></p>
+<p><span class="vi">Cùng cổng HTTP đó cũng phục vụ: web app chart tại <code>GET /</code>, tài liệu này tại
+<code>GET /api.html</code>, và hướng dẫn footprint tại <code>GET /footprint.html</code>.</span>
+<span class="en">The same HTTP port also serves the chart web app at <code>GET /</code>, this document at
+<code>GET /api.html</code>, and the footprint guide at <code>GET /footprint.html</code>.</span></p>
+<table>
+<tr><th><span class="vi">Thuộc tính</span><span class="en">Property</span></th><th><span class="vi">Giá trị</span><span class="en">Value</span></th></tr>
+<tr><td>Transport</td><td><span class="vi">WebSocket (RFC 6455), khung text, JSON UTF-8</span><span class="en">WebSocket (RFC 6455), text frames, UTF-8 JSON</span></td></tr>
+<tr><td>Endpoint</td><td><code>ws://127.0.0.1:9001/</code></td></tr>
+<tr><td><span class="vi">Mã hoá</span><span class="en">Encoding</span></td><td><span class="vi">Mỗi message là 1 object JSON</span><span class="en">One JSON object per message</span></td></tr>
+<tr><td>Auth</td><td><span class="vi">Không cần ở socket — gateway đã đăng nhập Rithmic sẵn. Chỉ bind localhost.</span><span class="en">None at the socket — the gateway is already logged into Rithmic. Bind to localhost only.</span></td></tr>
+<tr><td>Symbol</td><td><span class="vi">Không phân biệt hoa/thường; server tự viết HOA (<code>esu6</code>→<code>ESU6</code>)</span><span class="en">Case-insensitive; the server upper-cases symbols (<code>esu6</code>→<code>ESU6</code>)</span></td></tr>
+<tr><td>Timestamp</td><td><span class="vi">Unix <b>mili-giây</b> (UTC) ở mọi nơi</span><span class="en">Unix <b>milliseconds</b> (UTC) everywhere</span></td></tr>
+</table>
+
+<h3 id="rawmap"><span class="vi">Mỗi entrypoint gọi Raw R|API+ nào</span><span class="en">Which Raw R|API+ each entrypoint calls</span></h3>
+<p style="color:var(--sub)"><span class="vi">api.html là lớp <b>TỔNG HỢP</b> (Binance-style) đứng <b>trên</b> <a class="h" href="raw.html">Raw R|API+</a>. Mỗi entrypoint gọi / dựng trên raw API sau (tên raw = method REngine):</span>
+<span class="en">api.html is the <b>composite</b> (Binance-style) layer over <a class="h" href="raw.html">Raw R|API+</a>. Each entrypoint calls / builds on the raw API below (raw name = REngine method):</span></p>
+<table>
+<tr><th>api.html</th><th>→ Raw R|API+ (<a class="h" href="raw.html">raw.html</a>)</th><th><span class="vi">Loại</span><span class="en">Kind</span></th></tr>
+<tr><td><code>searchSymbol</code></td><td><code>searchInstrument</code> <span style="color:var(--sub)">(gom nhiều sàn + cache)</span></td><td>curate</td></tr>
+<tr><td><code>optionChain</code></td><td><code>getOptionList</code></td><td>alias</td></tr>
+<tr><td><code>instrumentByUnderlying</code></td><td><code>getInstrumentByUnderlying</code></td><td>alias</td></tr>
+<tr><td><code>volumeProfile</code></td><td><code>getVolumeAtPrice</code></td><td>alias</td></tr>
+<tr><td><code>instrumentInfo</code></td><td><code>getRefData</code> + <code>getPriceIncrInfo</code> <span style="color:var(--sub)">(GỘP 2)</span></td><td>merge</td></tr>
+<tr><td><code>@trade</code></td><td><code>subscribe</code> → <code>OnTradePrint</code> <span style="color:var(--sub)">(+ ghi TickStore)</span></td><td>stream</td></tr>
+<tr><td><code>@bookTicker</code></td><td><code>subscribe</code> → <code>OnBestBidQuote</code>/<code>OnBestAskQuote</code> + <code>OnTradeVolume</code> + <code>OnOpenInterest</code></td><td>stream</td></tr>
+<tr><td><code>@depth</code></td><td><code>subscribe</code> → <code>OnLimitOrderBook</code> + <code>OnBidQuote</code>/<code>OnAskQuote</code></td><td>stream</td></tr>
+<tr><td><code>@depthraw</code></td><td><code>OnBidQuote</code>/<code>OnAskQuote</code> → từng <code>Update/Delete</code>; <code>OnLimitOrderBook</code> chỉ seed/recovery</td><td>stream</td></tr>
+<tr><td><code>@mbo</code> / <code>@mboraw</code></td><td><code>subscribeDbo</code> → <code>OnDbo</code></td><td>stream</td></tr>
+<tr><td><code>@kline</code></td><td><code>subscribeBar</code> → <code>OnBar</code> <span style="color:var(--sub)">(+ <code>replayBars</code> + BarStore)</span></td><td>stream</td></tr>
+<tr><td><code>@bigTrade</code> / <code>@bigTrade&lt;N&gt;</code></td><td><span style="color:var(--sub)">gom <code>OnTradePrint</code> theo matching-event (như RPC <code>bigTrades</code>)</span></td><td>stream</td></tr>
+<tr><td><code>@sweeps</code> / <code>@stops</code> / <code>@iceberg</code> / <code>@absorption</code> / <code>@liquidity</code></td><td><span style="color:var(--sub)">record orderflow gateway tính sẵn (cả 5 tracker), đẩy live (như RPC <code>flowRecs</code>)</span></td><td>stream</td></tr>
+<tr><td><code>heartbeat</code></td><td><span style="color:var(--sub)">nhịp tim gateway, tự đẩy ~15s (không cần subscribe)</span></td><td>stream</td></tr>
+<tr><td><code>chainSub</code> / <code>chainUnsub</code></td><td><code>subscribeByUnderlying</code> / <code>unsubscribeByUnderlying</code></td><td>stream</td></tr>
+<tr><td><code>optionRecordSet</code> / <code>optionRecordStatus</code></td><td><span style="color:var(--sub)">persistent OptionsDb recorder; shares <code>subscribeByUnderlying</code></span></td><td>gateway</td></tr>
+<tr><td><code>optionHistory</code></td><td><span style="color:var(--sub)">OptionsDb (RefData + recorded option events)</span></td><td>local</td></tr>
+<tr><td><code>klines</code></td><td>BarStore <span style="color:var(--sub)">(← <code>replayBars</code> phân trang)</span></td><td>local</td></tr>
+<tr><td><code>aggTrades</code></td><td>TickStore <span style="color:var(--sub)">(← <code>replayTrades</code>)</span></td><td>local</td></tr>
+<tr><td><code>bigTrades</code></td><td>TickStore <span style="color:var(--sub)">(gom server-side theo tu)</span></td><td>local</td></tr>
+<tr><td><code>volumeProfileRange</code></td><td>TickStore <span style="color:var(--sub)">(gộp nhiều phiên)</span></td><td>local</td></tr>
+<tr><td><code>continuousInfo</code></td><td>ContinuousResolver <span style="color:var(--sub)">(+ <code>searchInstrument</code> + BarStore)</span></td><td>local</td></tr>
+<tr><td><code>syncTicks</code></td><td><code>replayBars(Tick,1)</code> / <code>replayTrades</code> → TickStore <span style="color:var(--sub)">(archiver)</span></td><td>local</td></tr>
+<tr><td><code>syncHistory</code></td><td><code>replayBars</code> → BarStore <span style="color:var(--sub)">(archiver)</span></td><td>local</td></tr>
+<tr><td><code>tickInfo</code> · <code>syncStatus</code></td><td><span style="color:var(--sub)">metadata kho local (không gọi raw)</span></td><td>local</td></tr>
+<tr><td><code>rawTicks</code></td><td><code>replayTrades</code> / <code>replayBars(Tick,1)</code> <span style="color:var(--sub)">(debug, bỏ qua kho)</span></td><td>debug</td></tr>
+<tr><td><code>ping</code></td><td><span style="color:var(--sub)">— (WS keepalive, không gọi REngine)</span></td><td>gateway</td></tr>
+<tr><td><code>SUBSCRIBE</code> / <code>UNSUBSCRIBE</code></td><td><code>subscribe</code> / <code>subscribeBar</code> / <code>subscribeDbo</code> / <code>subscribeByUnderlying</code> <span style="color:var(--sub)">(theo loại stream)</span></td><td>—</td></tr>
+<tr><td><code>connections</code></td><td><span style="color:var(--sub)">— (gateway: plant nào đang login; KHÔNG có method REngine)</span></td><td>gateway</td></tr>
+<tr><td><b>Account · PnL · RMS · Strategy · route</b></td><td><span style="color:var(--sub)">= raw PULLS y nguyên (<code>replayPnl</code>/<code>getProductRmsInfo</code>/<code>listTradeRoutes</code>/<code>listOrderHistoryDates</code>/…) → <a class="h" href="raw.html#call">raw.html</a>, KHÔNG lặp ở api.html</span></td><td>passthrough</td></tr>
+</table>
+<div class="note"><span class="vi"><b>3 loại:</b> <b>alias/merge</b> = pull đọc-1-lần gọi thẳng raw (đổi tên Binance↔REngine, chạy chung handler qua alias) · <b>stream</b> = curated bật bằng <code>subscribe*</code> raw rồi biến đổi · <b>local</b> = gateway-only, dựng từ kho TickStore/BarStore (kho được nạp bởi <code>replayBars</code>/<code>replayTrades</code> raw), <b>không</b> có raw 1-1 — xem API.md.</span>
+<span class="en"><b>3 kinds:</b> <b>alias/merge</b> = read-once pulls calling raw directly (Binance↔REngine names, same handler via alias) · <b>stream</b> = curated, turned on by raw <code>subscribe*</code> then transformed · <b>local</b> = gateway-only, built on TickStore/BarStore (filled by raw <code>replayBars</code>/<code>replayTrades</code>), no raw 1-1 — see API.md.</span></div>
+
+<h2 id="connect"><span class="vi">Kết nối</span><span class="en">Connecting</span></h2>
+<p><span class="vi">Mở WebSocket tới endpoint. Không có bước handshake/login — nối xong là gửi request và subscribe được ngay.</span>
+<span class="en">Open a WebSocket to the endpoint. There is no handshake/login step — once connected you may send requests and subscribe immediately.</span></p>
+<pre><code>ws = new WebSocket("ws://127.0.0.1:9001/");</code></pre>
+
+<h2 id="lifecycle"><span class="vi">Vòng đời kết nối &amp; tự nối lại</span><span class="en">Connection lifecycle &amp; reconnect</span></h2>
+<p><span class="vi">Có <b>2 kết nối độc lập</b> cần phân biệt:</span><span class="en">There are <b>two independent connections</b> to keep in mind:</span></p>
+<p><span class="vi"><b>1. WebSocket của bạn (client → gateway).</b> Không auth. Subscription gắn với socket của bạn — socket đóng là mất. Nên nếu <i>socket của bạn</i> rớt, hãy nối lại <b>và SUBSCRIBE lại</b> (vòng retry ~2s là đủ).</span>
+<span class="en"><b>1. Your WebSocket (client → gateway).</b> No auth. Server-side subscriptions are tied to your socket — if it closes they are dropped. So if <i>your</i> socket drops, reconnect <b>and re-SUBSCRIBE</b> (a ~2 s retry loop is fine).</span></p>
+<p><span class="vi"><b>2. Đường upstream của gateway tới Rithmic.</b> Gateway giữ <b>một</b> phiên R|API+ phục vụ mọi client. Nếu đường này rớt (chập mạng → Rithmic <code>ConnectionBroken</code>), gateway sẽ:</span>
+<span class="en"><b>2. The gateway's upstream link to Rithmic.</b> The gateway keeps <b>one</b> logged-in R|API+ session feeding all clients. If that link drops (network blip → Rithmic <code>ConnectionBroken</code>), the gateway:</span></p>
+<ul>
+<li><span class="vi"><b>tự nối lại</b> — thử khoảng <b>mỗi 30s tới khi được</b> (khớp nhịp "dưới 1 phút" của Rithmic; không giới hạn số lần), và</span>
+<span class="en"><b>auto-reconnects</b> — retries about <b>every 30 s until it succeeds</b> (matching Rithmic's sub-minute cadence; no attempt cap), and</span></li>
+<li><span class="vi">khi thành công, <b>tự phát lại MỌI subscription</b> đang có — bạn <b>không</b> cần SUBSCRIBE lại.</span>
+<span class="en">on success, <b>auto-restores every active subscription</b> — you do <b>not</b> re-SUBSCRIBE.</span></li>
+</ul>
+<p><span class="vi">Trong lúc upstream gián đoạn, stream chỉ <b>tạm dừng</b> rồi tự chạy lại khi nối được — không có frame lỗi cho cú chập tạm thời. Request (<code>klines</code>, <code>aggTrades</code>…) gửi đúng lúc gián đoạn có thể timeout; cứ gửi lại. Gateway chỉ ngừng thử khi Rithmic <b>từ chối</b> đăng nhập lại (TK hết hạn/khoá) hoặc người vận hành đăng xuất.</span>
+<span class="en">While the upstream is down, stream events simply <b>pause</b> and resume automatically once it reconnects — no error frame is sent for a transient blip. Requests sent during the outage may time out; just retry. The gateway stops trying only if Rithmic <b>rejects</b> the re-login (expired/disabled account) or the operator logs out.</span></p>
+<p class="note"><span class="vi"><b>Tóm lại cho client:</b> giữ socket mở, đừng huỷ chỉ vì stream im — gateway đang tự chữa upstream và sẽ phát lại subscription. Bạn chỉ cần tự lo nối lại cho <i>socket của mình</i>.</span>
+<span class="en"><b>Takeaway:</b> keep your socket open; don't tear down just because events went quiet — the gateway is healing the upstream and will replay your subscriptions. Only handle reconnection for <i>your own</i> socket.</span></p>
+
+<h2 id="envelope"><span class="vi">Định dạng message</span><span class="en">Message format</span></h2>
+<p><span class="vi">Mỗi message bạn <b>gửi</b> là object JSON có <code>method</code>. Gắn <code>id</code> (số hoặc chuỗi) để khớp với response.</span>
+<span class="en">Every message you <b>send</b> is a JSON object with a <code>method</code>. Attach a unique <code>id</code> (number or string) to correlate the response.</span></p>
+<pre><code>{ "method": "&lt;name&gt;", "params": { ... } | [ ... ], "id": 7 }</code></pre>
+<p><span class="vi">Có 2 loại message <b>đến từ</b> server:</span><span class="en">Two kinds of messages arrive <b>from</b> the server:</span></p>
+<table>
+<tr><th><span class="vi">Loại</span><span class="en">Kind</span></th><th><span class="vi">Hình dạng</span><span class="en">Shape</span></th><th><span class="vi">Khi nào</span><span class="en">When</span></th></tr>
+<tr><td><b>Response</b></td><td><code>{ "id":7, "status":200, "result":... }</code></td><td><span class="vi">Trả lời request cùng <code>id</code></span><span class="en">Reply to a request with that <code>id</code></span></td></tr>
+<tr><td><b><span class="vi">Stream event</span><span class="en">Stream event</span></b></td><td><code>{ "stream":"cme.esu6@trade", "data":{...} }</code></td><td><span class="vi">Đẩy liên tục sau khi SUBSCRIBE</span><span class="en">Pushed continuously after you SUBSCRIBE</span></td></tr>
+</table>
+<div class="note"><span class="vi">Phân loại: kiểm tra <code>msg.stream</code> trước (là push event); nếu không thì khớp <code>msg.id</code> với request đang chờ. Lỗi có <code>error</code> và/hoặc <code>status</code> ≥ 400.</span>
+<span class="en">Route by checking for <code>msg.stream</code> first (push event); otherwise match <code>msg.id</code> to a pending request. Errors carry <code>error</code> and/or a <code>status</code> ≥ 400.</span></div>
+
+<h2 id="klines">Requests</h2>
+<div class="note trybar"><span class="vi">Các nút <b>▶ Execute</b> dưới đây nối thẳng gateway và chạy <b>thật</b> (xem kết quả/stream trả về). Đổi mã ở đây:</span>
+<span class="en">The <b>▶ Execute</b> buttons below hit the gateway and run for <b>real</b> (see the actual response/stream). Change the instrument here:</span>
+&nbsp; Symbol <input id="trySym" value="ESU6" style="width:80px"> &nbsp; <span class="vi">Sàn</span><span class="en">Exch</span> <input id="tryExch" value="CME" style="width:60px"></div>
+<h3 id="klines-h"><span class="tag req">request</span> klines — <span class="vi">nến lịch sử</span><span class="en">historical candles</span></h3>
+<p><span class="vi">Trả về nến OHLCV theo cây canonical <b>TickStore → 1s/M1/D → khung ghép</b>: M5…H4 gộp M1, W/M gộp Daily theo trade-date CME. Bar native Rithmic chỉ là đối ứng/dự phòng cho vùng chưa đủ tick và không được đè phiên đã tick-derived. Monthly dùng <code>1mo</code> (<code>1M</code> được nhận ở RPC rồi chuẩn hoá; tên stream nên luôn dùng <code>1mo</code> để không nhầm một phút).</span>
+<span class="en">Returns OHLCV through the canonical <b>TickStore → 1s/M1/D → derived frames</b> hierarchy: M5…H4 aggregate M1, while W/M aggregate CME trade-date Daily. Native Rithmic bars are counterpart/fallback for ranges without complete ticks and cannot overwrite a tick-derived session. Monthly is <code>1mo</code> (<code>1M</code> is normalized on RPC; always use <code>1mo</code> in stream names to avoid confusion with one minute).</span></p>
+<pre><code>{ "method": "klines",
+  "params": { "exchange":"CME", "symbol":"ESU6", "interval":"1m",
+              "startTime": 1718000000000, "endTime": 1718003600000, "limit": 500 },
+  "id": 1 }</code></pre>
+<table>
+<tr><th>Param</th><th><span class="vi">Kiểu</span><span class="en">Type</span></th><th><span class="vi">Ghi chú</span><span class="en">Notes</span></th></tr>
+<tr><td><code>exchange</code></td><td>string</td><td><span class="vi">vd <code>CME</code>. Mặc định <code>CME</code>.</span><span class="en">e.g. <code>CME</code>. Default <code>CME</code>.</span></td></tr>
+<tr><td><code>symbol</code></td><td>string</td><td><span class="vi">Hợp đồng, vd <code>ESU6</code>. <b>Bắt buộc.</b></span><span class="en">Contract, e.g. <code>ESU6</code>. <b>Required.</b></span></td></tr>
+<tr><td><code>interval</code></td><td>string</td><td><span class="vi">Xem <a class="h" href="#intervals">Khung thời gian</a>. Mặc định <code>1m</code>.</span><span class="en">See <a class="h" href="#intervals">Intervals</a>. Default <code>1m</code>.</span></td></tr>
+<tr><td><code>startTime</code>/<code>endTime</code></td><td>int (ms)</td><td><span class="vi">Cửa sổ. Mặc định end=now, start=end−1h.</span><span class="en">Window. Default end = now, start = end − 1h.</span></td></tr>
+<tr><td><code>limit</code></td><td>int</td><td><span class="vi">Giữ tối đa N nến gần nhất. Mặc định 500.</span><span class="en">Keep at most the last N candles. Default 500.</span></td></tr>
+</table>
+<p><span class="vi">Response — mảng <code>[openMs, open, high, low, close, volume, closeMs]</code>:</span>
+<span class="en">Response — array of <code>[openMs, open, high, low, close, volume, closeMs]</code>:</span></p>
+<pre><code>{ "id":1, "status":200, "result":[
+  [1718000000000, 5500.25, 5501.00, 5499.75, 5500.50, 182, 1718000060000],
+  [1718000060000, 5500.50, 5502.25, 5500.25, 5501.75, 240, 1718000120000]
+]}</code></pre>
+<button class="run" data-method="klines">Execute</button><pre class="out"></pre>
+<div class="note warn"><span class="vi">Lần đầu cho mỗi instrument+interval sẽ "warm" bar-handle, mất ~2.5&nbsp;s. Kết quả rỗng nghĩa là không có nến trong cửa sổ (vd thị trường đóng cửa) — hãy nới cửa sổ rộng hơn.</span>
+<span class="en">The first request for a given instrument+interval warms a bar handle and may take ~2.5&nbsp;s. An empty result means there were no bars in the window (e.g. market closed) — widen the window.</span></div>
+<div class="note"><span class="vi">Online chỉ cần mở <b>một chart bất kỳ</b> của mã (vd M5): gateway ghi một lần luồng trade thô vào TickStore. Sau đó cache-only/offline vẫn dựng được <code>1s</code>, mọi khung phút/giờ, <code>1d</code>, <code>1w</code>, <code>1mo</code>; không cần từng mở riêng mỗi khung trước đó.</span>
+<span class="en">Open <b>any one chart</b> for a symbol online (for example M5): the gateway records one raw trade stream into TickStore. Cache-only/offline can later rebuild <code>1s</code>, every minute/hour frame, <code>1d</code>, <code>1w</code>, and <code>1mo</code>; each timeframe need not have been opened beforehand.</span></div>
+
+<h3 id="aggtrades"><span class="tag req">request</span> aggTrades — <span class="vi">trade lịch sử</span><span class="en">historical trades</span></h3>
+<p><span class="vi">Trả về từng lệnh khớp lịch sử <b>kèm bên chủ động (aggressor)</b>. Đây là dữ liệu bạn replay để dựng <a class="h" href="footprint.html">footprint</a> cho nến quá khứ. Ưu tiên lấy từ Rithmic replay; phiên Rithmic không replay được (chợ đóng / phiên cũ) thì rơi xuống <b>kho tick cục bộ</b> của gateway (trade ghi xuống đĩa lúc live) — nên footprint/big-trade còn lại qua các lần khởi động. Rỗng chỉ khi cả hai đều không có.</span>
+<span class="en">Returns individual historical trade prints <b>with aggressor side</b>. This is the data you replay to build a <a class="h" href="footprint.html">footprint</a> for past candles. Served from Rithmic replay when available; for sessions Rithmic can no longer replay (market closed / older) it falls back to the gateway's <b>local tick store</b> (trades recorded live to disk), so footprint/big-trade history survives restarts. Empty only if neither has data.</span></p>
+<pre><code>{ "method":"aggTrades",
+  "params":{ "exchange":"CME", "symbol":"ESU6",
+             "startTime":1718000000000, "endTime":1718003600000, "limit":0 },
+  "id": 2 }</code></pre>
+<p><span class="vi">Response — mảng <code>[timeMs, price, qty, side, ordId, tu]</code>; side là <span class="b">"B"</span> (mua chủ động / quét ask) hoặc <span class="s">"S"</span> (bán chủ động / quét bid), hoặc <code>""</code> nếu không rõ. <code>tu</code> = mốc khớp <b>micro giây</b> của sàn — các print cùng matching event chia sẻ; cộng các print liên tiếp cùng <code>tu</code> = một cumulative trade (sweep), đúng khoá ATAS gom (<code>CumulativeTrade.Time</code>; xem recipes §1). <code>ordId</code> (<code>AggressorExchOrdId</code>) — Rithmic CÓ cấp nhưng gom theo nó gộp dồn lệnh khớp rải nhiều event; chỉ là dự phòng khi thiếu <code>tu</code>.</span>
+<span class="en">Response — array of <code>[timeMs, price, qty, side, ordId, tu]</code> where side is <span class="b">"B"</span> (buy aggressor / lifted ask) or <span class="s">"S"</span> (sell aggressor / hit bid), or <code>""</code> if unknown. <code>tu</code> = exchange match time in <b>microseconds</b> — prints of one matching event share it; sum consecutive prints sharing <code>tu</code> = one cumulative trade (sweep), the key ATAS groups on (its <code>CumulativeTrade.Time</code>; recipes §1). <code>ordId</code> (<code>AggressorExchOrdId</code>) — Rithmic supplies it but grouping by it over-merges an order filling across several events; fallback only when <code>tu</code> is missing.</span></p>
+<pre><code>{ "id":2, "status":200, "result":[
+  [1718000001120, 5500.25, 2, "B", "6417163530506", 1718000001120300],
+  [1718000001450, 5500.00, 1, "S", "6417163530632", 1718000001450900],
+  [1718000001450, 5500.00, 4, "S", "6417163530632", 1718000001450900]
+]}</code></pre>
+<button class="run" data-method="aggTrades">Execute</button><pre class="out"></pre>
+
+<h3 id="bigtrades"><span class="tag req">request</span> bigTrades — <span class="vi">big trade gom sẵn (server-side)</span><span class="en">cumulative big trades (server-side)</span></h3>
+<p><span class="vi">Gateway lấy tick thô trong khoảng (replay → kho local), <b>gom theo matching event</b> (<code>tu</code> → <code>o</code> → cửa sổ 50ms — luật ATAS), lọc <code>min</code>, và <b>chỉ trả về các bóng</b> — client vẽ big trade cả phiên mà không phải tải hàng triệu tick. Xem <a class="h" href="bigtrades.html">Big trades</a>.<br><b><code>merge</code></b> (ms, tùy chọn, mặc định <code>0</code>): <code>0</code> = gom chính xác theo matching-event; <code>&gt;0</code> = <b>gom kiểu ATAS cumulative</b> — gộp MỌI lệnh cùng chiều trong cửa sổ <code>merge</code> ms (bất kể <code>tu</code>/<code>o</code>) → bóng to/ít hơn, giống ATAS hơn (bỏ qua cache phiên, tính tươi).</span>
+<span class="en">The gateway pulls raw trades for the range (replay → local store), <b>groups by matching event</b> (<code>tu</code> → <code>o</code> → 50 ms window — the ATAS rule), filters by <code>min</code>, and returns <b>only the bubbles</b> — a client draws a whole session's big trades without pulling millions of ticks. See <a class="h" href="bigtrades.html">Big trades</a>.<br><b><code>merge</code></b> (ms, optional, default <code>0</code>): <code>0</code> = precise matching-event grouping; <code>&gt;0</code> = <b>ATAS-style cumulative window</b> — merge ALL same-side prints within <code>merge</code> ms regardless of <code>tu</code>/<code>o</code> → fewer, larger bubbles (bypasses the per-session cache, computed fresh).</span></p>
+<pre><code>{ "method":"bigTrades", "id":8,
+  "params":{ "exchange":"CME", "symbol":"ESU6", "startTime":1718000000000, "endTime":1718003600000, "min":50, "merge":0 } }
+→ { "id":8, "status":200, "result":[
+  [1718000001120, "B", 271, 7612.75, 7613.00, 7612.75, 7613.00, 250, 7612.75, 7613.00, 2, 7613.00, 7613.00],   // [timeMs, side, vol, firstPrice, lastPrice, minPrice, maxPrice, a0Vol, a0Min, a0Max, stopCnt, sMin, sMax] — vol >= min
+  [1718000002360, "S", 84,  7611.50, 7611.50, 7611.25, 7611.50, 78,  7611.50, 7611.50, 1, 7611.25, 7611.25]    // pMin/pMax = biên độ CẢ event; a0* = riêng AGGRESSOR ĐẦU (max order-id); stopCnt/sMin/sMax = số lệnh STOP bị elect + biên độ fill của chúng (dựng Stops history)
+]}</code></pre>
+<button class="run" data-method="bigTrades">Execute</button><pre class="out"></pre>
+
+<h3 id="flowrecs"><span class="tag req">request</span> flowRecs — <span class="vi">record orderflow gateway tự ghi lúc live</span><span class="en">orderflow records the gateway recorded live</span></h3>
+<p><span class="vi">Gateway chạy <b>FlowRecorder</b> (học kiến trúc ATAS IndicatorData, tự làm): gom @trade theo matching event ĐÚNG THỨ TỰ STREAM → sweep/stop-cascade ghi file bền <code>FlowDb\EXCH.SYM\yyyyMMdd.sweeps|.stops</code>. Attribution aggressor CHUẨN (hơn dựng lại từ kho tick vốn đoán max-order-id). <code>cov</code> = các khoảng recorder CÓ CHẠY — client chỉ tin/thay trong đó. Kèm <b>IceRecorder</b>: port engine iceberg client sang C# chạy trên chính stream DBO + trade(po) của gateway → record y hệt chart live, ghi <code>yyyyMMdd.ice.jsonl</code> (dòng CUỐI mỗi <code>oid</code> thắng); chỉ thấy data khi <b>MBO đang subscribe</b> — <code>icecov</code> = các khoảng đó; client merge theo <code>oid</code> giữ bản tươi hơn.</span></p>
+<pre><code>{ "method":"flowRecs", "id":12,
+  "params":{ "exchange":"CME", "symbol":"ESU6", "startTime":1718000000000, "endTime":1718003600000 } }
+→ { "id":12, "status":200, "result":{
+  "sw":[[timeMs,"B|S",vol,minP,maxP,trades,stopsVol,stopsCount], ...],
+  "cs":[[timeMs,"B|S",trigVol,trigP,stopVol,stopCount,minP,maxP], ...],
+  "cov":[[fromMs,toMs], ...],
+  "ice":[{ "oid","side":"B|S","price","multiPrice","firstMs","lastMs","maxVis","filled","hidden",
+           "refreshCnt","detCnt","closed","conf":"absolute|medium","events":[…],"dets":[[ms,vol],…] }, ...],
+  "icecov":[[fromMs,toMs], ...],
+  "ab":[{ "ms","side":"B|S","price","vol","count" }, ...],   "abcov":[[fromMs,toMs], ...],   // AbsorptionRecorder (@trade)
+  "lq":[{ "t0","t1","side":"B|S","price","peak","executed","cancelled","outcome":"executed|pulled","held" }, ...], "lqcov":[[fromMs,toMs], ...] } }   // LiquidityRecorder (MBO)</code></pre>
+<div class="note"><span class="vi">Ngoài <code>sw/cs/ice</code> (Sweeps/Stops/Icebergs), giờ trả thêm <code>ab</code> (<b>Absorption</b>, từ <code>AbsorptionRecorder</code> qua @trade — robust như sweep) và <code>lq</code> (<b>Liquidity</b>, từ <code>LiquidityRecorder</code> qua MBO — phủ khoảng gateway có MBO). Mỗi mảng kèm coverage riêng. Cùng schema với 5 stream <a class="h" href="#s-flow">order-flow</a>.</span>
+<span class="en">Besides <code>sw/cs/ice</code> (Sweeps/Stops/Icebergs), the result now also returns <code>ab</code> (<b>Absorption</b>, from <code>AbsorptionRecorder</code> over @trade — robust like sweeps) and <code>lq</code> (<b>Liquidity</b>, from <code>LiquidityRecorder</code> over MBO — covers spans the gateway ran MBO). Each array has its own coverage. Same schema as the five <a class="h" href="#s-flow">order-flow</a> streams.</span></div>
+
+<h3 id="volumeprofile"><span class="tag req">request</span> volumeProfile — <span class="vi">volume-at-price phiên hiện tại (native)</span><span class="en">current-session volume-at-price (native)</span></h3>
+<p><span class="vi"><code>getVolumeAtPrice</code> của Rithmic cho <b>riêng phiên live</b> — khỏi cần data local. Xem <a class="h" href="volumeprofile.html">Volume Profile</a>.</span>
+<span class="en">Rithmic's <code>getVolumeAtPrice</code> for the <b>live session only</b> — no local history needed. See <a class="h" href="volumeprofile.html">Volume Profile</a>.</span></p>
+<pre><code>{ "method":"volumeProfile", "id":9, "params":{ "exchange":"CME", "symbol":"ESU6" } }
+→ { "id":9, "status":200, "result":{ "rows":[[5012.25,1840], …], "total":…, "vpoc":5012.25, "rp":0 } }   // rows giá tăng dần · vpoc=giá KL lớn nhất · rp 0=ok/7=no-data/-1=timeout</code></pre>
+<button class="run" data-method="volumeProfile">Execute</button><pre class="out"></pre>
+
+<h3 id="volumeprofilerange"><span class="tag req">request</span> volumeProfileRange — <span class="vi">VP nhiều phiên (kho local)</span><span class="en">multi-session VP (local store)</span></h3>
+<p><span class="vi">Dựng volume-at-price <b>N phiên giao dịch</b> từ kho tick (bỏ T7/CN; phiên đóng kho trống tự backfill 1 lần). <code>split:"1"</code> = mỗi phiên 1 profile; bỏ = gộp 1 cục. Xem <a class="h" href="volumeprofile.html">Volume Profile</a>.</span>
+<span class="en">Builds volume-at-price over <b>N trading sessions</b> from the tick store (skips Sat/Sun; an empty closed session is backfilled once). <code>split:"1"</code> = one profile per session; omitted = one merged. See <a class="h" href="volumeprofile.html">Volume Profile</a>.</span></p>
+<pre><code>{ "method":"volumeProfileRange", "id":10,
+  "params":{ "exchange":"CME", "symbol":"ESU6", "days":6, "split":"1" } }   // days = số PHIÊN giao dịch (bỏ cuối tuần) / trading sessions
+→ split:  { "sessions":[{ "start":…, "end":…, "rows":[[p,v],…], "total":…, "vpoc":… }], "total":…, "split":true }
+   merged: { "rows":[[p,v],…], "total":…, "vpoc":…, "sessions":&lt;count&gt; }</code></pre>
+<button class="run" data-method="volumeProfileRange">Execute</button><pre class="out"></pre>
+
+<h3 id="continuousinfo"><span class="tag req">request</span> continuousInfo — <span class="vi">chuỗi hợp đồng liên tục</span><span class="en">continuous-contract chain</span></h3>
+<p><span class="vi">Giải <b>chuỗi liên tục back-adjusted</b> cho 1 mã gốc từ các hợp đồng local. Trả <code>front</code> (hợp đồng subscribe live) + <code>segments</code> (đoạn từng hợp đồng + <code>offset</code> giá). Thêm <code>cont:{root,rule,adjust,rolls?}</code> vào <code>klines</code>/<code>aggTrades</code>/<code>bigTrades</code>/<code>volumeProfileRange</code> để nhận data ĐÃ ghép + back-adjusted. Xem <a class="h" href="continuous.html">Hợp đồng liên tục</a>.</span>
+<span class="en">Resolves the <b>back-adjusted continuous</b> chain for a root from the local contracts. Returns <code>front</code> (the live contract to subscribe) + <code>segments</code> (per-contract spans + price <code>offset</code>). Add <code>cont:{root,rule,adjust,rolls?}</code> to <code>klines</code>/<code>aggTrades</code>/<code>bigTrades</code>/<code>volumeProfileRange</code> to get data already stitched + back-adjusted. See <a class="h" href="continuous.html">Continuous contract</a>.</span></p>
+<pre><code>{ "method":"continuousInfo", "id":11,
+  "params":{ "exchange":"CME", "root":"ES", "rule":"date", "adjust":"1", "rolls":{ "ESM6":"20260619" } } }
+   // rule "date"|"volume" · adjust = back-adjust · rolls (tùy chọn / optional) ép ngày roll yyyymmdd (chỉ rule date / date rule only)
+→ { "id":11, "status":200, "result":{
+  "front":"ESU6",
+  "segments":[ { "sym":"ESM6", "start":0, "end":1781906400000, "offset":-12.5 },
+               { "sym":"ESU6", "start":1781906400000, "end":-1, "offset":0 } ] }}   // end=-1 = front (tới hiện tại) · offset cộng vào giá / added to price</code></pre>
+<button class="run" data-method="continuousInfo">Execute</button><pre class="out"></pre>
+
+<h3 id="syncticks"><span class="tag req">request</span> syncTicks — <span class="vi">tải lịch sử tick vào kho local</span><span class="en">backfill tick history into the local store</span></h3>
+<p><span class="vi">Đưa vào hàng đợi job <b>nền</b> hốt tick các phiên ĐÓNG từ Rithmic (<code>replayBars(Tick,1)</code>, phân trang) vào kho tick local, <b>phiên gần nhất trước</b> — để footprint/big-trade lịch sử dùng offline & sống qua restart. Trả về ngay; theo dõi tiến độ bằng <code>syncStatus</code>. Bỏ qua phiên <b>Thứ Bảy/Chủ Nhật</b> (CME nghỉ, khỏi gọi Rithmic) và dừng lùi <b>~10 ngày trước phiên liquid đầu tiên</b>. <code>priority:1</code> = chen trước hàng nền; <code>expMs</code> = HSD hợp đồng → tự chốt (finalize) sau khi bắt phiên cuối.</span>
+<span class="en">Queues a <b>background</b> job pulling closed-session ticks from Rithmic (<code>replayBars(Tick,1)</code>, paginated) into the local tick store, <b>recent-session-first</b> — so footprint/big-trade history works offline & survives restarts. Returns immediately; poll <code>syncStatus</code> for progress. Skips <b>Sat/Sun</b> sessions (CME closed, no Rithmic call) and stops <b>~10 days before the first liquid session</b>. <code>priority:1</code> jumps the queue; <code>expMs</code> = contract expiry → auto-finalize after the last session is captured.</span></p>
+<pre><code>{ "method":"syncTicks", "id":10,
+  "params":{ "exchange":"CME", "symbol":"ESM6", "startTime":1716000000000, "endTime":1718000000000, "expMs":1718323200000, "priority":1 } }
+→ { "id":10, "status":200, "result":{ "queued":12, "symbol":"ESM6", "kind":"tick" } }   // queued=0,"final":true nếu đã chốt / if finalized</code></pre>
+<p style="color:var(--sub);font-size:13px"><span class="vi">(không có nút Execute — đây là lệnh CÓ tác dụng phụ: sẽ chạy đồng bộ thật.)</span><span class="en">(no Execute button — this is a side-effecting call: it would start a real sync.)</span></p>
+
+<h3 id="tickinfo"><span class="tag req">request</span> tickInfo — <span class="vi">tóm tắt kho tick từng mã</span><span class="en">local-store summary per symbol</span></h3>
+<p><span class="vi">Kho local đang có gì cho mỗi mã — phục vụ popup quản lý "⤓ Lịch sử".</span>
+<span class="en">What the local store holds per symbol — drives the "sync history" popup.</span></p>
+<pre><code>{ "method":"tickInfo", "id":11, "params":{ "exchange":"CME", "symbols":["ESU6","ESM6"] } }
+→ { "id":11, "status":200, "result":[
+  { "symbol":"ESU6", "sessions":9, "ticks":1090000, "finalized":false, "syncing":true, "first":"20260605", "last":"20260618" }
+]}   // sessions=số phiên có data · ticks=tổng tick · finalized=đã chốt · syncing=đang sync · first/last=phiên đầu/cuối (yyyyMMdd)</code></pre>
+<button class="run" data-method="tickInfo">Execute</button><pre class="out"></pre>
+
+<h3 id="syncstatus"><span class="tag req">request</span> syncStatus — <span class="vi">tiến độ đồng bộ nền</span><span class="en">background sync progress</span></h3>
+<p><span class="vi">Tiến độ của 1 worker đồng bộ nền (cả tick lẫn nến). <code>pct</code> tính theo ĐỈNH hàng đợi → tăng dần khi rút.</span>
+<span class="en">Progress of the single background sync worker (ticks &amp; bars). <code>pct</code> is against the peak queue depth so it rises monotonically.</span></p>
+<pre><code>{ "method":"syncStatus", "id":12 }
+→ { "id":12, "status":200, "result":{ "remaining":7, "total":12, "done":5, "pct":41, "running":true, "current":"ESM6 tick 06-12" } }</code></pre>
+<button class="run" data-method="syncStatus">Execute</button><pre class="out"></pre>
+
+<h3 id="synchistory"><span class="tag req">request</span> syncHistory — <span class="vi">tải lịch sử nến vào kho bar</span><span class="en">backfill bar history into the bar store</span></h3>
+<p><span class="vi">Như <code>syncTicks</code> nhưng cho <b>kho nến</b> (klines) — để đổi khung thời gian / mã sau này đọc local. Đưa vào hàng đợi nền chung; theo dõi bằng <code>syncStatus</code>. Khi mở chart, các hợp đồng còn niêm yết cũng được prefetch nền.</span>
+<span class="en">Like <code>syncTicks</code> but for the <b>bar store</b> (klines) — so later timeframe/symbol switches read locally. Queued on the same background worker; track with <code>syncStatus</code>. Listed contracts are also prefetched in the background when a chart opens.</span></p>
+<pre><code>{ "method":"syncHistory", "id":13,
+  "params":{ "exchange":"CME", "symbol":"ESU6", "intervals":["1d","1m"] } }   // intervals tuỳ chọn (mặc định 1d) / optional (default 1d)
+→ { "id":13, "status":200, "result":{ "queued":2, "symbol":"ESU6" } }   // queued = số khung được xếp hàng / intervals queued</code></pre>
+<p style="color:var(--sub);font-size:13px"><span class="vi">(không có nút Execute — lệnh CÓ tác dụng phụ: sẽ chạy đồng bộ thật.)</span><span class="en">(no Execute button — side-effecting: it would start a real sync.)</span></p>
+
+<h3 id="rawticks"><span class="tag req">request</span> rawTicks — <span class="vi">đo độ sâu tick-history Rithmic (debug)</span><span class="en">probe Rithmic tick-history depth (debug)</span></h3>
+<p><span class="vi">Hỏi <b>thẳng Rithmic</b> (bỏ qua kho local) xem tick-history thật sự lùi được tới đâu, trả <b>mẫu đầu/cuối</b> thay vì cả payload. Như <code>mboProbe</code>: có <b>tác dụng phụ</b> (subscribe + replay), dùng để chẩn đoán — không nằm trong luồng client thường.</span>
+<span class="en">Asks <b>Rithmic directly</b> (bypassing the local store) how far back its tick history actually reaches, returning a <b>head/tail sample</b> instead of the full payload. Like <code>mboProbe</code> it has <b>side effects</b> (subscribe + replay) — a debugging tool, not the normal client path.</span></p>
+<pre><code>{ "method":"rawTicks", "id":14,
+  "params":{ "exchange":"CME", "symbol":"ESU6", "startTime":1782000000000, "endTime":1782010000000, "mode":"trades" } }
+   // mode: "trades" (mặc định → replayTrades, chỉ phiên hiện tại) | "bars"/"tick"/"1t" (→ getHistoryBars Tick/1, sâu ~90 ngày)
+→ { "id":14, "status":200, "result":{
+     "mode":"trades", "exchange":"CME", "symbol":"ESU6", "count":53120, "capped":false, "withOrderId":true,
+     "firstTs":1782000001000, "lastTs":1782009998000, "firstIso":"...Z", "lastIso":"...Z",
+     "sampleHead":[ [t,p,q,side,o,tu], ... ], "sampleTail":[ ... ] } }</code></pre>
+<div class="note warn"><span class="vi"><b>rawTicks</b> (debug): <code>count</code> = tổng dòng Rithmic trả (<code>capped:true</code> nếu nhiều hơn mẫu); <code>withOrderId</code> = có id lệnh aggressor (<code>o</code>); <code>firstTs</code>/<code>lastTs</code> = phạm vi thật nhận được. Trả khi có cờ hoàn tất hoặc timeout an toàn 40s. Xem <a class="h" href="storage.html">Storage</a>.</span>
+<span class="en"><b>rawTicks</b> (debug): <code>count</code> = total rows Rithmic returned (<code>capped:true</code> if more than the sample); <code>withOrderId</code> = rows carry the aggressor order id (<code>o</code>); <code>firstTs</code>/<code>lastTs</code> = the range actually returned. Replies on a completion flag or a 40 s safety timeout. See <a class="h" href="storage.html">Storage</a>.</span></div>
+
+<div class="note"><span class="vi"><code>account</code> &amp; <code>exchangeInfo</code> là <b>raw 1-1 thuần</b> (trả y nguyên, không biến đổi) → tài liệu ở Raw R|API+: <a class="h" href="raw.html#call"><code>getAccounts</code></a> · <a class="h" href="raw.html#call"><code>listExchanges</code></a>. Gateway vẫn nhận tên cũ qua alias (webapp không đổi).</span>
+<span class="en"><code>account</code> &amp; <code>exchangeInfo</code> are <b>pure raw 1-1</b> (returned as-is) → documented in Raw R|API+: <a class="h" href="raw.html#call"><code>getAccounts</code></a> · <a class="h" href="raw.html#call"><code>listExchanges</code></a>. The gateway still accepts the old names via alias.</span></div>
+
+<h3 id="instrumentinfo"><span class="tag req">request</span> instrumentInfo</h3>
+<p><span class="vi">Thông tin tham chiếu của một mã: <b>tick size</b>, số lẻ giá, <b>ngày hết hạn</b> hợp đồng, point value… (nguồn chuẩn từ Rithmic — đừng đoán tick từ giá).</span>
+<span class="en">Reference data for an instrument: <b>tick size</b>, price decimals, contract <b>expiration</b>, point value… (authoritative from Rithmic — don't infer tick from prices).</span></p>
+<pre><code>{ "method":"instrumentInfo", "params":{ "exchange":"COMEX", "symbol":"GCG6" }, "id":6 }
+→ { "id":6, "status":200, "result":{
+     "symbol":"GCG6", "exchange":"COMEX",
+     "tickSize":0.1, "priceDecimals":1,
+     "expiration":"202602", "expirationTime":"...",
+     "pointValue":100, "currency":"USD",
+     "description":"Gold", "productCode":"GC", "instrumentType":"Future", "tradingExchange":"COMEX" } }</code></pre>
+<button class="run" data-method="instrumentInfo">Execute</button><pre class="out"></pre>
+<div class="note"><span class="vi">Gom từ <code>getRefData</code> + <code>getPriceIncrInfo</code> của Rithmic; có cache theo mã. Trường có thể thiếu nếu feed không trả (khi đó client tự suy tick từ giá làm fallback).</span>
+<span class="en">Aggregated from Rithmic <code>getRefData</code> + <code>getPriceIncrInfo</code>; cached per instrument. Fields may be missing if the feed doesn't return them (the client then falls back to inferring the tick from prices).</span></div>
+
+<h3 id="searchsymbol"><span class="tag req">request</span> searchSymbol</h3>
+<p><span class="vi">Tìm mã theo từ khoá (để gợi ý/chọn thay vì gõ tay). Trả danh sách instrument khớp.</span>
+<span class="en">Search instruments by keyword (for autocomplete/pick instead of typing). Returns matching instruments.</span></p>
+<pre><code>{ "method":"searchSymbol", "params":{ "query":"ES", "exchange":"CME" }, "id":7 }
+   // exchange tuỳ chọn: rỗng -> tìm tuần tự nhóm sàn chính CME/CBOT/NYMEX/COMEX rồi gộp (Rithmic bắt buộc 1 exchange/call).
+   // field mặc định "Symbol", op mặc định "Contains".
+   // field: Symbol | Description | ProductCode | InstrumentType | Exchange | ExpirationDate | Any
+   // op:    Contains | Equals | StartsWith | EndsWith
+→ { "id":7, "status":200, "result":[
+     { "symbol":"ESU6", "exchange":"CME", "description":"E-mini S&amp;P 500", "expiration":"202609", "productCode":"ES", "instrumentType":"Future" },
+     ... ] }</code></pre>
+<button class="run" data-method="searchSymbol">Execute</button><pre class="out"></pre>
+<div class="note"><span class="vi">Gom từ <code>searchInstrument</code> của Rithmic (mỗi kết quả là RefData đầy đủ). Có <b>kho symbol bền</b> (đĩa): trả ngay từ cache rồi refresh nền 1 lần/phiên — đỡ gọi Rithmic mỗi lần; hợp đồng hết hạn tự bị bỏ (rollover). <code>instrumentInfo</code> cũng đọc/ghi kho này.</span>
+<span class="en">From Rithmic <code>searchInstrument</code> (each result is full RefData). Backed by a <b>persistent symbol cache</b> (disk): served from cache first, refreshed once per run in the background — fewer Rithmic calls; expired contracts auto-dropped (rollover). <code>instrumentInfo</code> shares this store.</span></div>
+
+<h3 id="instrumentbyunderlying"><span class="tag req">request</span> instrumentByUnderlying <span class="vi">— chuỗi quyền chọn (Options popup + GEX/0DTE)</span><span class="en">— options chain (Options popup + GEX/0DTE)</span></h3>
+<p><span class="vi">Chuỗi quyền chọn của một <b>hợp đồng future</b> (future là underlying → strike settle vào nó, nhất quán spot). <b>Hai bước</b>; gateway <b>serialize</b> các call này (Rithmic single-in-flight — gọi chồng sẽ xếp hàng, không làm nhau timeout):</span>
+<span class="en">The options chain of a <b>futures contract</b> (the future is the underlying → strikes settle into it). <b>Two-step</b>; the gateway <b>serializes</b> these (Rithmic single-in-flight — concurrent calls queue instead of timing each other out):</span></p>
+<ol>
+<li><span class="vi"><code>expiration:""</code> → danh sách <b>ngày đáo hạn</b> (<code>CCYYMMDD</code>) của future (daily/weekly/monthly); <code>rows</code> rỗng.</span><span class="en"><code>expiration:""</code> → all option expiry <b>dates</b> (<code>CCYYMMDD</code>); <code>rows</code> empty.</span></li>
+<li><span class="vi"><code>expiration:"&lt;CCYYMMDD&gt;"</code> → các mã option (lưới strike) tại ngày đó.</span><span class="en"><code>expiration:"&lt;CCYYMMDD&gt;"</code> → the option instruments (strike grid) at that date.</span></li>
+</ol>
+<pre><code>{ "method":"instrumentByUnderlying", "params":{ "underlying":"ESU6", "exchange":"CME", "expiration":"" }, "id":8 }
+→ { "id":8, "status":200, "result":{ "expirations":["20260617","20260618", ...], "products":[], "rp":0, "rows":[] } }
+
+{ "method":"instrumentByUnderlying", "params":{ "underlying":"ESU6", "exchange":"CME", "expiration":"20260619" }, "id":9 }
+→ { "id":9, "status":200, "result":{ "expirations":["20260619"], "products":["E3D"], "rp":0,
+     "rows":[ ["ESU6 C7000",7000,"C","20260619","E3D",50,"USD",50,"16:00:00","CME","ESU6 C7000","Option",1,"E-mini S&amp;P call"], ... ] } }</code></pre>
+<button class="run" data-method="instrumentByUnderlying">Execute</button><pre class="out"></pre>
+<table><tr><th>Field</th><th><span class="vi">Ý nghĩa</span><span class="en">Meaning</span></th></tr>
+<tr><td><code>expirations</code></td><td><span class="vi">Ngày đáo hạn option (CCYYMMDD)</span><span class="en">Option expiry dates (CCYYMMDD)</span></td></tr>
+<tr><td><code>rows</code></td><td><code>[symbol, strike, "C"/"P", expiration, productCode, pointValue, currency, sizeMultiplier, expirationTime, tradingExchange, tradingSymbol, instrumentType, minSizeIncrement, description]</code><br><span class="vi">5 field đầu tương thích client cũ; các field sau là RefData giàu cho Options Pro.</span><span class="en">The first five fields remain backward-compatible; the rest are rich RefData for Options Pro.</span></td></tr>
+<tr><td><code>rp</code></td><td><code>0</code>=ok · <code>7</code>=NO_DATA · <code>-1</code><span class="vi">=timeout (không trả trong 12s)</span><span class="en">=timeout (no reply in 12 s)</span></td></tr></table>
+<div class="note warn"><span class="vi"><b>Lọc Event Contracts</b> (<code>productCode</code> khớp <code>/^EC/</code> — vd <code>ECES</code>; EC vàng còn báo <b>strike ×10</b>). OI + bid/ask mỗi strike lấy từ stream <code>@bookTicker</code> (OI ở field <code>oi</code>) — GEX quét lô các strike ±dải, chụp, rồi huỷ. Không ra ngày → fallback <code>optionChain</code> (getOptionList theo tháng). Xem <a class="h" href="options.html">Options · GEX · 0DTE</a>.</span>
+<span class="en"><b>Filter Event Contracts</b> (<code>productCode</code> matching <code>/^EC/</code> — e.g. <code>ECES</code>; gold EC report a <b>10× strike</b>). Per-strike OI + bid/ask come from the <code>@bookTicker</code> stream (OI in <code>oi</code>); GEX batch-subscribes the strikes ±band, snapshots, unsubscribes. Falls back to <code>optionChain</code> (monthly getOptionList) if no dates. See <a class="h" href="options.html">Options · GEX · 0DTE</a>.</span></div>
+
+<h3 id="optionchain"><span class="tag req">request</span> optionChain <span class="vi">— chuỗi quyền chọn theo product + tháng (dự phòng)</span><span class="en">— options chain by product + month (fallback)</span></h3>
+<p><span class="vi">Đường còn lại để lấy chuỗi quyền chọn — Rithmic <code>getOptionList</code>, theo <b>mã product</b> + <b>tháng</b> (<code>YYYYMM</code>) thay vì 1 future cụ thể. <code>instrumentByUnderlying</code> được <b>ưu tiên</b> (spot-consistent, 1 call); <code>optionChain</code> là <b>dự phòng</b> khi <code>instrumentByUnderlying</code> không trả ngày nào. Xếp hàng như các call instrument khác; timeout <b>8s</b> → <code>rp:-1</code>.</span>
+<span class="en">The other route to an options chain — Rithmic <code>getOptionList</code>, keyed by <b>product code</b> + <b>month</b> (<code>YYYYMM</code>) instead of a specific future. <code>instrumentByUnderlying</code> is <b>preferred</b> (spot-consistent, one call); <code>optionChain</code> is the <b>fallback</b> when <code>instrumentByUnderlying</code> returns no dates. Serialized like other instrument calls; <b>8s</b> timeout → <code>rp:-1</code>.</span></p>
+<pre><code>{ "method":"optionChain", "id":10,
+  "params":{ "exchange":"CME", "product":"ES", "expiration":"202609" } }   // product BẮT BUỘC / required · expiration = YYYYMM (mặc định tháng này / default this month)
+→ { "id":10, "status":200, "result":{
+  "expirations":["20260919", ...],   // ngày đáo hạn hợp lệ (CCYYMMDD) / valid expiry dates
+  "products":["EW","E3D", ...], "rp":0,   // rp: 0=ok · 7=NO_DATA · -1=timeout
+  "rows":[ ["ESU6 C7000",7000,"C","20260919","EW"], ["ESU6 P7000",7000,"P","20260919","EW"] ] } }   // [symbol, strike, "C"/"P", expiration, productCode] — như instrumentByUnderlying</code></pre>
+<p class="note"><span class="vi">OI + bid/ask mỗi strike vẫn lấy từ <code>@bookTicker</code> (field <code>oi</code>) — giống <code>instrumentByUnderlying</code>.</span><span class="en">Per-strike OI + bid/ask still come from <code>@bookTicker</code> (the <code>oi</code> field) — same as <code>instrumentByUnderlying</code>.</span></p>
+<button class="run" data-method="optionChain">Execute</button><pre class="out"></pre>
+
+<h3 id="chainsub"><span class="tag req">request</span> chainSub / chainUnsub <span class="vi">— sub cả chuỗi option 1 call</span><span class="en">— bulk-subscribe a whole option chain</span></h3>
+<p><span class="vi">Một call subscribe <b>tất cả option của 1 underlying ở 1 kỳ hạn</b>. Gateway yêu cầu Best, OI, volume phiên, print thường, <code>PrintsCond</code>, open/close, settlement/projected settlement và opening/closing indicator. Dữ liệu từng chân vẫn ra <code>@bookTicker</code>/<code>@trade</code>; gateway đồng thời ghi RefData + event vào <code>OptionsDb</code>. Client vẫn subscribe stream như thường, còn gateway bỏ qua subscribe lẻ cho các mã chuỗi đã phủ. Đếm ref theo <code>exchange|underlying|expiration</code>.</span>
+<span class="en">One call subscribes <b>all options of an underlying for one expiration</b>. The gateway requests Best, OI, session volume, normal prints, <code>PrintsCond</code>, open/close, settlement/projected settlement and opening/closing indicators. Per-leg data still routes through <code>@bookTicker</code>/<code>@trade</code>, while RefData and events are also recorded in <code>OptionsDb</code>. Clients subscribe to streams as usual; the gateway skips redundant per-leg Rithmic subscriptions. Ref-counted by <code>exchange|underlying|expiration</code>.</span></p>
+<pre><code>{ "method":"chainSub", "id":15,
+  "params":{ "exchange":"COMEX", "underlying":"GCQ6", "expiration":"20260828",
+             "symbols":["GCQ6 C4150","GCQ6 P4150", ... ] } }
+→ { "id":15, "status":200, "result":{ "underlying":"GCQ6", "expiration":"20260828", "symbols":42, "bulk":true } }   // bulk=true: ref đầu tiên -> đã gọi Rithmic / first ref triggered the Rithmic subscribe
+
+{ "method":"chainUnsub", "id":16, "params":{ "exchange":"COMEX", "underlying":"GCQ6", "expiration":"20260828" } }</code></pre>
+<div class="note warn"><span class="vi">Đánh đổi: Rithmic stream <b>mọi</b> strike của kỳ hạn về gateway (feed nặng hơn) đổi lấy <b>ít call subscribe hơn hẳn</b> (né storm / "in use"). Xem <a class="h" href="options.html">Options · GEX · 0DTE</a>.</span>
+<span class="en">Trade-off: Rithmic streams <b>every</b> strike of the expiry to the gateway (heavier feed) in exchange for <b>far fewer subscribe calls</b> (dodges the per-strike storm / "in use" throttle). See <a class="h" href="options.html">Options · GEX · 0DTE</a>.</span></div>
+
+<h3 id="optionrecord"><span class="tag req">request</span> optionRecordSet / optionRecordStatus <span class="vi">— recorder OptionsDb bền vững</span><span class="en">— persistent OptionsDb recorder</span></h3>
+<p><span class="vi"><code>optionRecordSet</code> bật/tắt ghi toàn bộ chuỗi option của một future. Danh sách mã được lưu tại gateway nên vẫn tự chạy sau khi app hoặc gateway khởi động lại. Recorder dùng chung <code>subscribeByUnderlying</code> với Options Pro/indicator; không tạo stream thứ hai cho cùng chuỗi. Khi Market Data nối lại, chuỗi đang giữ được sub lại tự động.</span>
+<span class="en"><code>optionRecordSet</code> enables or disables recording every active option expiry of a future. The list is persisted by the gateway, so recording resumes after the app or gateway restarts. The recorder shares <code>subscribeByUnderlying</code> with Options Pro/indicators; it does not create a second stream for the same chain. Held chains are re-subscribed automatically after Market Data reconnects.</span></p>
+<pre><code>{ "method":"optionRecordSet", "id":20,
+  "params":{ "add":["CME.ESU6"], "remove":[] } }
+→ { "id":20, "status":200, "result":{
+  "symbols":[{ "stream":"CME.ESU6", "status":"recording", "active":true,
+    "loading":false, "expirations":24, "legs":4216, "events":15320, "error":"" }] } }
+
+{ "method":"optionRecordStatus", "id":21 }
+→ { "id":21, "status":200, "result":{ "symbols":[ ... ] } }
+
+{ "method":"optionRecordSet", "id":22,
+  "params":{ "add":[], "remove":["CME.ESU6"] } }   // stop</code></pre>
+<div class="note"><span class="vi">Trạng thái có thể là <code>loading</code>, <code>recording</code>, <code>waiting</code> hoặc <code>error</code>. RPC này nằm trong allow-list offline: có thể xem và xoá danh sách record khi Rithmic chưa nối.</span><span class="en">Status can be <code>loading</code>, <code>recording</code>, <code>waiting</code> or <code>error</code>. These RPCs are offline-allowed: the persistent list can be inspected or cleared while Rithmic is disconnected.</span></div>
+
+<h3 id="optionhistory"><span class="tag req">request</span> optionHistory <span class="vi">— lịch sử option local, đọc offline</span><span class="en">— local option history, offline-capable</span></h3>
+<p><span class="vi"><code>OptionsDb</code> tách khỏi TickStore future. <b><code>optionRecordSet</code> là cổng ghi market event duy nhất</b>: mở Options Pro chỉ đọc history đã có và nhận state live, không append event hoặc metadata chain mới. Tắt REC chặn event mới ngay; dữ liệu đã ghi vẫn đọc được. Lần đọc đầu có thể tạo sidecar index <code>*.core.fxop</code> từ history legacy; đó không phải REC. Callback Rithmic của mã đã ghim chỉ enqueue, worker nền mới ghi đĩa. RPC nằm trong allow-list offline.</span>
+<span class="en"><code>OptionsDb</code> is separate from the futures TickStore. <b><code>optionRecordSet</code> is its only market-event write gate</b>: opening Options Pro only reads existing history and receives live state; it does not append new events or chain metadata. Turning REC off blocks new events immediately, while existing data remains readable. A first read may create a <code>*.core.fxop</code> index sidecar from legacy history; that is not active recording. Pinned-future callbacks only enqueue and a background worker performs disk I/O. This RPC is allowed offline.</span></p>
+<div class="note"><span class="vi">Lần đọc đầu tự dựng <code>yyyyMMdd.core.fxop</code> chỉ chứa print/OI/volume/state và watermark file cũ; BBO mới đi <code>yyyyMMdd.bbo.fxop</code>. File <code>yyyyMMdd.fxop</code> legacy không bị xoá và tail luôn được vét trước khi trả lời.</span><span class="en">The first read builds a compact <code>yyyyMMdd.core.fxop</code> sidecar for prints/OI/volume/state plus a legacy watermark; new BBO uses <code>yyyyMMdd.bbo.fxop</code>. Legacy <code>yyyyMMdd.fxop</code> files are never deleted and their tails are caught up before replying.</span></div>
+<pre><code>{ "method":"optionHistory", "id":17, "params":{
+  "exchange":"CME", "underlying":"ESU6", "expirations":["20260814","20260821"],
+  "fromTime":1786406400000, "endTime":1787011200000, "limit":200000 } }
+→ { "id":17, "status":200, "result":{
+  "metadata":[{ "exchange":"CME", "underlying":"ESU6", "expiration":"20260814", "updatedMs":1786497000000,
+    "legs":[{ "symbol":"ESU6 C6500", "strike":6500, "isCall":true, "product":"E3D", "pointValue":50, ... }] }],
+  "events":[[2,1786497000123000,1786497000125,"ESU6 C6500",12345,12345,"",2,""]], "truncated":false } }</code></pre>
+<button class="run" data-method="optionHistory">Execute</button><pre class="out"></pre>
+<table><tr><th>Field</th><th><span class="vi">Ý nghĩa</span><span class="en">Meaning</span></th></tr>
+<tr><td><code>events[]</code></td><td><code>[kind, sourceUs, receivedMs, symbol, value, quantity, side, flags, aux]</code></td></tr>
+<tr><td><code>limit</code></td><td><span class="vi">1…1.000.000; nếu chạm trần thì giữ các event <b>mới nhất</b> trên mọi expiry đã chọn.</span><span class="en">1…1,000,000; when capped, keeps the <b>newest</b> events across all selected expiries.</span></td></tr>
+<tr><td><code>kind</code></td><td><code>1</code> trade · <code>2</code> OI · <code>3</code> volume · <code>4/5</code> open/close · <code>6/7</code> settlement/projected · <code>8/9</code> opening/closing indicator · <code>10/11</code> best bid/ask</td></tr>
+<tr><td><code>flags</code></td><td><span class="vi">bit <code>1</code> = <code>PrintsCond</code>; bit <code>2</code> = state hợp lệ (zero hợp lệ phải xoá số cũ)</span><span class="en">bit <code>1</code> = <code>PrintsCond</code>; bit <code>2</code> = valid state (a valid zero must clear the old value)</span></td></tr>
+</table>
+<div class="note warn"><span class="vi">RAPI+ đã audit không có replay OI/option print lịch sử như replay trade future. Kho bắt đầu từ lúc gateway này quan sát chuỗi; không bịa backfill trước đó.</span><span class="en">The audited RAPI+ surface exposes no historical OI/option-print replay equivalent to futures trade replay. History starts when this gateway observes the chain; no earlier backfill is fabricated.</span></div>
+
+<h3 id="ping"><span class="tag req">request</span> ping</h3>
+<pre><code>{ "method":"ping", "id":5 }   →   { "id":5, "result":{} }</code></pre>
+<button class="run" data-method="ping">Execute</button><pre class="out"></pre>
+
+<h3 id="subscribe"><span class="tag req">request</span> SUBSCRIBE / UNSUBSCRIBE</h3>
+<p><span class="vi">Đăng ký (hoặc huỷ) một/nhiều stream. Tên stream là <code>&lt;SÀN&gt;.&lt;SYMBOL&gt;@&lt;loại&gt;</code> (không phân biệt hoa/thường).</span>
+<span class="en">Subscribe (or unsubscribe) to one or more streams. Stream names are <code>&lt;EXCHANGE&gt;.&lt;SYMBOL&gt;@&lt;type&gt;</code> (case-insensitive).</span></p>
+<pre><code>{ "method":"SUBSCRIBE",
+  "params":[ "CME.ESU6@trade", "CME.ESU6@bookTicker", "CME.ESU6@kline_1m", "CME.ESU6@depth10" ],
+  "id": 6 }
+→ { "id":6, "result":null }
+
+{ "method":"UNSUBSCRIBE", "params":[ "CME.ESU6@trade" ], "id":7 }   →   { "id":7, "result":null }
+{ "method":"LIST_SUBSCRIPTIONS", "id":8 }   →   { "id":8, "result":[ "cme.esu6@kline_1m", ... ] }</code></pre>
+<div class="note"><span class="vi">Sau SUBSCRIBE, các <span class="tag strm">stream</span> event tương ứng về liên tục cho tới khi UNSUBSCRIBE hoặc đóng socket. Subscription được đếm tham chiếu phía server và dùng chung giữa các client.</span>
+<span class="en">After SUBSCRIBE, matching <span class="tag strm">stream</span> events arrive continuously until you UNSUBSCRIBE or the socket closes. Subscriptions are reference-counted server-side and shared across clients.</span></div>
+
+<h2 id="trading"><span class="vi">Diagnostics (gateway-only)</span><span class="en">Diagnostics (gateway-only)</span></h2>
+<div class="note"><span class="vi">Các RPC <b>account / PnL / lịch sử lệnh / RMS / strategy / route</b> (<code>replayPnl</code>, <code>replayAllOrders</code>, <code>productRms</code>, <code>strategyList</code>, <code>tradeRoutes</code>, <code>orderHistoryDates</code>, <code>auxRefData</code>…) là <b>raw R|API+ 1-1</b> → tài liệu đầy đủ ở <a class="h" href="raw.html#call">raw.html (Call)</a> + <a class="h" href="raw.html#order">Order entry</a>. KHÔNG lặp lại ở đây. Dưới đây chỉ giữ thứ <b>gateway-only</b>:</span>
+<span class="en">The <b>account / PnL / order-history / RMS / strategy / route</b> RPCs (<code>replayPnl</code>, <code>replayAllOrders</code>, <code>productRms</code>, <code>strategyList</code>, <code>tradeRoutes</code>…) are <b>raw R|API+ 1-1</b> → fully documented in <a class="h" href="raw.html#call">raw.html (Call)</a> + <a class="h" href="raw.html#order">Order entry</a>. Not duplicated here. Only the <b>gateway-only</b> bit remains below:</span></div>
+<p><span class="vi"><code>connections</code> — kiểm plant Rithmic nào đang login (R Trader: Market Data + Orders; PnL/History nối kèm). <code>repository:false</code> là bình thường (chỉ nối khi agreement chưa ký):</span>
+<span class="en"><code>connections</code> — which Rithmic plants are logged in (R Trader: Market Data + Orders; PnL/History ride along). <code>repository:false</code> is normal (only connects when an agreement is unsigned):</span></p>
+<pre><code>{ "loggedIn":["MarketData","TradingSystem","History","PnL"],
+  "marketData":true, "tradingSystem":true, "pnl":true, "history":true, "repository":false }</code></pre>
+<button class="run" data-method="connections">Execute</button><pre class="out"></pre>
+<div class="note warn"><span class="vi"><b>Order entry</b> (<code>placeOrder</code>/<code>modifyOrder</code>/<code>cancelOrder</code>/<code>bracketOrder</code>/<code>exitPosition</code>) là <b>LỆNH TIỀN THẬT</b> — KHÔNG có nút Execute ở đây để tránh bấm nhầm. Xem <a class="h" href="raw.html#order">Order entry (raw.html)</a> · params đầy đủ <a class="h" href="RAW.md" target="_blank">RAW.md §3④</a>.</span>
+<span class="en"><b>Order entry</b> (<code>placeOrder</code>/<code>modifyOrder</code>/<code>cancelOrder</code>/<code>bracketOrder</code>/<code>exitPosition</code>) is <b>REAL-MONEY</b> — no Execute button here to avoid mis-clicks. See <a class="h" href="raw.html#order">Order entry (raw.html)</a> · full params <a class="h" href="RAW.md" target="_blank">RAW.md §3④</a>.</span></div>
+
+<h2 id="s-trade">Streams</h2>
+<h3 id="s-trade-h"><span class="tag strm">stream</span> <code>@trade</code> — <span class="vi">lệnh khớp</span><span class="en">last-trade prints</span></h3>
+<p><span class="vi">Mỗi event là 1 lệnh khớp. Kèm bên chủ động <code>side</code>.</span><span class="en">One event per executed trade. Carries the aggressor <code>side</code>.</span></p>
+<pre><code>{ "stream":"cme.esu6@trade",
+  "data":{ "e":"trade", "s":"ESU6", "p":5500.25, "q":2, "side":"B", "T":1718000001120,
+           "tu":1718000001120300, "tn":400, "o":"6417163530506", "po":"6417163530522",
+           "cond":"", "tc":0, "r":1718000001140 } }</code></pre>
+<button class="run" data-stream="@trade">Execute</button><pre class="out"></pre>
+<table>
+<tr><th>Field</th><th><span class="vi">Ý nghĩa</span><span class="en">Meaning</span></th></tr>
+<tr><td><code>p</code></td><td><span class="vi">Giá khớp</span><span class="en">Trade price</span></td></tr>
+<tr><td><code>q</code></td><td><span class="vi">Khối lượng (hợp đồng)</span><span class="en">Trade size (contracts)</span></td></tr>
+<tr><td><code>side</code></td><td><span class="b">"B"</span> <span class="vi">mua chủ động</span><span class="en">buy aggressor</span> · <span class="s">"S"</span> <span class="vi">bán chủ động</span><span class="en">sell aggressor</span> · <code>""</code> <span class="vi">không rõ</span><span class="en">unknown</span></td></tr>
+<tr><td><code>T</code></td><td><span class="vi">Thời điểm khớp (ms, giờ gốc sàn)</span><span class="en">Trade time (ms, exchange source time)</span></td></tr>
+<tr><td><code>tu</code></td><td><span class="vi">Mốc khớp <b>micro giây</b> của sàn — các print cùng matching event chia sẻ. Khoá gom <b>chính</b> cho cumulative trade / big trade kiểu ATAS (đúng <code>CumulativeTrade.Time</code>; recipes §1).</span><span class="en">Exchange match time in <b>microseconds</b> — prints of one matching event share it. <b>Primary</b> grouping key for ATAS-style cumulative trades / big trades (= ATAS's <code>CumulativeTrade.Time</code>; recipes §1).</span></td></tr>
+<tr><td><code>tn</code></td><td><span class="vi">Phần nano còn lại từ Rithmic.</span><span class="en">Nanosecond remainder supplied by Rithmic.</span></td></tr>
+<tr><td><code>o</code></td><td><span class="vi">Id lệnh chủ động (<code>AggressorExchOrdId</code>) — Rithmic CÓ cấp, nhưng gom theo nó sẽ gộp dồn lệnh khớp rải nhiều event; chỉ là <b>dự phòng</b> khi thiếu <code>tu</code>.</span><span class="en">Aggressor order id (<code>AggressorExchOrdId</code>) — Rithmic supplies it, but grouping by it over-merges an order filling across several events; <b>fallback</b> only when <code>tu</code> is missing.</span></td></tr>
+<tr><td><code>po</code></td><td><span class="vi">Id lệnh passive, dùng để gateway ghép Fill MBO/Iceberg authoritative.</span><span class="en">Passive order id used by the gateway's authoritative MBO/Iceberg fill join.</span></td></tr>
+<tr><td><code>cond</code> / <code>tc</code></td><td><span class="vi">Điều kiện trade; <code>tc=0</code> là Prints thường, <code>tc=1</code> là callback <code>PrintsCond</code> riêng.</span><span class="en">Trade condition; <code>tc=0</code> is normal Prints, <code>tc=1</code> is the separate <code>PrintsCond</code> callback.</span></td></tr>
+<tr><td><code>r</code></td><td><span class="vi">Thời điểm gateway NHẬN trade (ms) — để đo độ trễ feed: <code>r − T</code></span><span class="en">Gateway receive time (ms) — to measure feed latency: <code>r − T</code></span></td></tr>
+</table>
+<div class="note"><span class="vi">Chỉ phát <b>lệnh khớp thật</b>. Ảnh chụp lệnh gần nhất mà Rithmic gửi lại mỗi lần (re)subscribe (callback <code>Image</code>) đã được lọc bỏ — bạn không bị nhận lệnh "ma" ở mốc thời gian cũ.</span>
+<span class="en">Only <b>real trade updates</b> are streamed. The last-trade snapshot Rithmic echoes on every (re)subscribe (its <code>Image</code> callback) is filtered out — you never get a stale phantom print at an old timestamp.</span></div>
+<div class="note warn"><span class="vi"><code>tc=1</code> chỉ route/ghi riêng cho Point Volume và Block Trades; không sửa last, nến, MBO fill, net flow hay TickStore future.</span><span class="en"><code>tc=1</code> is routed/recorded separately for Point Volume and Block Trades; it never updates last, candles, MBO fills, net flow or the futures TickStore.</span></div>
+
+<h3 id="s-book"><span class="tag strm">stream</span> <code>@bookTicker</code> — <span class="vi">bid/ask tốt nhất</span><span class="en">best bid/ask</span></h3>
+<p><span class="vi">Bắn mỗi khi bid hoặc ask tốt nhất thay đổi.</span><span class="en">Fires whenever the best bid or ask changes.</span></p>
+<pre><code>{ "stream":"cme.esu6@bookticker",
+  "data":{ "s":"ESU6", "b":5500.00, "B":12, "a":5500.25, "A":9, "v":1284530, "oi":2103445, "l":5500.25 } }</code></pre>
+<button class="run" data-stream="@bookTicker">Execute</button><pre class="out"></pre>
+<table><tr><th>Field</th><th><span class="vi">Ý nghĩa</span><span class="en">Meaning</span></th></tr>
+<tr><td><code>b</code> / <code>B</code></td><td><span class="vi">Giá / khối lượng bid tốt nhất</span><span class="en">Best bid price / size</span></td></tr>
+<tr><td><code>a</code> / <code>A</code></td><td><span class="vi">Giá / khối lượng ask tốt nhất</span><span class="en">Best ask price / size</span></td></tr>
+<tr><td><code>v</code></td><td><span class="vi">KL phiên (cộng dồn, <code>TradeVolumeInfo.TotalVolume</code>); đi kèm quote kế tiếp</span><span class="en">Session volume (cumulative, <code>TradeVolumeInfo.TotalVolume</code>); rides on the next quote</span></td></tr>
+<tr><td><code>oi</code></td><td><span class="vi">Open interest (<code>OpenInterestInfo.Quantity</code>); đẩy ngay khi đổi</span><span class="en">Open interest (<code>OpenInterestInfo.Quantity</code>); pushed immediately on change</span></td></tr>
+<tr><td><code>l</code></td><td><span class="vi">Giá khớp cuối — kể cả <b>ảnh chụp</b> Rithmic gửi lúc (re)subscribe (<code>CallbackType.Image</code>), nên mã ít khớp (strike quyền chọn) vẫn có last mà không cần trade live</span><span class="en">Last trade price — incl. the <b>snapshot</b> Rithmic sends on (re)subscribe (<code>CallbackType.Image</code>), so illiquid instruments (option strikes) show a last with no live trade</span></td></tr>
+<tr><td><code>vf/oif</code> · <code>vt/oit</code></td><td><span class="vi">validity + mốc nguồn µs của volume/OI; zero hợp lệ thay số cũ.</span><span class="en">validity + source µs for volume/OI; a valid zero replaces the old value.</span></td></tr>
+<tr><td><code>op/cl</code></td><td><span class="vi">Open/close; timestamp <code>opt/clt</code>.</span><span class="en">Open/close; timestamps <code>opt/clt</code>.</span></td></tr>
+<tr><td><code>set/pset</code></td><td><span class="vi">Settlement/projected settlement; timestamp <code>sett/psett</code>, kèm <code>setd/settype</code>.</span><span class="en">Settlement/projected settlement; timestamps <code>sett/psett</code>, plus <code>setd/settype</code>.</span></td></tr>
+<tr><td><code>opi/cli</code></td><td><span class="vi">Opening/closing indicator; timestamp <code>opit/clit</code>, opening volume <code>opiv</code>.</span><span class="en">Opening/closing indicator; timestamps <code>opit/clit</code>, opening volume <code>opiv</code>.</span></td></tr></table>
+
+<h3 id="s-depth"><span class="tag strm">stream</span> <code>@depth</code> / <code>@depth&lt;N&gt;</code> — <span class="vi">sổ lệnh (DOM)</span><span class="en">order book (DOM)</span></h3>
+<p><span class="vi">Sổ lệnh realtime. <code>@depth</code> = toàn bộ; <code>@depth10</code> = <b>N mức gần giá nhất</b> mỗi bên. Cắt theo <b>từng subscription</b> trên sổ lệnh đang được duy trì liên tục — 2 client xem cùng mã ở độ sâu khác nhau được. Gateway giữ tối đa <b>1000</b> mức/bên (<code>DOM_MAX_LEVELS</code>). Web app subscribe <code>@depth&lt;N&gt;</code> với N từ ⚙ Heatmap <b>"Độ sâu sổ lệnh"</b> (mặc định <b>100</b>, dùng chung DOM + heatmap).</span>
+<span class="en">Live order book. <code>@depth</code> = full; <code>@depth10</code> = the <b>N nearest-to-price</b> levels each side. Trimmed <b>per subscription</b> on the continuously-maintained book — two clients can watch the same symbol at different depths. The gateway keeps up to <b>1000</b> levels/side (<code>DOM_MAX_LEVELS</code>). The web app subscribes <code>@depth&lt;N&gt;</code> with N from the Heatmap ⚙ <b>"Độ sâu sổ lệnh"</b> setting (default <b>100</b>, shared by DOM + heatmap).</span></p>
+<pre><code>{ "stream":"cme.esu6@depth10",
+  "data":{ "s":"ESU6", "bids":[[5500.00,12],[5499.75,40]], "asks":[[5500.25,9],[5500.50,33]] } }</code></pre>
+<button class="run" data-stream="@depth10">Execute</button><pre class="out"></pre>
+<table><tr><th>Field</th><th><span class="vi">Ý nghĩa</span><span class="en">Meaning</span></th></tr>
+<tr><td><code>bids</code></td><td><span class="vi">Mảng <code>[giá, kl]</code>, tốt nhất trước</span><span class="en">Array of <code>[price, size]</code>, best first</span></td></tr>
+<tr><td><code>asks</code></td><td><span class="vi">Mảng <code>[giá, kl]</code>, tốt nhất trước</span><span class="en">Array of <code>[price, size]</code>, best first</span></td></tr></table>
+<div class="note warn"><span class="vi">Depth cần tài khoản có quyền dữ liệu DOM của mã đó; nếu không, stream sẽ im lặng.</span>
+<span class="en">Depth requires the instrument's DOM data to be available to the account; if not, the stream stays silent.</span></div>
+
+<h3 id="s-depthraw"><span class="tag strm">stream</span> <code>@depthraw</code> — <span class="vi">depth MBP theo từng event</span><span class="en">event-by-event MBP depth</span></h3>
+<p><span class="vi"><b>Nguồn chuẩn cho Heatmap và DOM mới.</b> Mỗi lượt sub nhận <code>Reset → Image</code>, sau đó mỗi callback <code>OnBidQuote/OnAskQuote</code> của Rithmic thành đúng một <code>Update/Delete</code> có <code>gen + seq</code>; không gộp 30 Hz, không chụp nguồn mỗi 100 ms. Worker có thể chuyển cả bó event trong một task ~16 ms nhưng giữ đủ và đúng thứ tự. Cột 100 ms chỉ là bước raster/LOD phía vẽ; event vẫn sửa sổ hiện tại, DOM mép phải và cột đang hình thành ngay.</span>
+<span class="en"><b>Authoritative source for the Heatmap and new DOM.</b> Each subscription receives <code>Reset → Image</code>, followed by exactly one <code>Update/Delete</code> per Rithmic <code>OnBidQuote/OnAskQuote</code> callback with <code>gen + seq</code>; no 30 Hz conflation and no 100 ms source snapshot. The worker may deliver a batch in one ~16 ms browser task but preserves every event in order. The 100 ms column is rendering raster/LOD only; each event updates the current book, right-edge DOM profile and forming column immediately.</span></p>
+<pre><code>{ "stream":"cme.esu6@depthraw",
+  "data":{ "type":"Update", "gen":7, "seq":1842, "side":"B",
+           "p":5500.00, "q":12, "n":3, "tu":1786497000123456,
+           "gw":1786497000124, "bb":5500.00, "ba":5500.25, "src":0 } }</code></pre>
+<p><span class="vi"><code>Image.rows</code> = <code>[side,price,size,orderCount]</code> (<code>0</code> bid, <code>1</code> ask). Snapshot an toàn 1,5 s trùng sổ event thì <b>không phát gì</b>; chỉ khi lệch mới phát <code>Image src=1</code>. Hụt <code>seq</code> thì gọi <code>depthSnap {exchange,symbol}</code>, áp Image rồi phát lại event mới hơn đang chờ. Reconnect luôn Reset generation cũ trước ảnh mới.</span>
+<span class="en"><code>Image.rows</code> = <code>[side,price,size,orderCount]</code> (<code>0</code> bid, <code>1</code> ask). A matching 1.5 s safety snapshot emits <b>nothing</b>; only a mismatch emits an <code>Image src=1</code>. On a <code>seq</code> gap call <code>depthSnap {exchange,symbol}</code>, apply the Image, then replay queued newer events. Reconnect always resets the old generation before the new image.</span></p>
+
+<h3 id="s-mbo"><span class="tag strm">stream</span> <code>@mbo</code> / <code>@mbo&lt;N&gt;</code> — <span class="vi">sổ order-by-order (MBO/DBO)</span><span class="en">order-by-order book (MBO/DBO)</span></h3>
+<p><span class="vi">Như <code>@depth</code> nhưng <b>theo từng lệnh</b>. <code>New / Change / Delete</code> từ Rithmic cập nhật sổ trực tiếp khi callback tới, không phải ảnh chụp mỗi giây. <code>@mbo&lt;N&gt;</code> cắt top <i>N</i> mức mỗi bên; <b>N ≥ 1000</b> dùng một watch DBO whole-book đã nghiệm thu. Payload gộp <code>@mbo</code> emit ~20 Hz, còn <code>@mboraw</code> phát từng event. <b>Cần quyền DBO riêng</b> — kiểm bằng <code>mboProbe</code>. Xem <a class="h" href="mbo.html">MBO</a>.</span>
+<span class="en">Like <code>@depth</code> but <b>per individual order</b>. Rithmic <code>New / Change / Delete</code> callbacks update the book directly as they arrive; this is not a once-per-second snapshot. <code>@mbo&lt;N&gt;</code> trims to top <i>N</i> levels each side; <b>N ≥ 1000</b> uses one validated whole-book DBO watch. Aggregate <code>@mbo</code> emits at ~20 Hz while <code>@mboraw</code> forwards each event. <b>Needs a separate DBO entitlement</b> — probe with <code>mboProbe</code>. See <a class="h" href="mbo.html">MBO</a>.</span></p>
+<pre><code>{ "stream":"comex.gcq6@mbo20",
+  "data":{ "s":"GCQ6",
+           "bids":[ [4152.3, 4, 31, [15,8,5,3]], [4152.2, 2, 20, [12,8]] ],
+           "asks":[ [4152.7, 1, 250, [250]] ] } }</code></pre>
+<table><tr><th>Field</th><th><span class="vi">Ý nghĩa</span><span class="en">Meaning</span></th></tr>
+<tr><td><code>bids</code> / <code>asks</code></td><td><span class="vi">Mảng mức <code>[giá, số lệnh, tổng size, sizes[]]</code>, tốt nhất trước</span><span class="en">Array of levels <code>[price, orderCount, totalSize, sizes[]]</code>, best first</span></td></tr>
+<tr><td><code>sizes[]</code></td><td><span class="vi">Từng lệnh chờ tại giá đó, <b>xếp theo queue priority</b> (đầu hàng trước), tối đa 64/mức</span><span class="en">Individual resting orders at that price, <b>sorted by queue priority</b> (front first), capped 64/level</span></td></tr></table>
+<div class="note warn"><span class="vi"><b>mboProbe</b> (debug): <code>{"method":"mboProbe","params":{"exchange","symbol","levels","ms"}}</code> — sub DBO quanh BBO vài giây rồi trả <code>{entitled, events, distinctOrders, hasExchOrdId, hasPriority, sample[]}</code> và unsub. Chạy sau khi mở chart mã đó. <code>entitled:true</code> ⇒ DBO chạy → dùng được <code>@mbo</code>.</span>
+<span class="en"><b>mboProbe</b> (debug): <code>{"method":"mboProbe","params":{"exchange","symbol","levels","ms"}}</code> — subscribes DBO around the BBO for a few seconds, returns <code>{entitled, events, distinctOrders, hasExchOrdId, hasPriority, sample[]}</code> and unsubscribes. Run after opening the symbol's chart. <code>entitled:true</code> ⇒ DBO works → <code>@mbo</code> usable.</span></div>
+
+<h3 id="s-mbo-raw"><span class="tag strm">stream</span> <code>@mboraw</code> — <span class="vi">MBO từng lệnh + khớp authoritative</span><span class="en">per-order MBO + authoritative fills</span></h3>
+<p><span class="vi"><b>Whole-book live:</b> mỗi lượt sub bắt đầu bằng <code>Reset</code> để xoá map order cũ, rồi một message cho mỗi <code>New / Change / Delete</code> Rithmic được chấp nhận; không gộp và không polling ảnh theo giây. <code>Image</code> chỉ dùng để dựng/sửa sổ. <code>Fill</code> là kết quả gateway ghép <code>TradeInfo</code> với DBO bằng đúng sequencer của Iceberg Tracker (reorder 120 ms theo mốc sàn, chốt tối đa 300 ms theo đồng hồ), không phải chart tự trộn hai stream. Nhờ <code>Reset</code>, tắt hẳn rồi mở lại gateway không để MBO ma trong app. <code>Change</code> thiếu field được gateway điền từ trạng thái order hiện tại. Xem <a class="h" href="mbo.html">MBO</a>.</span>
+<span class="en"><b>Whole-book live:</b> each subscription starts with <code>Reset</code> to clear old client order state, followed by one message for every accepted Rithmic <code>New / Change / Delete</code>; no conflation or per-second image polling. <code>Image</code> only seeds/repairs state. <code>Fill</code> is the gateway's attribution of <code>TradeInfo</code> to DBO using the Iceberg Tracker sequencer (120 ms exchange-time reorder, 300 ms wall-clock maximum), not a chart-side join of two streams. <code>Reset</code> prevents ghosts across a full gateway-process restart. Partial <code>Change</code> fields are normalised from current order state. See <a class="h" href="mbo.html">MBO</a>.</span></p>
+<pre><code>{ "stream":"comex.gcq6@mboraw",
+  "data":{ "e":"mboraw", "s":"GCQ6", "type":"Fill",   // Reset | New | Change | Delete | Image | Fill
+           "side":"B", "p":4152.3, "q":4,
+           "oid":"8246531", "pri":"", "ts":1718000002360, "tu":1718000002360123,
+           "gw":1786497000123, "k":4, "ki":0, "src":0 } }</code></pre>
+<table>
+<tr><th><code>type</code></th><td><code>Reset</code> · <code>New</code> · <code>Change</code> · <code>Delete</code> · <code>Image</code> · <code>Fill</code></td></tr>
+<tr><td><code>oid</code></td><td>ExchOrdId — <span class="vi">khoá lệnh</span><span class="en">the order key</span></td></tr>
+<tr><td><code>pri</code></td><td><span class="vi">queue priority của sàn</span><span class="en">exchange queue priority</span></td></tr>
+<tr><td><code>ts</code></td><td><span class="vi">mốc sàn (ms; có thể bằng 0 nếu Rithmic không gửi)</span><span class="en">exchange source time (ms; may be 0 when omitted)</span></td></tr>
+<tr><td><code>gw</code></td><td><span class="vi">mốc gateway nhận/phát callback (UTC ms)</span><span class="en">gateway receive/route time (UTC ms)</span></td></tr>
+<tr><td><code>k</code> / <code>ki</code></td><td><span class="vi">tổng đã khớp của chặng giá hiện tại / phần trong đó phải suy; <code>Image</code> cũng mang hai số này</span><span class="en">cumulative fill for the current price leg / inferred part; also carried by <code>Image</code></span></td></tr>
+<tr><td><code>src</code></td><td><span class="vi"><code>0</code> = ghép chắc bằng passive ExchOrdId; <code>1</code> = feed thiếu ID, suy theo queue/giá/refill</span><span class="en"><code>0</code> = exact passive-ExchOrdId join; <code>1</code> = ID absent, inferred by queue/price/refill</span></td></tr></table>
+<div class="note warn"><span class="vi">Client phải dùng <code>Fill</code> này; <b>không</b> tự subscribe <code>@trade</code> rồi ghép lại với <code>@mboraw</code>. Gateway có buffer trade-tới-trước-<code>New/Image</code> 2 giây và là nơi duy nhất phân xử chủ lệnh.</span><span class="en">Clients must consume this <code>Fill</code>; do <b>not</b> independently subscribe to <code>@trade</code> and join it back to <code>@mboraw</code>. The gateway buffers trade-before-<code>New/Image</code> for two seconds and is the single attribution authority.</span></div>
+<button class="run" data-stream="@mboraw">Execute</button><pre class="out"></pre>
+
+<h3 id="s-kline"><span class="tag strm">stream</span> <code>@kline_&lt;interval&gt;</code> — <span class="vi">nến live</span><span class="en">live candles</span></h3>
+<p><span class="vi">Đẩy object nến theo interval. Lưu ý: Rithmic thường chỉ bắn nến khi nến <b>đóng</b>, nên muốn nến <i>đang chạy</i> cập nhật mượt, đa số client tự dựng từ <code>@trade</code> (xem hướng dẫn footprint).</span>
+<span class="en">Pushes a candle object for the interval. Note: Rithmic typically emits a bar when it <b>closes</b>, so for a smoothly-updating <i>forming</i> candle most clients build it from <code>@trade</code> (see footprint guide).</span></p>
+<pre><code>{ "stream":"cme.esu6@kline_1m",
+  "data":{ "e":"kline", "s":"ESU6",
+           "k":{ "t":1718000000000, "T":1718000060000, "i":"1m",
+                 "o":5500.25, "h":5501.00, "l":5499.75, "c":5500.50, "v":182 } } }</code></pre>
+<button class="run" data-stream="@kline_1m">Execute</button><pre class="out"></pre>
+<table><tr><th>Field (<span class="vi">trong</span><span class="en">inside</span> <code>k</code>)</th><th><span class="vi">Ý nghĩa</span><span class="en">Meaning</span></th></tr>
+<tr><td><code>t</code> / <code>T</code></td><td><span class="vi">Thời điểm mở / đóng nến (ms)</span><span class="en">Candle open / close time (ms)</span></td></tr>
+<tr><td><code>i</code></td><td>Interval</td></tr>
+<tr><td><code>o h l c</code></td><td><span class="vi">Mở, cao, thấp, đóng</span><span class="en">Open, high, low, close</span></td></tr>
+<tr><td><code>v</code></td><td><span class="vi">Khối lượng</span><span class="en">Volume</span></td></tr></table>
+
+<h3 id="s-bigtrade"><span class="tag strm">stream</span> <code>@bigTrade</code> / <code>@bigTrade&lt;N&gt;</code> — <span class="vi">bóng cụm lệnh lớn (gom server)</span><span class="en">live big-trade bubbles (server-aggregated)</span></h3>
+<p><span class="vi">Gateway gom các print cùng <b>matching event</b> (lệnh aggressor / mốc <code>tu</code>) thành 1 <i>bóng</i> — cùng engine với RPC <code>bigTrades</code> — rồi đẩy live, nên thin-client/EA <b>khỏi tự gom</b> từ <code>@trade</code>. <code>@bigTrade&lt;N&gt;</code> chỉ đẩy bóng <b>≥ N hợp đồng</b> (lọc phía server); <code>@bigTrade</code> (không <code>N</code>) đẩy mọi bóng. Sub: <code>CME.ESU6@bigTrade50</code>.</span>
+<span class="en">The gateway groups prints of the same <b>matching event</b> (aggressor order / <code>tu</code> timestamp) into a single <i>bubble</i> — the same engine behind the <code>bigTrades</code> RPC — and pushes it live, so thin clients / EAs <b>don't</b> aggregate <code>@trade</code> themselves. <code>@bigTrade&lt;N&gt;</code> pushes only bubbles of <b>≥ N contracts</b> (server-side filter); <code>@bigTrade</code> (no <code>N</code>) pushes every bubble. Subscribe: <code>CME.ESU6@bigTrade50</code>.</span></p>
+<pre><code>{ "stream":"cme.esu6@bigtrade50",
+  "data":{ "e":"bigtrade", "s":"ESU6", "side":"B", "q":74,
+           "p0":5500.25, "p":5500.75, "T":1718000000123, "r":1718000000140 } }</code></pre>
+<button class="run" data-stream="@bigTrade50">Execute</button><pre class="out"></pre>
+<table><tr><th>Field</th><th><span class="vi">Ý nghĩa</span><span class="en">Meaning</span></th></tr>
+<tr><td><code>side</code></td><td><span class="vi">Bên chủ động (<code>B</code>/<code>S</code>, <code>""</code> = chưa rõ)</span><span class="en">Aggressor side (<code>B</code>/<code>S</code>, <code>""</code> = unknown)</span></td></tr>
+<tr><td><code>q</code></td><td><span class="vi">Tổng size bóng (hợp đồng) — so với <code>N</code></span><span class="en">Bubble total size (contracts) — compared against <code>N</code></span></td></tr>
+<tr><td><code>p0</code> / <code>p</code></td><td><span class="vi">Giá khớp đầu / cuối của bóng</span><span class="en">First / last fill price of the bubble</span></td></tr>
+<tr><td><code>T</code></td><td><span class="vi">Mốc bắt đầu bóng (ms)</span><span class="en">Bubble start time (ms)</span></td></tr>
+<tr><td><code>r</code></td><td><span class="vi">Mốc gateway đóng bóng (ms) — độ trễ feed ≈ <code>r − T</code></span><span class="en">Gateway emit time (ms) — feed latency ≈ <code>r − T</code></span></td></tr></table>
+
+<h3 id="s-flow"><span class="tag strm">stream</span> <code>@sweeps</code> / <code>@stops</code> / <code>@iceberg</code> / <code>@absorption</code> / <code>@liquidity</code> — <span class="vi">order-flow tracker (gateway tính sẵn)</span><span class="en">order-flow trackers (server-computed)</span></h3>
+<p><span class="vi">Gateway ĐÃ tính <b>cả 5</b> tracker phía server (engine <code>FlowRecorder</code>/<code>IceRecorder</code>/<code>AbsorptionRecorder</code>/<code>LiquidityRecorder</code> — cùng bộ sau RPC <code>flowRecs</code>) — 5 stream này đẩy mỗi record <b>live</b> lúc chốt, nên thin-client/EA có sẵn event orderflow <b>khỏi tự chạy engine</b> (giống <code>@bigTrade</code>). Data = schema <code>flowRecs.sw/cs/ice/ab/lq</code>. <code>@iceberg</code>/<code>@liquidity</code> tự bật feed depth-by-order; <code>@sweeps</code>/<code>@stops</code>/<code>@absorption</code> chỉ cần trade. Xem <a class="h" href="orderflow.html">ORDERFLOW</a>.</span>
+<span class="en">The gateway computes <b>all five</b> trackers server-side (<code>FlowRecorder</code>/<code>IceRecorder</code>/<code>AbsorptionRecorder</code>/<code>LiquidityRecorder</code> — the same set behind the <code>flowRecs</code> RPC) — these streams push each record <b>live</b> as it finalises, so thin clients/EAs get order-flow events <b>without running the engine</b> (like <code>@bigTrade</code>). Data matches the <code>flowRecs.sw/cs/ice/ab/lq</code> schema. <code>@iceberg</code>/<code>@liquidity</code> also activate the depth-by-order feed; <code>@sweeps</code>/<code>@stops</code>/<code>@absorption</code> only need trades.</span></p>
+<pre><code>{ "stream":"cme.esu6@sweeps",     "data":{ "e":"sweeps","s":"ESU6","side":"B","vol":106,"minP":5500.00,"maxP":5500.50,"trades":3,"stopsVol":0,"stopsCount":0,"ms":1718000000123 } }
+{ "stream":"cme.esu6@stops",      "data":{ "e":"stops","s":"ESU6","side":"S","trigVol":40,"trigP":5499.75,"stopVol":180,"stopCount":6,"minP":5499.00,"maxP":5499.75,"ms":1718000000200 } }
+{ "stream":"cme.esu6@iceberg",    "data":{ "oid":"…","side":"S","price":5501.00,"hidden":270,"filled":540,"aggFilled":0,"refreshCnt":9,"detCnt":31,"conf":"absolute","closed":false } }
+{ "stream":"cme.esu6@absorption", "data":{ "e":"absorption","s":"ESU6","side":"S","price":5500.25,"vol":180,"count":9,"ms":1718000000260 } }
+{ "stream":"cme.esu6@liquidity",  "data":{ "e":"liquidity","s":"ESU6","side":"B","price":5498.00,"peak":480,"executed":300,"cancelled":40,"outcome":"executed","held":true,"t0":1718000000000,"t1":1718000000900 } }</code></pre>
+<button class="run" data-stream="@sweeps">Execute</button><pre class="out"></pre>
+<table><tr><th>Stream</th><th><span class="vi">Đẩy gì</span><span class="en">Emits</span></th><th><span class="vi">Feed nền (tự bật)</span><span class="en">Underlying feed</span></th></tr>
+<tr><td><code>@sweeps</code></td><td><span class="vi">1 record sweep-run khi đóng (<code>FlowRecorder</code>)</span><span class="en">one sweep-run record on close (<code>FlowRecorder</code>)</span></td><td><code>@trade</code></td></tr>
+<tr><td><code>@stops</code></td><td><span class="vi">1 record stop-cascade khi đóng</span><span class="en">one stop-cascade record on close</span></td><td><code>@trade</code></td></tr>
+<tr><td><code>@iceberg</code></td><td><span class="vi">record iceberg MỖI lần cập nhật (theo <code>oid</code>, giữ mới nhất)</span><span class="en">the iceberg record on every update (by <code>oid</code>, keep-freshest)</span></td><td><span class="vi">MBO / depth-by-order</span><span class="en">MBO / depth-by-order</span></td></tr>
+<tr><td><code>@absorption</code></td><td><span class="vi">1 record hấp thụ (Σvol theo event+giá) khi chốt event — <code>AbsorptionRecorder</code></span><span class="en">one absorption record (Σvol per event+price) on event close — <code>AbsorptionRecorder</code></span></td><td><code>@trade</code></td></tr>
+<tr><td><code>@liquidity</code></td><td><span class="vi">1 record tường visible khi CHỐT (kết cục executed/pulled) — <code>LiquidityRecorder</code></span><span class="en">one visible-wall record on close (executed/pulled outcome) — <code>LiquidityRecorder</code></span></td><td><span class="vi">MBO / depth-by-order</span><span class="en">MBO / depth-by-order</span></td></tr></table>
+<div class="note"><span class="vi"><b>Vì sao <code>@iceberg</code> hơn tự dựng:</b> đây là bản <b>authoritative 1-luồng</b> của gateway (event theo thứ tự tới THẬT) → tránh client tự trộn 2 feed (<code>@trade</code>+<code>@mboraw</code>) rồi đoán thứ tự ở mức µs làm lệch <code>hidden</code>. Cùng schema <code>flowRecs.ice</code>.</span>
+<span class="en"><b>Why <code>@iceberg</code> beats rolling your own:</b> it is the gateway's <b>authoritative single-stream</b> computation (events in true arrival order) → avoids the client-side 2-feed µs re-ordering that makes <code>hidden</code> drift. Same schema as <code>flowRecs.ice</code>.</span></div>
+<div class="note"><span class="vi"><b>1 stream → nhiều view:</b> stream đẩy <b>record THÔ</b> (ngưỡng sàn thấp: <code>@absorption</code> ghi mọi event, <code>@liquidity</code> tường ≥25). Client tự <b>lọc + gom + tô màu</b> lúc render — nên MỞ NHIỀU CHART cùng mã hay ADD NHIỀU indicator setting KHÁC NHAU (minVol/band/màu…) đều chạy trên cùng stream (gateway ref-count sub). Liquidity linh hoạt tới sàn 25 (KHÁC iceberg = sự kiện rời rạc nên hiện được tới 1; "tường" phải nổi bật, sàn=1 → mọi mức giá thành tường = nhiễu).</span>
+<span class="en"><b>One stream → many views:</b> the stream pushes <b>raw records</b> (low server floor: <code>@absorption</code> records every event, <code>@liquidity</code> walls ≥25). The client <b>filters + groups + colours</b> at render — so opening MANY CHARTS of the same symbol or adding MANY indicator instances with DIFFERENT settings (minVol/band/colour…) all run off the one stream (gateway ref-counts the sub). Liquidity filters down to the floor of 25 (unlike iceberg, a discrete event that shows down to 1 — a "wall" must stand out, so a floor of 1 would make every price a wall = noise).</span></div>
+
+<h3 id="s-heartbeat"><span class="tag strm">stream</span> <code>heartbeat</code> — <span class="vi">nhịp tim server (tự đẩy)</span><span class="en">server keep-alive (auto-pushed)</span></h3>
+<p><span class="vi">Đẩy tới <b>mọi</b> client mỗi ~<b>15 giây</b>, KHÔNG cần subscribe, để client phân biệt <b>chợ im</b> với <b>socket chết</b> — feed im vẫn có nhịp tim. Dùng làm tín hiệu còn-sống thay vì fail-open sau N giây im lặng.</span>
+<span class="en">Pushed to <b>every</b> client about every <b>15 s</b>, no subscription needed, so a client can tell a <b>quiet market</b> from a <b>dead socket</b> — a silent feed still gets heartbeats. Use it as a liveness signal instead of failing open after N seconds of silence.</span></p>
+<pre><code>{ "stream":"heartbeat", "data":{
+  "t":1718000000000, "clients":3, "md":true,
+  "qFast":0, "qOption":12, "qFastMs":0, "qOptionMs":18,
+  "qFastMaxMs":2, "qOptionMaxMs":91
+} }</code></pre>
+<table><tr><th>Field</th><th><span class="vi">Ý nghĩa</span><span class="en">Meaning</span></th></tr>
+<tr><td><code>t</code></td><td><span class="vi">Giờ server (ms) — đo lệch đồng hồ / độ trễ</span><span class="en">Server time (ms) — measure clock skew / latency</span></td></tr>
+<tr><td><code>clients</code></td><td><span class="vi">Số client đang nối</span><span class="en">Connected client count</span></td></tr>
+<tr><td><code>md</code></td><td><span class="vi"><code>true</code> = gateway đã nối Rithmic (feed live); <code>false</code> = chỉ cache (offline)</span><span class="en"><code>true</code> = gateway logged into Rithmic (live feed); <code>false</code> = cache-only (offline)</span></td></tr>
+<tr><td><code>qFast</code> / <code>qOption</code></td><td><span class="vi">Số event đang chờ trong lane futures/DOM và lane options/history độc lập</span><span class="en">Pending events in the isolated futures/DOM and options/history lanes</span></td></tr>
+<tr><td><code>qFastMs</code> / <code>qOptionMs</code></td><td><span class="vi">Thời gian chờ queue của event vừa xử lý gần nhất ở mỗi lane</span><span class="en">Queue wait of the most recently dispatched event in each lane</span></td></tr>
+<tr><td><code>qFastMaxMs</code> / <code>qOptionMaxMs</code></td><td><span class="vi">Queue wait lớn nhất từ khi gateway hiện tại khởi động</span><span class="en">Maximum queue wait since this gateway instance started</span></td></tr></table>
+<div class="note"><span class="vi">Với <code>@trade</code>, đo riêng <b>MD</b> = <code>data.r-data.T</code>, <b>transport</b> = <code>clientNow-data.r</code>, và <b>E2E</b> = <code>clientNow-data.T</code>. Options full-chain có thể làm <code>qOption</code> tăng nhưng không được kéo <code>qFast</code> tăng theo.</span><span class="en">For <code>@trade</code>, measure <b>MD</b> = <code>data.r-data.T</code>, <b>transport</b> = <code>clientNow-data.r</code>, and <b>E2E</b> = <code>clientNow-data.T</code>. A full option chain may raise <code>qOption</code>, but must not raise <code>qFast</code> with it.</span></div>
+
+<h2 id="intervals"><span class="vi">Khung thời gian</span><span class="en">Intervals</span></h2>
+<p><span class="vi">Định dạng: <code>&lt;số&gt;&lt;đơn vị&gt;</code>. Đơn vị:</span><span class="en">Format: <code>&lt;number&gt;&lt;unit&gt;</code>. Units:</span></p>
+<table>
+<tr><th><span class="vi">Đơn vị</span><span class="en">Unit</span></th><th><span class="vi">Nghĩa</span><span class="en">Meaning</span></th><th><span class="vi">Ví dụ</span><span class="en">Examples</span></th></tr>
+<tr><td><code>s</code></td><td><span class="vi">giây</span><span class="en">seconds</span></td><td><code>1s 5s 10s 30s</code></td></tr>
+<tr><td><code>m</code></td><td><span class="vi">phút</span><span class="en">minutes</span></td><td><code>1m 2m 5m 15m</code></td></tr>
+<tr><td><code>h</code></td><td><span class="vi">giờ</span><span class="en">hours</span></td><td><code>1h 4h</code></td></tr>
+<tr><td><code>d</code> / <code>w</code></td><td><span class="vi">ngày / tuần</span><span class="en">daily / weekly</span></td><td><code>1d 1w</code></td></tr>
+<tr><td><code>mo</code></td><td><span class="vi">tháng lịch</span><span class="en">calendar month</span></td><td><code>1mo</code></td></tr>
+<tr><td><code>t</code></td><td><span class="vi">nến tick</span><span class="en">tick bars</span></td><td><code>100t</code></td></tr>
+<tr><td><code>v</code></td><td><span class="vi">nến khối lượng</span><span class="en">volume bars</span></td><td><code>1000v</code></td></tr>
+<tr><td><code>r</code></td><td><span class="vi">nến range</span><span class="en">range bars</span></td><td><code>4r</code></td></tr>
+</table>
+
+<h2 id="errors"><span class="vi">Lỗi</span><span class="en">Errors</span></h2>
+<pre><code>{ "id":1, "status":400, "error":"thiếu symbol" }
+{ "id":7, "status":500, "error":"unknown request", "code":14, "omdesc":"unknown request",
+  "detail":"Raised in : com.omnesys.rapi.IhConn | Method : subscribeBar | Error : unknown request" }
+{ "id":3, "status":500, "error":"...", "code":"IOException" }
+{ "error":"bad stream: CME.ESU6@oops" }     // sai tên stream / no id echo</code></pre>
+<p><span class="vi">Reply lỗi có <code>error</code> (message) + <code>status</code> ≥ 400. <b>Exception còn kèm <code>code</code></b> để điều tra: <code>OMException</code> của Rithmic → số <b><code>rp</code></b> + <code>omdesc</code> (mô tả ngắn) + <code>detail</code> (raised-in/method); exception khác → tên kiểu .NET.</span>
+<span class="en">A failed reply carries <code>error</code> (message) + <code>status</code> ≥ 400. <b>Exceptions also carry <code>code</code></b> to investigate: a Rithmic <code>OMException</code> → the numeric <b><code>rp</code></b> + <code>omdesc</code> (short text) + <code>detail</code> (raised-in/method); other exceptions → the .NET type name.</span></p>
+<table><tr><th>status</th><th><span class="vi">Ý nghĩa</span><span class="en">Meaning</span></th></tr>
+<tr><td>200</td><td>OK</td></tr>
+<tr><td>400</td><td><span class="vi">Request sai (thiếu/sai param) — chỉ <code>error</code></span><span class="en">Bad request — <code>error</code> only</span></td></tr>
+<tr><td>500</td><td><span class="vi">Exception server/Rithmic — <code>error</code> + <code>code</code> (+ <code>omdesc</code>/<code>detail</code> nếu OMException)</span><span class="en">Server/Rithmic exception — <code>error</code> + <code>code</code> (+ <code>omdesc</code>/<code>detail</code> for OMException)</span></td></tr></table>
+
+<h3><span class="vi">Mã <code>OMException</code> Rithmic (<code>code</code>/<code>rp</code>)</span><span class="en">Rithmic <code>OMException</code> codes (<code>code</code>/<code>rp</code>)</span></h3>
+<table><tr><th>rp</th><th><span class="vi">nghĩa</span><span class="en">meaning</span></th><th><span class="vi">nguyên do hay gặp</span><span class="en">typical cause</span></th></tr>
+<tr><td>6</td><td>bad input</td><td><span class="vi">param plant từ chối</span><span class="en">params the plant rejects</span></td></tr>
+<tr><td>7</td><td>no data</td><td><span class="vi">không có gì trong cửa sổ</span><span class="en">nothing for the window</span></td></tr>
+<tr><td>8</td><td>already exists</td><td><span class="vi">subscribe trùng / state đã có (thường vô hại)</span><span class="en">duplicate subscribe / state set (usually benign)</span></td></tr>
+<tr><td>9</td><td>in use</td><td><span class="vi">đang có request cùng loại chạy</span><span class="en">another request of the kind in progress</span></td></tr>
+<tr><td>10</td><td>in progress</td><td><span class="vi">request còn đang chạy</span><span class="en">request still running</span></td></tr>
+<tr><td>11</td><td>no handle</td><td><span class="vi">kết nối/handle chưa sẵn sàng (transient lúc start)</span><span class="en">connection/handle not ready (startup transient)</span></td></tr>
+<tr><td>13</td><td>permission</td><td><span class="vi">không có quyền data đó</span><span class="en">not entitled to that data</span></td></tr>
+<tr><td>14</td><td>unknown request</td><td><span class="vi">request không được phục vụ lúc này — vd <b>tick history cuối tuần/bảo trì</b> (bar history vẫn chạy)</span><span class="en">not served now — e.g. <b>tick history on weekends/maintenance</b> (bar history still works)</span></td></tr>
+<tr><td>1001</td><td>io error</td><td><span class="vi">plant I/O (nội bộ, login)</span><span class="en">plant I/O (internal, login)</span></td></tr>
+<tr><td>1002</td><td>authentication error</td><td>login/credentials</td></tr></table>
+
+<h3><span class="vi">Thông báo đẩy (stream <code>notice</code>)</span><span class="en">Notices (push — the <code>notice</code> stream)</span></h3>
+<pre><code>{ "stream":"notice", "data":{ "level":"error|warn|info", "msg":"Đồng bộ tick COMEX.GCQ6: unknown request (rp=14) — …", "detail":"…(tuỳ chọn)" } }</code></pre>
+<p><span class="vi">Lỗi nền không gắn được vào <code>id</code> nào được đẩy qua stream <code>notice</code>. Web hiện banner — <b class="s">đỏ</b>=error (cứng, vd permission), <b style="color:var(--yel)">vàng</b>=warn (transient/tự thử lại, vd kẹt tick cuối tuần), <b style="color:var(--acc)">xanh</b>=info (chẩn đoán); bấm để copy <code>detail</code>. First-chance OMException của máy login nội bộ R|API+ bị lọc bỏ; transient vòng đời subscribe (rp 6/8/11) chỉ log console server.</span>
+<span class="en">Background failures with no request <code>id</code> are pushed on the <code>notice</code> stream. The web shows a banner — <b class="s">red</b>=error (hard, e.g. permission), <b style="color:var(--yel)">yellow</b>=warn (transient/will retry, e.g. a weekend tick stall), <b style="color:var(--acc)">blue</b>=info (diagnostic); click to copy <code>detail</code>. First-chance OMExceptions from R|API+'s own login machinery are filtered out; benign subscribe-lifecycle transients (rp 6/8/11) log to the server console only.</span></p>
+
+<h2 id="notes"><span class="vi">Lưu ý &amp; bẫy</span><span class="en">Notes &amp; gotchas</span></h2>
+<ul>
+<li><span class="vi"><b>Symbol viết HOA.</b> Server tự viết hoa nhưng nên gửi sẵn chữ hoa (Rithmic phân biệt hoa/thường).</span><span class="en"><b>Uppercase symbols.</b> The server upper-cases symbols, but send them uppercase to be safe (Rithmic is case-sensitive).</span></li>
+<li><span class="vi"><b>Warm klines.</b> Lần đầu mỗi instrument+interval tốn ~2.5&nbsp;s (warm bar-handle); các lần sau tức thì.</span><span class="en"><b>klines warm-up.</b> First request per instrument+interval costs ~2.5&nbsp;s (bar-handle warm). Subsequent ones are immediate.</span></li>
+<li><span class="vi"><b>Ngoài giờ / cuối tuần.</b> Cửa sổ ngắn có thể trả 0 nến/trade vì thị trường đóng. Nới <code>startTime</code> để chạm phiên gần nhất rồi giữ N nến mới nhất phía client.</span><span class="en"><b>Off-hours / weekends.</b> A short window may return 0 candles/trades because the market is closed. Widen <code>startTime</code> to reach the last session, then keep the most recent N client-side.</span></li>
+<li><span class="vi"><b>Nến đang chạy.</b> <code>@kline</code> chủ yếu cập nhật khi nến đóng. Muốn nến hiện tại nhảy realtime, hãy tự gom <code>@trade</code>.</span><span class="en"><b>Forming candle.</b> <code>@kline</code> updates mainly on bar close. For a live-updating current bar, aggregate <code>@trade</code> yourself.</span></li>
+<li><span class="vi"><b>Tháng hợp đồng.</b> Futures đáo hạn theo quý (H/M/U/Z). Dùng hợp đồng đang active, vd <code>ESU6</code> = E-mini S&amp;P, tháng 9/2026.</span><span class="en"><b>Contract month.</b> Futures roll quarterly (H/M/U/Z). Use the active contract, e.g. <code>ESU6</code> = E-mini S&amp;P, Sep 2026.</span></li>
+</ul>
+
+<h2 id="examples"><span class="vi">Ví dụ — client code (9 ngôn ngữ)</span><span class="en">Examples — client code (9 languages)</span></h2>
+<div class="note"><span class="vi">Code client tối thiểu cho <b>cả 3 kiểu gọi</b> (stream · RPC inline · RPC trigger) bằng <b>9 ngôn ngữ</b> — Python · C# · JavaScript · TypeScript · C++ · Java · Go · Rust · Kotlin — ở trang riêng (chọn tab + Copy): <a class="h" href="examples.html"><b>→ examples.html</b></a>. Cùng protocol JSON-over-WebSocket cho api.html lẫn raw.html. Vài ví dụ nhanh ngay dưới:</span>
+<span class="en">Minimal client code for <b>all 3 call kinds</b> (stream · RPC inline · RPC trigger) in <b>9 languages</b> — Python · C# · JavaScript · TypeScript · C++ · Java · Go · Rust · Kotlin — on a dedicated page (tabs + Copy): <a class="h" href="examples.html"><b>→ examples.html</b></a>. Same JSON-over-WebSocket protocol for both api.html and raw.html. A few quick ones below:</span></div>
+<h3 id="ex-js">JavaScript (browser/Node)</h3>
+<pre><code>const ws = new WebSocket("ws://127.0.0.1:9001/");
+let id = 1;
+const pending = new Map();
+const rpc = (method, params) => new Promise(res => {
+  const myId = id++; pending.set(myId, res);
+  ws.send(JSON.stringify(params ? {method, params, id:myId} : {method, id:myId}));
+});
+
+ws.onmessage = (e) => {
+  const m = JSON.parse(e.data);
+  if (m.stream) {                       // push event
+    if (m.stream.endsWith("@trade")) console.log("trade", m.data.p, m.data.q, m.data.side);
+    return;
+  }
+  if (pending.has(m.id)) { pending.get(m.id)(m.result); pending.delete(m.id); }
+};
+
+ws.onopen = async () => {
+  const now = Date.now();
+  const candles = await rpc("klines", {exchange:"CME", symbol:"ESU6", interval:"1m",
+                                       startTime: now - 6*86400000, endTime: now, limit:200});
+  console.log("got", candles.length, "candles");
+  ws.send(JSON.stringify({method:"SUBSCRIBE", params:["CME.ESU6@trade","CME.ESU6@bookTicker"], id:id++}));
+};</code></pre>
+
+<h3 id="ex-py">Python (<code>websockets</code>)</h3>
+<pre><code>import asyncio, json, time, websockets
+
+async def main():
+    async with websockets.connect("ws://127.0.0.1:9001/") as ws:
+        now = int(time.time() * 1000)
+        await ws.send(json.dumps({"method":"klines","id":1,"params":{
+            "exchange":"CME","symbol":"ESU6","interval":"1m",
+            "startTime": now - 6*86400000, "endTime": now, "limit":200}}))
+        await ws.send(json.dumps({"method":"SUBSCRIBE","id":2,
+            "params":["CME.ESU6@trade"]}))
+        async for raw in ws:
+            m = json.loads(raw)
+            if m.get("stream","").endswith("@trade"):
+                d = m["data"]; print("trade", d["p"], d["q"], d["side"])
+            elif m.get("id") == 1:
+                print("candles:", len(m["result"]))
+
+asyncio.run(main())</code></pre>
+
+<h3 id="ex-cs">C# (<code>ClientWebSocket</code>)</h3>
+<pre><code>using System.Net.WebSockets; using System.Text; using System.Text.Json;
+
+var ws = new ClientWebSocket();
+await ws.ConnectAsync(new Uri("ws://127.0.0.1:9001/"), default);
+
+async Task Send(object o) {
+    var b = Encoding.UTF8.GetBytes(JsonSerializer.Serialize(o));
+    await ws.SendAsync(b, WebSocketMessageType.Text, true, default);
+}
+long now = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
+await Send(new { method="klines", id=1, @params=new {
+    exchange="CME", symbol="ESU6", interval="1m",
+    startTime=now-6*86400000L, endTime=now, limit=200 } });
+await Send(new { method="SUBSCRIBE", id=2, @params=new[]{ "CME.ESU6@trade" } });
+
+var buf = new byte[1<<20];
+while (ws.State == WebSocketState.Open) {
+    var r = await ws.ReceiveAsync(buf, default);
+    var doc = JsonDocument.Parse(Encoding.UTF8.GetString(buf, 0, r.Count)).RootElement;
+    if (doc.TryGetProperty("stream", out var s) &amp;&amp; s.GetString().EndsWith("@trade")) {
+        var d = doc.GetProperty("data");
+        Console.WriteLine($"trade {d.GetProperty("p")} x{d.GetProperty("q")} {d.GetProperty("side")}");
+    }
+}</code></pre>
+
+<h2 id="changelog"><span class="vi">Lịch sử phiên bản</span><span class="en">Changelog</span></h2>
+<p><span class="vi">Phiên bản API hiện tại: <b>1.13.5</b>. Theo <a class="h" href="https://semver.org/" target="_blank">SemVer</a> — thay đổi phá vỡ tương thích sẽ tăng số MAJOR.</span>
+<span class="en">Current API version: <b>1.13.5</b>. Follows <a class="h" href="https://semver.org/" target="_blank">SemVer</a> — breaking changes bump the MAJOR number.</span></p>
+
+<h3>1.13.5 — 2026-09-14</h3>
+<ul>
+<li><span class="vi"><b>Nền dữ liệu Options Pro.</b> Chain trả RefData giàu; <code>chainSub</code> nhận print thường/conditional, OI, volume và state phiên. <code>@trade</code>/<code>@bookTicker</code> phơi đủ cờ + timestamp nguồn. <code>OptionsDb</code> riêng ghi nền và RPC <code>optionHistory</code> đọc được offline.</span><span class="en"><b>Options Pro data foundation.</b> Chain responses carry rich RefData; <code>chainSub</code> receives normal/conditional prints, OI, volume and session state. <code>@trade</code>/<code>@bookTicker</code> expose source timestamps and validity/class flags. A dedicated background-written <code>OptionsDb</code> is readable offline through <code>optionHistory</code>.</span></li>
+<li><span class="vi"><b>Cách ly độ trễ realtime.</b> Callback market chỉ enqueue work nhỏ; futures/DOM/MBO và options/history chạy hai lane riêng. Router tra thẳng theo symbol thay vì quét mọi option subscription; BBO option gộp tối đa một ảnh/mã/25 ms; reply RPC có kênh ưu tiên không bị quote làm rơi. Nhiều indicator dùng chung một chain ref-count và create/release nguyên tử, không để chain mồ côi khi đóng tab.</span><span class="en"><b>Realtime latency isolation.</b> Market callbacks only enqueue small work items; futures/DOM/MBO and options/history run on separate lanes. Routing uses a direct per-symbol index, option BBO is coalesced to one image/symbol/25 ms, and RPC replies use a non-dropping priority channel. Indicators share one ref-counted chain whose create/release path is atomic.</span></li>
+<li><span class="vi"><b>Kết nối đồng bộ R Trader và plugin degraded.</b> R|API+ dùng timeout/cấu hình certificate theo R Trader; plugin kiểm tra đủ cổng MD 3010 + History 3012. Nếu TS remote bị giới hạn login hoặc forced logout, chart plugin vẫn giữ Market Data và chỉ khoá đặt lệnh. Direct vẫn cần đủ MD+TS. Disconnect tay luôn thắng auto-reconnect.</span><span class="en"><b>R Trader connection parity and degraded plugin mode.</b> R|API+ uses the selected R Trader timeout/certificate recipe and verifies plugin MD 3010 + History 3012. A remote TS login-limit or forced logout now disables order entry without tearing down plugin Market Data. Direct mode still requires MD+TS; manual Disconnect remains authoritative over auto-reconnect.</span></li>
+<li><span class="vi"><b>Telemetry đúng bản chất.</b> Platform hiện riêng MD, transport, E2E, tuổi tick cuối và hai queue. Đồng hồ Update reset mỗi khi Electron nhận trade tick, độc lập với kiểm tra timestamp sàn, rồi đếm lên từ tick cuối; trước tick đầu hiện <code>---</code>. Backlog thật kéo dài nhiều phút không còn bị bộ lọc mẫu 30 giây che mất; <code>heartbeat</code> cũng trả các số queue để client ngoài chẩn đoán.</span><span class="en"><b>Honest telemetry.</b> The Platform shows MD, transport, E2E, last-tick age and both queues. The Update timer resets whenever Electron receives a trade tick, independently of exchange timestamp validation, then counts upward from that final tick; before the first tick it displays <code>---</code>. Real multi-minute backlog is no longer hidden by the old 30-second sample filter; <code>heartbeat</code> exposes the same queue metrics to external clients.</span></li>
+<li><span class="vi"><b>Đồng bộ version.</b> Metadata assembly desktop/gateway, badge API và changelog cùng báo <code>1.13.5</code>; package Electron là <code>1.1.1</code>.</span><span class="en"><b>Version metadata aligned.</b> Desktop/gateway assembly metadata, API badge and changelog now report <code>1.13.5</code>; the Electron package is <code>1.1.1</code>.</span></li>
+</ul>
+
+<h3>1.13.4 — 2026-08-12</h3>
+<ul>
+<li><span class="vi"><b>Một mã đã ghi mở được mọi khung khi offline.</b> Chỉ cần online mở một chart bất kỳ (vd M5), gateway ghi đúng một luồng trade thô của mã vào TickStore. <code>klines</code> nay lưu 1s và Daily theo trade-date CME từ tick; M5…H4 gộp M1 canonical, Weekly gộp Daily theo Monday, và <code>1mo</code> gộp đúng tháng lịch. Toolbar có thêm W/M. Khi không nối Rithmic vẫn mở được mọi khung từ 1s tới Monthly mà không cần từng mở riêng các khung đó lúc online.</span>
+<span class="en"><b>One recorded symbol opens every timeframe offline.</b> Opening any one chart online (for example M5) records one raw symbol trade stream in TickStore. <code>klines</code> now persists 1s and CME trade-date Daily from ticks; M5…H4 aggregate canonical M1, Weekly aggregates Monday-based Daily, and <code>1mo</code> aggregates true calendar months. The toolbar adds W/M. With no Rithmic connection, every timeframe from 1s through Monthly opens locally without each one having been opened online.</span></li>
+<li><span class="vi"><b>Nến native chỉ đối ứng/dự phòng.</b> Replay bar Rithmic lấp vùng chưa có tick và dùng để so lệch, nhưng không được ghi đè phiên đã đánh dấu tick-derived. Callback native trễ chỉ kích hoạt refetch; nến H4/D/W/M đang chạy tiếp tục ghép trực tiếp từ trade live.</span>
+<span class="en"><b>Native bars are counterpart/fallback only.</b> Rithmic bar replay fills ranges lacking ticks and provides comparison, but cannot overwrite a tick-derived session. Late native callbacks only trigger refetch; forming H4/D/W/M bars continue directly from live trades.</span></li>
+<li><span class="vi"><b>Đồng bộ version.</b> Metadata assembly desktop/gateway, badge API và changelog cùng báo <code>1.13.4</code>.</span><span class="en"><b>Version metadata aligned.</b> Desktop/gateway assembly metadata, API badge and changelog now report <code>1.13.4</code>.</span></li>
+</ul>
+
+<h3>1.13.3 — 2026-08-12</h3>
+<ul>
+<li><span class="vi"><b>Nến đã đóng tự sửa từ trade authoritative.</b> Nến <code>1m</code> phiên hiện tại (và các khung ghép <code>M5</code>, <code>M15</code>...) được dựng lại từ trade replay đầy đủ. Nếu chart hỏi vượt quá mốc trade đã xác nhận, gateway replay ngay đoạn đuôi ngắn rồi mới trả <code>klines</code>, không chờ timer nền 5 phút; nhiều pane dùng chung lượt replay. Cơ chế này sửa cả nến đã tồn tại nhưng OHLCV sai, không chỉ timestamp bị thiếu. Nến đang chạy cũng được dựng lại một lần từ đầu bucket sau khi client seed rồi mới nối live. Chart không vẽ đuôi cache chưa xác nhận; callback bar native M1-H1 đến muộn chỉ kích hoạt refetch, không còn được ghi đè nến trade-derived bằng OHLCV thiếu. Vì vậy nến không còn nháy mất râu lúc vừa mở app rồi vài giây sau mới tự sửa.</span>
+<span class="en"><b>Closed candles self-heal from authoritative trades.</b> Current-session <code>1m</code> candles (and derived <code>M5</code>, <code>M15</code>, etc.) are reconciled from complete trade replay. If a chart reaches beyond confirmed trade coverage, the gateway replays that short tail before returning <code>klines</code> instead of waiting for the five-minute timer; panes share the replay. Existing bars with wrong OHLCV are replaced, and the forming candle is rebuilt once from its bucket trades after client seed before continuing live. The chart does not render an unverified cache tail; late native M1-H1 bar callbacks trigger a canonical refetch but cannot overwrite trade-derived OHLCV. This removes the temporary missing-wick flash after app startup.</span></li>
+<li><span class="vi"><b>Depth L2 theo từng event cho Heatmap và DOM mới.</b> Stream <code>@depthraw</code> mới phát <code>Reset → Image → Update/Delete</code>, giữ mọi callback quote từng mức của Rithmic với generation + sequence đơn điệu. Snapshot rebuild chỉ còn để seed/sửa lệch; ảnh an toàn 1,5 s trùng sổ thì không phát gì. Client hụt event tự lấy <code>depthSnap</code>; feed vừa đứt là xoá sổ live ngay, reconnect mở generation mới trước ảnh dựng lại. Heatmap nhận stream này trực tiếp: 100 ms chỉ là raster/LOD kiểu <code>FillUpTo</code>, còn event sửa ngay sổ hiện tại, DOM mép phải và cột GPU đang hình thành. <code>@depth[N]</code> cũ vẫn giữ để tương thích.</span>
+<span class="en"><b>Event-stream Level-2 depth for the Heatmap and new DOM.</b> New <code>@depthraw</code> emits <code>Reset → Image → Update/Delete</code>, preserving every Rithmic per-level quote callback with a generation and monotonic sequence. Rebuild snapshots are seed/repair only; a matching 1.5 s safety image emits nothing. Clients recover gaps with <code>depthSnap</code>; feed-down clears live depth immediately and reconnect starts a fresh generation before the new image. The Heatmap consumes this stream directly: 100 ms is only <code>FillUpTo</code>-style raster/LOD, and each event immediately updates current state, the right-edge DOM and the forming GPU column. Legacy <code>@depth[N]</code> remains compatible.</span></li>
+<li><span class="vi"><b>Gateway không còn sập khi vượt giới hạn login / đăng nhập nơi khác.</b> Gateway đợi callback R|API+ thoát hẳn rồi mới shutdown engine native; <code>LoginFailed</code> của plant lõi cũng luôn dọn engine hỏng. Nút OK của thông báo chỉ đóng modal, không đóng form. Lỗi giới hạn phiên tự reconnect có backoff khi <b>Auto connect</b> đang bật; sai credential vẫn dừng để không hammer tài khoản. Bấm <b>Disconnect</b> luôn huỷ cả timer/task reconnect đã chạy dở và đứng yên tới khi bấm <b>Connect</b> tay; dấu Auto chỉ được giữ cho lần rớt ngoài ý muốn sau này. Lỗi riêng của Repository/PnL/History không còn đánh rớt nhầm cả phiên.</span>
+<span class="en"><b>Gateway survives login-limit / signed-in-elsewhere failures.</b> R|API+ callbacks drain before native engine shutdown, and failed core-login engines are always disposed. The error OK button only dismisses the modal; it never exits the form. Session-limit conflicts reconnect with backoff only while <b>Auto connect</b> is enabled, whereas invalid credentials remain terminal. A physical <b>Disconnect</b> cancels even already-fired reconnect work and remains offline until a manual <b>Connect</b>; the Auto setting is retained only for future unintended drops. Isolated Repository/PnL/History failures no longer kill the whole session.</span></li>
+<li><span class="vi"><b>Đồng bộ version.</b> Metadata assembly desktop/gateway, badge API và changelog cùng báo <code>1.13.3</code>.</span><span class="en"><b>Version metadata aligned.</b> Desktop/gateway assembly metadata, API badge and changelog now report <code>1.13.3</code>.</span></li>
+</ul>
+
+<h3>1.13.2 — 2026-08-12</h3>
+<ul>
+<li><span class="vi"><b>Khớp MBO live authoritative.</b> <code>@mboraw</code> thêm event <code>Fill</code> do gateway tạo bằng đúng sequencer Iceberg Tracker, thay vì mỗi chart tự ghép <code>@trade</code> với DBO. Ghép chắc theo passive <code>ExchOrdId</code> mang <code>src=0</code>; chỉ khi feed thiếu ID mới fallback queue/giá và ghi rõ <code>src=1</code>. Sequencer xử callback đảo thứ tự và trade tới trước <code>New/Image</code>; ảnh khởi tạo mang cumulative <code>k/ki</code> cho pane vào sau. Đối chiếu mã nguồn ATAS: <code>src=1</code> chỉ phục vụ hiển thị MBO, không được tạo bằng chứng Iceberg; orphan exact phát đúng thứ tự sàn và priority queue giữ nguyên số nguyên 64-bit.</span>
+<span class="en"><b>Authoritative live MBO fills.</b> <code>@mboraw</code> now carries gateway-produced <code>Fill</code> events from the Iceberg Tracker sequencer instead of letting each chart join <code>@trade</code> with DBO. Exact passive-<code>ExchOrdId</code> attribution is <code>src=0</code>; queue/price fallback is used only when that ID is absent and is explicitly <code>src=1</code>. The sequencer handles callback reordering and trade-before-<code>New/Image</code>; seed images carry cumulative <code>k/ki</code> for late panes. Reconnect clears the previous-generation live-order and pending queue before the fresh DBO image, so stale orders cannot receive fallback fills. Source-level ATAS parity keeps <code>src=1</code> out of Iceberg evidence, replays exact orphans in exchange-time order, and compares queue priority as a 64-bit integer.</span></li>
+<li><span class="vi"><b>Đồng bộ version.</b> Metadata assembly desktop/gateway, badge API và changelog cùng báo <code>1.13.2</code>, kể cả sau khi đóng gói FxProtector.</span><span class="en"><b>Version metadata aligned.</b> Desktop/gateway assembly metadata, API badge and changelog all report <code>1.13.2</code>, including after FxProtector packaging.</span></li>
+</ul>
+
+<h3>1.13.1 — 2026-08-12</h3>
+<ul>
+<li><span class="vi"><b>MBO whole-book live chuẩn như ATAS.</b> <code>@mboraw</code> và web app cũ <code>@mbo1000</code> dùng một watch <code>subscribeDbo(..., NaN)</code>: một <code>Image</code> lúc khởi tạo/reconnect, sau đó nhận trực tiếp từng <code>New / Change / Delete</code>, không polling ảnh theo giây. Đo tại CME.ESU6 giá 7758.50: <b>12 lệnh / 31 lot</b>, khớp cả MBP và ATAS; đường per-price cũ chỉ giữ 10 / 19. Mỗi lượt (re)sub bắt đầu bằng <code>Reset</code>, nên tắt hẳn rồi mở lại gateway cũng xoá sổ client cũ trước ảnh mới, không để MBO ma.</span>
+<span class="en"><b>ATAS-parity whole-book live MBO.</b> <code>@mboraw</code> and the legacy web app's <code>@mbo1000</code> use one <code>subscribeDbo(..., NaN)</code> watch: one initial/reconnect <code>Image</code>, then direct <code>New / Change / Delete</code> callbacks with no per-second image polling. Measured at CME.ESU6 7758.50: <b>12 orders / 31 lots</b>, matching both MBP and ATAS; the old per-price state held only 10 / 19. Each (re)subscription begins with <code>Reset</code>, so a full gateway restart clears old client state before the new image and cannot leave ghost orders.</span></li>
+<li><span class="vi"><b>Tự sửa mà không làm chậm live.</b> Chỉ khi tổng MBO và DOM lệch dai dẳng ít nhất một giây, gateway mới xin lại ảnh authoritative của đúng mức giá đó. Generation ảnh giữ mọi delta live chen giữa; ảnh cũ không thể hồi sinh lệnh đã Delete. <code>Change</code> là PATCH (field vắng giữ giá trị cũ), và lỗi <code>rp=8</code> "đã subscribe" không còn làm bỏ qua rebuild.</span>
+<span class="en"><b>Self-healing without slowing live events.</b> Only a DOM-vs-MBO volume mismatch persisting for at least one second triggers an authoritative rebuild of that price. Image generations preserve interleaved live deltas; an old image cannot resurrect a deleted order. <code>Change</code> is a patch (missing fields retain current values), and <code>rp=8</code> "already subscribed" no longer skips the rebuild.</span></li>
+<li><span class="vi"><b>Đối chiếu dễ hơn.</b> <code>__mboAt(price)</code> trả thêm <code>soLenhDangNam</code> và <code>tongVolDangNam</code>; live heatmap bỏ suy diễn ảnh 300 ms, nhận Delete sửa lệch authoritative từ gateway.</span>
+<span class="en"><b>Easier parity checks.</b> <code>__mboAt(price)</code> now includes <code>soLenhDangNam</code> and <code>tongVolDangNam</code>; live heatmap no longer infers state from a 300 ms image burst and receives authoritative repair deletes from the gateway.</span></li>
+</ul>
+
+<h3>1.13.0 — 2026-08-11</h3>
+<ul>
+<li><span class="vi"><b>Replay từ KHO TỰ GHI của gateway.</b> <code>recCoverage</code> trả về <b>phiên / đoạn / gap KÈM LÝ DO</b> đã ghi được của một mã, <code>recHist</code> phát lại đúng khoảng đó (blob FXDR) — replay không còn phụ thuộc cache của phần mềm khác: gateway ghi 24/7 độc lập mọi client, và gap thì báo là gap (feed-down / queue đầy / restart) chứ không lặng lẽ nối hai mép.</span>
+<span class="en"><b>Replay from the gateway's own recording store.</b> <code>recCoverage</code> returns the recorded <b>sessions / segments / gaps-with-reason</b> for a symbol and <code>recHist</code> streams that window back (FXDR blob) — replay no longer depends on a third-party cache: the gateway records 24/7 independently of any client, and a gap is reported as a gap (feed-down / queue-full / restart) instead of being silently bridged.</span></li>
+<li><span class="vi"><b>Heatmap có LỊCH SỬ ngay trên chart LIVE.</b> Thêm level LOD thứ ba (<code>heatLod</code>) đọc thẳng kho FXHT trên đĩa (nạp file vào RAM, chạy ngoài vòng nhận WS), nên kéo về quá khứ trên chart live là "chạy bao nhiêu hiện bấy nhiêu", không còn dừng ở ring trong RAM.</span>
+<span class="en"><b>Heatmap history on a LIVE chart.</b> A third LOD level (<code>heatLod</code>) reads the on-disk FXHT store directly (file loaded into RAM, off the WS message loop), so panning back on a live chart shows history for as long as the recorder has been running instead of stopping at the in-memory ring.</span></li>
+<li><span class="vi"><b>MBO Labels.</b> <code>mboLabels</code> trả về dòng nhãn TỪNG LỆNH (mốc đặt, giá, size, phía, kết cục) trong một cửa sổ thời gian — dùng vẽ vệt đời-lệnh kèm SỐ LÔ trên heatmap. Cùng đợt: <code>@mboraw</code> xin <b>full book</b> (độ sâu bám cây <code>@depth</code> thay vì dải cố định), synth-<code>Delete</code> phát ở <b>mọi</b> đường xoá sổ nên nhãn không còn thiu, trạng thái phiên có mốc chụp xuống đĩa (khởi động nguội 31,6s → 0,3s và không phình theo độ dài phiên), và chặng đã đóng được chốt tại <b>MỐC DỨT</b> thay vì vứt hẳn.</span>
+<span class="en"><b>MBO Labels.</b> <code>mboLabels</code> returns per-order label rows (place timestamp, price, size, side, outcome) for a time window, used to draw per-order lifetime bars with a size number on the heatmap. Same wave: <code>@mboraw</code> subscribes the <b>full book</b> (depth follows the <code>@depth</code> tree rather than a fixed band), a synthetic <code>Delete</code> is emitted on <b>every</b> removal path so labels can't go stale, session state is snapshotted to disk (cold start 31.6 s → 0.3 s, no longer growing with session length), and a closed leg is stamped at the <b>break</b> timestamp instead of being discarded.</span></li>
+<li><span class="vi"><b>Toàn vẹn kho ghi (heatmap/tick).</b> Vá: bản ghi FXHT rách vẫn lọt mọi phép kiểm, coverage bị event tới muộn kéo lùi, tile chưa chốt bị cache RỖNG vĩnh viễn (line bid/ask thành đường thẳng), một event giữa phiên làm deadlock worker bake, và mã trong <code>record.list</code> không bao giờ được ghi <code>K_TRADE</code>. Line nay <b>NGẮT NÉT</b> ở chỗ không có dữ liệu thay vì thổi ra giá chưa từng được ghi.</span>
+<span class="en"><b>Store integrity (heatmap/tick recording).</b> Fixes for torn FXHT records passing every validation, coverage marks moving backwards on late events, un-sealed tiles cached empty forever (bid/ask line rendered as a straight line), a mid-session event deadlocking the bake worker, and symbols in <code>record.list</code> never getting <code>K_TRADE</code> written. Line rendering now <b>breaks</b> where nothing was recorded instead of inventing a price.</span></li>
+<li><span class="vi"><b>Options Suite — 4 chỉ báo quyền chọn trên chart.</b> OI Profile, Key Levels (Max Pain / Call &amp; Put Wall), Expected Move và GEX Profile. Một ô <b>Source</b> (Day Volume / Open Interest) chi phối MỌI mức, tường vẽ bằng đường có độ dày/kiểu nét riêng, và mức giữ giá trị cũ khi hụt một nhịp poll thay vì mất nhãn.</span>
+<span class="en"><b>Options Suite — four option indicators on the chart.</b> OI Profile, Key Levels (Max Pain / Call &amp; Put Wall), Expected Move and GEX Profile. One <b>Source</b> switch (Day Volume / Open Interest) drives every level, walls draw as lines with their own width/dash, and a level keeps its last value on a missed poll instead of losing its label.</span></li>
+<li><span class="vi"><b>Chart / app desktop.</b> Replay nay chỉ còn <b>MỘT nguồn</b> — kho tự ghi của gateway (bỏ tab cache <code>.hmd</code> của ATAS, bỏ luôn dải tab chọn nguồn). Nhãn MBO có mốc đặt sát <b>vạch now</b> không còn mất số lô: hộp được phép tràn qua bên phải vạch now, cạnh trái vẫn ghim đúng mốc thật. Heatmap bỏ chữ <i>Beta</i>. <b>DevTools khoá ở bản đóng gói</b> (không cờ nào mở được; muốn soi thì chạy từ nguồn).</span>
+<span class="en"><b>Chart / desktop app.</b> Replay now has a <b>single source</b> — the gateway's own recording store (the ATAS <code>.hmd</code> cache tab is gone, and the source tab strip with it). An MBO label whose place timestamp sits right against the <b>now</b> line no longer loses its size number: the box may overflow to the right of the now line, with the left edge still pinned to the real timestamp. Heatmap is no longer labelled <i>Beta</i>. <b>DevTools is locked in packaged builds</b> (no flag opens it; run from source to debug).</span></li>
+</ul>
+
+<h3>1.12.0 — 2026-07-19</h3>
+<ul>
+<li><span class="vi"><b>5 tracker order-flow, tính ở SERVER và đẩy qua stream.</b> Sweeps · Stops · Icebergs, thêm hai cái mới: <b>Absorption</b> (khối lượng bị GIỮ tại một giá) và <b>Liquidity</b> (tường hiện + kết cục của nó). Cả năm đều có live stream — <code>@sweeps</code>, <code>@stops</code>, <code>@iceberg</code>, <code>@absorption</code>, <code>@liquidity</code> — gateway chạy engine rồi đẩy từng <b>bản ghi ĐÃ CHỐT</b> ngay khi nó khép (đúng dạng dòng <code>flowRecs</code> tương ứng); một stream nuôi bao nhiêu chart cũng được, mỗi chart tự lọc/gom phía client. <code>@absorption</code> chỉ cần luồng trade; <code>@liquidity</code> tự bật MBO (như <code>@iceberg</code>). Thêm recorder <code>AbsorptionRecorder</code> / <code>LiquidityRecorder</code> nên cả năm tracker đều có lịch sử + lưu bền. Xem <a class="h" href="orderflow.html">Order-flow</a>.</span>
+<span class="en"><b>Five order-flow trackers, all server-computed and streamed.</b> Sweeps · Stops · Icebergs plus the new <b>Absorption</b> (size held at a price) and <b>Liquidity</b> (visible walls + their fate) trackers. Every one now has a live stream — <code>@sweeps</code>, <code>@stops</code>, <code>@iceberg</code>, <code>@absorption</code>, <code>@liquidity</code> — so the gateway runs the engine and pushes each <b>finalised record</b> as it closes (same shape as the matching <code>flowRecs</code> row); one stream feeds any number of charts, each filtering/grouping client-side. <code>@absorption</code> needs only the trade feed; <code>@liquidity</code> turns MBO on by itself (like <code>@iceberg</code>). New <code>AbsorptionRecorder</code> / <code>LiquidityRecorder</code> give all five trackers history + persistence. See <a class="h" href="orderflow.html">Order-flow</a>.</span></li>
+<li><span class="vi"><b>TickStore v3.</b> Bản ghi tick mang thêm order id của bên chủ động (field <code>o</code>) — nhờ nó mới gom được giao dịch lớn theo LỆNH chủ động thay vì gom theo cửa sổ thời gian.</span>
+<span class="en"><b>TickStore v3.</b> Tick records carry the aggressor order id (field <code>o</code>), which is what lets big trades be grouped by the aggressor rather than by a time window.</span></li>
+</ul>
+
+<h3>1.11.0 — 2026-07-11</h3>
+<ul>
+<li><span class="vi"><b>Copy Trade (CopyEngine).</b> Nhân bản fill của account <b>leader</b> sang một/nhiều <b>follower</b> — <b>xuyên FCM/IB</b> — từ app đa kết nối, dựng theo Trade Copier của R Trader Pro nhưng chạy <b>trong gateway</b> (copier của Rithmic chỉ cùng FCM). RPC điều khiển: <code>copyConfig</code>, <code>copyEngine {on}</code> (kill-switch), <code>copyMirror {on}</code>, <code>copyUpsert</code>, <code>copyRemovePair</code>, <code>copyRemoveCluster</code>, <code>copyClusterEnable</code>, <code>copyDisableAll</code>, <code>copyLog</code>. Có: nhân hệ số khối lượng + làm tròn phần lẻ, sizing theo <b>%-equity</b>, <b>Copy SL/TP</b> (bracket đa tầng của chính follower), <b>Fast fill</b>, mirror lệnh chờ limit/stop + Convert-to-Market, bộ chỉnh lệch <b>reconcile</b> 20s, và log hoạt động. Mặc định TẮT; cặp mới ở trạng thái Disabled; có chắn vòng lặp + chống trùng theo <code>ReportId</code>. ⚠ Tiền thật — test trên SIM trước. Xem <a class="h" href="copy.html">Copy Trade</a>.</span>
+<span class="en"><b>Copy Trade (CopyEngine).</b> Mirror a <b>leader</b> account's fills onto one or more <b>followers</b> — <b>across FCMs/IBs</b> — from the multi-connection app, modelled on R Trader Pro's Trade Copier but run <b>in the gateway</b> (Rithmic's own copier is same-FCM only). Control RPCs: <code>copyConfig</code>, <code>copyEngine {on}</code> (kill-switch), <code>copyMirror {on}</code>, <code>copyUpsert</code>, <code>copyRemovePair</code>, <code>copyRemoveCluster</code>, <code>copyClusterEnable</code>, <code>copyDisableAll</code>, <code>copyLog</code>. Features: qty multiplier + fractional-qty rounding, <b>%-equity</b> sizing, <b>Copy SL/TP</b> (the follower's own multi-tier bracket), <b>Fast fill</b>, order-mirror of working limit/stop orders + Convert-to-Market, a 20 s <b>reconcile</b> drift-corrector, and an activity log. Off by default; new pairs Disabled; loop-guarded + <code>ReportId</code>-deduped. ⚠ Real money — test on SIM. See <a class="h" href="copy.html">Copy Trade</a>.</span></li>
+</ul>
+
+<h3>1.10.0 — 2026-07-06</h3>
+<ul>
+<li><span class="vi"><b>Trading Surface — vào lệnh.</b> Panel đặt lệnh kiểu ATAS + vào lệnh ngay trên chart (kéo đặt LIMIT, nút <b>＋SL/＋TP</b> kéo-thả), SL/TP theo <b>vị thế</b> với OCO thực thi <b>ở gateway</b> (server-side protection — nhiều tab/DOM không đá nhau khi sửa), bracket đa mức (kiểu ATAS-step / Rithmic-FOCCA), báo reject / hạn mức RMS. Xem <a class="h" href="trading.html">Trading</a>.</span>
+<span class="en"><b>Trading Surface — order entry.</b> An ATAS-style order-entry panel plus trading directly on the chart (drag to place a LIMIT, drag-to-place <b>＋SL/＋TP</b>), <b>position-based</b> SL/TP with OCO enforced <b>at the gateway</b> (server-side protection — multiple tabs/DOMs don't fight when editing), multi-level brackets (ATAS-step / Rithmic-FOCCA), reject / RMS-limit reporting. See <a class="h" href="trading.html">Trading</a>.</span></li>
+<li><span class="vi"><b>Đa kết nối (multi-connection).</b> Quản lý <b>nhiều login Rithmic cùng lúc</b> (N session) trong 1 app: cửa sổ <i>Manage connections</i> (thêm/sửa/xoá, auto-connect từng cái), <b>tự reconnect</b> backoff 5s→60s (không bỏ cuộc khi mất mạng tạm; bị đá ra vẫn nối lại nếu bật auto-connect), và <b>chọn account làm nguồn data web chart</b>. UX: modal “Reconnect connector?” khi sửa settings lúc đang nối, nút Connect khoá lúc đang connecting, gộp 1 modal lỗi / mỗi attempt.</span>
+<span class="en"><b>Multi-connection.</b> Manage <b>several Rithmic logins at once</b> (N sessions) in one app: a <i>Manage connections</i> window (add/edit/delete, per-connection auto-connect), <b>auto-reconnect</b> with 5s→60s backoff (survives transient network loss; re-connects after a forced logout when auto-connect is on), and <b>pick which account feeds the web chart's data</b>. UX: a “Reconnect connector?” modal when editing settings while connected, the Connect button locked while connecting, one error modal per attempt.</span></li>
+<li><span class="vi"><b>Stream mới theo góp ý client.</b> <code>@bigTrade</code> / <code>@bigTrade&lt;N&gt;</code> — đẩy <b>bóng cụm lệnh lớn</b> gom server-side (cùng engine RPC <code>bigTrades</code>) nên thin-client/EA khỏi tự gom từ <code>@trade</code>; <code>@bigTrade&lt;N&gt;</code> chỉ đẩy bóng ≥ N lot. <code>heartbeat</code> — nhịp tim tự đẩy ~15s (không cần subscribe) để phân biệt <b>chợ im</b> với <b>socket chết</b>. Xem <a class="h" href="#s-bigtrade">@bigTrade</a> / <a class="h" href="#s-heartbeat">heartbeat</a>.</span>
+<span class="en"><b>New streams from client feedback.</b> <code>@bigTrade</code> / <code>@bigTrade&lt;N&gt;</code> pushes <b>server-aggregated big-trade bubbles</b> (the same engine as the <code>bigTrades</code> RPC) so thin clients / EAs don't aggregate <code>@trade</code> themselves; <code>@bigTrade&lt;N&gt;</code> pushes only bubbles ≥ N lots. <code>heartbeat</code> is auto-pushed ~15s (no subscribe) to tell a <b>quiet market</b> from a <b>dead socket</b>. See <a class="h" href="#s-bigtrade">@bigTrade</a> / <a class="h" href="#s-heartbeat">heartbeat</a>.</span></li>
+</ul>
+
+<h3>1.9.4 — 2026-07-01</h3>
+<ul>
+<li><span class="vi"><b>Market Structure overlay</b> (nút <b>MS</b>) — đường settlement + settlement dự tính, band limit up/down, badge trạng thái chợ (Open/Halt/Pause/Auction/Closed), open interest futures, chênh lệch giá vs settlement (live), và <b>chỉ báo đấu giá</b> mở/đóng (IOP/ICP). Từ push raw low-freq của R|API+ (<code>@OnSettlementPrice</code>, <code>@OnHighPriceLimit</code>/<code>@OnLowPriceLimit</code>, <code>@OnMarketMode</code>, <code>@OnOpenInterest</code>, <code>@OnOpeningIndicator</code>/<code>@OnClosingIndicator</code>). Xem <a class="h" href="marketstructure.html">Market Structure</a>.</span>
+<span class="en"><b>Market Structure overlay</b> (<b>MS</b> toggle) — settlement + projected-settlement lines, limit up/down bands, market-status badge (Open/Halt/Pause/Auction/Closed), futures open interest, live price-vs-settlement, and opening/closing <b>auction indicators</b> (IOP/ICP). From R|API+ low-frequency raw pushes. See <a class="h" href="marketstructure.html">Market Structure</a>.</span></li>
+<li><span class="vi"><b>Contract Spec panel</b> (nút <b>ⓘ</b>) — giá trị tick / giá trị điểm / tiền tệ / HSD (<code>instrumentInfo</code>), kiểu thanh toán / đơn vị HĐ / ngày GD cuối (<code>auxRefData</code>), hạn mức RMS (<code>productRms</code>).</span>
+<span class="en"><b>Contract Spec panel</b> (<b>ⓘ</b>) — tick value / point value / currency / expiration (<code>instrumentInfo</code>), settlement method / unit / last-trading-date (<code>auxRefData</code>), account RMS limits (<code>productRms</code>).</span></li>
+<li><span class="vi"><b>Chart</b> — wheel zoom giữ nến cuối neo ở live edge (có giới hạn zoom); nút về-live ẩn đúng ở chế độ heatmap MBO.</span>
+<span class="en"><b>Chart</b> — wheel zoom keeps the last candle anchored at the live edge (with zoom limits); the go-live button hides correctly in heatmap MBO mode.</span></li>
+</ul>
+
+<h3>1.9.3 — 2026-07-01</h3>
+<ul>
+<li><span class="vi"><b>MBO per-order FULL sổ.</b> DBO nay sub cho <b>cả sổ <code>@depth</code></b> (cửa sổ book-driven — <b>"Độ sâu MBO" = 0</b> = cả sổ tới đáy, như ATAS) thay vì dải ±20 tick; fill đầu có throttle (<code>MBO_SUB_PER_TICK</code>, khoá re-entry) để né rate-limit <code>OMException</code>, và dọn lệnh chéo (<code>@mboraw</code> <code>Delete</code> tổng hợp). <code>@depth</code> luôn full + mang <b>số lệnh mỗi mức</b> (<code>[giá, size, count]</code> từ <code>NumOrders</code>) nên ladder hiện <code>×N</code> ở mọi mức. Xem <a class="h" href="mbo.html">MBO</a> / <a class="h" href="dom.html">DOM</a>.</span>
+<span class="en"><b>Full-book per-order MBO.</b> DBO is now subscribed for the <b>whole <code>@depth</code> book</b> (book-driven window — <b>"Độ sâu MBO" = 0</b> = full to the bottom, like ATAS) instead of a ±20-tick band; the fill is throttled (<code>MBO_SUB_PER_TICK</code>, re-entry-guarded) to dodge the Rithmic rate-limit <code>OMException</code>, and crossed orders are pruned (synthetic <code>@mboraw</code> <code>Delete</code>). <code>@depth</code> is always full and carries a per-level <b>order count</b> (<code>[price, size, count]</code> from <code>NumOrders</code>) so the ladder shows <code>×N</code> at every level. See <a class="h" href="mbo.html">MBO</a> / <a class="h" href="dom.html">DOM</a>.</span></li>
+<li><span class="vi"><b>Heatmap MBO đối soát khớp DOM.</b> Thanh per-order được đối soát với <code>@mbo</code> mỗi 300 ms (vá lệnh thiếu bằng size THẬT / chốt lệnh thừa) nên khớp DOM từng tick dù <code>@mboraw</code> trôi; + cap lệnh chết mỗi giá (giữ lệnh to). MBO bật thì DOM ẩn thanh @depth fallback ở mức không có per-order (giữ <code>×N</code>). Trục <b>Y</b> heatmap thêm kéo pan/zoom + tự canh giữa giá. Xem <a class="h" href="heatmap.html">Heatmap</a>.</span>
+<span class="en"><b>MBO heatmap reconciled to the DOM.</b> The per-order bars are reconciled against <code>@mbo</code> every 300 ms (add-missing with real sizes / close-phantom) so the heatmap matches the DOM tick-for-tick despite <code>@mboraw</code> drift; plus a per-price dead-order cap (largest-kept). With MBO on the DOM hides the <code>@depth</code> fallback bar at levels without per-order data (keeps <code>×N</code>). The heatmap <b>Y-axis</b> gains drag pan/zoom + auto-center on price. See <a class="h" href="heatmap.html">Heatmap</a>.</span></li>
+<li><span class="vi"><b>Cây mã — sửa "không có hợp đồng" trên máy mới.</b> Bấm nhanh nhiều root không còn rớt vài cái: search cây được <b>xếp hàng</b> phía client (1 cái/lúc) nên gateway không bỏ nhầm search đang chờ; + fallback <code>CONTRACT_CYCLES</code> dựng tháng chuẩn khi search live rỗng.</span>
+<span class="en"><b>Symbol tree — "no contracts" on a fresh machine fixed.</b> Clicking several roots quickly no longer drops some of them: tree searches are <b>serialized</b> client-side (one in-flight) so the gateway's queued-search coalescing can't discard them, with a <code>CONTRACT_CYCLES</code> fallback that builds the standard months when a live search returns empty.</span></li>
+<li><span class="vi"><b>Sửa lỗi</b> — setting "Độ sâu MBO" nay lưu được <code>0</code> (full) thay vì luôn về 100; lấy mẫu heatmap chịu được lỗi bảo trì per-order (ladder giữ live).</span>
+<span class="en"><b>Fixes</b> — the "Độ sâu MBO" setting persists <code>0</code> (full) instead of reverting to 100; heatmap sampling is resilient to a per-order maintenance error (the depth ladder stays live).</span></li>
+</ul>
+
+<h3>1.9.2 — 2026-06-30</h3>
+<ul>
+<li><span class="vi"><b>Plugin Mode — “Connect via R Trader Pro”.</b> Tuỳ chọn lúc login: Market Data + History đi qua R Trader Pro đang chạy (bật <i>Allow Plugins</i>) tại <code>127.0.0.1:3010</code> / <code>3012</code> (encoding <code>4</code>) thay vì mở thêm 1 phiên feed từ xa — orders/PnL vẫn nối remote trực tiếp nên đặt lệnh vẫn chạy. Form login tự kiểm R Trader Pro đã bật Allow Plugins chưa, chưa thì báo.</span>
+<span class="en"><b>Plugin Mode — “Connect via R Trader Pro”.</b> Optional login toggle: Market Data + History are relayed through a running R Trader Pro (with <i>Allow Plugins</i> on) at <code>127.0.0.1:3010</code> / <code>3012</code> (encoding <code>4</code>) instead of opening a second remote feed — orders/PnL stay on a direct remote session so order entry still works. The login form checks whether R Trader Pro is running with Allow Plugins enabled and prompts otherwise.</span></li>
+<li><span class="vi"><b>Thanh trạng thái kết nối + nhịp feed.</b> MainForm có footer với 4 đèn plant Rithmic (Order / RMS / Price / History — xanh khi đã login) và <b>price msgs/giây</b> trung bình 5s / 10s / 30s (như R Trader Pro). Snapshot resync sổ lệnh bị loại nên số phản ánh đúng nhịp thị trường (≈0 lúc nghỉ).</span>
+<span class="en"><b>Connection status footer + feed rate.</b> MainForm gains a status bar with the four Rithmic plant lights (Order / RMS / Price / History — green when logged in) and <b>price msgs/sec</b> averaged over 5 s / 10 s / 30 s (like R Trader Pro). Book-resync snapshots are excluded so the number reflects real market flow (≈0 when the market is idle).</span></li>
+<li><span class="vi"><b>Giao diện tiếng Anh</b> — form login &amp; chính dịch sang English; hộp thoại timeout rút gọn.</span>
+<span class="en"><b>English UI</b> — login and main windows translated; the connection-timeout dialog simplified.</span></li>
+<li><span class="vi"><b>Hạn dự tính — AMP-Paper.</b> Tài khoản demo AMP (<code>IbId = AMP-Paper</code>) nay ước lượng 30 ngày (luật IB-30-ngày ưu tiên trước luật theo prefix tài khoản).</span>
+<span class="en"><b>Projected expiry — AMP-Paper.</b> AMP demo accounts (<code>IbId = AMP-Paper</code>) now estimate a 30-day window (the IB 30-day rule takes priority over the account-prefix rule).</span></li>
+<li><span class="vi"><b>Hợp đồng liên tục theo đúng chu kỳ tháng</b> — tháng lệch chu kỳ (vd vàng <code>GCN6</code>) không còn lọt vào chuỗi continuous đã ghép.</span>
+<span class="en"><b>Continuous front-month respects contract cycles</b> — off-cycle months (e.g. gold <code>GCN6</code>) no longer leak into the stitched continuous series.</span></li>
+</ul>
+
+<h3>1.9.1 — 2026-06-29</h3>
+<ul>
+<li><span class="vi"><b>Trang mục lục tài liệu trong app + build prompt offline.</b> Gateway phục vụ trang mục lục <code>/index.html</code> (lưới card + nút <b>tải gộp toàn bộ .md</b> cho AI đọc; <code>/</code> vẫn là web chart); nút <b>Tài liệu</b> mở trang này thay vì nhảy thẳng api.html. Trang <b>Build prompt</b> (<code>/build.html</code>, render từ <code>BUILD_PROMPT.md</code>, có nút Copy + ảnh mẫu) nay nhúng sẵn — prompt dán-là-chạy để AI khác đọc API rồi dựng lại dashboard “Market Structure”. Cả hai chạy được ở chế độ doc-only (không cần login).</span>
+<span class="en"><b>In-app docs landing + offline build prompt.</b> The gateway serves a docs index at <code>/index.html</code> (card grid + a <b>download-all-.md</b> button for feeding an LLM; <code>/</code> stays the web chart); the <b>Docs</b> button opens it instead of jumping straight to api.html. A <b>Build prompt</b> page (<code>/build.html</code>, rendered from <code>BUILD_PROMPT.md</code>, with a Copy button + sample screenshot) now ships embedded — a paste-and-go prompt for another AI to read this API and rebuild the “Market Structure” dashboard. Both work in doc-only mode (no login).</span></li>
+<li><span class="vi"><b>Ghi chú phản hồi cho AI.</b> Build prompt và header của file <code>.md</code> gộp đề nghị: AI nào đọc API mà thấy vấn đề / ý cải tiến thì <b>nêu cho người dùng xem &amp; quyết định</b>, không tự sửa gateway.</span>
+<span class="en"><b>Feedback note for AI consumers.</b> The build prompt and the merged-<code>.md</code> header ask any AI reading the API to <b>surface problems / improvement ideas for the user to review</b> rather than changing the gateway itself.</span></li>
+</ul>
+
+<h3>1.9.0 — 2026-06-28</h3>
+<ul>
+<li><span class="vi"><b>Raw R|API+ hoàn chỉnh + đổi tên theo REngine.</b> Tên các RPC <b>pull</b> đổi sang <b>method REngine</b> (<code>getOptionList</code>/<code>searchInstrument</code>/<code>listExchanges</code>/<code>getVolumeAtPrice</code>…); tên Binance cũ giữ làm <b>alias</b> trong dispatch (webapp/chart không đổi). <code>replaySingleHistoricalOrder</code> được expose. Mọi callback/replay/report cụm Lệnh đã ghi + xác minh shape (PII đã ẩn). Xem <a class="h" href="raw.html">Raw R|API+</a>.</span>
+<span class="en"><b>Raw R|API+ completed + REngine renaming.</b> <b>Pull</b> RPC names switched to the <b>REngine method</b> (<code>getOptionList</code>/<code>searchInstrument</code>/<code>listExchanges</code>/<code>getVolumeAtPrice</code>…); old Binance names kept as dispatch <b>aliases</b> (chart unchanged). <code>replaySingleHistoricalOrder</code> exposed. Every order callback/replay/report shape documented &amp; verified (PII redacted). See <a class="h" href="raw.html">Raw R|API+</a>.</span></li>
+<li><span class="vi"><b>Order entry gộp vào <a class="h" href="raw.html#order">raw.html §Order entry</a> + RAW.md §3④</b> (bỏ trang/ file orders.html &amp; ORDERS.md riêng). <b>examples.html — code client 9 ngôn ngữ</b> (Python/C#/JS/TS/C++/Java/Go/Rust/Kotlin) cho stream / RPC-inline / RPC-trigger.</span>
+<span class="en"><b>Order entry folded into <a class="h" href="raw.html#order">raw.html §Order entry</a> + RAW.md §3④</b> (separate orders.html &amp; ORDERS.md removed). <b>examples.html — 9-language client code</b> (Python/C#/JS/TS/C++/Java/Go/Rust/Kotlin) for stream / RPC-inline / RPC-trigger.</span></li>
+<li><span class="vi"><b>api.html dọn gọn.</b> Thêm mục <a class="h" href="#rawmap">→ gọi raw nào</a> (mỗi entrypoint tổng hợp gọi raw R|API+ nào); bỏ alias thuần (<code>account</code>/<code>exchangeInfo</code> → raw.html <code>getAccounts</code>/<code>listExchanges</code>) + bảng Account/PnL/RMS trùng (raw passthrough → raw.html), giữ lại <code>connections</code> (gateway-only).</span>
+<span class="en"><b>api.html decluttered.</b> Added <a class="h" href="#rawmap">→ which raw</a> (which raw R|API+ each composite entrypoint calls); removed pure aliases (<code>account</code>/<code>exchangeInfo</code> → raw.html <code>getAccounts</code>/<code>listExchanges</code>) + the redundant Account/PnL/RMS table (raw passthrough → raw.html); kept gateway-only <code>connections</code>.</span></li>
+<li><span class="vi"><b>App:</b> xem <b>tài liệu API không cần login</b> (Rithmic bảo trì vẫn mở api.html/raw.html — gateway chạy chế độ doc-only); MainForm tách nút <b>Web Chart</b> / <b>Tài liệu</b>.</span>
+<span class="en"><b>App:</b> <b>view API docs without logging in</b> (api.html/raw.html open even during Rithmic maintenance — gateway runs doc-only); MainForm split into <b>Web Chart</b> / <b>Docs</b> buttons.</span></li>
+</ul>
+
+<h3>1.8.0 — 2026-06-26</h3>
+<ul>
+<li><span class="vi"><b>Raw R|API+ passthrough — mọi callback R|API+ thành 1 stream (1-1).</b> Bus <code>OnAny</code> phơi <b>mỗi</b> callback push thành stream <code>&lt;exch&gt;.&lt;sym&gt;@&lt;Callback&gt;</code> (hoặc <code>*.*@&lt;Callback&gt;</code> toàn cục). Thêm các RPC pull/subscribe còn lại (PnL, lịch sử lệnh/execution, RMS, strategy…). <b>Order entry</b> (<code>placeOrder</code>/<code>modifyOrder</code>/<code>cancelOrder</code>/<code>bracketOrder</code>/<code>exitPosition</code>). <code>@mboraw</code> (DBO thô). Raw event inspector trong web app. Xem <a class="h" href="raw.html">RAW</a>.</span>
+<span class="en"><b>Raw R|API+ passthrough — every R|API+ callback as a 1-to-1 stream.</b> An <code>OnAny</code> bus turns <b>each</b> push callback into <code>&lt;exch&gt;.&lt;sym&gt;@&lt;Callback&gt;</code> (or global <code>*.*@&lt;Callback&gt;</code>). Added the remaining pull/subscribe RPCs (PnL, order/execution history, RMS, strategy…). <b>Order entry</b> (<code>placeOrder</code>/<code>modifyOrder</code>/<code>cancelOrder</code>/<code>bracketOrder</code>/<code>exitPosition</code>). <code>@mboraw</code> (raw DBO). Raw event inspector in the web app. See <a class="h" href="raw.html">RAW</a>.</span></li>
+</ul>
+
+<h3>1.7.0 — 2026-06-22</h3>
+<ul>
+<li><span class="vi"><b>Hợp đồng liên tục — <code>continuousInfo</code> + tham số <code>cont</code>.</b> Ghép back-adjusted theo rollover: chọn <b>root</b> (vd <code>ES</code>) → gateway nối các hợp đồng có trong kho local (<code>ESM6</code>→<code>ESU6</code>→…) thành một chuỗi liền mạch, <b>dịch giá hợp đồng cũ</b> theo chênh settlement tại mỗi roll. <code>continuousInfo</code> trả <code>{front, segments:[{symbol,start,end,offset}]}</code>; client subscribe <code>front</code> live + vẽ vạch roll. Truyền <code>cont:{root,rule,adjust,rolls}</code> cho <code>klines</code>, <code>aggTrades</code>, <code>bigTrades</code>, <code>volumeProfileRange</code> → cả <b>nến lẫn orderflow</b> (footprint/VP/big-trade) đều liên tục + back-adjusted. <code>rule</code> = <code>date</code> (roll ở HSD) hoặc <code>volume</code> (roll khi volume hợp đồng sau vượt). Xem <a class="h" href="continuous.html">Continuous</a>.</span>
+<span class="en"><b>Continuous contract — <code>continuousInfo</code> + <code>cont</code> param.</b> Back-adjusted rollover: pick a <b>root</b> (e.g. <code>ES</code>) → the gateway stitches the locally-stored contracts (<code>ESM6</code>→<code>ESU6</code>→…) into one seamless series, <b>back-adjusting</b> older prices by the cumulative settlement gap at each roll. <code>continuousInfo</code> returns <code>{front, segments:[{symbol,start,end,offset}]}</code>; the client subscribes <code>front</code> live + draws roll markers. Passing <code>cont:{root,rule,adjust,rolls}</code> to <code>klines</code>, <code>aggTrades</code>, <code>bigTrades</code> and <code>volumeProfileRange</code> makes <b>candles and orderflow</b> (footprint/VP/big-trade) continuous + back-adjusted. <code>rule</code> = <code>date</code> (roll at expiry) or <code>volume</code> (roll when the next contract's daily volume overtakes). See <a class="h" href="continuous.html">Continuous</a>.</span></li>
+<li><span class="vi"><b>Volume Profile — <code>volumeProfile</code> + <code>volumeProfileRange</code>.</b> <code>volumeProfile</code> trả volume-at-price phiên hiện tại native của Rithmic (<code>getVolumeAtPrice</code>). <code>volumeProfileRange</code> dựng profile <b>nhiều phiên</b> từ kho tick local: gộp (1 profile) hoặc <code>split:1</code> (mỗi phiên 1 profile, kèm dải thời gian). <code>days</code> = số <b>phiên giao dịch</b> (bỏ cuối tuần); phiên đóng tự backfill 1 lần. Phục vụ 3 chế độ VP + VPOC + Value Area. Xem <a class="h" href="volumeprofile.html">Volume Profile</a>.</span>
+<span class="en"><b>Volume Profile — <code>volumeProfile</code> + <code>volumeProfileRange</code>.</b> <code>volumeProfile</code> returns Rithmic's native current-session volume-at-price (<code>getVolumeAtPrice</code>). <code>volumeProfileRange</code> builds a <b>multi-session</b> profile from the local tick store: composite (one merged profile) or <code>split:1</code> (one per session, each with its time band). <code>days</code> counts <b>trading sessions</b> (weekends skipped); closed sessions self-backfill once. Powers the VP overlay's three modes + VPOC + Value Area. See <a class="h" href="volumeprofile.html">Volume Profile</a>.</span></li>
+<li><span class="vi"><b><code>rawTicks</code> (debug) đã ghi tài liệu.</b> Đo trực tiếp độ sâu tick-history Rithmic (<code>trades</code> → phiên hiện tại; <code>bars</code> → ~90 ngày), trả mẫu đầu/cuối. + <code>syncHistory</code> và <code>chainSub</code>/<code>chainUnsub</code> giờ có mục riêng ở đây (trước chỉ trong API.md).</span>
+<span class="en"><b><code>rawTicks</code> (debug) documented.</b> Probes how deep Rithmic's tick history reaches (<code>trades</code> → current session; <code>bars</code> → ~90 days), returning a head/tail sample. Also: <code>syncHistory</code> and <code>chainSub</code>/<code>chainUnsub</code> now have their own sections here (previously API.md-only).</span></li>
+</ul>
+
+<h3>1.6.0 — 2026-06-19</h3>
+<ul>
+<li><span class="vi"><b>MBO (Market-By-Order) — <code>@mbo</code> / <code>@mbo&lt;N&gt;</code> + <code>mboProbe</code>.</b> Sổ order-by-order trên Rithmic <b>DBO</b> (sub theo giá, cửa sổ cuộn ±20 tick quanh BBO, ~20 Hz). Mỗi mức <code>[giá, số lệnh, tổng, sizes[]]</code> (sizes xếp theo queue). <code>mboProbe</code> kiểm <b>quyền DBO riêng</b> + dump event thô. Phục vụ chế độ DOM order-by-order. Xem <a class="h" href="mbo.html">MBO</a>.</span>
+<span class="en"><b>MBO (Market-By-Order) — <code>@mbo</code> / <code>@mbo&lt;N&gt;</code> + <code>mboProbe</code>.</b> Order-by-order book on Rithmic <b>DBO</b> (per-price subscribe, rolling ±20-tick window around BBO, ~20 Hz). Levels carry <code>[price, orderCount, totalSize, sizes[]]</code> (sizes queue-ordered). <code>mboProbe</code> verifies the <b>separate DBO entitlement</b> + dumps raw events. Powers the DOM order-by-order mode. See <a class="h" href="mbo.html">MBO</a>.</span></li>
+<li><span class="vi"><b><code>@bookTicker</code> thêm <code>l</code> (giá khớp cuối).</b> Gồm cả ảnh chụp Rithmic gửi lúc (re)subscribe (<code>CallbackType.Image</code>) → mã ít khớp (strike option) vẫn có last; ảnh Image KHÔNG ghi vào kho/footprint (không trade ma).</span>
+<span class="en"><b><code>@bookTicker</code> gains <code>l</code> (last trade).</b> Includes the snapshot Rithmic sends on (re)subscribe (<code>CallbackType.Image</code>) → illiquid instruments (option strikes) show a last; the Image print is <b>not</b> written to the store/footprint (no ghost trades).</span></li>
+<li><span class="vi"><b><code>chainSub</code> / <code>chainUnsub</code> — sub cả chuỗi option 1 call (<code>subscribeByUnderlying</code>).</b> 1 call phủ cả option của 1 underlying/kỳ hạn thay vì sub từng strike; quote/OI/last vẫn route qua <code>@bookTicker</code> từng strike. Dùng cho GEX (sweep OI) + popup option → ít call hơn hẳn (né storm / "in use").</span>
+<span class="en"><b><code>chainSub</code> / <code>chainUnsub</code> — bulk option-chain subscribe (<code>subscribeByUnderlying</code>).</b> One call covers all options of an underlying/expiration instead of per-strike; quotes/OI/last still route via each strike's <code>@bookTicker</code>. Used by GEX (OI sweep) + options popup → far fewer subscribe calls (dodges the storm / "in use" throttle).</span></li>
+</ul>
+
+<h3>1.5.0 — 2026-06-18</h3>
+<ul>
+<li><span class="vi"><b>RPC quản lý kho tick local — <code>syncTicks</code>, <code>tickInfo</code>, <code>syncStatus</code></b> (+ <code>syncHistory</code> cho nến). <code>syncTicks</code> tải tick phiên đóng vào kho (gần nhất trước, nền, 1 worker); <code>priority:1</code> chen hàng; <code>expMs</code> tự chốt hợp đồng hết hạn. <code>tickInfo</code> tóm tắt kho mỗi mã; <code>syncStatus</code> trả <code>pct</code> theo đỉnh hàng đợi. Phục vụ popup "⤓ Lịch sử".</span>
+<span class="en"><b>Local tick-store management RPCs — <code>syncTicks</code>, <code>tickInfo</code>, <code>syncStatus</code></b> (+ <code>syncHistory</code> for bars). <code>syncTicks</code> backfills closed-session ticks (recent-first, background, single worker); <code>priority:1</code> jumps the queue; <code>expMs</code> auto-finalizes an expired contract. <code>tickInfo</code> summarizes the store per symbol; <code>syncStatus</code> returns <code>pct</code> against peak queue depth. Powers the "⤓ history" popup.</span></li>
+<li><span class="vi"><b>Giới hạn sync thông minh hơn.</b> Bỏ qua phiên <b>Thứ Bảy/Chủ Nhật</b> (CME nghỉ, khỏi gọi Rithmic → ít <code>OMException</code>) và dừng lùi <b>~10 ngày trước phiên liquid đầu tiên</b> (tự dò mốc hợp đồng bắt đầu giao dịch) thay vì lê qua đuôi pre-listing chết. Phiên &lt; ~100 tick = pre-liquid → bỏ.</span>
+<span class="en"><b>Smarter sync bounds.</b> Skips <b>Sat/Sun</b> sessions (CME closed, no Rithmic call → far fewer <code>OMException</code>s) and stops <b>~10 days before the first liquid session</b> (auto-detected contract start) instead of dragging through a dead pre-listing tail. Sessions under ~100 ticks are dropped as pre-liquid.</span></li>
+<li><span class="vi"><b><code>bigTrades</code> thêm <code>merge</code> (ms).</b> <code>0</code> (mặc định) = gom chính xác theo matching-event; <code>&gt;0</code> = <b>cửa sổ cumulative kiểu ATAS</b> — gộp mọi lệnh cùng chiều trong <code>merge</code> ms → bóng to/ít hơn (bỏ qua cache phiên). Cho client canh độ gộp khớp ATAS.</span>
+<span class="en"><b><code>bigTrades</code> gains <code>merge</code> (ms).</b> <code>0</code> (default) keeps precise matching-event grouping; <code>&gt;0</code> switches to an <b>ATAS-style cumulative window</b> — merge all same-side prints within <code>merge</code> ms → fewer, larger bubbles (bypasses the per-session cache). Lets a client dial bubble aggregation to match ATAS.</span></li>
+<li><span class="vi"><b>Kho tick v2 (trên đĩa).</b> Một file <code>.tick</code> <b>mỗi phiên CME</b> (header <code>FXTK</code> 32B + record 29B có <code>tu</code> in-record), index <code>tick.coverage</code> mỗi mã (thay mọi <code>.fxv</code>), và bỏ sidecar <code>.fxu</code> (<code>tu</code> vào thẳng record — hết bug lệch <code>.fxt</code>/<code>.fxu</code>). Thư mục đổi <code>Database</code>→<code>TickDb</code>; layout cũ <b>tự migrate</b> không mất tick. Định dạng trên dây (<code>@trade</code>/<code>aggTrades</code>/<code>bigTrades</code>) không đổi.</span>
+<span class="en"><b>Tick store v2 (on-disk).</b> One <code>.tick</code> file <b>per CME session</b> (32B <code>FXTK</code> header + 29B records with <code>tu</code> in-record), a per-symbol <code>tick.coverage</code> index (replaces all <code>.fxv</code>), and the <code>.fxu</code> sidecar is gone (<code>tu</code> moved in-record — fixes the old <code>.fxt</code>/<code>.fxu</code> alignment bug). Folder renamed <code>Database</code>→<code>TickDb</code>; old layouts <b>auto-migrate</b> with zero tick loss. Wire format (<code>@trade</code>/<code>aggTrades</code>/<code>bigTrades</code>) unchanged.</span></li>
+<li><span class="vi"><b>Nến 1m dựng từ tick local.</b> Phiên đóng có tick → dựng nến 1m cục bộ (m5/15m/1h/4h gộp từ đó), đã verify khớp byte-for-byte với klines Rithmic — mở lại/đổi khung đọc local thay vì gọi lại Rithmic.</span>
+<span class="en"><b>1m candles derived from local ticks.</b> Closed sessions with stored ticks build 1m bars locally (m5/15m/1h/4h aggregate from that), verified byte-for-byte identical to Rithmic klines — reopen/timeframe-switch reads locally instead of re-hitting Rithmic.</span></li>
+<li><span class="vi"><b><code>optionChain</code> đã có doc.</b> Call chuỗi quyền chọn theo product+tháng (Rithmic <code>getOptionList</code>, dự phòng của <code>instrumentByUnderlying</code>) giờ có section riêng — cùng dạng <code>rows = [symbol, strike, "C"/"P", expiration, productCode]</code>; OI/bid-ask mỗi strike qua <code>@bookTicker</code>.</span>
+<span class="en"><b><code>optionChain</code> documented.</b> The product+month options-chain call (Rithmic <code>getOptionList</code>, <code>instrumentByUnderlying</code>'s fallback) now has its own section — same <code>rows = [symbol, strike, "C"/"P", expiration, productCode]</code> shape; per-strike OI/bid-ask via <code>@bookTicker</code>.</span></li>
+</ul>
+
+<h3>1.4.0 — 2026-06-17</h3>
+<ul>
+<li><span class="vi"><b><code>instrumentByUnderlying</code> (chuỗi quyền chọn) — đã tài liệu hoá.</b> Hai bước (<code>expiration:""</code> → ngày đáo hạn; <code>expiration:"&lt;CCYYMMDD&gt;"</code> → strike), <b>serialize</b> ở server (single-in-flight — hết timeout chồng nhau), lọc Event Contracts (<code>/^EC/</code>), fallback <code>optionChain</code> theo tháng. Nền cho popup Options + <b>GEX / 0DTE</b> (Black-76, dealer gamma, Call/Put Wall, γ-flip). Xem <a class="h" href="options.html">Options · GEX · 0DTE</a>.</span>
+<span class="en"><b><code>instrumentByUnderlying</code> (options chain) — documented.</b> Two-step (<code>expiration:""</code> → expiry dates; <code>expiration:"&lt;CCYYMMDD&gt;"</code> → strikes), <b>serialized</b> server-side (single-in-flight — no mutual timeouts), Event Contracts filtered (<code>/^EC/</code>), monthly <code>optionChain</code> fallback. Powers the Options popup + <b>GEX / 0DTE</b> (Black-76, dealer gamma, Call/Put Wall, γ-flip). See <a class="h" href="options.html">Options · GEX · 0DTE</a>.</span></li>
+</ul>
+
+<h3>1.3.0 — 2026-06-15</h3>
+<ul>
+<li><span class="vi"><b><code>bigTrades</code> (mới) — gom big-trade ở server.</b> Gateway gom tick thô theo matching event (<code>tu</code>) và chỉ trả các bóng <code>[t, side, vol, firstPrice, lastPrice]</code> ≥ <code>min</code> — client vẽ big trade cả phiên mà không phải tải hàng triệu tick. Nguồn = replay Rithmic → kho local (có <code>tu</code> từ sidecar <code>.fxu</code>).</span>
+<span class="en"><b><code>bigTrades</code> (new) — server-side cumulative-trade detection.</b> Gateway groups raw trades by matching event (<code>tu</code>) and returns only the bubbles <code>[t, side, vol, firstPrice, lastPrice]</code> ≥ <code>min</code> — a client draws a whole session's big trades without pulling millions of ticks. Source = Rithmic replay → local store (with <code>tu</code> from the <code>.fxu</code> sidecar).</span></li>
+<li><span class="vi"><b>Mốc khớp micro giây <code>tu</code> — gom theo matching event (chuẩn ATAS).</b> <code>@trade</code> và <code>aggTrades</code> kèm <code>tu</code> (mốc khớp µs: <code>SourceSsboe</code>·1e6 + <code>SourceUsecs</code>); client gom cumulative trade theo <code>tu</code> bằng nhau — đúng khoá ATAS dùng (<code>CumulativeTrade.Time</code>). Rithmic cũng cấp <code>AggressorExchOrdId</code> (<code>o</code>), nhưng gom theo <code>o</code> gộp dồn lệnh khớp rải nhiều event (lệch cao hơn ATAS) → <code>o</code> chỉ là dự phòng khi thiếu <code>tu</code>. Thay heuristic ms cũ làm cắt đuôi sweep ở điểm đảo chiều. Hàng <code>aggTrades</code> giờ là <code>[t,p,q,side,o,tu]</code>.</span>
+<span class="en"><b>Microsecond match time <code>tu</code> — matching-event grouping (true ATAS parity).</b> <code>@trade</code> and <code>aggTrades</code> carry <code>tu</code> (match µs: <code>SourceSsboe</code>·1e6 + <code>SourceUsecs</code>); clients group cumulative trades by identical <code>tu</code> — the key ATAS uses (its <code>CumulativeTrade.Time</code>). Rithmic also supplies <code>AggressorExchOrdId</code> (<code>o</code>), but grouping by <code>o</code> over-merges an order filling across several events (drifts higher than ATAS) → <code>o</code> is only a fallback when <code>tu</code> is missing. Replaces the ms-only heuristic that clipped a sweep's tail at reversals. <code>aggTrades</code> rows are now <code>[t,p,q,side,o,tu]</code>.</span></li>
+<li><span class="vi"><b><code>instrumentInfo</code> (mới).</b> Tick size, số lẻ giá, ngày hết hạn, point value… nguồn chuẩn từ Rithmic — client khỏi đoán tick từ giá (sửa lỗi format mã như GC 0.1).</span>
+<span class="en"><b><code>instrumentInfo</code> (new).</b> Tick size, price decimals, expiration, point value… authoritative from Rithmic — no inferring the tick from prices (fixes formatting for instruments like GC 0.1).</span></li>
+<li><span class="vi"><b><code>searchSymbol</code> (mới) + kho symbol bền.</b> Tìm mã theo từ khoá; phục vụ từ cache đĩa, refresh nền 1 lần/phiên, tự bỏ hợp đồng rollover. <code>instrumentInfo</code> dùng chung kho này (đỡ gọi lại mỗi login). Để trống sàn = tìm CME/CBOT/NYMEX/COMEX.</span>
+<span class="en"><b><code>searchSymbol</code> (new) + persistent symbol cache.</b> Keyword instrument search; served from a disk cache, refreshed once per run, auto-pruned on rollover. <code>instrumentInfo</code> shares the cache (fewer calls per login). Empty exchange = search CME/CBOT/NYMEX/COMEX.</span></li>
+<li><span class="vi"><b><code>@depth</code> realtime đúng nghĩa.</b> Gateway tự dựng sổ lệnh từ quote từng mức (OnBid/OnAsk) + snapshot, phát ~30Hz liên tục (không còn đứng hình) — nền cho DOM ladder.</span>
+<span class="en"><b>Live <code>@depth</code>.</b> The gateway maintains the book from per-level quotes + snapshot, emitting ~30 Hz continuously (no more frozen book) — powers the DOM ladder.</span></li>
+<li><span class="vi"><b>Vá kho tick full-ngày.</b> Mở chart sẽ backfill toàn bộ tick ngày hiện tại vào kho local (liền lỗ do app từng tắt giữa phiên).</span>
+<span class="en"><b>Full-day tick backfill.</b> Opening a chart backfills the whole current day's ticks into the local store (patches gaps from the app being off mid-session).</span></li>
+<li><span class="vi">Web chart: <b>DOM ladder</b> kiểu ATAS SmartDOM (Today/Bid/Sells/Buys/Ask/Chg, auto-center, xem ngày cũ từ store); <b>dropdown chọn sàn</b>; footprint imbalance sửa thành <b>đường chéo</b>; nến <b>rỗng/đặc theo zoom</b> khi bật footprint.</span>
+<span class="en">Web chart: <b>DOM ladder</b> (ATAS SmartDOM-style: Today/Bid/Sells/Buys/Ask/Chg, auto-center, historical day from store); <b>exchange dropdown</b>; footprint imbalance fixed to <b>diagonal</b>; <b>hollow/solid candles by zoom</b> with footprint on.</span></li>
+</ul>
+
+<h3>1.2.0 — 2026-06-15</h3>
+<ul>
+<li><span class="vi"><b>Tự nối lại upstream.</b> Đường tới Rithmic rớt thì gateway tự nối lại (thử ~30s/lần, không giới hạn) và <b>tự phát lại MỌI subscription</b> — client cứ giữ socket, <b>không</b> cần SUBSCRIBE lại. Xem mục <i>Vòng đời &amp; nối lại</i>.</span>
+<span class="en"><b>Upstream auto-reconnect.</b> If the gateway's Rithmic link drops, it reconnects (~30 s retries, no cap) and <b>auto-restores every active subscription</b> — clients keep their socket open and do <b>not</b> re-SUBSCRIBE. See <i>Connection lifecycle &amp; reconnect</i>.</span></li>
+<li><span class="vi"><b>Kho tick cục bộ.</b> Trade live được ghi xuống đĩa; <code>aggTrades</code> phục vụ footprint/big-trade từ kho khi Rithmic không replay được phiên cũ (chạy cả khi chợ đóng, còn qua các lần khởi động).</span>
+<span class="en"><b>Local tick store.</b> Live trades are recorded to disk; <code>aggTrades</code> serves footprint/big-trade history from the store when Rithmic can't replay a past session (works after market close, survives restarts).</span></li>
+<li><span class="vi"><code>@trade</code> lọc bỏ ảnh chụp lúc (re)subscribe (callback <code>Image</code> của Rithmic) — chỉ phát lệnh khớp thật, không còn lệnh "ma" ở mốc cũ.</span>
+<span class="en"><code>@trade</code> filters the on-(re)subscribe snapshot (Rithmic <code>Image</code>) — only real trade updates, no stale phantom print.</span></li>
+<li><span class="vi">Web chart: footprint vẽ thẳng trên Lightweight Charts (cột mua/bán, POC, delta); nến đã đóng dựng từ feed conflated tự sửa lại từ replay chuẩn.</span>
+<span class="en">Web chart: footprint renders natively on Lightweight Charts (buy/sell ladder, POC, delta); closed bars from a conflated live feed self-heal from authoritative replay.</span></li>
+</ul>
+
+<h3>1.1.0 — 2026-06-14</h3>
+<ul>
+<li><span class="vi"><code>klines</code>: tải nến lịch sử ổn định hơn khi đổi nhanh khung thời gian, symbol hoặc ngày.</span>
+<span class="en"><code>klines</code>: more reliable historical candles when rapidly switching interval, symbol or date.</span></li>
+<li><span class="vi">Web chart chuyển sang <b>TradingView Lightweight Charts</b> (nến/volume/crosshair/zoom mượt), thêm <b>chọn số ngày</b> lịch sử và <b>đánh dấu lệnh lớn</b>.</span>
+<span class="en">Web chart moved to <b>TradingView Lightweight Charts</b> (candles/volume/crosshair/smooth zoom), added a <b>history-days</b> selector and <b>big-trade markers</b>.</span></li>
+<li><span class="vi">Đăng nhập nhanh hơn: danh sách System/Gateway được <b>cache cục bộ</b> (lần sau mở app đổ ngay, không chờ liên hệ license server mỗi lần).</span>
+<span class="en">Faster login: the System/Gateway list is <b>cached locally</b> (instant on later launches, no per-launch license-server round-trip).</span></li>
+<li><span class="vi">Stream <code>@trade</code> thêm field <code>r</code> (thời điểm gateway nhận) → web chart hiện <b>độ trễ feed</b> (ms) để chẩn đoán delay.</span>
+<span class="en">Stream <code>@trade</code> gains an <code>r</code> field (gateway receive time) → the web chart shows a <b>feed-latency</b> badge (ms) for diagnosing delays.</span></li>
+</ul>
+
+<h3>1.0.0 — 2026-06-13</h3>
+<ul>
+<li><span class="vi">Phát hành đầu. Streams: <code>@trade</code>, <code>@bookTicker</code>, <code>@depth[N]</code>, <code>@kline_&lt;interval&gt;</code>.</span>
+<span class="en">Initial release. Streams: <code>@trade</code>, <code>@bookTicker</code>, <code>@depth[N]</code>, <code>@kline_&lt;interval&gt;</code>.</span></li>
+<li><span class="vi">Requests: <code>klines</code>, <code>aggTrades</code>, <code>instrumentInfo</code>, <code>searchSymbol</code>, <code>ping</code>, <code>SUBSCRIBE</code>/<code>UNSUBSCRIBE</code> (account/exchangeInfo → raw.html: getAccounts/listExchanges).</span>
+<span class="en">Requests: <code>klines</code>, <code>aggTrades</code>, <code>instrumentInfo</code>, <code>searchSymbol</code>, <code>ping</code>, <code>SUBSCRIBE</code>/<code>UNSUBSCRIBE</code> (account/exchangeInfo → raw.html: getAccounts/listExchanges).</span></li>
+<li><span class="vi">Footprint = <code>aggTrades</code> (lịch sử) + <code>@trade</code> (live). Timestamp Unix mili-giây ở mọi nơi.</span>
+<span class="en">Footprint = <code>aggTrades</code> (history) + <code>@trade</code> (live). Timestamps are Unix milliseconds everywhere.</span></li>
+</ul>
+
+<hr>
+<p style="color:var(--sub)"><span class="vi">Tiếp theo — dựng chỉ báo từ API này: </span><span class="en">Next — build indicators on this API: </span>
+<a class="h" href="footprint.html"><span class="vi">Hướng dẫn Footprint</span><span class="en">Footprint guide</span></a> ·
+<a class="h" href="bigtrades.html"><span class="vi">Big trades (parity ATAS)</span><span class="en">Big trades (ATAS parity)</span></a> ·
+<a class="h" href="recipes.html"><span class="vi">Cookbook chỉ báo (CVD, VWAP, Volume Profile, DOM, Heatmap…)</span><span class="en">Indicator cookbook (CVD, VWAP, Volume Profile, DOM, Heatmap…)</span></a> ·
+<a class="h" href="dom.html">DOM</a> · <a class="h" href="mbo.html">MBO</a> ·
+<a class="h" href="heatmap.html">Heatmap</a> · <a class="h" href="volumeprofile.html">Volume Profile</a> ·
+<a class="h" href="continuous.html"><span class="vi">Hợp đồng liên tục</span><span class="en">Continuous contract</span></a> ·
+<a class="h" href="options.html"><span class="vi">Options · GEX · 0DTE</span><span class="en">Options · GEX · 0DTE</span></a> ·
+<a class="h" href="storage.html"><span class="vi">Lưu trữ</span><span class="en">Storage</span></a>.</p>
+
+</main>
+</div>
+<script>
+//===== Live "Execute": nối thẳng gateway đang phục vụ trang này (cùng host) =====
+(function(){
+  let ws=null, id=1; const pend=new Map(), scb=new Map();
+  let SYM="ESU6", EXCH="CME";
+  function conn(){ return new Promise((res,rej)=>{
+    if(ws&&ws.readyState===1) return res(ws);
+    if(ws&&ws.readyState===0){ ws.addEventListener("open",()=>res(ws),{once:true}); return; }
+    ws=new WebSocket((location.protocol==="https:"?"wss://":"ws://")+(location.host||"127.0.0.1:9001")+"/");
+    ws.onmessage=(ev)=>{ let m; try{m=JSON.parse(ev.data)}catch(e){return}
+      if(m.stream){ const cb=scb.get(String(m.stream).toLowerCase()); if(cb) cb(m.data); return; }
+      if(m.id!=null&&pend.has(m.id)){ const p=pend.get(m.id); pend.delete(m.id);
+        (m.error||(m.status&&m.status>=400)) ? p.rej(new Error(m.error||("status "+m.status))) : p.res(m.result); } };
+    ws.onopen=()=>res(ws); ws.onerror=()=>rej(new Error("không nối được gateway"));
+  });}
+  async function req(method,params){ const w=await conn(), i=id++;
+    return new Promise((res,rej)=>{ pend.set(i,{res,rej}); setTimeout(()=>{ if(pend.delete(i)) rej(new Error("timeout")); },30000);
+      w.send(JSON.stringify(params===undefined?{method,id:i}:{method,params,id:i})); }); }
+  async function stream(name,ms,maxN){ const w=await conn(), key=name.toLowerCase(), got=[];
+    return new Promise((res)=>{ let done=false; const fin=()=>{ if(done)return; done=true; scb.delete(key);
+        try{ w.send(JSON.stringify({method:"UNSUBSCRIBE",params:[name],id:id++})); }catch(e){} res(got); };
+      scb.set(key,(d)=>{ got.push(d); if(got.length>=maxN) fin(); });
+      w.send(JSON.stringify({method:"SUBSCRIBE",params:[name],id:id++})); setTimeout(fin,ms); }); }
+  function fmt(v){ if(Array.isArray(v)){ let s=JSON.stringify(v.slice(0,20),null,2); if(v.length>20) s+="\n… ("+v.length+" phần tử)"; return s; } return JSON.stringify(v,null,2); }
+  let _modal=null,_mTitle=null,_mOut=null;
+  function modalShow(title,text){
+    if(!_modal){ _modal=document.createElement("div");
+      _modal.style.cssText="display:none;position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.55)";
+      _modal.innerHTML='<div style="position:absolute;right:20px;top:20px;bottom:20px;width:min(740px,92vw);background:#0e1116;border:1px solid #283041;border-radius:12px;box-shadow:0 10px 40px #000b;display:flex;flex-direction:column"><div style="display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid #283041;font:13px Segoe UI"><b id="amTitle" style="color:#fff">—</b><button id="amCopy" style="margin-left:auto;background:#16324a;border:1px solid #5a6fb0;color:#9ecbff;border-radius:6px;padding:3px 10px;cursor:pointer;font:12px Segoe UI">📋 Copy</button><button id="amClose" style="background:none;border:0;color:#8b949e;font-size:18px;cursor:pointer">✕</button></div><pre id="amOut" style="margin:0;flex:1;overflow:auto;padding:14px;background:#0b0f14;border-radius:0 0 12px 12px;font:12.5px Consolas;white-space:pre-wrap;color:#aeb6bf"></pre></div>';
+      document.body.appendChild(_modal);
+      _modal.addEventListener("click",e=>{ if(e.target===_modal) _modal.style.display="none"; });
+      _modal.querySelector("#amClose").onclick=()=>_modal.style.display="none";
+      _modal.querySelector("#amCopy").onclick=()=>{ const t=_mOut.textContent; try{navigator.clipboard.writeText(t);}catch(e){ const ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");}catch(_){}ta.remove(); } const b=_modal.querySelector("#amCopy"),o=b.textContent;b.textContent="✓ đã copy";setTimeout(()=>b.textContent=o,1000); };
+      document.addEventListener("keydown",e=>{ if(e.key==="Escape"&&_modal) _modal.style.display="none"; });
+      _mTitle=_modal.querySelector("#amTitle"); _mOut=_modal.querySelector("#amOut");
+    }
+    _mTitle.textContent=title; _mOut.textContent=text; _modal.style.display="block";
+  }
+  async function run(btn){ const title=btn.dataset.stream?(EXCH+"."+SYM+btn.dataset.stream):btn.dataset.method;
+    modalShow(title,"⏳ đang chạy…"); btn.disabled=true;
+    try{ const now=Date.now();
+      if(btn.dataset.stream){ const ev=await stream((EXCH+"."+SYM+btn.dataset.stream).toLowerCase(),4000,3);
+        modalShow(title, ev.length? fmt(ev) : "(không có event trong 4s — ngoài giờ giao dịch?)"); }
+      else{ const m=btn.dataset.method; let p;
+        if(m==="klines") p={exchange:EXCH,symbol:SYM,interval:"1m",startTime:now-3*864e5,endTime:now,limit:30};
+        else if(m==="aggTrades") p={exchange:EXCH,symbol:SYM,startTime:now-30*6e4,endTime:now,limit:30};
+        else if(m==="bigTrades") p={exchange:EXCH,symbol:SYM,startTime:now-6*36e5,endTime:now,min:50};
+        else if(m==="instrumentInfo") p={exchange:EXCH,symbol:SYM};
+        else if(m==="searchSymbol") p={query:(SYM.replace(/[FGHJKMNQUVXZ]\d{1,2}$/,"")||SYM),exchange:EXCH};
+        else if(m==="instrumentByUnderlying") p={underlying:SYM,exchange:EXCH,expiration:""};
+        else if(m==="optionHistory") p={exchange:EXCH,underlying:SYM,expirations:[],fromTime:now-8*864e5,endTime:now,limit:200};
+        else if(m==="optionChain"){ const _m=SYM.match(/([FGHJKMNQUVXZ])(\d{1,2})$/); const _e=_m?(""+(_m[2].length===1?2020+ +_m[2]:2000+ +_m[2])+String({F:1,G:2,H:3,J:4,K:5,M:6,N:7,Q:8,U:9,V:10,X:11,Z:12}[_m[1]]).padStart(2,"0")):""; p={exchange:EXCH,product:(SYM.replace(/[FGHJKMNQUVXZ]\d{1,2}$/,"")||SYM),expiration:_e}; }   // suy expiration YYYYMM từ mã (NQU6->202609); để trống -> gateway mặc định tháng này (dễ trúng option đã hết hạn rp=7)
+        else if(m==="tickInfo") p={exchange:EXCH,symbols:[SYM]};
+        else if(m==="volumeProfile") p={exchange:EXCH,symbol:SYM};
+        else if(m==="volumeProfileRange") p={exchange:EXCH,symbol:SYM,days:5,split:"1"};
+        else if(m==="continuousInfo") p={exchange:EXCH,root:(SYM.replace(/[FGHJKMNQUVXZ]\d{1,2}$/,"")||SYM),rule:"date",adjust:"1"};
+        // ----- account-based (account mặc định nếu bỏ trống) -----
+        else if(["subscribePnl","replayPnl","replayOpenOrders","replayBrackets","replayQuotes","productRms","assignedUsers","subscribeAutoLiquidate","subscribeOrders","tradeRoutes","orderHistoryDates","easyToBorrow","listEnvironments"].includes(m)) p={};
+        else if(m==="replayAllOrders"||m==="replayExecutions") p={startTime:now-7*864e5,endTime:now};
+        else if(m==="strategyList") p={exchange:EXCH,product:(SYM.replace(/[FGHJKMNQUVXZ]\d{1,2}$/,"")||SYM),strategyType:"",expiration:""};
+        else if(m==="strategyInfo"||m==="auxRefData") p={exchange:EXCH,symbol:SYM};
+        else if(m==="binaryContracts") p={exchange:EXCH,product:(SYM.replace(/[FGHJKMNQUVXZ]\d{1,2}$/,"")||SYM)};
+        else if(m==="environment") p={key:""};
+        modalShow(title, fmt(await req(m,p))); }
+    }catch(e){ modalShow(title,"Lỗi: "+e.message); } finally{ btn.disabled=false; } }
+  document.addEventListener("click",(e)=>{ const b=e.target.closest(".run"); if(b){ e.preventDefault(); run(b); } });
+  document.addEventListener("input",(e)=>{ if(e.target.id==="trySym") SYM=(e.target.value.trim().toUpperCase())||"ESU6";
+    if(e.target.id==="tryExch") EXCH=(e.target.value.trim().toUpperCase())||"CME"; });
+})();
+</script>
+<script>
+  function setLang(l){ document.body.className='lang-'+l; try{localStorage.setItem('rlang',l)}catch(e){}
+    document.querySelectorAll('.langsw button').forEach(b=>b.classList.toggle('on', b.dataset.l===l)); }
+  document.querySelectorAll('.langsw button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+  setLang((function(){try{return localStorage.getItem('rlang')}catch(e){return null}})() || 'vi');
+</script>
+</body>
+</html>

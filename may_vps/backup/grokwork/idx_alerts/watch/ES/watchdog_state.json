@@ -1,9 +1,9 @@
 {
-    "last_tick":  "2026-12-10 03:00:46.013072",
-    "last_price":  7220.75,
-    "bars":  261,
-    "fpos":  4668306,
-    "updated":  "2026-12-10 03:00:46",
+    "last_tick":  "None",
+    "last_price":  null,
+    "bars":  0,
+    "fpos":  null,
+    "updated":  "2026-12-22 10:58:12",
     "cfd":  "US500",
-    "source":  "sierra"
+    "source":  "gateway"
 }

@@ -363,3 +363,258 @@
                  "tags":  "PD_VAL"
              }
 }
+{
+    "t":  "2026-12-10 06:30:02",
+    "session":  "asia",
+    "gc":  3850.6,
+    "bias":  "LONG",
+    "conf":  "thấp",
+    "basis":  24.21,
+    "star":  {
+                 "side":  "buy",
+                 "lo":  3849.51,
+                 "hi":  3850.0,
+                 "conf":  1,
+                 "tags":  [
+                              "POC",
+                              "VWAP"
+                          ]
+             }
+}
+{
+    "t":  "2026-12-10 14:00:02",
+    "session":  "eu",
+    "gc":  3807.5,
+    "bias":  "TRUNG LẬP",
+    "conf":  "thấp",
+    "basis":  22.77,
+    "star":  {
+                 "side":  "buy",
+                 "lo":  3805.0,
+                 "hi":  3807.0,
+                 "conf":  1,
+                 "tags":  [
+                              "POC",
+                              "PD_POC"
+                          ]
+             }
+}
+{
+    "t":  "2026-12-10 19:30:02",
+    "session":  "us",
+    "gc":  3809.7,
+    "bias":  "LONG",
+    "conf":  "TB",
+    "basis":  21.96,
+    "star":  {
+                 "side":  "buy",
+                 "lo":  3805.0,
+                 "hi":  3806.96,
+                 "conf":  2,
+                 "tags":  [
+                              "VWAP",
+                              "PD_POC"
+                          ]
+             }
+}
+{
+    "t":  "2026-12-11 06:30:02",
+    "session":  "asia",
+    "gc":  3703.5,
+    "bias":  "SHORT",
+    "conf":  "TB",
+    "basis":  20.93,
+    "star":  {
+                 "side":  "sell",
+                 "lo":  3706.0,
+                 "hi":  3706.91,
+                 "conf":  2,
+                 "tags":  [
+                              "POC",
+                              "VWAP"
+                          ]
+             }
+}
+{
+    "t":  "2026-12-11 14:00:03",
+    "session":  "eu",
+    "gc":  3685.1,
+    "bias":  "TRUNG LẬP",
+    "conf":  "thấp",
+    "basis":  20.71,
+    "star":  {
+                 "side":  "sell",
+                 "lo":  3699.6,
+                 "hi":  3700.0,
+                 "conf":  2,
+                 "tags":  [
+                              "VAH",
+                              "Fxa put",
+                              "OTL put wall tb"
+                          ]
+             }
+}
+{
+    "t":  "2026-12-11 19:30:02",
+    "session":  "us",
+    "gc":  3749.9,
+    "bias":  "LONG",
+    "conf":  "thấp",
+    "basis":  22.49,
+    "star":  {
+                 "side":  "buy",
+                 "lo":  3735.4,
+                 "hi":  3735.4,
+                 "conf":  1,
+                 "tags":  "VAH"
+             }
+}
+{
+    "t":  "2026-12-14 06:30:02",
+    "session":  "asia",
+    "gc":  3759.6,
+    "bias":  "LONG",
+    "conf":  "thấp",
+    "basis":  22.83,
+    "star":  {
+                 "side":  "buy",
+                 "lo":  3750.0,
+                 "hi":  3752.0,
+                 "conf":  2,
+                 "tags":  [
+                              "POC",
+                              "VAL",
+                              "Fxa maxpain",
+                              "OTL maxpain tb"
+                          ]
+             }
+}
+{
+    "t":  "2026-12-14 14:00:04",
+    "session":  "eu",
+    "gc":  3731.7,
+    "bias":  "TRUNG LẬP",
+    "conf":  "thấp",
+    "basis":  21.14,
+    "star":  {
+                 "side":  "buy",
+                 "lo":  3730.0,
+                 "hi":  3730.0,
+                 "conf":  1,
+                 "tags":  "POC"
+             }
+}
+{
+    "t":  "2026-12-14 19:30:02",
+    "session":  "us",
+    "gc":  3724.8,
+    "bias":  "SHORT",
+    "conf":  "thấp",
+    "basis":  22.03,
+    "star":  {
+                 "side":  "sell",
+                 "lo":  3744.0,
+                 "hi":  3745.4,
+                 "conf":  2,
+                 "tags":  [
+                              "PD_POC",
+                              "Fxa maxpain",
+                              "OTL maxpain tb",
+                              "VAH"
+                          ]
+             }
+}
+{
+    "t":  "2026-12-15 06:30:02",
+    "session":  "asia",
+    "gc":  3680.9,
+    "bias":  "SHORT",
+    "conf":  "thấp",
+    "basis":  20.89,
+    "star":  {
+                 "side":  "sell",
+                 "lo":  3682.3,
+                 "hi":  3684.0,
+                 "conf":  1,
+                 "tags":  [
+                              "VWAP",
+                              "POC",
+                              "VAH",
+                              "PD_POC"
+                          ]
+             }
+}
+{
+    "t":  "2026-12-15 14:00:02",
+    "session":  "eu",
+    "gc":  3717.8,
+    "bias":  "LONG",
+    "conf":  "TB",
+    "basis":  20.91,
+    "star":  {
+                 "side":  "buy",
+                 "lo":  3717.0,
+                 "hi":  3717.0,
+                 "conf":  2,
+                 "tags":  "POC"
+             }
+}
+{
+    "t":  "2026-12-15 19:30:02",
+    "session":  "us",
+    "gc":  3724.9,
+    "bias":  "TRUNG LẬP",
+    "conf":  "thấp",
+    "basis":  21.78,
+    "star":  {
+                 "side":  "sell",
+                 "lo":  3725.0,
+                 "hi":  3725.0,
+                 "conf":  2,
+                 "tags":  [
+                              "POC",
+                              "Fxa call",
+                              "Fxa maxpain",
+                              "OTL call wall tb",
+                              "OTL maxpain tb"
+                          ]
+             }
+}
+{
+    "t":  "2026-12-16 06:30:02",
+    "session":  "asia",
+    "gc":  3718.7,
+    "bias":  "TRUNG LẬP",
+    "conf":  "thấp",
+    "basis":  21.16,
+    "star":  {
+                 "side":  "sell",
+                 "lo":  3725.0,
+                 "hi":  3725.0,
+                 "conf":  2,
+                 "tags":  [
+                              "PD_POC",
+                              "Fxa maxpain",
+                              "OTL maxpain tb"
+                          ]
+             }
+}
+{
+    "t":  "2026-12-16 14:00:06",
+    "session":  "eu",
+    "gc":  3703.3,
+    "bias":  "SHORT",
+    "conf":  "thấp",
+    "basis":  21.15,
+    "star":  {
+                 "side":  "sell",
+                 "lo":  3725.0,
+                 "hi":  3725.0,
+                 "conf":  2,
+                 "tags":  [
+                              "PD_POC",
+                              "Fxa maxpain",
+                              "OTL maxpain tb"
+                          ]
+             }
+}

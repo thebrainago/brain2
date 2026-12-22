@@ -1233,3 +1233,699 @@ time_local,trading_day,type,direction,price,strength,detail
 2026-12-10 02:56:12,2026-12-09,BIG_TRADE_BUY,long,3819.5,medium,21 lots aggressive buy
 2026-12-10 02:56:26,2026-12-09,BIG_TRADE_SELL,short,3819.8,medium,25 lots aggressive sell
 2026-12-10 02:59:59,2026-12-09,STACKED_IMB_BUY,long,3807.8,medium,3 levels 3807.8-3808.0
+2026-12-10 03:01:06,2026-12-09,BIG_TRADE_SELL,short,3806.1,medium,20 lots aggressive sell
+2026-12-10 03:01:06,2026-12-09,BIG_TRADE_SELL,short,3805.8,medium,21 lots aggressive sell
+2026-12-10 03:01:14,2026-12-09,BIG_TRADE_BUY,long,3809.0,medium,34 lots aggressive buy
+2026-12-10 03:01:17,2026-12-09,BIG_TRADE_BUY,long,3810.0,medium,31 lots aggressive buy
+2026-12-10 03:01:29,2026-12-09,BIG_TRADE_BUY,long,3815.0,medium,21 lots aggressive buy
+2026-12-10 03:02:19,2026-12-09,BIG_TRADE_BUY,long,3822.0,medium,28 lots aggressive buy
+2026-12-10 03:02:21,2026-12-09,BIG_TRADE_BUY,long,3820.3,medium,30 lots aggressive buy
+2026-12-10 03:02:26,2026-12-09,BIG_TRADE_BUY,long,3825.0,medium,31 lots aggressive buy
+2026-12-10 03:02:31,2026-12-09,BIG_TRADE_BUY,long,3826.9,medium,38 lots aggressive buy
+2026-12-10 03:04:12,2026-12-09,BIG_TRADE_BUY,long,3826.9,medium,33 lots aggressive buy
+2026-12-10 03:04:59,2026-12-09,STACKED_IMB_SELL,short,3812.6,medium,3 levels 3812.4-3812.6
+2026-12-10 03:04:59,2026-12-09,SETUP_SHORT,short,3812.6,medium,"STACKED_IMB_SELL at PD_VAH,VWAP+1SD"
+2026-12-10 03:06:25,2026-12-09,BIG_TRADE_SELL,short,3825.0,medium,20 lots aggressive sell
+2026-12-10 03:07:11,2026-12-09,BIG_TRADE_SELL,short,3818.2,medium,31 lots aggressive sell
+2026-12-10 03:15:34,2026-12-09,BIG_TRADE_SELL,short,3800.0,medium,23 lots aggressive sell
+2026-12-10 03:16:10,2026-12-09,BIG_TRADE_SELL,short,3790.0,medium,24 lots aggressive sell
+2026-12-10 03:16:19,2026-12-09,BIG_TRADE_SELL,short,3788.0,medium,20 lots aggressive sell
+2026-12-10 03:16:39,2026-12-09,BIG_TRADE_BUY,long,3790.0,medium,26 lots aggressive buy
+2026-12-10 03:17:48,2026-12-09,BIG_TRADE_SELL,short,3784.7,medium,22 lots aggressive sell
+2026-12-10 03:20:48,2026-12-09,BIG_TRADE_SELL,short,3771.0,medium,24 lots aggressive sell
+2026-12-10 03:20:50,2026-12-09,BIG_TRADE_SELL,short,3770.7,medium,30 lots aggressive sell
+2026-12-10 03:20:50,2026-12-09,BIG_TRADE_SELL,short,3770.2,medium,20 lots aggressive sell
+2026-12-10 03:22:46,2026-12-09,BIG_TRADE_BUY,long,3781.6,strong,44 lots aggressive buy
+2026-12-10 03:22:46,2026-12-09,SETUP_LONG,long,3781.6,medium,BIG_TRADE_BUY at IB_LONDON_L
+2026-12-10 03:24:06,2026-12-09,BIG_TRADE_SELL,short,3789.3,medium,28 lots aggressive sell
+2026-12-10 03:26:57,2026-12-09,BIG_TRADE_BUY,long,3793.9,medium,24 lots aggressive buy
+2026-12-10 03:30:00,2026-12-09,BIG_TRADE_BUY,long,3795.0,medium,20 lots aggressive buy
+2026-12-10 03:31:00,2026-12-09,BIG_TRADE_BUY,long,3802.2,medium,22 lots aggressive buy
+2026-12-10 03:35:14,2026-12-09,BIG_TRADE_BUY,long,3810.0,medium,21 lots aggressive buy
+2026-12-10 03:39:00,2026-12-09,BIG_TRADE_SELL,short,3807.5,medium,34 lots aggressive sell
+2026-12-10 03:41:54,2026-12-09,BIG_TRADE_BUY,long,3820.0,strong,65 lots aggressive buy
+2026-12-10 03:43:39,2026-12-09,BIG_TRADE_BUY,long,3834.0,strong,52 lots aggressive buy
+2026-12-10 03:43:39,2026-12-09,SETUP_LONG,long,3834.0,medium,BIG_TRADE_BUY at VWAP+2SD
+2026-12-10 03:44:17,2026-12-09,BIG_TRADE_BUY,long,3839.0,medium,34 lots aggressive buy
+2026-12-10 03:44:18,2026-12-09,BIG_TRADE_BUY,long,3840.0,strong,127 lots aggressive buy
+2026-12-10 03:44:18,2026-12-09,BIG_TRADE_BUY,long,3841.2,strong,48 lots aggressive buy
+2026-12-10 03:44:28,2026-12-09,BIG_TRADE_BUY,long,3844.8,medium,24 lots aggressive buy
+2026-12-10 03:44:31,2026-12-09,BIG_TRADE_BUY,long,3845.0,strong,93 lots aggressive buy
+2026-12-10 03:44:31,2026-12-09,BIG_TRADE_BUY,long,3848.4,strong,138 lots aggressive buy
+2026-12-10 03:47:22,2026-12-09,BIG_TRADE_BUY,long,3846.3,medium,21 lots aggressive buy
+2026-12-10 03:47:58,2026-12-09,BIG_TRADE_BUY,long,3844.4,medium,33 lots aggressive buy
+2026-12-10 03:48:05,2026-12-09,BIG_TRADE_BUY,long,3843.5,medium,25 lots aggressive buy
+2026-12-10 03:51:14,2026-12-09,BIG_TRADE_BUY,long,3867.0,strong,76 lots aggressive buy
+2026-12-10 03:52:30,2026-12-09,BIG_TRADE_BUY,long,3868.6,medium,31 lots aggressive buy
+2026-12-10 03:52:37,2026-12-09,BIG_TRADE_BUY,long,3867.4,medium,24 lots aggressive buy
+2026-12-10 03:53:09,2026-12-09,BIG_TRADE_SELL,short,3865.1,strong,84 lots aggressive sell
+2026-12-10 03:53:21,2026-12-09,BIG_TRADE_BUY,long,3868.0,strong,60 lots aggressive buy
+2026-12-10 03:55:12,2026-12-09,BIG_TRADE_BUY,long,3869.9,strong,50 lots aggressive buy
+2026-12-10 03:58:09,2026-12-09,BIG_TRADE_BUY,long,3874.0,strong,91 lots aggressive buy
+2026-12-10 03:59:59,2026-12-09,STACKED_IMB_BUY,long,3873.8,medium,3 levels 3873.8-3874.0
+2026-12-10 04:17:10,2026-12-09,BIG_TRADE_SELL,short,3855.1,medium,21 lots aggressive sell
+2026-12-10 04:17:10,2026-12-09,BIG_TRADE_BUY,long,3853.9,strong,63 lots aggressive buy
+2026-12-10 04:21:00,2026-12-09,BIG_TRADE_BUY,long,3856.9,strong,87 lots aggressive buy
+2026-12-10 04:23:42,2026-12-09,BIG_TRADE_SELL,short,3861.4,medium,20 lots aggressive sell
+2026-12-10 04:40:12,2026-12-09,BIG_TRADE_SELL,short,3857.0,medium,33 lots aggressive sell
+2026-12-10 04:40:20,2026-12-09,BIG_TRADE_BUY,long,3846.0,medium,20 lots aggressive buy
+2026-12-10 06:02:37,2026-12-10,BIG_TRADE_SELL,short,3850.0,strong,64 lots aggressive sell
+2026-12-10 06:19:48,2026-12-10,BIG_TRADE_BUY,long,3849.8,medium,31 lots aggressive buy
+2026-12-10 06:19:56,2026-12-10,DELTA_DIV_BULL,long,3840.1,medium,"new session low, bar delta 39, cvd -457 vs -395"
+2026-12-10 06:30:26,2026-12-10,BIG_TRADE_SELL,short,3851.0,medium,21 lots aggressive sell
+2026-12-10 06:38:51,2026-12-10,BIG_TRADE_BUY,long,3864.8,strong,40 lots aggressive buy
+2026-12-10 06:39:58,2026-12-10,DELTA_DIV_BEAR,short,3867.1,medium,"new session high, bar delta 10, cvd -430 vs -216"
+2026-12-10 07:03:21,2026-12-10,BIG_TRADE_SELL,short,3852.6,medium,20 lots aggressive sell
+2026-12-10 07:03:28,2026-12-10,BIG_TRADE_SELL,short,3849.8,medium,28 lots aggressive sell
+2026-12-10 07:04:03,2026-12-10,BIG_TRADE_SELL,short,3849.0,medium,20 lots aggressive sell
+2026-12-10 07:16:38,2026-12-10,BIG_TRADE_BUY,long,3838.5,strong,40 lots aggressive buy
+2026-12-10 07:16:38,2026-12-10,SETUP_LONG,long,3838.5,medium,BIG_TRADE_BUY at VWAP-2SD
+2026-12-10 07:19:45,2026-12-10,DELTA_DIV_BULL,long,3836.4,strong,"new session low, bar delta 1, cvd -706 vs -707"
+2026-12-10 07:37:05,2026-12-10,BIG_TRADE_BUY,long,3851.8,medium,20 lots aggressive buy
+2026-12-10 08:02:08,2026-12-10,BIG_TRADE_SELL,short,3830.0,medium,20 lots aggressive sell
+2026-12-10 08:14:53,2026-12-10,BIG_TRADE_BUY,long,3815.0,medium,20 lots aggressive buy
+2026-12-10 08:16:53,2026-12-10,BIG_TRADE_BUY,long,3810.3,medium,29 lots aggressive buy
+2026-12-10 08:31:43,2026-12-10,BIG_TRADE_BUY,long,3818.7,medium,26 lots aggressive buy
+2026-12-10 08:34:54,2026-12-10,BIG_TRADE_SELL,short,3805.7,medium,22 lots aggressive sell
+2026-12-10 08:39:50,2026-12-10,BIG_TRADE_SELL,short,3802.0,medium,22 lots aggressive sell
+2026-12-10 08:39:59,2026-12-10,BIG_TRADE_SELL,short,3800.6,strong,65 lots aggressive sell
+2026-12-10 08:39:59,2026-12-10,SETUP_SHORT,short,3800.6,medium,BIG_TRADE_SELL at VWAP-2SD
+2026-12-10 08:39:59,2026-12-10,BIG_TRADE_BUY,long,3800.0,medium,20 lots aggressive buy
+2026-12-10 08:40:27,2026-12-10,BIG_TRADE_SELL,short,3794.8,medium,27 lots aggressive sell
+2026-12-10 08:42:01,2026-12-10,BIG_TRADE_SELL,short,3794.5,medium,28 lots aggressive sell
+2026-12-10 08:44:41,2026-12-10,BIG_TRADE_SELL,short,3779.9,strong,42 lots aggressive sell
+2026-12-10 08:45:32,2026-12-10,BIG_TRADE_BUY,long,3781.0,medium,25 lots aggressive buy
+2026-12-10 08:49:58,2026-12-10,DELTA_DIV_BULL,long,3776.7,strong,"new session low, bar delta 210, cvd -1166 vs -1376"
+2026-12-10 08:59:52,2026-12-10,STACKED_IMB_SELL,short,3783.2,medium,3 levels 3783.0-3783.2
+2026-12-10 09:00:29,2026-12-10,BIG_TRADE_BUY,long,3791.7,medium,23 lots aggressive buy
+2026-12-10 09:39:32,2026-12-10,BIG_TRADE_BUY,long,3796.3,medium,21 lots aggressive buy
+2026-12-10 09:52:31,2026-12-10,BIG_TRADE_BUY,long,3800.1,medium,24 lots aggressive buy
+2026-12-10 09:52:52,2026-12-10,BIG_TRADE_BUY,long,3802.0,medium,34 lots aggressive buy
+2026-12-10 09:53:43,2026-12-10,BIG_TRADE_BUY,long,3805.0,medium,36 lots aggressive buy
+2026-12-10 09:57:28,2026-12-10,BIG_TRADE_SELL,short,3807.3,medium,38 lots aggressive sell
+2026-12-10 10:57:30,2026-12-10,BIG_TRADE_BUY,long,3801.6,medium,26 lots aggressive buy
+2026-12-10 11:04:58,2026-12-10,STACKED_IMB_BUY,long,3802.0,medium,3 levels 3802.0-3802.2
+2026-12-10 11:20:59,2026-12-10,BIG_TRADE_BUY,long,3812.1,medium,20 lots aggressive buy
+2026-12-10 11:27:25,2026-12-10,BIG_TRADE_SELL,short,3809.9,medium,23 lots aggressive sell
+2026-12-10 11:46:00,2026-12-10,BIG_TRADE_BUY,long,3814.8,medium,30 lots aggressive buy
+2026-12-10 12:47:11,2026-12-10,BIG_TRADE_BUY,long,3801.9,medium,20 lots aggressive buy
+2026-12-10 13:25:31,2026-12-10,BIG_TRADE_BUY,long,3799.5,medium,20 lots aggressive buy
+2026-12-10 13:58:42,2026-12-10,BIG_TRADE_BUY,long,3808.3,medium,21 lots aggressive buy
+2026-12-10 14:55:12,2026-12-10,BIG_TRADE_SELL,short,3791.1,strong,107 lots aggressive sell
+2026-12-10 14:55:12,2026-12-10,SETUP_SHORT,short,3791.1,medium,BIG_TRADE_SELL at VWAP-1SD
+2026-12-10 14:59:57,2026-12-10,STACKED_IMB_SELL,short,3791.2,medium,3 levels 3791.0-3791.2
+2026-12-10 15:08:19,2026-12-10,BIG_TRADE_SELL,short,3785.0,strong,91 lots aggressive sell
+2026-12-10 15:08:19,2026-12-10,SETUP_SHORT,short,3785.0,medium,BIG_TRADE_SELL at VAL
+2026-12-10 15:31:41,2026-12-10,BIG_TRADE_BUY,long,3794.0,medium,20 lots aggressive buy
+2026-12-10 16:06:56,2026-12-10,BIG_TRADE_BUY,long,3791.0,medium,34 lots aggressive buy
+2026-12-10 16:07:43,2026-12-10,BIG_TRADE_SELL,short,3789.1,strong,44 lots aggressive sell
+2026-12-10 16:16:50,2026-12-10,BIG_TRADE_SELL,short,3785.8,strong,57 lots aggressive sell
+2026-12-10 16:16:50,2026-12-10,SETUP_SHORT,short,3785.8,medium,BIG_TRADE_SELL at VWAP-1SD
+2026-12-10 16:17:22,2026-12-10,BIG_TRADE_SELL,short,3784.9,medium,27 lots aggressive sell
+2026-12-10 16:36:31,2026-12-10,BIG_TRADE_SELL,short,3786.0,medium,38 lots aggressive sell
+2026-12-10 16:36:31,2026-12-10,SETUP_SHORT,short,3786.0,medium,"BIG_TRADE_SELL at POC,VWAP-1SD"
+2026-12-10 16:49:09,2026-12-10,BIG_TRADE_SELL,short,3788.5,medium,32 lots aggressive sell
+2026-12-10 16:54:14,2026-12-10,BIG_TRADE_SELL,short,3785.3,strong,81 lots aggressive sell
+2026-12-10 16:54:14,2026-12-10,SETUP_SHORT,short,3785.3,medium,"BIG_TRADE_SELL at POC,VWAP-1SD"
+2026-12-10 17:14:28,2026-12-10,BIG_TRADE_SELL,short,3792.0,medium,37 lots aggressive sell
+2026-12-10 17:22:03,2026-12-10,BIG_TRADE_BUY,long,3796.0,medium,32 lots aggressive buy
+2026-12-10 17:55:07,2026-12-10,BIG_TRADE_BUY,long,3800.0,medium,20 lots aggressive buy
+2026-12-10 17:59:57,2026-12-10,IB_BREAK_UP,long,3801.3,medium,"london IB high 3799.0 broken, delta 47"
+2026-12-10 20:00:02,2026-12-10,BIG_TRADE_SELL,short,3797.0,medium,23 lots aggressive sell
+2026-12-10 20:15:44,2026-12-10,BIG_TRADE_BUY,long,3812.0,medium,25 lots aggressive buy
+2026-12-10 20:29:55,2026-12-10,BIG_TRADE_SELL,short,3825.8,medium,29 lots aggressive sell
+2026-12-10 20:30:01,2026-12-10,BIG_TRADE_BUY,long,3837.3,strong,101 lots aggressive buy
+2026-12-10 20:30:12,2026-12-10,BIG_TRADE_BUY,long,3855.6,strong,40 lots aggressive buy
+2026-12-10 20:30:50,2026-12-10,BIG_TRADE_BUY,long,3829.1,medium,21 lots aggressive buy
+2026-12-10 20:31:00,2026-12-10,BIG_TRADE_SELL,short,3819.8,strong,44 lots aggressive sell
+2026-12-10 20:32:26,2026-12-10,BIG_TRADE_SELL,short,3801.0,medium,25 lots aggressive sell
+2026-12-10 20:32:51,2026-12-10,BIG_TRADE_SELL,short,3793.0,medium,20 lots aggressive sell
+2026-12-10 20:33:27,2026-12-10,BIG_TRADE_SELL,short,3794.2,strong,40 lots aggressive sell
+2026-12-10 20:35:01,2026-12-10,BIG_TRADE_SELL,short,3806.4,medium,21 lots aggressive sell
+2026-12-10 20:35:02,2026-12-10,BIG_TRADE_BUY,long,3808.5,medium,27 lots aggressive buy
+2026-12-10 20:35:16,2026-12-10,BIG_TRADE_BUY,long,3812.4,medium,22 lots aggressive buy
+2026-12-10 20:35:24,2026-12-10,BIG_TRADE_BUY,long,3814.0,medium,20 lots aggressive buy
+2026-12-10 20:40:45,2026-12-10,BIG_TRADE_BUY,long,3816.7,medium,26 lots aggressive buy
+2026-12-10 20:41:01,2026-12-10,BIG_TRADE_SELL,short,3814.0,medium,24 lots aggressive sell
+2026-12-10 20:41:45,2026-12-10,BIG_TRADE_SELL,short,3808.0,medium,21 lots aggressive sell
+2026-12-10 20:44:58,2026-12-10,STACKED_IMB_BUY,long,3816.7,medium,3 levels 3816.7-3816.9
+2026-12-10 20:45:56,2026-12-10,BIG_TRADE_SELL,short,3809.5,medium,23 lots aggressive sell
+2026-12-10 20:57:53,2026-12-10,BIG_TRADE_BUY,long,3810.0,medium,21 lots aggressive buy
+2026-12-10 21:04:03,2026-12-10,BIG_TRADE_BUY,long,3810.0,medium,38 lots aggressive buy
+2026-12-10 21:05:50,2026-12-10,BIG_TRADE_SELL,short,3800.0,medium,35 lots aggressive sell
+2026-12-10 21:09:23,2026-12-10,BIG_TRADE_SELL,short,3800.0,medium,33 lots aggressive sell
+2026-12-10 21:11:51,2026-12-10,BIG_TRADE_BUY,long,3795.2,medium,22 lots aggressive buy
+2026-12-10 21:12:23,2026-12-10,BIG_TRADE_BUY,long,3795.2,medium,27 lots aggressive buy
+2026-12-10 21:12:23,2026-12-10,BIG_TRADE_BUY,long,3796.2,medium,30 lots aggressive buy
+2026-12-10 21:19:03,2026-12-10,BIG_TRADE_BUY,long,3793.2,medium,36 lots aggressive buy
+2026-12-10 21:22:09,2026-12-10,BIG_TRADE_BUY,long,3800.0,medium,20 lots aggressive buy
+2026-12-10 21:23:52,2026-12-10,BIG_TRADE_BUY,long,3804.7,medium,26 lots aggressive buy
+2026-12-10 21:29:11,2026-12-10,BIG_TRADE_BUY,long,3810.0,medium,23 lots aggressive buy
+2026-12-10 21:29:59,2026-12-10,STACKED_IMB_BUY,long,3807.8,medium,3 levels 3807.8-3808.0
+2026-12-10 21:29:59,2026-12-10,SETUP_LONG,long,3807.8,medium,STACKED_IMB_BUY at VWAP
+2026-12-10 21:30:08,2026-12-10,BIG_TRADE_SELL,short,3808.1,medium,39 lots aggressive sell
+2026-12-10 21:33:52,2026-12-10,BIG_TRADE_BUY,long,3807.4,medium,36 lots aggressive buy
+2026-12-10 21:34:52,2026-12-10,BIG_TRADE_SELL,short,3800.0,medium,20 lots aggressive sell
+2026-12-10 21:36:35,2026-12-10,BIG_TRADE_SELL,short,3795.0,medium,21 lots aggressive sell
+2026-12-10 21:39:15,2026-12-10,BIG_TRADE_SELL,short,3790.0,strong,119 lots aggressive sell
+2026-12-10 21:39:15,2026-12-10,SETUP_SHORT,short,3790.0,medium,BIG_TRADE_SELL at VWAP-1SD
+2026-12-10 21:39:58,2026-12-10,STACKED_IMB_SELL,short,3790.2,medium,3 levels 3790.0-3790.2
+2026-12-10 21:48:10,2026-12-10,BIG_TRADE_SELL,short,3793.7,medium,25 lots aggressive sell
+2026-12-10 21:49:39,2026-12-10,BIG_TRADE_BUY,long,3800.0,medium,27 lots aggressive buy
+2026-12-10 21:56:55,2026-12-10,BIG_TRADE_SELL,short,3795.4,medium,25 lots aggressive sell
+2026-12-10 22:02:02,2026-12-10,BIG_TRADE_SELL,short,3779.9,medium,21 lots aggressive sell
+2026-12-10 22:02:03,2026-12-10,BIG_TRADE_SELL,short,3776.7,medium,27 lots aggressive sell
+2026-12-10 22:02:58,2026-12-10,BIG_TRADE_SELL,short,3772.2,medium,20 lots aggressive sell
+2026-12-10 22:02:59,2026-12-10,BIG_TRADE_SELL,short,3771.1,strong,107 lots aggressive sell
+2026-12-10 22:04:59,2026-12-10,DELTA_DIV_BULL,long,3768.1,medium,"new session low, bar delta -243, cvd -480 vs -1166"
+2026-12-10 22:04:59,2026-12-10,SETUP_LONG,long,3768.1,medium,"DELTA_DIV_BULL at PD_VAL,VWAP-2SD"
+2026-12-10 22:04:59,2026-12-10,UNFINISHED_LOW,magnet_down,3768.1,weak,bid 1 x ask 1 at session low
+2026-12-10 22:09:59,2026-12-10,DELTA_DIV_BULL,long,3765.0,strong,"new session low, bar delta 253, cvd -227 vs -480"
+2026-12-10 22:10:03,2026-12-10,BIG_TRADE_SELL,short,3779.2,medium,20 lots aggressive sell
+2026-12-10 22:14:43,2026-12-10,BIG_TRADE_SELL,short,3779.0,medium,22 lots aggressive sell
+2026-12-10 22:14:50,2026-12-10,BIG_TRADE_SELL,short,3778.7,medium,22 lots aggressive sell
+2026-12-10 22:15:01,2026-12-10,BIG_TRADE_SELL,short,3777.5,medium,20 lots aggressive sell
+2026-12-10 22:31:07,2026-12-10,BIG_TRADE_BUY,long,3764.2,strong,66 lots aggressive buy
+2026-12-10 22:31:07,2026-12-10,SETUP_LONG,long,3764.2,medium,"BIG_TRADE_BUY at IB_NY_L,VWAP-2SD"
+2026-12-10 22:31:23,2026-12-10,BIG_TRADE_SELL,short,3759.8,medium,27 lots aggressive sell
+2026-12-10 22:31:32,2026-12-10,BIG_TRADE_BUY,long,3760.2,strong,56 lots aggressive buy
+2026-12-10 22:31:49,2026-12-10,BIG_TRADE_BUY,long,3758.0,medium,20 lots aggressive buy
+2026-12-10 22:32:14,2026-12-10,BIG_TRADE_SELL,short,3752.1,strong,104 lots aggressive sell
+2026-12-10 22:32:28,2026-12-10,BIG_TRADE_BUY,long,3756.6,medium,32 lots aggressive buy
+2026-12-10 22:33:16,2026-12-10,BIG_TRADE_BUY,long,3757.1,medium,32 lots aggressive buy
+2026-12-10 22:34:59,2026-12-10,DELTA_DIV_BULL,long,3750.0,strong,"new session low, bar delta 361, cvd 160 vs -227"
+2026-12-10 22:34:59,2026-12-10,IB_BREAK_DOWN,short,3759.1,medium,"ny IB low 3765.0 broken, delta 361"
+2026-12-10 22:36:38,2026-12-10,BIG_TRADE_SELL,short,3761.0,medium,25 lots aggressive sell
+2026-12-10 22:36:38,2026-12-10,BIG_TRADE_SELL,short,3760.5,medium,28 lots aggressive sell
+2026-12-10 22:44:05,2026-12-10,BIG_TRADE_SELL,short,3765.9,medium,36 lots aggressive sell
+2026-12-10 22:45:03,2026-12-10,BIG_TRADE_BUY,long,3771.6,medium,22 lots aggressive buy
+2026-12-10 22:45:31,2026-12-10,BIG_TRADE_SELL,short,3774.0,strong,87 lots aggressive sell
+2026-12-10 22:45:31,2026-12-10,SETUP_SHORT,short,3774.0,medium,BIG_TRADE_SELL at OTL_MAXPAIN
+2026-12-10 22:45:44,2026-12-10,BIG_TRADE_SELL,short,3774.0,medium,23 lots aggressive sell
+2026-12-10 22:45:44,2026-12-10,BIG_TRADE_SELL,short,3774.1,medium,21 lots aggressive sell
+2026-12-10 23:06:04,2026-12-10,BIG_TRADE_BUY,long,3770.0,medium,20 lots aggressive buy
+2026-12-10 23:14:52,2026-12-10,BIG_TRADE_SELL,short,3774.5,medium,34 lots aggressive sell
+2026-12-10 23:15:15,2026-12-10,BIG_TRADE_SELL,short,3773.8,medium,31 lots aggressive sell
+2026-12-10 23:20:46,2026-12-10,BIG_TRADE_SELL,short,3770.0,medium,27 lots aggressive sell
+2026-12-10 23:37:21,2026-12-10,BIG_TRADE_SELL,short,3756.0,strong,46 lots aggressive sell
+2026-12-10 23:37:28,2026-12-10,BIG_TRADE_SELL,short,3755.9,medium,28 lots aggressive sell
+2026-12-10 23:42:29,2026-12-10,BIG_TRADE_BUY,long,3760.6,medium,22 lots aggressive buy
+2026-12-10 23:49:57,2026-12-10,BIG_TRADE_BUY,long,3758.6,medium,20 lots aggressive buy
+2026-12-11 00:24:59,2026-12-10,STACKED_IMB_BUY,long,3749.8,medium,3 levels 3749.8-3750.0
+2026-12-11 00:24:59,2026-12-10,SETUP_LONG,long,3749.8,medium,STACKED_IMB_BUY at OTL_MAXPAIN
+2026-12-11 00:24:59,2026-12-10,DELTA_DIV_BULL,long,3747.4,strong,"new session low, bar delta 107, cvd 641 vs 10"
+2026-12-11 00:28:56,2026-12-10,BIG_TRADE_SELL,short,3740.9,strong,245 lots aggressive sell
+2026-12-11 00:28:56,2026-12-10,SETUP_SHORT,short,3740.9,medium,BIG_TRADE_SELL at PD_LOW
+2026-12-11 00:28:56,2026-12-10,BIG_TRADE_BUY,long,3737.6,medium,28 lots aggressive buy
+2026-12-11 00:28:57,2026-12-10,BIG_TRADE_BUY,long,3739.7,medium,21 lots aggressive buy
+2026-12-11 00:29:02,2026-12-10,BIG_TRADE_BUY,long,3739.9,medium,32 lots aggressive buy
+2026-12-11 00:29:21,2026-12-10,BIG_TRADE_SELL,short,3737.0,medium,21 lots aggressive sell
+2026-12-11 00:36:22,2026-12-10,BIG_TRADE_BUY,long,3750.6,medium,20 lots aggressive buy
+2026-12-11 00:46:03,2026-12-10,BIG_TRADE_SELL,short,3750.0,medium,20 lots aggressive sell
+2026-12-11 00:50:41,2026-12-10,BIG_TRADE_SELL,short,3745.0,medium,30 lots aggressive sell
+2026-12-11 00:52:55,2026-12-10,BIG_TRADE_BUY,long,3750.0,medium,31 lots aggressive buy
+2026-12-11 00:59:27,2026-12-10,BIG_TRADE_SELL,short,3745.0,medium,27 lots aggressive sell
+2026-12-11 01:00:16,2026-12-10,BIG_TRADE_BUY,long,3744.6,medium,24 lots aggressive buy
+2026-12-11 01:00:16,2026-12-10,BIG_TRADE_SELL,short,3744.0,strong,52 lots aggressive sell
+2026-12-11 01:00:35,2026-12-10,BIG_TRADE_BUY,long,3742.2,strong,64 lots aggressive buy
+2026-12-11 01:15:09,2026-12-10,BIG_TRADE_BUY,long,3748.0,medium,24 lots aggressive buy
+2026-12-11 01:17:49,2026-12-10,BIG_TRADE_BUY,long,3750.0,medium,29 lots aggressive buy
+2026-12-11 01:17:49,2026-12-10,SETUP_LONG,long,3750.0,medium,BIG_TRADE_BUY at OTL_MAXPAIN
+2026-12-11 01:18:44,2026-12-10,BIG_TRADE_SELL,short,3749.0,medium,20 lots aggressive sell
+2026-12-11 01:27:54,2026-12-10,BIG_TRADE_SELL,short,3745.0,medium,21 lots aggressive sell
+2026-12-11 01:45:27,2026-12-10,BIG_TRADE_BUY,long,3746.0,medium,29 lots aggressive buy
+2026-12-11 01:59:51,2026-12-10,BIG_TRADE_BUY,long,3736.5,medium,33 lots aggressive buy
+2026-12-11 01:59:59,2026-12-10,DELTA_DIV_BULL,long,3735.6,strong,"new session low, bar delta 11, cvd 754 vs 394"
+2026-12-11 01:59:59,2026-12-10,SETUP_LONG,long,3735.6,medium,DELTA_DIV_BULL at VWAP-2SD
+2026-12-11 02:00:00,2026-12-10,BIG_TRADE_SELL,short,3734.7,medium,37 lots aggressive sell
+2026-12-11 02:01:57,2026-12-10,BIG_TRADE_SELL,short,3729.8,medium,24 lots aggressive sell
+2026-12-11 02:02:46,2026-12-10,BIG_TRADE_SELL,short,3728.2,strong,45 lots aggressive sell
+2026-12-11 02:07:23,2026-12-10,BIG_TRADE_BUY,long,3733.0,medium,24 lots aggressive buy
+2026-12-11 02:09:53,2026-12-10,DELTA_DIV_BULL,long,3725.2,strong,"new session low, bar delta 62, cvd 629 vs 567"
+2026-12-11 02:25:40,2026-12-10,BIG_TRADE_BUY,long,3732.9,medium,20 lots aggressive buy
+2026-12-11 02:40:08,2026-12-10,BIG_TRADE_SELL,short,3722.1,strong,40 lots aggressive sell
+2026-12-11 02:40:41,2026-12-10,BIG_TRADE_SELL,short,3718.0,strong,103 lots aggressive sell
+2026-12-11 02:40:41,2026-12-10,BIG_TRADE_BUY,long,3717.0,medium,23 lots aggressive buy
+2026-12-11 02:41:31,2026-12-10,BIG_TRADE_BUY,long,3720.0,medium,20 lots aggressive buy
+2026-12-11 02:57:52,2026-12-10,BIG_TRADE_BUY,long,3721.3,medium,23 lots aggressive buy
+2026-12-11 03:54:56,2026-12-10,BIG_TRADE_SELL,short,3713.6,strong,50 lots aggressive sell
+2026-12-11 03:54:59,2026-12-10,STACKED_IMB_BUY,long,3717.8,medium,3 levels 3717.8-3718.0
+2026-12-11 03:54:59,2026-12-10,DELTA_DIV_BULL,long,3712.1,strong,"new session low, bar delta 69, cvd 641 vs 475"
+2026-12-11 04:14:56,2026-12-10,DELTA_DIV_BULL,long,3711.4,medium,"new session low, bar delta -7, cvd 643 vs 641"
+2026-12-11 04:24:15,2026-12-10,BIG_TRADE_BUY,long,3710.9,medium,36 lots aggressive buy
+2026-12-11 04:24:27,2026-12-10,BIG_TRADE_BUY,long,3710.6,medium,20 lots aggressive buy
+2026-12-11 04:24:58,2026-12-10,DELTA_DIV_BULL,long,3709.4,strong,"new session low, bar delta 87, cvd 705 vs 618"
+2026-12-11 04:25:34,2026-12-10,BIG_TRADE_BUY,long,3709.9,medium,23 lots aggressive buy
+2026-12-11 04:39:59,2026-12-10,UNFINISHED_LOW,magnet_down,3706.9,weak,bid 2 x ask 1 at session low
+2026-12-11 04:42:17,2026-12-10,BIG_TRADE_SELL,short,3706.0,medium,22 lots aggressive sell
+2026-12-11 04:42:17,2026-12-10,BIG_TRADE_BUY,long,3706.0,medium,21 lots aggressive buy
+2026-12-11 04:42:29,2026-12-10,BIG_TRADE_SELL,short,3705.5,medium,34 lots aggressive sell
+2026-12-11 04:42:40,2026-12-10,BIG_TRADE_BUY,long,3705.0,medium,20 lots aggressive buy
+2026-12-11 04:42:41,2026-12-10,BIG_TRADE_SELL,short,3705.0,medium,23 lots aggressive sell
+2026-12-11 04:42:43,2026-12-10,BIG_TRADE_BUY,long,3706.0,medium,33 lots aggressive buy
+2026-12-11 04:44:59,2026-12-10,DELTA_DIV_BULL,long,3703.6,strong,"new session low, bar delta 63, cvd 707 vs 644"
+2026-12-11 04:44:59,2026-12-10,UNFINISHED_LOW,magnet_down,3703.6,weak,bid 3 x ask 1 at session low
+2026-12-11 04:55:10,2026-12-10,BIG_TRADE_BUY,long,3704.0,strong,79 lots aggressive buy
+2026-12-11 06:16:19,2026-12-11,BIG_TRADE_SELL,short,3702.6,medium,21 lots aggressive sell
+2026-12-11 06:31:19,2026-12-11,BIG_TRADE_SELL,short,3702.2,medium,24 lots aggressive sell
+2026-12-11 06:32:09,2026-12-11,BIG_TRADE_SELL,short,3694.3,strong,42 lots aggressive sell
+2026-12-11 06:34:58,2026-12-11,UNFINISHED_LOW,magnet_down,3691.9,weak,bid 2 x ask 1 at session low
+2026-12-11 06:35:59,2026-12-11,BIG_TRADE_BUY,long,3700.0,medium,30 lots aggressive buy
+2026-12-11 06:38:02,2026-12-11,BIG_TRADE_SELL,short,3700.4,medium,24 lots aggressive sell
+2026-12-11 06:48:14,2026-12-11,BIG_TRADE_BUY,long,3689.9,medium,22 lots aggressive buy
+2026-12-11 06:49:59,2026-12-11,DELTA_DIV_BULL,long,3687.3,medium,"new session low, bar delta 10, cvd -218 vs -213"
+2026-12-11 06:54:49,2026-12-11,DELTA_DIV_BULL,long,3686.3,strong,"new session low, bar delta 6, cvd -212 vs -218"
+2026-12-11 07:05:54,2026-12-11,BIG_TRADE_SELL,short,3685.0,medium,22 lots aggressive sell
+2026-12-11 07:08:23,2026-12-11,BIG_TRADE_BUY,long,3688.0,strong,100 lots aggressive buy
+2026-12-11 07:09:59,2026-12-11,DELTA_DIV_BULL,long,3684.1,strong,"new session low, bar delta 58, cvd -148 vs -249"
+2026-12-11 07:09:59,2026-12-11,SETUP_LONG,long,3684.1,medium,DELTA_DIV_BULL at VWAP-2SD
+2026-12-11 07:15:36,2026-12-11,BIG_TRADE_BUY,long,3689.1,strong,92 lots aggressive buy
+2026-12-11 07:19:16,2026-12-11,BIG_TRADE_SELL,short,3683.1,strong,46 lots aggressive sell
+2026-12-11 07:19:16,2026-12-11,BIG_TRADE_BUY,long,3682.0,strong,41 lots aggressive buy
+2026-12-11 07:19:38,2026-12-11,DELTA_DIV_BULL,long,3680.5,strong,"new session low, bar delta 153, cvd 2 vs -148"
+2026-12-11 07:19:38,2026-12-11,ABSORPTION_SELL,short,3691.3,medium,"vol 635 (2.0x avg), delta +153 but close low in bar"
+2026-12-11 07:20:16,2026-12-11,BIG_TRADE_SELL,short,3678.9,medium,29 lots aggressive sell
+2026-12-11 07:20:33,2026-12-11,BIG_TRADE_SELL,short,3681.2,medium,24 lots aggressive sell
+2026-12-11 07:49:59,2026-12-11,STACKED_IMB_BUY,long,3685.2,medium,3 levels 3685.2-3685.4
+2026-12-11 07:49:59,2026-12-11,SETUP_LONG,long,3685.2,medium,STACKED_IMB_BUY at VAL
+2026-12-11 07:54:59,2026-12-11,STACKED_IMB_BUY,long,3685.5,strong,6 levels 3685.5-3686.0
+2026-12-11 08:00:13,2026-12-11,BIG_TRADE_SELL,short,3691.2,strong,47 lots aggressive sell
+2026-12-11 08:17:17,2026-12-11,BIG_TRADE_BUY,long,3685.0,medium,25 lots aggressive buy
+2026-12-11 09:05:31,2026-12-11,BIG_TRADE_SELL,short,3674.8,medium,31 lots aggressive sell
+2026-12-11 09:05:54,2026-12-11,BIG_TRADE_SELL,short,3674.0,medium,38 lots aggressive sell
+2026-12-11 09:08:22,2026-12-11,BIG_TRADE_SELL,short,3670.8,medium,23 lots aggressive sell
+2026-12-11 09:09:27,2026-12-11,BIG_TRADE_BUY,long,3669.4,medium,27 lots aggressive buy
+2026-12-11 09:09:57,2026-12-11,DELTA_DIV_BULL,long,3667.9,medium,"new session low, bar delta -82, cvd 177 vs -45"
+2026-12-11 09:36:55,2026-12-11,BIG_TRADE_BUY,long,3668.3,medium,30 lots aggressive buy
+2026-12-11 09:39:58,2026-12-11,DELTA_DIV_BULL,long,3666.9,strong,"new session low, bar delta 22, cvd 209 vs 187"
+2026-12-11 09:49:04,2026-12-11,BIG_TRADE_SELL,short,3666.9,strong,58 lots aggressive sell
+2026-12-11 09:49:04,2026-12-11,SETUP_SHORT,short,3666.9,medium,BIG_TRADE_SELL at VWAP-2SD
+2026-12-11 09:49:12,2026-12-11,BIG_TRADE_SELL,short,3665.4,medium,22 lots aggressive sell
+2026-12-11 10:04:52,2026-12-11,BIG_TRADE_SELL,short,3668.7,strong,53 lots aggressive sell
+2026-12-11 11:09:05,2026-12-11,BIG_TRADE_BUY,long,3664.2,medium,27 lots aggressive buy
+2026-12-11 11:09:58,2026-12-11,DELTA_DIV_BULL,long,3662.3,strong,"new session low, bar delta 52, cvd -198 vs -250"
+2026-12-11 11:09:58,2026-12-11,SETUP_LONG,long,3662.3,medium,DELTA_DIV_BULL at VWAP-2SD
+2026-12-11 11:10:12,2026-12-11,BIG_TRADE_BUY,long,3663.1,medium,31 lots aggressive buy
+2026-12-11 12:01:00,2026-12-11,BIG_TRADE_BUY,long,3678.1,medium,20 lots aggressive buy
+2026-12-11 13:11:53,2026-12-11,BIG_TRADE_SELL,short,3668.9,medium,21 lots aggressive sell
+2026-12-11 13:32:16,2026-12-11,BIG_TRADE_BUY,long,3675.0,medium,22 lots aggressive buy
+2026-12-11 13:37:42,2026-12-11,BIG_TRADE_BUY,long,3678.5,medium,20 lots aggressive buy
+2026-12-11 13:39:59,2026-12-11,STACKED_IMB_BUY,long,3678.3,strong,6 levels 3678.3-3678.8
+2026-12-11 13:44:59,2026-12-11,STACKED_IMB_BUY,long,3678.8,medium,3 levels 3678.8-3679.0
+2026-12-11 13:49:57,2026-12-11,ABSORPTION_SELL,short,3691.1,medium,"vol 406 (2.1x avg), delta +70 but close low in bar"
+2026-12-11 13:59:14,2026-12-11,BIG_TRADE_SELL,short,3685.3,medium,31 lots aggressive sell
+2026-12-11 13:59:45,2026-12-11,BIG_TRADE_SELL,short,3685.2,medium,37 lots aggressive sell
+2026-12-11 14:09:38,2026-12-11,BIG_TRADE_BUY,long,3689.0,strong,83 lots aggressive buy
+2026-12-11 14:09:42,2026-12-11,BIG_TRADE_BUY,long,3689.8,medium,21 lots aggressive buy
+2026-12-11 14:43:14,2026-12-11,BIG_TRADE_BUY,long,3708.7,medium,23 lots aggressive buy
+2026-12-11 14:51:47,2026-12-11,BIG_TRADE_BUY,long,3716.6,medium,20 lots aggressive buy
+2026-12-11 14:54:57,2026-12-11,DELTA_DIV_BEAR,short,3718.9,strong,"new session high, bar delta -89, cvd 595 vs 684"
+2026-12-11 14:55:33,2026-12-11,BIG_TRADE_SELL,short,3715.6,medium,21 lots aggressive sell
+2026-12-11 14:59:18,2026-12-11,BIG_TRADE_SELL,short,3723.0,medium,26 lots aggressive sell
+2026-12-11 14:59:58,2026-12-11,DELTA_DIV_BEAR,short,3723.6,strong,"new session high, bar delta -151, cvd 444 vs 595"
+2026-12-11 14:59:58,2026-12-11,ABSORPTION_BUY,long,3714.5,medium,"vol 741 (2.2x avg), delta -151 but close high in bar"
+2026-12-11 15:30:54,2026-12-11,BIG_TRADE_SELL,short,3730.0,medium,20 lots aggressive sell
+2026-12-11 15:33:06,2026-12-11,BIG_TRADE_SELL,short,3736.1,medium,21 lots aggressive sell
+2026-12-11 15:34:59,2026-12-11,DELTA_DIV_BEAR,short,3737.1,medium,"new session high, bar delta 55, cvd 393 vs 535"
+2026-12-11 15:49:57,2026-12-11,DELTA_DIV_BEAR,short,3738.0,medium,"new session high, bar delta 11, cvd 294 vs 393"
+2026-12-11 15:54:58,2026-12-11,DELTA_DIV_BEAR,short,3740.2,strong,"new session high, bar delta -52, cvd 242 vs 294"
+2026-12-11 16:04:57,2026-12-11,IB_BREAK_UP,long,3741.8,medium,"london IB high 3740.2 broken, delta 34"
+2026-12-11 16:10:54,2026-12-11,BIG_TRADE_SELL,short,3747.6,medium,22 lots aggressive sell
+2026-12-11 16:16:46,2026-12-11,BIG_TRADE_SELL,short,3751.5,medium,23 lots aggressive sell
+2026-12-11 16:19:58,2026-12-11,DELTA_DIV_BEAR,short,3755.3,strong,"new session high, bar delta -23, cvd 237 vs 260"
+2026-12-11 16:28:56,2026-12-11,BIG_TRADE_SELL,short,3748.5,medium,29 lots aggressive sell
+2026-12-11 16:37:24,2026-12-11,BIG_TRADE_BUY,long,3743.7,medium,22 lots aggressive buy
+2026-12-11 17:04:59,2026-12-11,DELTA_DIV_BEAR,short,3756.1,strong,"new session high, bar delta -3, cvd 168 vs 237"
+2026-12-11 17:15:37,2026-12-11,BIG_TRADE_SELL,short,3747.6,medium,21 lots aggressive sell
+2026-12-11 17:19:59,2026-12-11,STACKED_IMB_SELL,short,3747.6,medium,4 levels 3747.3-3747.6
+2026-12-11 17:20:58,2026-12-11,BIG_TRADE_SELL,short,3741.5,medium,23 lots aggressive sell
+2026-12-11 17:21:16,2026-12-11,BIG_TRADE_SELL,short,3743.0,medium,21 lots aggressive sell
+2026-12-11 17:32:05,2026-12-11,BIG_TRADE_SELL,short,3748.5,medium,23 lots aggressive sell
+2026-12-11 18:09:58,2026-12-11,DELTA_DIV_BEAR,short,3758.1,strong,"new session high, bar delta -34, cvd -273 vs 173"
+2026-12-11 18:39:51,2026-12-11,DELTA_DIV_BEAR,short,3758.6,medium,"new session high, bar delta 17, cvd -393 vs -273"
+2026-12-11 18:39:51,2026-12-11,UNFINISHED_HIGH,magnet_up,3758.6,weak,bid 2 x ask 3 at session high
+2026-12-11 18:44:56,2026-12-11,DELTA_DIV_BEAR,short,3758.8,strong,"new session high, bar delta -5, cvd -398 vs -393"
+2026-12-11 18:45:26,2026-12-11,BIG_TRADE_BUY,long,3760.7,strong,51 lots aggressive buy
+2026-12-11 18:47:04,2026-12-11,BIG_TRADE_BUY,long,3762.4,medium,23 lots aggressive buy
+2026-12-11 18:49:25,2026-12-11,BIG_TRADE_BUY,long,3763.1,medium,28 lots aggressive buy
+2026-12-11 18:50:01,2026-12-11,BIG_TRADE_BUY,long,3761.0,medium,20 lots aggressive buy
+2026-12-11 19:03:03,2026-12-11,BIG_TRADE_BUY,long,3753.9,medium,25 lots aggressive buy
+2026-12-11 19:41:32,2026-12-11,BIG_TRADE_SELL,short,3746.6,medium,25 lots aggressive sell
+2026-12-11 19:59:00,2026-12-11,BIG_TRADE_SELL,short,3740.0,medium,21 lots aggressive sell
+2026-12-11 19:59:00,2026-12-11,BIG_TRADE_SELL,short,3738.7,medium,26 lots aggressive sell
+2026-12-11 20:52:14,2026-12-11,BIG_TRADE_SELL,short,3745.5,medium,21 lots aggressive sell
+2026-12-11 21:05:42,2026-12-11,BIG_TRADE_SELL,short,3739.9,medium,23 lots aggressive sell
+2026-12-11 21:09:17,2026-12-11,BIG_TRADE_BUY,long,3737.0,medium,27 lots aggressive buy
+2026-12-11 21:11:55,2026-12-11,BIG_TRADE_BUY,long,3736.0,strong,58 lots aggressive buy
+2026-12-11 21:11:55,2026-12-11,BIG_TRADE_BUY,long,3736.8,medium,24 lots aggressive buy
+2026-12-11 21:15:11,2026-12-11,BIG_TRADE_BUY,long,3741.0,medium,21 lots aggressive buy
+2026-12-11 21:19:22,2026-12-11,BIG_TRADE_SELL,short,3751.3,medium,37 lots aggressive sell
+2026-12-11 21:40:30,2026-12-11,BIG_TRADE_BUY,long,3740.9,medium,25 lots aggressive buy
+2026-12-11 21:49:37,2026-12-11,BIG_TRADE_SELL,short,3729.9,medium,39 lots aggressive sell
+2026-12-11 21:49:41,2026-12-11,BIG_TRADE_BUY,long,3728.2,medium,22 lots aggressive buy
+2026-12-11 21:49:57,2026-12-11,BIG_TRADE_SELL,short,3727.3,medium,30 lots aggressive sell
+2026-12-11 21:51:08,2026-12-11,BIG_TRADE_BUY,long,3726.6,medium,24 lots aggressive buy
+2026-12-11 21:56:45,2026-12-11,BIG_TRADE_BUY,long,3718.7,medium,22 lots aggressive buy
+2026-12-11 21:56:56,2026-12-11,BIG_TRADE_BUY,long,3715.7,medium,26 lots aggressive buy
+2026-12-11 21:56:59,2026-12-11,BIG_TRADE_BUY,long,3715.7,medium,25 lots aggressive buy
+2026-12-11 21:57:14,2026-12-11,BIG_TRADE_BUY,long,3714.5,strong,54 lots aggressive buy
+2026-12-11 21:57:22,2026-12-11,BIG_TRADE_BUY,long,3714.5,medium,24 lots aggressive buy
+2026-12-11 21:59:19,2026-12-11,BIG_TRADE_BUY,long,3714.1,medium,23 lots aggressive buy
+2026-12-11 21:59:58,2026-12-11,ABSORPTION_SELL,short,3721.0,medium,"vol 1861 (3.1x avg), delta +347 but close low in bar"
+2026-12-11 21:59:58,2026-12-11,SETUP_SHORT,short,3721.0,medium,ABSORPTION_SELL at IB_LONDON_L
+2026-12-11 22:05:07,2026-12-11,BIG_TRADE_SELL,short,3718.0,medium,31 lots aggressive sell
+2026-12-11 22:05:45,2026-12-11,BIG_TRADE_SELL,short,3715.6,medium,31 lots aggressive sell
+2026-12-11 22:12:59,2026-12-11,BIG_TRADE_BUY,long,3714.0,medium,21 lots aggressive buy
+2026-12-11 22:16:51,2026-12-11,BIG_TRADE_SELL,short,3705.5,strong,48 lots aggressive sell
+2026-12-11 22:33:08,2026-12-11,BIG_TRADE_SELL,short,3728.6,strong,40 lots aggressive sell
+2026-12-11 23:08:34,2026-12-11,BIG_TRADE_BUY,long,3720.0,medium,22 lots aggressive buy
+2026-12-11 23:24:38,2026-12-11,BIG_TRADE_SELL,short,3740.2,medium,34 lots aggressive sell
+2026-12-11 23:29:52,2026-12-11,BIG_TRADE_BUY,long,3734.9,medium,21 lots aggressive buy
+2026-12-11 23:33:23,2026-12-11,BIG_TRADE_BUY,long,3737.8,medium,20 lots aggressive buy
+2026-12-11 23:33:25,2026-12-11,BIG_TRADE_SELL,short,3736.8,medium,33 lots aggressive sell
+2026-12-12 00:17:55,2026-12-11,BIG_TRADE_BUY,long,3737.3,medium,21 lots aggressive buy
+2026-12-12 00:50:55,2026-12-11,BIG_TRADE_SELL,short,3738.0,medium,30 lots aggressive sell
+2026-12-12 01:00:33,2026-12-11,BIG_TRADE_BUY,long,3746.7,strong,42 lots aggressive buy
+2026-12-12 01:00:33,2026-12-11,SETUP_LONG,long,3746.7,medium,BIG_TRADE_BUY at VWAP+1SD
+2026-12-12 01:00:35,2026-12-11,BIG_TRADE_SELL,short,3746.1,strong,43 lots aggressive sell
+2026-12-12 01:00:35,2026-12-11,SETUP_SHORT,short,3746.1,medium,BIG_TRADE_SELL at VWAP+1SD
+2026-12-12 01:34:56,2026-12-11,STACKED_IMB_BUY,long,3744.8,medium,3 levels 3744.8-3745.0
+2026-12-12 03:26:23,2026-12-11,BIG_TRADE_SELL,short,3743.2,medium,20 lots aggressive sell
+2026-12-12 03:29:33,2026-12-11,BIG_TRADE_SELL,short,3743.1,medium,22 lots aggressive sell
+2026-12-12 03:31:38,2026-12-11,BIG_TRADE_SELL,short,3745.4,medium,22 lots aggressive sell
+2026-12-12 04:12:08,2026-12-11,BIG_TRADE_BUY,long,3748.0,medium,36 lots aggressive buy
+2026-12-12 04:26:57,2026-12-11,BIG_TRADE_BUY,long,3749.9,strong,42 lots aggressive buy
+2026-12-12 04:26:57,2026-12-11,SETUP_LONG,long,3749.9,medium,"BIG_TRADE_BUY at OTL_MAXPAIN,VWAP+1SD"
+2026-12-12 04:28:06,2026-12-11,BIG_TRADE_BUY,long,3750.0,strong,64 lots aggressive buy
+2026-12-12 04:28:06,2026-12-11,BIG_TRADE_BUY,long,3751.0,medium,29 lots aggressive buy
+2026-12-12 04:29:58,2026-12-11,ABSORPTION_SELL,short,3752.7,medium,"vol 344 (1.9x avg), delta +160 but close low in bar"
+2026-12-12 04:29:58,2026-12-11,SETUP_SHORT,short,3752.7,medium,"ABSORPTION_SELL at IB_NY_H,PD_VAL"
+2026-12-14 06:05:22,2026-12-14,BIG_TRADE_BUY,long,3752.6,medium,20 lots aggressive buy
+2026-12-14 06:29:19,2026-12-14,BIG_TRADE_BUY,long,3762.9,strong,79 lots aggressive buy
+2026-12-14 06:29:19,2026-12-14,SETUP_LONG,long,3762.9,medium,BIG_TRADE_BUY at PD_HIGH
+2026-12-14 06:29:19,2026-12-14,BIG_TRADE_SELL,short,3761.0,medium,25 lots aggressive sell
+2026-12-14 07:04:12,2026-12-14,BIG_TRADE_BUY,long,3763.0,medium,20 lots aggressive buy
+2026-12-14 07:24:59,2026-12-14,DELTA_DIV_BEAR,short,3770.5,strong,"new session high, bar delta -71, cvd 53 vs 146"
+2026-12-14 07:24:59,2026-12-14,SETUP_SHORT,short,3770.5,medium,"DELTA_DIV_BEAR at VAH,VWAP+2SD"
+2026-12-14 07:30:51,2026-12-14,BIG_TRADE_SELL,short,3760.0,medium,25 lots aggressive sell
+2026-12-14 08:00:00,2026-12-14,BIG_TRADE_SELL,short,3755.0,medium,23 lots aggressive sell
+2026-12-14 08:00:11,2026-12-14,BIG_TRADE_SELL,short,3751.0,medium,27 lots aggressive sell
+2026-12-14 08:17:46,2026-12-14,BIG_TRADE_SELL,short,3750.0,medium,22 lots aggressive sell
+2026-12-14 08:49:10,2026-12-14,BIG_TRADE_BUY,long,3734.8,medium,30 lots aggressive buy
+2026-12-14 08:54:57,2026-12-14,DELTA_DIV_BULL,long,3732.0,strong,"new session low, bar delta 8, cvd -486 vs -494"
+2026-12-14 09:01:15,2026-12-14,BIG_TRADE_SELL,short,3730.0,medium,21 lots aggressive sell
+2026-12-14 09:04:57,2026-12-14,DELTA_DIV_BULL,long,3726.7,strong,"new session low, bar delta 32, cvd -437 vs -486"
+2026-12-14 09:05:21,2026-12-14,BIG_TRADE_BUY,long,3727.2,medium,30 lots aggressive buy
+2026-12-14 09:09:51,2026-12-14,DELTA_DIV_BULL,long,3725.7,strong,"new session low, bar delta 35, cvd -402 vs -437"
+2026-12-14 09:15:54,2026-12-14,BIG_TRADE_BUY,long,3740.7,medium,20 lots aggressive buy
+2026-12-14 10:21:26,2026-12-14,BIG_TRADE_SELL,short,3731.5,medium,20 lots aggressive sell
+2026-12-14 10:22:03,2026-12-14,BIG_TRADE_SELL,short,3732.0,medium,25 lots aggressive sell
+2026-12-14 10:35:20,2026-12-14,BIG_TRADE_SELL,short,3724.7,medium,30 lots aggressive sell
+2026-12-14 11:59:55,2026-12-14,DELTA_DIV_BULL,long,3721.1,medium,"new session low, bar delta -3, cvd -503 vs -525"
+2026-12-14 12:04:59,2026-12-14,DELTA_DIV_BULL,long,3720.7,strong,"new session low, bar delta 42, cvd -461 vs -503"
+2026-12-14 12:10:42,2026-12-14,BIG_TRADE_SELL,short,3730.4,medium,23 lots aggressive sell
+2026-12-14 12:12:59,2026-12-14,BIG_TRADE_SELL,short,3731.1,medium,22 lots aggressive sell
+2026-12-14 12:40:03,2026-12-14,BIG_TRADE_SELL,short,3729.5,medium,20 lots aggressive sell
+2026-12-14 12:44:59,2026-12-14,ABSORPTION_SELL,short,3730.6,medium,"vol 461 (2.5x avg), delta +71 but close low in bar"
+2026-12-14 12:44:59,2026-12-14,SETUP_SHORT,short,3730.6,medium,ABSORPTION_SELL at VWAP-1SD
+2026-12-14 13:46:58,2026-12-14,BIG_TRADE_SELL,short,3731.0,medium,25 lots aggressive sell
+2026-12-14 14:03:14,2026-12-14,BIG_TRADE_BUY,long,3737.0,medium,24 lots aggressive buy
+2026-12-14 14:25:15,2026-12-14,BIG_TRADE_SELL,short,3730.0,medium,21 lots aggressive sell
+2026-12-14 14:29:20,2026-12-14,BIG_TRADE_SELL,short,3725.0,medium,21 lots aggressive sell
+2026-12-14 14:51:27,2026-12-14,BIG_TRADE_SELL,short,3724.0,medium,21 lots aggressive sell
+2026-12-14 15:04:56,2026-12-14,DELTA_DIV_BULL,long,3719.4,medium,"new session low, bar delta -70, cvd -180 vs -461"
+2026-12-14 15:04:56,2026-12-14,UNFINISHED_LOW,magnet_down,3719.4,weak,bid 4 x ask 2 at session low
+2026-12-14 15:05:22,2026-12-14,BIG_TRADE_SELL,short,3721.0,medium,25 lots aggressive sell
+2026-12-14 15:07:11,2026-12-14,BIG_TRADE_BUY,long,3717.4,medium,22 lots aggressive buy
+2026-12-14 15:14:59,2026-12-14,DELTA_DIV_BULL,long,3713.3,strong,"new session low, bar delta 17, cvd -204 vs -221"
+2026-12-14 15:44:45,2026-12-14,DELTA_DIV_BULL,long,3708.9,medium,"new session low, bar delta -20, cvd -188 vs -249"
+2026-12-14 15:44:45,2026-12-14,SETUP_LONG,long,3708.9,medium,DELTA_DIV_BULL at PD_VAL
+2026-12-14 15:44:45,2026-12-14,UNFINISHED_LOW,magnet_down,3708.9,weak,bid 2 x ask 1 at session low
+2026-12-14 15:50:11,2026-12-14,BIG_TRADE_BUY,long,3710.0,medium,23 lots aggressive buy
+2026-12-14 16:06:23,2026-12-14,BIG_TRADE_SELL,short,3713.0,medium,25 lots aggressive sell
+2026-12-14 17:19:59,2026-12-14,IB_BREAK_DOWN,short,3704.5,medium,"london IB low 3708.6 broken, delta -102"
+2026-12-14 17:34:12,2026-12-14,BIG_TRADE_SELL,short,3699.0,medium,20 lots aggressive sell
+2026-12-14 17:34:55,2026-12-14,DELTA_DIV_BULL,long,3698.1,strong,"new session low, bar delta 13, cvd -370 vs -383"
+2026-12-14 17:35:13,2026-12-14,BIG_TRADE_BUY,long,3698.6,medium,32 lots aggressive buy
+2026-12-14 17:39:56,2026-12-14,DELTA_DIV_BULL,long,3696.5,strong,"new session low, bar delta 63, cvd -307 vs -370"
+2026-12-14 17:45:23,2026-12-14,BIG_TRADE_BUY,long,3707.5,medium,33 lots aggressive buy
+2026-12-14 18:08:11,2026-12-14,BIG_TRADE_BUY,long,3706.5,medium,22 lots aggressive buy
+2026-12-14 19:23:29,2026-12-14,BIG_TRADE_SELL,short,3720.3,medium,20 lots aggressive sell
+2026-12-14 19:39:45,2026-12-14,IB_BREAK_UP,long,3728.3,medium,"london IB high 3725.9 broken, delta 32"
+2026-12-14 19:54:00,2026-12-14,BIG_TRADE_BUY,long,3735.9,medium,20 lots aggressive buy
+2026-12-14 20:02:56,2026-12-14,BIG_TRADE_SELL,short,3725.0,medium,28 lots aggressive sell
+2026-12-14 20:04:03,2026-12-14,BIG_TRADE_BUY,long,3724.0,medium,25 lots aggressive buy
+2026-12-14 20:09:45,2026-12-14,BIG_TRADE_BUY,long,3724.0,medium,21 lots aggressive buy
+2026-12-14 20:32:07,2026-12-14,BIG_TRADE_SELL,short,3730.3,medium,24 lots aggressive sell
+2026-12-14 20:49:59,2026-12-14,STACKED_IMB_BUY,long,3727.0,medium,3 levels 3727.0-3727.2
+2026-12-14 20:49:59,2026-12-14,SETUP_LONG,long,3727.0,medium,STACKED_IMB_BUY at IB_LONDON_H
+2026-12-14 20:52:04,2026-12-14,BIG_TRADE_BUY,long,3732.5,medium,27 lots aggressive buy
+2026-12-14 21:06:20,2026-12-14,BIG_TRADE_BUY,long,3724.5,medium,20 lots aggressive buy
+2026-12-14 21:44:59,2026-12-14,STACKED_IMB_BUY,long,3714.8,medium,3 levels 3714.8-3715.0
+2026-12-14 22:09:24,2026-12-14,BIG_TRADE_SELL,short,3695.8,strong,50 lots aggressive sell
+2026-12-14 22:10:52,2026-12-14,BIG_TRADE_BUY,long,3694.6,medium,21 lots aggressive buy
+2026-12-14 22:10:58,2026-12-14,BIG_TRADE_BUY,long,3693.9,strong,63 lots aggressive buy
+2026-12-14 22:10:58,2026-12-14,SETUP_LONG,long,3693.9,medium,BIG_TRADE_BUY at VWAP-2SD
+2026-12-14 22:49:58,2026-12-14,DELTA_DIV_BULL,long,3692.7,medium,"new session low, bar delta -42, cvd -160 vs -448"
+2026-12-14 22:49:58,2026-12-14,SETUP_LONG,long,3692.7,medium,DELTA_DIV_BULL at IB_NY_L
+2026-12-14 22:50:03,2026-12-14,BIG_TRADE_BUY,long,3694.0,medium,20 lots aggressive buy
+2026-12-14 22:51:31,2026-12-14,BIG_TRADE_SELL,short,3690.2,strong,43 lots aggressive sell
+2026-12-14 22:54:59,2026-12-14,DELTA_DIV_BULL,long,3686.4,strong,"new session low, bar delta 44, cvd -116 vs -160"
+2026-12-14 22:54:59,2026-12-14,IB_BREAK_DOWN,short,3688.2,medium,"ny IB low 3692.9 broken, delta 44"
+2026-12-14 23:05:04,2026-12-14,BIG_TRADE_SELL,short,3697.8,medium,20 lots aggressive sell
+2026-12-14 23:13:32,2026-12-14,BIG_TRADE_SELL,short,3697.5,strong,40 lots aggressive sell
+2026-12-14 23:36:03,2026-12-14,BIG_TRADE_SELL,short,3687.0,medium,23 lots aggressive sell
+2026-12-14 23:36:16,2026-12-14,BIG_TRADE_SELL,short,3685.8,medium,20 lots aggressive sell
+2026-12-14 23:36:16,2026-12-14,BIG_TRADE_BUY,long,3685.7,strong,49 lots aggressive buy
+2026-12-14 23:36:16,2026-12-14,BIG_TRADE_BUY,long,3685.1,medium,26 lots aggressive buy
+2026-12-14 23:36:25,2026-12-14,BIG_TRADE_BUY,long,3684.3,medium,21 lots aggressive buy
+2026-12-14 23:36:25,2026-12-14,BIG_TRADE_BUY,long,3684.4,medium,33 lots aggressive buy
+2026-12-14 23:39:59,2026-12-14,DELTA_DIV_BULL,long,3683.2,strong,"new session low, bar delta 154, cvd 13 vs -116"
+2026-12-14 23:39:59,2026-12-14,SETUP_LONG,long,3683.2,medium,DELTA_DIV_BULL at VWAP-2SD
+2026-12-14 23:46:53,2026-12-14,BIG_TRADE_SELL,short,3682.1,strong,40 lots aggressive sell
+2026-12-14 23:46:53,2026-12-14,SETUP_SHORT,short,3682.1,medium,BIG_TRADE_SELL at VWAP-2SD
+2026-12-14 23:49:59,2026-12-14,DELTA_DIV_BULL,long,3682.0,medium,"new session low, bar delta -31, cvd 34 vs 13"
+2026-12-14 23:53:31,2026-12-14,BIG_TRADE_BUY,long,3684.0,medium,21 lots aggressive buy
+2026-12-14 23:53:32,2026-12-14,BIG_TRADE_BUY,long,3684.0,strong,66 lots aggressive buy
+2026-12-14 23:55:12,2026-12-14,BIG_TRADE_SELL,short,3683.3,medium,21 lots aggressive sell
+2026-12-15 00:11:13,2026-12-14,BIG_TRADE_BUY,long,3683.0,strong,48 lots aggressive buy
+2026-12-15 00:11:24,2026-12-14,BIG_TRADE_BUY,long,3682.2,medium,38 lots aggressive buy
+2026-12-15 00:11:30,2026-12-14,BIG_TRADE_BUY,long,3680.3,strong,50 lots aggressive buy
+2026-12-15 00:11:30,2026-12-14,SETUP_LONG,long,3680.3,medium,BIG_TRADE_BUY at VWAP-2SD
+2026-12-15 00:11:30,2026-12-14,BIG_TRADE_BUY,long,3680.4,strong,42 lots aggressive buy
+2026-12-15 00:14:55,2026-12-14,DELTA_DIV_BULL,long,3679.9,strong,"new session low, bar delta 210, cvd 334 vs 217"
+2026-12-15 00:14:55,2026-12-14,UNFINISHED_LOW,magnet_down,3679.9,weak,bid 2 x ask 2 at session low
+2026-12-15 00:19:59,2026-12-14,DELTA_DIV_BULL,long,3675.8,strong,"new session low, bar delta 39, cvd 373 vs 334"
+2026-12-15 01:33:05,2026-12-14,BIG_TRADE_SELL,short,3689.0,medium,22 lots aggressive sell
+2026-12-15 01:59:42,2026-12-14,BIG_TRADE_BUY,long,3689.4,medium,21 lots aggressive buy
+2026-12-15 02:07:38,2026-12-14,BIG_TRADE_SELL,short,3683.9,medium,38 lots aggressive sell
+2026-12-15 02:34:53,2026-12-14,BIG_TRADE_SELL,short,3685.9,medium,20 lots aggressive sell
+2026-12-15 02:54:55,2026-12-14,STACKED_IMB_SELL,short,3682.4,medium,3 levels 3682.2-3682.4
+2026-12-15 03:11:47,2026-12-14,BIG_TRADE_BUY,long,3687.3,medium,27 lots aggressive buy
+2026-12-15 03:55:24,2026-12-14,BIG_TRADE_SELL,short,3685.2,strong,43 lots aggressive sell
+2026-12-15 03:55:24,2026-12-14,SETUP_SHORT,short,3685.2,medium,BIG_TRADE_SELL at POC
+2026-12-15 06:19:59,2026-12-15,DELTA_DIV_BULL,long,3680.4,strong,"new session low, bar delta 17, cvd -114 vs -131"
+2026-12-15 06:19:59,2026-12-15,SETUP_LONG,long,3680.4,medium,"DELTA_DIV_BULL at PD_VAL,VWAP-2SD"
+2026-12-15 07:14:53,2026-12-15,DELTA_DIV_BEAR,short,3691.4,medium,"new session high, bar delta 67, cvd -111 vs -21"
+2026-12-15 07:15:01,2026-12-15,BIG_TRADE_BUY,long,3691.7,medium,23 lots aggressive buy
+2026-12-15 07:24:20,2026-12-15,DELTA_DIV_BEAR,short,3699.9,strong,"new session high, bar delta -21, cvd -131 vs -110"
+2026-12-15 07:24:20,2026-12-15,SETUP_SHORT,short,3699.9,medium,DELTA_DIV_BEAR at OTL_PUTWALL
+2026-12-15 07:34:37,2026-12-15,DELTA_DIV_BEAR,short,3705.5,strong,"new session high, bar delta -36, cvd -129 vs -93"
+2026-12-15 09:26:21,2026-12-15,BIG_TRADE_BUY,long,3702.3,strong,45 lots aggressive buy
+2026-12-15 09:26:30,2026-12-15,BIG_TRADE_BUY,long,3705.0,strong,48 lots aggressive buy
+2026-12-15 09:26:30,2026-12-15,SETUP_LONG,long,3705.0,medium,"BIG_TRADE_BUY at VAH,VWAP+2SD"
+2026-12-15 09:26:40,2026-12-15,BIG_TRADE_BUY,long,3706.6,strong,59 lots aggressive buy
+2026-12-15 09:31:11,2026-12-15,BIG_TRADE_SELL,short,3707.7,medium,20 lots aggressive sell
+2026-12-15 09:33:30,2026-12-15,BIG_TRADE_BUY,long,3710.9,medium,27 lots aggressive buy
+2026-12-15 09:39:53,2026-12-15,DELTA_DIV_BEAR,short,3715.8,strong,"new session high, bar delta -93, cvd 14 vs 107"
+2026-12-15 09:48:26,2026-12-15,BIG_TRADE_BUY,long,3717.0,medium,23 lots aggressive buy
+2026-12-15 10:14:58,2026-12-15,DELTA_DIV_BEAR,short,3718.3,medium,"new session high, bar delta 39, cvd 27 vs 38"
+2026-12-15 10:14:58,2026-12-15,SETUP_SHORT,short,3718.3,medium,DELTA_DIV_BEAR at VWAP+2SD
+2026-12-15 10:15:50,2026-12-15,BIG_TRADE_BUY,long,3720.0,medium,24 lots aggressive buy
+2026-12-15 11:54:54,2026-12-15,DELTA_DIV_BEAR,short,3721.9,medium,"new session high, bar delta 24, cvd -7 vs 63"
+2026-12-15 11:55:10,2026-12-15,BIG_TRADE_BUY,long,3722.4,medium,25 lots aggressive buy
+2026-12-15 12:04:59,2026-12-15,DELTA_DIV_BEAR,short,3728.7,strong,"new session high, bar delta -65, cvd -70 vs -5"
+2026-12-15 12:04:59,2026-12-15,SETUP_SHORT,short,3728.7,medium,"DELTA_DIV_BEAR at PD_VAH,VWAP+2SD"
+2026-12-15 12:40:51,2026-12-15,BIG_TRADE_BUY,long,3717.1,medium,33 lots aggressive buy
+2026-12-15 12:45:01,2026-12-15,BIG_TRADE_BUY,long,3717.0,strong,47 lots aggressive buy
+2026-12-15 12:45:01,2026-12-15,SETUP_LONG,long,3717.0,medium,"BIG_TRADE_BUY at POC,VWAP+1SD"
+2026-12-15 14:17:36,2026-12-15,BIG_TRADE_BUY,long,3729.0,strong,46 lots aggressive buy
+2026-12-15 14:17:36,2026-12-15,SETUP_LONG,long,3729.0,medium,"BIG_TRADE_BUY at PD_VAH,VAH"
+2026-12-15 14:18:00,2026-12-15,BIG_TRADE_BUY,long,3730.4,medium,20 lots aggressive buy
+2026-12-15 14:34:46,2026-12-15,BIG_TRADE_SELL,short,3725.0,strong,149 lots aggressive sell
+2026-12-15 14:34:46,2026-12-15,SETUP_SHORT,short,3725.0,strong,"BIG_TRADE_SELL at OTL_CALLWALL,OTL_GAMMAFLIP,OTL_MAXPAIN"
+2026-12-15 14:49:56,2026-12-15,DELTA_DIV_BEAR,short,3733.4,strong,"new session high, bar delta -12, cvd -98 vs 47"
+2026-12-15 15:40:20,2026-12-15,BIG_TRADE_SELL,short,3727.1,medium,31 lots aggressive sell
+2026-12-15 16:24:57,2026-12-15,IB_BREAK_DOWN,short,3720.0,medium,"london IB low 3720.8 broken, delta 43"
+2026-12-15 18:07:26,2026-12-15,BIG_TRADE_SELL,short,3725.2,medium,28 lots aggressive sell
+2026-12-15 18:23:49,2026-12-15,BIG_TRADE_BUY,long,3718.7,medium,20 lots aggressive buy
+2026-12-15 18:54:43,2026-12-15,BIG_TRADE_BUY,long,3718.0,medium,26 lots aggressive buy
+2026-12-15 19:28:42,2026-12-15,BIG_TRADE_BUY,long,3725.0,medium,36 lots aggressive buy
+2026-12-15 19:57:03,2026-12-15,BIG_TRADE_SELL,short,3729.5,medium,20 lots aggressive sell
+2026-12-15 20:00:03,2026-12-15,BIG_TRADE_SELL,short,3725.0,medium,23 lots aggressive sell
+2026-12-15 20:05:40,2026-12-15,BIG_TRADE_BUY,long,3731.0,medium,22 lots aggressive buy
+2026-12-15 20:19:59,2026-12-15,DELTA_DIV_BEAR,short,3734.5,medium,"new session high, bar delta 35, cvd -216 vs -98"
+2026-12-15 20:45:47,2026-12-15,BIG_TRADE_SELL,short,3707.1,strong,114 lots aggressive sell
+2026-12-15 20:54:22,2026-12-15,BIG_TRADE_SELL,short,3705.0,medium,22 lots aggressive sell
+2026-12-15 20:58:13,2026-12-15,BIG_TRADE_SELL,short,3700.0,strong,78 lots aggressive sell
+2026-12-15 20:58:13,2026-12-15,SETUP_SHORT,short,3700.0,medium,"BIG_TRADE_SELL at OTL_PUTWALL,VWAP-1SD"
+2026-12-15 21:00:52,2026-12-15,BIG_TRADE_BUY,long,3694.0,medium,20 lots aggressive buy
+2026-12-15 21:08:00,2026-12-15,BIG_TRADE_SELL,short,3698.9,medium,21 lots aggressive sell
+2026-12-15 21:31:06,2026-12-15,BIG_TRADE_BUY,long,3705.4,medium,20 lots aggressive buy
+2026-12-15 21:37:17,2026-12-15,BIG_TRADE_BUY,long,3710.0,medium,23 lots aggressive buy
+2026-12-15 21:43:25,2026-12-15,BIG_TRADE_SELL,short,3700.0,medium,21 lots aggressive sell
+2026-12-15 21:46:32,2026-12-15,BIG_TRADE_BUY,long,3710.0,medium,27 lots aggressive buy
+2026-12-15 21:47:11,2026-12-15,BIG_TRADE_SELL,short,3710.4,medium,32 lots aggressive sell
+2026-12-15 21:47:28,2026-12-15,BIG_TRADE_SELL,short,3711.2,medium,24 lots aggressive sell
+2026-12-15 21:51:12,2026-12-15,BIG_TRADE_BUY,long,3721.1,strong,120 lots aggressive buy
+2026-12-15 21:51:12,2026-12-15,SETUP_LONG,long,3721.1,medium,"BIG_TRADE_BUY at IB_LONDON_L,OTL_GAMMAFLIP"
+2026-12-15 21:55:59,2026-12-15,BIG_TRADE_SELL,short,3714.8,medium,26 lots aggressive sell
+2026-12-15 21:55:59,2026-12-15,BIG_TRADE_BUY,long,3714.0,medium,39 lots aggressive buy
+2026-12-15 22:08:29,2026-12-15,BIG_TRADE_SELL,short,3716.5,medium,26 lots aggressive sell
+2026-12-15 22:19:59,2026-12-15,STACKED_IMB_SELL,short,3714.8,medium,3 levels 3714.6-3714.8
+2026-12-15 22:19:59,2026-12-15,SETUP_SHORT,short,3714.8,medium,STACKED_IMB_SELL at VWAP
+2026-12-15 22:22:00,2026-12-15,BIG_TRADE_SELL,short,3713.0,medium,20 lots aggressive sell
+2026-12-15 22:31:03,2026-12-15,BIG_TRADE_SELL,short,3710.0,medium,21 lots aggressive sell
+2026-12-15 22:48:27,2026-12-15,BIG_TRADE_BUY,long,3718.0,medium,22 lots aggressive buy
+2026-12-15 22:55:04,2026-12-15,BIG_TRADE_SELL,short,3723.7,medium,39 lots aggressive sell
+2026-12-15 23:00:39,2026-12-15,BIG_TRADE_BUY,long,3718.5,medium,32 lots aggressive buy
+2026-12-15 23:40:36,2026-12-15,BIG_TRADE_SELL,short,3716.0,medium,37 lots aggressive sell
+2026-12-16 00:01:14,2026-12-15,BIG_TRADE_SELL,short,3724.1,medium,23 lots aggressive sell
+2026-12-16 00:03:11,2026-12-15,BIG_TRADE_BUY,long,3725.0,medium,21 lots aggressive buy
+2026-12-16 00:18:13,2026-12-15,BIG_TRADE_BUY,long,3726.5,medium,23 lots aggressive buy
+2026-12-16 00:47:40,2026-12-15,BIG_TRADE_BUY,long,3729.0,strong,51 lots aggressive buy
+2026-12-16 00:47:40,2026-12-15,SETUP_LONG,long,3729.0,medium,BIG_TRADE_BUY at PD_VAH
+2026-12-16 00:54:06,2026-12-15,BIG_TRADE_BUY,long,3731.5,medium,21 lots aggressive buy
+2026-12-16 00:54:06,2026-12-15,BIG_TRADE_BUY,long,3732.1,medium,23 lots aggressive buy
+2026-12-16 00:54:33,2026-12-15,BIG_TRADE_BUY,long,3733.8,medium,29 lots aggressive buy
+2026-12-16 00:54:59,2026-12-15,UNFINISHED_HIGH,magnet_up,3737.7,weak,bid 1 x ask 1 at session high
+2026-12-16 00:56:34,2026-12-15,BIG_TRADE_SELL,short,3738.8,medium,20 lots aggressive sell
+2026-12-16 00:59:48,2026-12-15,BIG_TRADE_BUY,long,3740.1,strong,62 lots aggressive buy
+2026-12-16 00:59:48,2026-12-15,SETUP_LONG,long,3740.1,medium,BIG_TRADE_BUY at VWAP+2SD
+2026-12-16 00:59:59,2026-12-15,UNFINISHED_HIGH,magnet_up,3741.3,weak,bid 2 x ask 1 at session high
+2026-12-16 01:01:19,2026-12-15,BIG_TRADE_BUY,long,3745.6,medium,35 lots aggressive buy
+2026-12-16 01:04:58,2026-12-15,DELTA_DIV_BEAR,short,3748.2,strong,"new session high, bar delta -15, cvd -206 vs -191"
+2026-12-16 01:10:12,2026-12-15,BIG_TRADE_SELL,short,3746.0,medium,21 lots aggressive sell
+2026-12-16 01:10:46,2026-12-15,BIG_TRADE_BUY,long,3746.0,medium,21 lots aggressive buy
+2026-12-16 01:45:49,2026-12-15,BIG_TRADE_BUY,long,3740.0,strong,43 lots aggressive buy
+2026-12-16 02:09:07,2026-12-15,BIG_TRADE_BUY,long,3734.5,medium,20 lots aggressive buy
+2026-12-16 02:21:48,2026-12-15,BIG_TRADE_SELL,short,3736.6,medium,21 lots aggressive sell
+2026-12-16 02:22:42,2026-12-15,BIG_TRADE_SELL,short,3737.0,medium,24 lots aggressive sell
+2026-12-16 02:38:04,2026-12-15,BIG_TRADE_BUY,long,3735.1,medium,32 lots aggressive buy
+2026-12-16 02:38:04,2026-12-15,BIG_TRADE_SELL,short,3736.6,medium,32 lots aggressive sell
+2026-12-16 03:01:09,2026-12-15,BIG_TRADE_SELL,short,3740.5,medium,30 lots aggressive sell
+2026-12-16 03:01:31,2026-12-15,BIG_TRADE_SELL,short,3742.0,medium,31 lots aggressive sell
+2026-12-16 03:01:32,2026-12-15,BIG_TRADE_SELL,short,3742.0,medium,20 lots aggressive sell
+2026-12-16 03:02:04,2026-12-15,BIG_TRADE_SELL,short,3743.2,medium,36 lots aggressive sell
+2026-12-16 03:04:55,2026-12-15,ABSORPTION_BUY,long,3735.2,medium,"vol 790 (3.0x avg), delta -200 but close high in bar"
+2026-12-16 03:59:27,2026-12-15,BIG_TRADE_SELL,short,3725.6,medium,23 lots aggressive sell
+2026-12-16 06:29:57,2026-12-16,DELTA_DIV_BULL,long,3714.7,strong,"new session low, bar delta 74, cvd -102 vs -176"
+2026-12-16 06:29:57,2026-12-16,SETUP_LONG,long,3714.7,medium,"DELTA_DIV_BULL at VAL,VWAP-2SD"
+2026-12-16 06:45:19,2026-12-16,BIG_TRADE_SELL,short,3719.0,medium,23 lots aggressive sell
+2026-12-16 06:49:00,2026-12-16,BIG_TRADE_SELL,short,3717.0,medium,20 lots aggressive sell
+2026-12-16 07:04:55,2026-12-16,UNFINISHED_LOW,magnet_down,3712.8,weak,bid 1 x ask 1 at session low
+2026-12-16 07:08:51,2026-12-16,BIG_TRADE_BUY,long,3709.4,medium,38 lots aggressive buy
+2026-12-16 07:09:59,2026-12-16,DELTA_DIV_BULL,long,3708.2,strong,"new session low, bar delta 42, cvd -206 vs -248"
+2026-12-16 07:14:57,2026-12-16,DELTA_DIV_BULL,long,3707.4,strong,"new session low, bar delta 25, cvd -181 vs -206"
+2026-12-16 07:45:16,2026-12-16,BIG_TRADE_SELL,short,3721.9,medium,21 lots aggressive sell
+2026-12-16 07:53:06,2026-12-16,BIG_TRADE_BUY,long,3718.2,medium,21 lots aggressive buy
+2026-12-16 07:53:32,2026-12-16,BIG_TRADE_BUY,long,3720.1,medium,21 lots aggressive buy
+2026-12-16 08:23:50,2026-12-16,BIG_TRADE_SELL,short,3710.0,medium,21 lots aggressive sell
+2026-12-16 08:46:59,2026-12-16,BIG_TRADE_SELL,short,3701.0,medium,37 lots aggressive sell
+2026-12-16 08:47:18,2026-12-16,BIG_TRADE_SELL,short,3700.0,medium,28 lots aggressive sell
+2026-12-16 08:50:09,2026-12-16,BIG_TRADE_BUY,long,3707.0,medium,31 lots aggressive buy
+2026-12-16 09:07:44,2026-12-16,BIG_TRADE_SELL,short,3699.0,medium,30 lots aggressive sell
+2026-12-16 09:08:48,2026-12-16,BIG_TRADE_SELL,short,3697.8,medium,28 lots aggressive sell
+2026-12-16 09:09:06,2026-12-16,BIG_TRADE_SELL,short,3695.8,medium,31 lots aggressive sell
+2026-12-16 09:11:00,2026-12-16,BIG_TRADE_SELL,short,3693.2,strong,52 lots aggressive sell
+2026-12-16 09:12:24,2026-12-16,BIG_TRADE_SELL,short,3692.1,medium,37 lots aggressive sell
+2026-12-16 10:00:33,2026-12-16,BIG_TRADE_SELL,short,3707.0,medium,30 lots aggressive sell
+2026-12-16 10:02:50,2026-12-16,BIG_TRADE_BUY,long,3710.0,medium,34 lots aggressive buy
+2026-12-16 10:56:48,2026-12-16,BIG_TRADE_BUY,long,3712.5,medium,30 lots aggressive buy
+2026-12-16 12:00:01,2026-12-16,BIG_TRADE_BUY,long,3710.0,medium,24 lots aggressive buy
+2026-12-16 12:43:56,2026-12-16,BIG_TRADE_SELL,short,3705.0,medium,21 lots aggressive sell
+2026-12-16 13:31:43,2026-12-16,BIG_TRADE_SELL,short,3698.0,medium,34 lots aggressive sell
+2026-12-16 13:40:42,2026-12-16,BIG_TRADE_SELL,short,3698.2,medium,26 lots aggressive sell
+2026-12-16 13:50:56,2026-12-16,BIG_TRADE_BUY,long,3700.5,medium,20 lots aggressive buy
+2026-12-16 14:42:17,2026-12-16,BIG_TRADE_BUY,long,3698.7,medium,20 lots aggressive buy
+2026-12-16 15:11:03,2026-12-16,BIG_TRADE_SELL,short,3689.9,medium,22 lots aggressive sell
+2026-12-16 15:14:46,2026-12-16,BIG_TRADE_SELL,short,3691.7,medium,22 lots aggressive sell
+2026-12-16 15:14:54,2026-12-16,DELTA_DIV_BULL,long,3689.4,medium,"new session low, bar delta -117, cvd -406 vs -502"
+2026-12-16 15:14:54,2026-12-16,SETUP_LONG,long,3689.4,medium,DELTA_DIV_BULL at VWAP-2SD
+2026-12-16 15:19:50,2026-12-16,BIG_TRADE_BUY,long,3695.0,medium,20 lots aggressive buy
+2026-12-16 15:19:59,2026-12-16,DELTA_DIV_BULL,long,3688.7,strong,"new session low, bar delta 12, cvd -394 vs -406"
+2026-12-16 15:33:06,2026-12-16,BIG_TRADE_SELL,short,3691.6,medium,20 lots aggressive sell
+2026-12-16 15:34:57,2026-12-16,DELTA_DIV_BULL,long,3688.0,medium,"new session low, bar delta 1, cvd -417 vs -394"
+2026-12-16 15:34:57,2026-12-16,SETUP_LONG,long,3688.0,medium,DELTA_DIV_BULL at VWAP-2SD
+2026-12-16 15:48:22,2026-12-16,BIG_TRADE_SELL,short,3685.6,medium,20 lots aggressive sell
+2026-12-16 15:59:56,2026-12-16,STACKED_IMB_BUY,long,3685.5,medium,3 levels 3685.5-3685.7
+2026-12-16 15:59:56,2026-12-16,SETUP_LONG,long,3685.5,medium,STACKED_IMB_BUY at VWAP-2SD
+2026-12-16 16:04:57,2026-12-16,DELTA_DIV_BULL,long,3680.9,medium,"new session low, bar delta -38, cvd -412 vs -500"
+2026-12-16 16:04:57,2026-12-16,IB_BREAK_DOWN,short,3681.4,medium,"london IB low 3682.8 broken, delta -38"
+2026-12-16 16:14:09,2026-12-16,BIG_TRADE_SELL,short,3680.0,strong,105 lots aggressive sell
+2026-12-16 16:18:32,2026-12-16,BIG_TRADE_SELL,short,3680.3,medium,20 lots aggressive sell
+2026-12-16 16:21:46,2026-12-16,BIG_TRADE_SELL,short,3679.4,strong,335 lots aggressive sell
+2026-12-16 16:21:46,2026-12-16,SETUP_SHORT,short,3679.4,strong,"BIG_TRADE_SELL at POC,VAL,VWAP-2SD"
+2026-12-16 16:21:47,2026-12-16,BIG_TRADE_SELL,short,3673.4,strong,40 lots aggressive sell
+2026-12-16 16:21:53,2026-12-16,BIG_TRADE_BUY,long,3670.0,strong,45 lots aggressive buy
+2026-12-16 16:24:59,2026-12-16,ABSORPTION_BUY,long,3667.7,medium,"vol 2329 (7.4x avg), delta -527 but close high in bar"
+2026-12-16 16:27:37,2026-12-16,BIG_TRADE_SELL,short,3677.0,medium,23 lots aggressive sell
+2026-12-16 17:19:44,2026-12-16,BIG_TRADE_SELL,short,3672.4,strong,113 lots aggressive sell
+2026-12-16 17:19:44,2026-12-16,SETUP_SHORT,short,3672.4,medium,"BIG_TRADE_SELL at PD_LOW,VWAP-2SD"
+2026-12-16 17:21:14,2026-12-16,BIG_TRADE_SELL,short,3674.8,strong,51 lots aggressive sell
+2026-12-16 18:10:10,2026-12-16,BIG_TRADE_SELL,short,3667.5,medium,33 lots aggressive sell
+2026-12-16 18:14:59,2026-12-16,DELTA_DIV_BULL,long,3666.9,strong,"new session low, bar delta 41, cvd -1209 vs -1347"
+2026-12-16 18:14:59,2026-12-16,SETUP_LONG,long,3666.9,medium,DELTA_DIV_BULL at VWAP-2SD
+2026-12-16 19:37:21,2026-12-16,BIG_TRADE_SELL,short,3680.7,medium,22 lots aggressive sell
+2026-12-16 20:00:02,2026-12-16,BIG_TRADE_SELL,short,3677.0,strong,65 lots aggressive sell
+2026-12-16 20:00:02,2026-12-16,SETUP_SHORT,short,3677.0,medium,BIG_TRADE_SELL at VWAP-1SD
+2026-12-16 20:06:33,2026-12-16,BIG_TRADE_SELL,short,3668.1,medium,20 lots aggressive sell
+2026-12-16 20:09:59,2026-12-16,DELTA_DIV_BULL,long,3665.8,medium,"new session low, bar delta 5, cvd -1219 vs -1209"
+2026-12-16 20:10:10,2026-12-16,BIG_TRADE_SELL,short,3663.5,strong,111 lots aggressive sell
+2026-12-16 20:10:11,2026-12-16,BIG_TRADE_SELL,short,3657.1,strong,104 lots aggressive sell
+2026-12-16 20:11:34,2026-12-16,BIG_TRADE_SELL,short,3657.8,medium,21 lots aggressive sell
+2026-12-16 20:13:41,2026-12-16,BIG_TRADE_SELL,short,3654.5,strong,64 lots aggressive sell
+2026-12-16 20:13:41,2026-12-16,BIG_TRADE_BUY,long,3655.1,strong,59 lots aggressive buy
+2026-12-16 20:13:41,2026-12-16,BIG_TRADE_BUY,long,3654.4,medium,29 lots aggressive buy
+2026-12-16 20:14:59,2026-12-16,DELTA_DIV_BULL,long,3653.0,strong,"new session low, bar delta 54, cvd -1165 vs -1219"
+2026-12-16 20:20:23,2026-12-16,BIG_TRADE_SELL,short,3664.9,medium,35 lots aggressive sell
+2026-12-16 20:26:19,2026-12-16,BIG_TRADE_BUY,long,3659.6,strong,130 lots aggressive buy
+2026-12-16 20:27:16,2026-12-16,BIG_TRADE_SELL,short,3662.9,medium,21 lots aggressive sell
+2026-12-16 20:30:34,2026-12-16,BIG_TRADE_SELL,short,3649.7,medium,36 lots aggressive sell
+2026-12-16 20:30:34,2026-12-16,BIG_TRADE_SELL,short,3646.8,strong,66 lots aggressive sell
+2026-12-16 20:31:14,2026-12-16,BIG_TRADE_BUY,long,3649.6,medium,39 lots aggressive buy
+2026-12-16 20:45:03,2026-12-16,BIG_TRADE_BUY,long,3656.4,medium,24 lots aggressive buy
+2026-12-16 21:21:43,2026-12-16,BIG_TRADE_BUY,long,3660.7,medium,30 lots aggressive buy
+2026-12-16 21:26:44,2026-12-16,BIG_TRADE_BUY,long,3661.0,medium,23 lots aggressive buy
+2026-12-16 21:37:44,2026-12-16,BIG_TRADE_SELL,short,3659.1,medium,24 lots aggressive sell
+2026-12-16 21:38:17,2026-12-16,BIG_TRADE_SELL,short,3657.4,medium,20 lots aggressive sell
+2026-12-16 21:45:00,2026-12-16,BIG_TRADE_BUY,long,3658.7,medium,26 lots aggressive buy
+2026-12-16 21:45:03,2026-12-16,BIG_TRADE_SELL,short,3662.0,medium,21 lots aggressive sell
+2026-12-16 21:45:15,2026-12-16,BIG_TRADE_SELL,short,3666.0,medium,30 lots aggressive sell
+2026-12-16 21:45:17,2026-12-16,BIG_TRADE_SELL,short,3665.6,medium,20 lots aggressive sell
+2026-12-16 21:45:47,2026-12-16,BIG_TRADE_SELL,short,3667.0,medium,21 lots aggressive sell
+2026-12-16 22:02:48,2026-12-16,BIG_TRADE_SELL,short,3659.2,medium,30 lots aggressive sell
+2026-12-16 22:12:59,2026-12-16,BIG_TRADE_SELL,short,3653.1,medium,39 lots aggressive sell
+2026-12-16 22:55:57,2026-12-16,BIG_TRADE_BUY,long,3643.0,medium,32 lots aggressive buy
+2026-12-16 22:57:05,2026-12-16,BIG_TRADE_BUY,long,3643.6,medium,31 lots aggressive buy
+2026-12-16 22:58:41,2026-12-16,BIG_TRADE_SELL,short,3640.0,medium,23 lots aggressive sell
+2026-12-16 22:58:46,2026-12-16,BIG_TRADE_BUY,long,3638.1,medium,36 lots aggressive buy
+2026-12-16 22:59:02,2026-12-16,BIG_TRADE_BUY,long,3637.8,medium,30 lots aggressive buy
+2026-12-16 22:59:08,2026-12-16,BIG_TRADE_BUY,long,3637.0,strong,55 lots aggressive buy
+2026-12-16 22:59:58,2026-12-16,DELTA_DIV_BULL,long,3636.5,medium,"new session low, bar delta 121, cvd -2124 vs -1310"
+2026-12-16 22:59:58,2026-12-16,IB_BREAK_DOWN,short,3637.6,medium,"ny IB low 3644.8 broken, delta 121"
+2026-12-16 23:03:08,2026-12-16,BIG_TRADE_BUY,long,3639.9,medium,21 lots aggressive buy
+2026-12-16 23:04:59,2026-12-16,DELTA_DIV_BULL,long,3635.7,strong,"new session low, bar delta 102, cvd -2022 vs -2124"
+2026-12-16 23:04:59,2026-12-16,SETUP_LONG,long,3635.7,medium,DELTA_DIV_BULL at VWAP-2SD
+2026-12-15 10:49:52,2026-12-15,DELTA_DIV_BEAR,short,3718.5,strong,"new session high, bar delta -24, cvd -25 vs 17"
+2026-12-15 10:49:52,2026-12-15,SETUP_SHORT,short,3718.5,medium,DELTA_DIV_BEAR at VWAP+2SD
+2026-12-15 10:54:41,2026-12-15,DELTA_DIV_BULL,long,3712.4,strong,"new session low, bar delta 23, cvd -2 vs -25"
+2026-12-15 10:54:41,2026-12-15,SETUP_LONG,long,3712.4,medium,"DELTA_DIV_BULL at VAL,VWAP-2SD"
+2026-12-15 11:24:43,2026-12-15,DELTA_DIV_BEAR,short,3721.1,strong,"new session high, bar delta -19, cvd 25 vs 44"
+2026-12-15 11:24:43,2026-12-15,SETUP_SHORT,short,3721.1,medium,DELTA_DIV_BEAR at VWAP+2SD
+2026-12-15 11:54:54,2026-12-15,SETUP_SHORT,short,3721.9,medium,"DELTA_DIV_BEAR at VAH,VWAP+2SD"
+2026-12-15 13:14:59,2026-12-15,DELTA_DIV_BULL,long,3712.1,strong,"new session low, bar delta 9, cvd -100 vs -109"
+2026-12-15 13:14:59,2026-12-15,SETUP_LONG,long,3712.1,medium,DELTA_DIV_BULL at VWAP-2SD
+2026-12-15 20:19:59,2026-12-15,SETUP_SHORT,short,3734.5,medium,DELTA_DIV_BEAR at VWAP+2SD
+2026-12-15 21:04:59,2026-12-15,DELTA_DIV_BULL,long,3693.0,strong,"new session low, bar delta 17, cvd -910 vs -927"
+2026-12-16 09:11:00,2026-12-16,SETUP_SHORT,short,3693.2,medium,BIG_TRADE_SELL at PD_LOW

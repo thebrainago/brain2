@@ -1,16 +1,14 @@
 {
     "state":  "chay",
-    "took_s":  1.1,
+    "took_s":  0.1,
     "assets":  [
                    {
                        "asset":  "XAU",
-                       "state":  "cho_nen_moi",
-                       "last_bar":  "2026-12-09 19:59:00+00:00"
+                       "state":  "cho_tick_futures"
                    },
                    {
                        "asset":  "US500",
-                       "state":  "cho_nen_moi",
-                       "last_bar":  "2026-12-09 19:59:00+00:00"
+                       "state":  "cho_tick_futures"
                    }
                ],
     "server_off_h":  0,
@@ -30,11 +28,11 @@
              },
     "lot_mult":  1.5,
     "fut_last":  {
-                     "gc":  "20:00:41",
-                     "es":  "20:00:41"
+                     "gc":  null,
+                     "es":  null
                  },
-    "ts":  "2026-12-10 03:00:42",
-    "pid":  5816,
-    "free_mb":  559,
-    "commit_pct":  85.3
+    "ts":  "2026-12-22 10:58:14",
+    "pid":  5996,
+    "free_mb":  1081,
+    "commit_pct":  51.7
 }

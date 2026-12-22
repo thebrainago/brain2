@@ -1,0 +1,16 @@
+{
+    "ts":  "2026-12-11T07:00:19",
+    "sys":  "IBS_US500",
+    "symbol":  "US500m",
+    "deal_time_server":  "2026-12-11 00:00:00",
+    "dir":  "buy",
+    "volume":  1.9,
+    "price":  7037.5,
+    "position":  5257579117,
+    "er":  0.486,
+    "regime":  "trend",
+    "mode":  "live",
+    "would_block":  true,
+    "rule":  "IBS_US500 off in trend",
+    "apply_in_live":  false
+}

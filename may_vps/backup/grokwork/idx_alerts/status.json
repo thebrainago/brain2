@@ -1,10 +1,10 @@
 {
-    "ts":  "2026-12-10 03:00:46",
-    "pid":  5080,
+    "ts":  "2026-12-22 10:58:12",
+    "pid":  1196,
     "dry_run":  false,
     "stopped":  false,
     "feed":  {
-                 "ts":  "2026-12-10 03:00:46",
+                 "ts":  "2026-12-22 10:58:12",
                  "connected":  false,
                  "md":  null,
                  "contracts":  {
@@ -24,10 +24,10 @@
              },
     "syms":  {
                  "cfd":  "US500",
-                 "last_tick":  "2026-12-10 03:00:46.013072",
-                 "last_price":  7220.75,
-                 "bars":  261,
-                 "fpos":  4668306,
-                 "source":  "sierra"
+                 "last_tick":  "None",
+                 "last_price":  null,
+                 "bars":  0,
+                 "fpos":  null,
+                 "source":  "gateway"
              }
 }

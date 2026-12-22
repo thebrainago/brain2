@@ -1,17 +1,23 @@
 {
-    "ts":  "2026-12-10T03:00:32",
+    "ts":  "2026-12-16T23:23:30",
     "state":  "recording",
     "md":  true,
-    "free_gb":  4.24,
+    "free_gb":  5.91,
     "fronts":  [
                    "GCG7",
-                   "ESZ6"
+                   "ESH7"
                ],
     "stats":  {
-                  "ES_iceberg":  9414,
-                  "GC_iceberg":  7135,
-                  "GC_liquidity":  8255,
-                  "ES_liquidity":  23594
+                  "ES_iceberg":  44047,
+                  "GC_iceberg":  30988,
+                  "GC_liquidity":  56468,
+                  "ES_liquidity":  246344,
+                  "GC_absorption":  12005,
+                  "GC_sweeps":  10876,
+                  "GC_stops":  201,
+                  "ES_sweeps":  31179,
+                  "ES_absorption":  31590,
+                  "ES_stops":  765
               },
     "pid":  13128
 }

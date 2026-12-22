@@ -1,0 +1,19 @@
+{
+    "trail_pertrade":  {
+                           "mode":  "shadow",
+                           "magics":  [
+                                          2026112902,
+                                          2026112908,
+                                          2026112909,
+                                          2026112911,
+                                          2026112912
+                                      ],
+                           "arm_atr":  1.0,
+                           "back_atr":  0.2,
+                           "min_step_atr":  0.03,
+                           "period_s":  5,
+                           "comment_re":  "^XL_[BS]#\\d+",
+                           "status_every_s":  30,
+                           "ghi_chu":  "09/12/2026 Anh duyet: x1,u13,u12,up1,up2; KHONG u2; mode off|shadow|live; he_trail.py"
+                       }
+}

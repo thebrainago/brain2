@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Fxaurum Rithmic — MBO (Market-By-Order DOM)</title>
+<style>
+  :root{ --bg:#0e1116; --panel:#161b22; --panel2:#1b222c; --bd:#283041; --txt:#c9d1d9; --sub:#8b949e;
+         --acc:#2f81f7; --grn:#26a69a; --red:#ef5350; --yel:#e3b341; --blu:#2d78dc; --code:#0b0f14; }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.65 -apple-system,Segoe UI,Roboto,Arial,sans-serif}
+  body.lang-en .vi{display:none} body.lang-vi .en{display:none}
+  .wrap{display:grid;grid-template-columns:250px 1fr;max-width:1180px;margin:0 auto}
+  nav{position:sticky;top:0;align-self:start;height:100vh;overflow:auto;padding:24px 14px;border-right:1px solid var(--bd);background:var(--panel)}
+  nav h1{font-size:15px;color:#fff;margin:0 0 4px}
+  nav .v{color:var(--sub);font-size:12px;margin-bottom:14px}
+  nav a{display:block;color:var(--sub);text-decoration:none;padding:4px 8px;border-radius:6px;font-size:13.5px}
+  nav a:hover{background:var(--panel2);color:var(--txt)}
+  .langsw{display:flex;margin-bottom:16px;border:1px solid var(--bd);border-radius:8px;overflow:hidden;width:fit-content}
+  .langsw button{background:transparent;color:var(--sub);border:0;padding:5px 14px;cursor:pointer;font:inherit;font-size:13px}
+  .langsw button.on{background:var(--acc);color:#fff}
+  main{padding:32px 40px;min-width:0}
+  h2{font-size:24px;color:#fff;border-bottom:1px solid var(--bd);padding-bottom:8px;margin-top:40px}
+  h2:first-child{margin-top:0}
+  h3{font-size:18px;color:#fff;margin-top:26px}
+  code{background:var(--panel2);padding:2px 6px;border-radius:5px;font-family:Consolas,Menlo,monospace;font-size:13.5px;color:#e6edf3}
+  pre{background:var(--code);border:1px solid var(--bd);border-radius:10px;padding:14px 16px;overflow:auto;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.5}
+  pre code{background:none;padding:0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:14px}
+  th,td{border:1px solid var(--bd);padding:8px 11px;text-align:left;vertical-align:top}
+  th{background:var(--panel2);color:#fff}
+  .note{background:var(--panel);border-left:3px solid var(--acc);padding:10px 14px;border-radius:0 8px 8px 0;margin:14px 0;color:var(--sub)}
+  .note.warn{border-left-color:var(--yel)}
+  .b{color:var(--grn);font-weight:600}.s{color:var(--red);font-weight:600}
+  a.h{color:var(--acc);text-decoration:none}
+  hr{border:0;border-top:1px solid var(--bd);margin:30px 0}
+  .st{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:20px;white-space:nowrap;border:1px solid transparent}
+  .st.ok{color:var(--grn);border-color:#1f6f64;background:#10211e}
+  .st.td{color:var(--sub);border-color:var(--bd);background:var(--panel2)}
+  /* mini MBO ladder demo */
+  .dom{font-family:Consolas,monospace;font-size:12.5px;border-collapse:collapse;margin:16px 0;background:var(--code);border:1px solid var(--bd)}
+  .dom th{background:#161b22;color:#8b949e;font-weight:700;font-size:11px;text-align:right;padding:5px 9px}
+  .dom td{border:0;border-bottom:1px solid #11161d;padding:3px 9px;text-align:right}
+  .dom .pr{color:#8e99a6}.dom .vol{color:#aeb6bf}.dom .cnt{color:#6e7681}
+  .blk{display:inline-block;height:12px;margin-left:2px;border-radius:2px;color:#fff;font-size:10px;text-align:center;vertical-align:middle;line-height:12px}
+  .bk{background:rgba(38,166,154,.85)} .ak{background:rgba(239,83,80,.85)} .big{outline:1px solid #fff}
+  @media(max-width:820px){.wrap{grid-template-columns:1fr}nav{position:static;height:auto;border-right:0;border-bottom:1px solid var(--bd)}}
+</style>
+</head>
+<body class="lang-vi">
+<div class="wrap">
+<nav>
+  <h1>MBO</h1>
+  <div class="v">Market-By-Order · order-by-order DOM (Rithmic DBO)</div>
+  <div class="langsw"><button data-l="vi">Tiếng Việt</button><button data-l="en">English</button></div>
+  <a href="#what"><span class="vi">Nó là gì</span><span class="en">What it is</span></a>
+  <a href="#sockets"><span class="vi">Cần gọi socket nào</span><span class="en">Which sockets to call</span></a>
+  <a href="#see"><span class="vi">Thấy gì trên ladder</span><span class="en">What you see</span></a>
+  <a href="#settings"><span class="vi">Cài đặt ⚙</span><span class="en">Settings ⚙</span></a>
+  <a href="#how"><span class="vi">Cách hoạt động</span><span class="en">How it works</span></a>
+  <a href="#probe"><span class="vi">Probe entitlement</span><span class="en">Entitlement probe</span></a>
+  <a href="#parity"><span class="vi">Đối chiếu ATAS</span><span class="en">ATAS parity</span></a>
+  <a href="#roadmap"><span class="vi">Lộ trình (Phase 2)</span><span class="en">Roadmap (Phase 2)</span></a>
+  <hr>
+  <a href="index.html" class="h"><span class="vi">🏠 Mục lục tài liệu</span><span class="en">🏠 All docs</span></a>
+  <a href="mbo.md" class="h" target="_blank"><span class="vi">↓ mbo.md (Markdown cho AI)</span><span class="en">↓ mbo.md (Markdown for AI)</span></a>
+  <a href="dom.html" class="h"><span class="vi">← DOM (sổ gộp L2)</span><span class="en">← DOM (aggregated L2)</span></a>
+  <a href="api.html" class="h"><span class="vi">← Tài liệu WebSocket API</span><span class="en">← WebSocket API reference</span></a>
+</nav>
+<main>
+
+<h2 id="what" style="margin-top:0"><span class="vi">MBO là gì</span><span class="en">What it is</span></h2>
+<p><span class="vi"><b>Order-by-order</b> depth of market dựng trên <b>DBO (Depth-By-Order)</b> của Rithmic. Trong khi <a class="h" href="dom.html">DOM</a> thường hiện <b>size gộp</b> tại mỗi giá (Level 2 / MBP), MBO hiện <b>từng lệnh riêng</b> tạo nên size đó — phân biệt được <b>1 lệnh 500</b> với <b>50 lệnh 10</b> ở cùng giá, thấy <b>hàng đợi</b> (queue/priority), và (Phase 2) bắt iceberg/spoof.</span>
+<span class="en">An <b>order-by-order</b> depth of market built on Rithmic <b>DBO (Depth-By-Order)</b>. Where the regular <a class="h" href="dom.html">DOM</a> shows the <b>aggregated</b> size at each price (Level 2 / MBP), MBO shows the <b>individual orders</b> that make up that size — telling <b>one 500-lot order</b> from <b>fifty 10-lot orders</b> at the same price, showing the <b>queue</b> (priority), and (Phase 2) detecting icebergs/spoofs.</span></p>
+
+<table class="dom">
+<tr><th>Vol</th><th>Bid</th><th>Price</th><th>Ask</th><th>Vol</th></tr>
+<tr><td class="vol">—</td><td></td><td class="pr">4152.7</td><td><span class="blk ak" style="width:46px">250</span> <span class="cnt">×1</span></td><td class="vol">250</td></tr>
+<tr><td class="vol">31</td><td><span class="cnt">×4</span> <span class="blk bk" style="width:24px">15</span><span class="blk bk" style="width:14px">8</span><span class="blk bk" style="width:9px">5</span><span class="blk bk" style="width:7px">3</span></td><td class="pr">4152.3</td><td></td><td class="vol">—</td></tr>
+<tr><td class="vol">20</td><td><span class="cnt">×2</span> <span class="blk bk" style="width:20px">12</span><span class="blk bk" style="width:14px">8</span></td><td class="pr">4152.2</td><td></td><td class="vol">—</td></tr>
+</table>
+<p style="color:var(--sub);font-size:13px"><span class="vi">(Mỗi <b>ô</b> = 1 lệnh, rộng theo size, xếp theo queue. <span class="b">Bid xanh</span>/<span class="s">Ask đỏ</span>. <code>×N</code> = số lệnh; <b>Vol</b> = tổng.)</span>
+<span class="en">(Each <b>block</b> = one order, width ∝ size, queue-ordered. <span class="b">Bid green</span>/<span class="s">Ask red</span>. <code>×N</code> = order count; <b>Vol</b> = total.)</span></p>
+
+<h2 id="sockets"><span class="vi">Cần gọi socket nào</span><span class="en">Which sockets to call</span></h2>
+<table>
+<tr><th><span class="vi">Mục tiêu</span><span class="en">Goal</span></th><th><span class="vi">Gọi</span><span class="en">Call</span></th><th><span class="vi">Vì sao</span><span class="en">Why</span></th></tr>
+<tr><td><b><span class="vi">Sổ order-by-order</span><span class="en">Order-by-order book</span></b></td><td><code>@mbo</code> / <code>@mbo&lt;N&gt;</code></td>
+    <td><span class="vi">Mỗi mức trả <code>[giá, số lệnh, tổng, [sizes…]]</code> — từng lệnh chờ, xếp theo queue. Gateway duy trì sổ per-order từ DBO, emit ~20 Hz.</span><span class="en">Each level returns <code>[price, count, total, [sizes…]]</code> — the resting orders, queue-ordered. Gateway maintains a per-order book from DBO, emits ~20 Hz.</span></td></tr>
+<tr><td><b><span class="vi">MBO từng lệnh + khớp</span><span class="en">Per-order MBO + fills</span></b></td><td><code>@mboraw</code></td>
+    <td><span class="vi"><b>Whole-book live:</b> một message cho mỗi <code>New/Change/Delete</code> Rithmic; <code>Image</code> dựng/sửa sổ và <code>Fill</code> là kết quả ghép khớp authoritative từ gateway. Không gộp live, không polling ảnh theo giây.</span><span class="en"><b>Whole-book live:</b> one message for each Rithmic <code>New/Change/Delete</code>; <code>Image</code> seeds/repairs state and gateway-authoritative <code>Fill</code> attributes executions. No live conflation or per-second image polling.</span></td></tr>
+<tr><td><span class="vi">Tổng gộp mỗi mức</span><span class="en">Aggregated total</span></td><td><code>@mbo</code> (<code>total</code>) / <code>@depth</code></td>
+    <td><span class="vi">MBO <code>total</code> = Σ lệnh trong cửa sổ; <code>@depth</code> cho tổng cả sổ ở mọi mức (sâu hơn cửa sổ MBO).</span><span class="en">MBO <code>total</code> = Σ orders in window; <code>@depth</code> gives the full-book total at every level (deeper than the MBO window).</span></td></tr>
+<tr><td><b><span class="vi">LỊCH SỬ từng lệnh</span><span class="en">Per-order HISTORY</span></b></td><td><code>mboLabels</code> (RPC)</td>
+    <td><span class="vi">Phát lại kho <code>.dom.bin</code> thành <b>chặng theo mức giá</b> — mỗi dòng một cặp <i>(lệnh, giá)</i> kèm <code>usFrom</code>/<code>usTo</code>/<code>V</code>/<code>K</code>/<code>R</code>/<code>end</code>/<code>side</code>/<code>src</code>. Đây là nguồn của lớp nhãn trên heatmap; <code>@mboraw</code> một mình chỉ phủ từ lúc bạn subscribe.</span><span class="en">Replays the local <code>.dom.bin</code> store into <b>price-band segments</b> — one row per <i>(order, price)</i> with <code>usFrom</code>/<code>usTo</code>/<code>V</code>/<code>K</code>/<code>R</code>/<code>end</code>/<code>side</code>/<code>src</code>. This feeds the heatmap label layer; <code>@mboraw</code> alone only covers what arrived since you subscribed.</span></td></tr>
+<tr><td><span class="vi">Kiểm tra entitlement / xem DBO thô</span><span class="en">Verify entitlement / raw DBO</span></td><td><code>mboProbe</code> (RPC)</td>
+    <td><span class="vi">Sub DBO quanh BBO vài giây, trả <code>{entitled, events, distinctOrders, hasExchOrdId, hasPriority, sample[]}</code>.</span><span class="en">Subscribes DBO around BBO for a few seconds, returns <code>{entitled, events, distinctOrders, hasExchOrdId, hasPriority, sample[]}</code>.</span></td></tr>
+</table>
+<div class="note warn"><span class="vi"><b>Entitlement:</b> DBO thường là gói market-data <b>RIÊNG</b> so với L1/L2. Không có quyền → <code>subscribeDbo</code> bị từ chối (báo qua alert), <code>@mbo</code> rỗng. Chạy <code>mboProbe</code> để xác nhận trước.</span>
+<span class="en"><b>Entitlement:</b> DBO is usually a <b>separate</b> Rithmic market-data subscription from L1/L2. Without it, <code>subscribeDbo</code> is rejected (via an alert) and <code>@mbo</code> stays empty. Run <code>mboProbe</code> to confirm first.</span></div>
+<pre><code>{ "stream":"comex.gcq6@mbo20", "data":{
+    "s":"GCQ6",
+    "bids":[ [4152.3, 4, 31, [15,8,5,3]], [4152.2, 2, 20, [12,8]] ],
+    "asks":[ [4152.7, 1, 250, [250]] ] } }</code></pre>
+<p><span class="vi">Mỗi mức = <code>[giá, số lệnh, tổng size, sizes[]]</code>. <code>sizes[]</code> xếp theo <b>queue priority</b>, tối đa 64 lệnh/mức; count/total vẫn là số thật. <code>@mbo&lt;N&gt;</code> emit tối đa N mức mỗi bên; <b>N ≥ 1000 dùng một watch DBO whole-book live</b> tới đáy như ATAS.</span>
+<span class="en">Each level = <code>[price, orderCount, totalSize, sizes[]]</code>. <code>sizes[]</code> are queue-priority sorted and capped at 64/level; count/total remain complete. <code>@mbo&lt;N&gt;</code> emits at most N levels each side; <b>N ≥ 1000 uses one whole-book live DBO watch</b> to the bottom like ATAS.</span></p>
+
+<h3><code>@mboraw</code> <span class="vi">— DBO + khớp authoritative (1 message / event)</span><span class="en">— DBO + authoritative fills (1 message / event)</span></h3>
+<pre><code>{ "stream":"comex.gcq6@mboraw", "data":{
+    "e":"mboraw", "s":"GCQ6",
+    "type":"Fill",          // Reset | New | Change | Delete | Image | Fill
+    "side":"B",             // B | S
+    "p":4152.3,             // price
+    "q":4,                  // size; Fill = newly matched quantity
+    "oid":"8246531",        // ExchOrdId
+    "pri":"",               // queue priority on DBO events
+    "ts":1718000002360, "tu":1718000002360123,
+    "gw":1786497000123,
+    "k":4, "ki":0, "src":0 } } // cumulative fill, inferred part, attribution source</code></pre>
+<div class="note warn"><span class="vi"><b>Live contract:</b> <code>@mboraw</code> dùng một watch <code>subscribeDbo(..., NaN)</code> whole-book. Mỗi lượt sub nhận <code>Reset</code> trước để xoá map cũ, rồi <code>Image</code> dựng sổ; sau đó <code>New / Change / Delete</code> về trực tiếp theo callback, không ảnh chụp mỗi giây. <code>Fill</code> được sequencer của Iceberg Tracker ghép từ <code>TradeInfo</code> + DBO (reorder 120 ms theo mốc sàn, tối đa 300 ms theo đồng hồ), kể cả trade tới trước <code>New/Image</code>. <code>src=0</code> là đúng passive ID; <code>src=1</code> là fallback khi feed thiếu ID. Fallback vẫn hiện trên MBO nhưng, đúng mã nguồn ATAS, không được cộng vào <code>filled</code>, <code>hidden</code> hay bằng chứng refresh của Iceberg. <code>q</code> là lô khớp mới, <code>k</code> là tổng khớp chặng giá, <code>ki</code> là phần phải suy; ảnh cũng mang <code>k/ki</code>. Tắt hẳn rồi mở lại gateway sẽ xoá cả state client lẫn queue thế hệ cũ trước ảnh mới, không để MBO ma hay gán nhầm fallback. Nếu tổng MBO lệch DOM dai dẳng ≥1 giây, gateway chỉ rebuild đúng mức giá đó trong khi live stream vẫn chạy. <code>Change</code> là PATCH; field vắng giữ giá trị hiện tại.</span>
+<span class="en"><b>Live contract:</b> <code>@mboraw</code> uses one whole-book <code>subscribeDbo(..., NaN)</code> watch. Each subscription receives <code>Reset</code> first to clear old state, then <code>Image</code> seeds the book; direct <code>New / Change / Delete</code> callbacks follow with no per-second snapshot. <code>Fill</code> is attributed from <code>TradeInfo</code> + DBO by the Iceberg Tracker sequencer (120 ms exchange-time reorder, 300 ms wall maximum), including trade-before-<code>New/Image</code>. <code>src=0</code> is an exact passive-ID join; <code>src=1</code> is fallback when the feed omits it. The fallback remains visible in MBO but, matching ATAS, cannot contribute to Iceberg <code>filled</code>, <code>hidden</code>, or refresh evidence. <code>q</code> is the new fill, <code>k</code> the price-leg cumulative, and <code>ki</code> the inferred part; images also carry <code>k/ki</code>. A full gateway restart clears both client state and the sequencer's previous-generation live/pending queues before the fresh image, preventing ghosts and stale fallback attribution. A DOM-vs-MBO mismatch persisting ≥1 second rebuilds that price only while live continues. <code>Change</code> is a patch; omitted fields retain current values.</span></div>
+<div class="note"><span class="vi"><b>Không tự ghép ở chart:</b> client chỉ dùng <code>Fill</code> trên stream này; không subscribe thêm <code>@trade</code> để đoán chủ lệnh. Gateway là nơi duy nhất xử thứ tự callback và phân xử khớp.</span><span class="en"><b>No chart-side join:</b> clients consume <code>Fill</code> on this stream and do not add an independent <code>@trade</code> join. The gateway is the sole callback-ordering and fill-attribution authority.</span></div>
+
+<h2 id="see"><span class="vi">Thấy gì trên ladder</span><span class="en">What you see</span></h2>
+<p><span class="vi">Bật panel <b>DOM</b>, rồi <b>⚙ → "MBO — order-by-order"</b>. Cột Bid/Ask đổi từ 1 thanh đặc thành <b>1 block/lệnh</b>:</span>
+<span class="en">Turn on the <b>DOM</b> panel, then <b>⚙ → "MBO — order-by-order"</b>. The Bid/Ask columns change from one solid bar to <b>one block per order</b>:</span></p>
+<ul>
+<li><span class="vi"><b>Block từng lệnh</b> — mỗi lệnh chờ là 1 ô, <b>rộng ∝ size</b> (ô cơ bản cho size-1, lớn hơn thì rộng theo tỷ lệ), vẽ theo <b>queue</b> từ trục giá vào (bid sang trái, ask sang phải). Số size in <b>trong</b> ô khi đủ rộng.</span>
+<span class="en"><b>Per-order blocks</b> — each resting order is its own block, <b>width ∝ size</b> (a base cell for size-1, scaling up), drawn in <b>queue order</b> from the price axis inward (bid left, ask right). Size printed <b>inside</b> when wide enough.</span></li>
+<li><code>×N</code> — <span class="vi">số <b>lệnh</b> tại mức đó (vd <code>×4</code> = 4 lệnh riêng).</span><span class="en">the order <b>count</b> at that level (e.g. <code>×4</code> = four separate orders).</span></li>
+<li><b>Vol</b> — <span class="vi">cột riêng cho <b>tổng</b> size mỗi mức (không chồng lên block nữa).</span><span class="en">a dedicated column for the per-level <b>total</b> (no longer overlapping the blocks).</span></li>
+</ul>
+
+<h2 id="settings"><span class="vi">Cài đặt ⚙</span><span class="en">Settings ⚙</span></h2>
+<table>
+<tr><th><span class="vi">Cài đặt</span><span class="en">Setting</span></th><th><span class="vi">Ý nghĩa</span><span class="en">Meaning</span></th></tr>
+<tr><td><b>MBO — order-by-order</b></td><td><span class="vi">Bật/tắt. Subscribe <code>@mbo&lt;N&gt;</code> (bổ sung — KHÔNG đụng luồng <code>@depth</code>/heatmap).</span><span class="en">Master toggle. Subscribes <code>@mbo&lt;N&gt;</code> (additive — does not disturb <code>@depth</code>/heatmap).</span></td></tr>
+<tr><td><span class="vi">Độ sâu MBO (per-order)</span><span class="en">MBO depth (per-order)</span></td><td><span class="vi"><code>N</code> mức mỗi bên được hiển thị. <b><code>0</code> = full</b>: một watch DBO whole-book live như ATAS, không còn một watch cho mỗi mức giá. Ladder <code>@depth</code> luôn full. Mặc định <b>0</b>.</span><span class="en"><code>N</code> levels each side are shown. <b><code>0</code> = full</b>: one whole-book live DBO watch like ATAS, no longer one watch per price. The <code>@depth</code> ladder remains full. Default <b>0</b>.</span></td></tr>
+<tr><td><span class="vi">Cỡ ô mỗi lệnh (px)</span><span class="en">Cell size (px)</span></td><td><span class="vi">Bề rộng ô cơ bản (size-1); lệnh lớn nở thêm. 2–40 px.</span><span class="en">Base width of a size-1 block; larger orders scale up. 2–40 px.</span></td></tr>
+<tr><td><span class="vi">Tô đậm lệnh ≥</span><span class="en">Highlight ≥</span></td><td><span class="vi">Lệnh ≥ ngưỡng → màu đậm (bắt lệnh đơn lớn). 0 = tắt.</span><span class="en">Orders ≥ this render full-opacity (spot big single orders). 0 = off.</span></td></tr>
+<tr><td><span class="vi">Ẩn lệnh &lt;</span><span class="en">Hide &lt;</span></td><td><span class="vi">Lệnh nhỏ hơn ngưỡng → không vẽ (bớt nhiễu lệnh lẻ). 0 = tắt.</span><span class="en">Orders below this are not drawn (de-clutter). 0 = off.</span></td></tr>
+</table>
+<div class="note"><span class="vi"><b>Panel tự rộng:</b> khung DOM nới ra vừa <b>dòng nhiều/nặng ô nhất</b> trong cửa sổ MBO ⇒ hiện toàn bộ lệnh không bị cắt; các cột khác <b>giữ nguyên bề rộng</b> (panel to ra, chart co lại). Lưu theo từng mã.</span>
+<span class="en"><b>Panel auto-width:</b> the DOM panel widens to fit the <b>densest row</b> in the MBO window so nothing is clipped; the other columns <b>keep their normal width</b> (panel grows, chart reflows). Saved per symbol.</span></div>
+
+<h2 id="how"><span class="vi">Cách hoạt động (gateway)</span><span class="en">How it works (gateway)</span></h2>
+<div class="note"><span class="vi"><b>Kiến trúc hiện tại (2026-08-12):</b> full mode gọi <code>subscribeDbo(exchange, symbol, NaN)</code>. R|API+ bỏ field giá 54405 và Rithmic trả cả sổ, rồi tiếp tục stream delta live.</span><span class="en"><b>Current architecture (2026-08-12):</b> full mode calls <code>subscribeDbo(exchange, symbol, NaN)</code>. R|API+ omits price field 54405, Rithmic returns the whole book, then continues streaming live deltas.</span></div>
+<ul>
+<li><span class="vi"><b>Live trực tiếp:</b> một ảnh đầu, sau đó từng <code>New / Change / Delete</code> được áp dụng và phát ngay. Chỉ aggregate <code>@mbo</code> gộp ~20 Hz; <code>@mboraw</code> không có timer emit.</span><span class="en"><b>Direct live:</b> one initial image, then each <code>New / Change / Delete</code> is applied and routed immediately. Only aggregate <code>@mbo</code> is conflated to ~20 Hz; <code>@mboraw</code> has no emit timer.</span></li>
+<li><span class="vi"><b>Đã đo đủ sổ:</b> CME.ESU6 trả 8.116 order / 1.380 mức; tại 7758.50 là <b>12 lệnh / 31 lot</b>, khớp MBP và ATAS. Đường per-price cũ chỉ có 10 / 19.</span><span class="en"><b>Measured completeness:</b> CME.ESU6 returned 8,116 orders / 1,380 prices; at 7758.50 it returned <b>12 orders / 31 lots</b>, matching MBP and ATAS. The old per-price state held only 10 / 19.</span></li>
+<li><span class="vi"><b>Ảnh không đè live:</b> mỗi ảnh có generation; delta live chen giữa được phủ lại lên base ảnh, Delete mới không thể bị ảnh cũ hồi sinh.</span><span class="en"><b>Images cannot overwrite live:</b> every image has a generation; interleaved live deltas are overlaid on its base and a newer Delete cannot be resurrected by an old image.</span></li>
+<li><span class="vi"><b>Tự sửa có điều kiện:</b> gateway đối chiếu tổng vol DOM↔MBO mỗi 500 ms. Chỉ cùng độ lệch kéo dài ≥3 lượt và ≥1 giây mới rebuild đúng mức giá; live whole-book vẫn chạy.</span><span class="en"><b>Conditional self-heal:</b> the gateway audits DOM↔MBO volume every 500 ms. Only the same mismatch surviving ≥3 checks and ≥1 second rebuilds that price; whole-book live continues.</span></li>
+<li><span class="vi"><b>Change là PATCH:</b> Price/Side/Size/Priority vắng nghĩa là giữ giá trị cũ. <code>rp=8</code> "đã sub" vẫn phải xin ảnh rebuild; đây là gốc làm hụt order cũ.</span><span class="en"><b>Change is a PATCH:</b> omitted Price/Side/Size/Priority retain their current values. <code>rp=8</code> "already subscribed" still requires a rebuild image; skipping it was the root cause of missing old orders.</span></li>
+</ul>
+<details><summary><span class="vi">Kiến trúc per-price cũ (chỉ còn fallback cho cửa sổ nhỏ)</span><span class="en">Historical per-price architecture (now only a small-window fallback)</span></summary>
+<p><span class="vi"><b>DBO theo TỪNG GIÁ.</b> <code>subscribeDbo(exch, sym, price)</code> sub feed order-by-order cho <b>1 mức giá</b> — <b>không</b> có lệnh "sub cả sổ" trong R|API+, nhưng nó <b>phục vụ per-order ở BẤT KỲ độ sâu nào</b>. Nên để đạt full-book như ATAS, gateway sub DBO cho <b>mọi mức nó muốn</b>, mỗi mức 1 lệnh, duy trì <b>cửa sổ book-driven</b>:</span>
+<span class="en"><b>DBO is per-PRICE.</b> <code>subscribeDbo(exch, sym, price)</code> subscribes the order-by-order feed for <b>one price</b> — there is <b>no</b> "subscribe the whole book" call in R|API+, but it <b>does serve per-order at ANY depth</b>. So to match ATAS's full-book MBO the gateway subscribes DBO for <b>every level it wants</b>, one call each, and maintains a <b>book-driven window</b>:</span></p>
+<ul>
+<li><span class="vi"><code>MboBook</code>/symbol: <code>ExchOrdId → {price, size, side, priority, firstMs, lastMs}</code>.</span>
+<span class="en"><code>MboBook</code> per symbol: <code>ExchOrdId → {price, size, side, priority, firstMs, lastMs}</code>.</span></li>
+<li><span class="vi"><b>Cửa sổ BÁM CÂY, không còn trần.</b> Hai timer 60 ms với <b>cờ bận riêng</b>: một cái emit <code>@mbo</code>, một cái bảo trì tập sub. Trước đây chung một cờ, mà <code>subscribeDbo</code>+<code>rebuildDboBook</code> là gọi RAPI <b>đồng bộ</b> nên một burst chạy quá nhịp là bỏ trắng nhịp sau — đo được 83 sub/s ở 300 mức nhưng chỉ 59/s ở 1446, tức nó <i>tự chèn chính mình</i>. Tách ra: fill full-book ES <b>24,6 s → 8,2 s</b>. Sub cho <b>mọi mức có trong <code>DomBook</code></b>; đo ES: <b>950 bid + 486 ask = 1446 mức</b>. Cây sâu quá <code>MBO_WIN_CANH</code> (5000/bên) thì <b>log cảnh báo nhưng vẫn sub đủ</b> — cắt lặng lẽ đúng là thứ đẻ ra "kéo ra khỏi khung là mất MBO".</span>
+<span class="en"><b>The window follows the tree — no cap.</b> Two 60 ms timers with <b>separate busy flags</b>: one emits <code>@mbo</code>, the other maintains the subscription set. They used to share one flag, and since <code>subscribeDbo</code>+<code>rebuildDboBook</code> are <b>synchronous</b> RAPI calls a burst overran the tick and starved the emitter — measured 83 subs/s at 300 levels but only 59/s at 1446, i.e. it throttled <i>itself</i>. Split: full-book ES fill <b>24.6 s → 8.2 s</b>. It subscribes <b>every level in the <code>DomBook</code></b>; measured on ES: <b>950 bid + 486 ask = 1446 levels</b>. A tree deeper than <code>MBO_WIN_CANH</code> (5000/side) <b>logs a warning but is still subscribed in full</b> — silent truncation is exactly what produced "pan out and the MBO is gone".</span></li>
+<li><span class="vi"><b>Nhịp sub TỰ DÒ, không phải số đoán.</b> <code>MBO_SUB_PER_TICK = 25</code> cũ là con số chưa ai đo. Đo thật: <b>1446 <code>subscribeDbo</code> đồng thời, <code>lỗi sub 0</code>, <code>rebuild rp0:1446</code></b> — Rithmic nhận trọn. Nay là AIMD: pass sạch thì cộng bước, gặp lỗi thì chia đôi; hằng số chỉ còn là bao ngoài của vòng điều khiển. Chi phí full-book đo TRƯỚC khi bật (<code>mboprobe xa</code>, 252.434 cập nhật depth): <b>96,1%</b> hoạt động sổ nằm trong 150 mức gần nhất, nên mở cả cây chỉ thêm <b>≈ ×1,04</b> lượng event.</span>
+<span class="en"><b>Pacing is measured, not guessed.</b> The old fixed <code>MBO_SUB_PER_TICK = 25</code> was a number nobody had verified. Measured: <b>1446 concurrent <code>subscribeDbo</code>, 0 errors, <code>rebuild rp0:1446</code></b> — Rithmic accepted every one. It is now AIMD: a clean pass adds a step, any error halves it; the constants are only the controller's bounds. Cost measured before enabling (<code>mboprobe xa</code>, 252,434 depth updates): <b>96.1%</b> of book activity happens inside the nearest 150 levels, so the whole tree adds only <b>≈ ×1.04</b> event volume.</span></li>
+<li><span class="vi"><b>Năm đường lệnh rời sổ mà sàn KHÔNG gửi <code>Delete</code>:</b> cuộn cửa sổ · lệnh chéo BBO · ảnh khai lại mức · reconnect · client cuối tắt MBO. Cả năm ghi <code>Delete</code> vào kho để replay không giữ ma — nhưng trước đây ghi <b>y hệt</b> Delete thật, nên phát lại dán nhãn "✕ rút" cho lệnh <b>vẫn đang nằm</b>. Nay có cờ <code>MBO_SUYRA</code> (bit 0x80): xoá suy ra phát lại thành <b>mất dấu</b>. Ngoại lệ: lô có bằng chứng (nối theo id passive, K&gt;0 và R=0) vẫn là <b>✓ khớp</b>.</span>
+<span class="en"><b>Five ways an order leaves the book without an exchange <code>Delete</code>:</b> window scroll · crossed with BBO · a fresh image restating the level · reconnect · last MBO client leaving. All five write a <code>Delete</code> so replay keeps no ghosts — but they used to write <b>the same byte</b> as a real one, so replay labelled a <b>still-resting</b> order "✕ cancelled". There is now a <code>MBO_SUYRA</code> flag (bit 0x80): an inferred delete replays as <b>lost track</b>. Exception: evidence-backed lots (joined by passive id, K&gt;0 and R=0) stay <b>✓ filled</b>.</span></li>
+<li><span class="vi"><b>Lỗ trong kho là DỮ LIỆU.</b> Gap-marker nay ghi <b>vô điều kiện</b> khi mở lại file phiên mà tiến trình khác đã ghi (ngưỡng im-lặng 90 s là thước sai cho sổ lệnh: tiến trình mới lên với sổ <b>rỗng</b> nên mọi lệnh cũ đều mất dấu, dù lỗ chỉ 3 giây), và khi <b>cổng ghi đóng giữa chừng</b> (<code>DomStore.NgungGhi</code> — đổi tab làm <code>HasChart</code> về 0). Lệnh gặp lỗ được <b>treo</b>: hiện lại đúng giá cũ trong 5 phút thì <b>nối tiếp</b> chặng cũ, giữ nguyên mốc đặt.</span>
+<span class="en"><b>A gap in the store is data.</b> The marker is now written <b>unconditionally</b> when re-opening a session file another process wrote (the 90 s silence threshold is the wrong instrument for a book: a new process starts <b>empty</b> and re-images, so every old order is lost track of even after a 3-second gap), and when the <b>record gate closes mid-process</b> (<code>DomStore.NgungGhi</code> — a tab switch drops <code>HasChart</code>). An order meeting a gap is <b>parked</b>: reappearing at the same price within 5 min <b>continues</b> the segment with its original start.</span></li>
+<li><span class="vi"><b>Vắng mặt trong ảnh = đã chết.</b> Một <code>Image</code> DBO là bản khai lại <b>trọn vẹn</b> của một mức giá — gateway đã dựa vào điều đó khi chạy live (sweep <code>AwaitImg</code>), nhưng engine phát lại chỉ đọc ảnh theo kiểu <i>cộng vào</i> nên lệnh vắng mặt sống mãi. Kho đã biết nó chết; không ai đọc sự im lặng. Nay engine khai tử mọi lệnh còn giữ ở mức mà ảnh mới không khai lại.</span>
+<span class="en"><b>Absence in an image means death.</b> A DBO <code>Image</code> is a <b>complete restatement</b> of one price level — the gateway has relied on that live (its <code>AwaitImg</code> sweep), but the replay engine only ever read images <i>additively</i>, so an order missing from one lived forever. The store already knew; nobody read the silence. The engine now closes any order held at a level a fresh image does not restate.</span></li>
+<li><span class="vi"><b><code>mboLabels</code>: mốc bắt đầu TUYỆT ĐỐI.</b> Engine từng đọc <code>[fromMs − WARM_MS, toMs]</code>, nên lệnh nằm lâu hơn warm-up 10 phút <b>không có event <code>New</code></b> trong đoạn đọc và chặng của nó mở tại event tình cờ rơi vào cửa sổ — tức <b>mốc là hàm của câu hỏi</b>. Đo bằng chính số của client: cùng một thời điểm, hỏi bằng cửa sổ 20′ vs 320′ làm <b>824/~1100</b> dòng đang-nằm đổi mốc, lệch tối đa <b>19.088 giây</b>. <code>MboLabelCache</code> nay phát lại <b>liên tục từ đầu phiên</b> và giữ trạng thái giữa các lượt hỏi; mốc sinh ra từ lượt phát bắt đầu ở đầu phiên thì tuyệt đối theo định nghĩa. Reply mang <code>mocChuan: true</code> khi trạng thái đã dựng xong.</span>
+<span class="en"><b><code>mboLabels</code>: absolute start times.</b> The engine used to read <code>[fromMs − WARM_MS, toMs]</code>, so an order resting longer than the 10-minute warm-up had <b>no <code>New</code></b> in range and its segment opened at whatever event happened to fall inside — the start time was <b>a function of the question</b>. Measured with the client's own numbers: the same instant asked with a 20′ vs a 320′ window moved <b>824 of ~1100</b> resting rows, worst case <b>19,088 s</b>. <code>MboLabelCache</code> now replays <b>continuously from the session start</b> and keeps the state between queries; a start time from a replay that began at the session start is absolute by construction. The reply carries <code>mocChuan: true</code> once that state is built.</span></li>
+<li><span class="vi"><b>Mốc chụp mỗi 15 phút, ghi ra <code>&lt;phiên&gt;.mbock</code>.</b> Câu hỏi về <b>quá khứ</b> không được trả lời bằng trạng thái của <b>hiện tại</b> — lệnh khớp lúc 14:10 mà đem trả lời "lúc 13:45 thế nào" thì chip hiện đã-khớp trong khi giá còn chưa chạm tới. Cửa sổ quá khứ gieo từ mốc gần nhất rồi phát bù đoạn ngắn. Dựng lại từ đầu tốn <b>31,6 s</b> ở cuối phiên và chỉ tăng; nạp từ đĩa tốn <b>0,3 s</b> và không phình theo phiên. Nghiệm thu: chạy cùng câu hỏi hai lần, xoá file trước lần đầu — <b>kết quả giống hệt</b>. File hỏng thì bỏ qua và dựng lại: đây là bộ nhớ đệm, không phải nguồn sự thật.</span>
+<span class="en"><b>Snapshots every 15 min, persisted to <code>&lt;session&gt;.mbock</code>.</b> A question about the <b>past</b> must not be answered with the state of <b>now</b> — an order filled at 14:10 would show as filled while you look at 13:45. Past windows seed from the nearest snapshot and replay the short remainder. Rebuilding from scratch costs <b>31.6 s</b> at the end of a session and only grows; resuming from disk costs <b>0.3 s</b> and does not grow with the session. Verified by running the same query twice, deleting the file first: <b>identical output</b>. A corrupt file is ignored and rebuilt: this is a cache, not a source of truth.</span></li>
+<li><span class="vi"><code>OnDbo</code>: <code>Image/New</code> thêm, <code>Change</code> sửa, <code>Delete</code> xoá; giá làm tròn về tick (Rithmic trả float như <code>4151.900000000001</code>).</span>
+<span class="en"><code>OnDbo</code>: <code>Image/New</code> add, <code>Change</code> update, <code>Delete</code> remove; price rounded to the tick grid (Rithmic returns floats like <code>4151.900000000001</code>).</span></li>
+<li><span class="vi"><b>Dọn lệnh chéo:</b> giá chạy xuyên qua 1 lệnh chờ (bid ≥ best ask / ask ≤ best bid) → bỏ lệnh cũ khỏi sổ + emit <code>Delete</code> tổng hợp trên <code>@mboraw</code>, nên <code>@mbo</code> lẫn heatmap không kẹt bid trên ask.</span>
+<span class="en"><b>Crossed-order prune:</b> if the market moves through a resting order (bid ≥ best ask, or ask ≤ best bid) the stale order is dropped and a synthetic <code>Delete</code> is emitted on <code>@mboraw</code>, so neither <code>@mbo</code> nor the heatmap shows a bid stuck above the ask.</span></li>
+<li><span class="vi">Mỗi nhịp gom theo giá (sort theo <code>Priority</code>) → emit <code>@mbo</code> (~20 Hz), bọc <code>MboBox</code> để <code>Route</code> cắt <code>@mbo&lt;N&gt;</code>→<code>Top(N)</code> (như <code>DepthBox</code>). Reconnect → xoá tập-giá-đã-sub để timer sub lại.</span>
+<span class="en">Each tick aggregates by price (sorted by <code>Priority</code>) → emits <code>@mbo</code> (~20 Hz), wrapped in <code>MboBox</code> so <code>Route</code> slices <code>@mbo&lt;N&gt;</code>→<code>Top(N)</code> (like <code>DepthBox</code>). On reconnect the subscribed-price set is cleared so the timer re-subscribes.</span></li>
+</ul>
+
+</details>
+
+<h2 id="probe"><span class="vi">Probe entitlement (<code>mboProbe</code>)</span><span class="en">Entitlement probe (<code>mboProbe</code>)</span></h2>
+<p><span class="vi">Chạy ở Console (F12) <b>sau khi mở chart mã đó</b> (cần có BBO):</span>
+<span class="en">Run in the Console (F12) <b>after opening the symbol's chart</b> (needs a BBO):</span></p>
+<pre><code>rpc("mboProbe",{exchange:"COMEX",symbol:"GCQ6",levels:6,ms:8000}).then(r=>console.log(JSON.stringify(r,null,2)))</code></pre>
+<table>
+<tr><th>Field</th><th><span class="vi">Ý nghĩa</span><span class="en">Meaning</span></th></tr>
+<tr><td><code>entitled</code></td><td><span class="vi"><code>true</code> = nhận được DBO. <code>false</code> = bị từ chối → lý do ở <code>alerts[]</code>.</span><span class="en"><code>true</code> = DBO received. <code>false</code> = rejected → reason in <code>alerts[]</code>.</span></td></tr>
+<tr><td><code>events</code> · <code>new/change/delete/image</code></td><td><span class="vi">Số event DBO trong cửa sổ.</span><span class="en">DBO events in the window.</span></td></tr>
+<tr><td><code>distinctOrders</code></td><td><span class="vi">Số <code>ExchOrdId</code> riêng biệt.</span><span class="en">Distinct <code>ExchOrdId</code>s seen.</span></td></tr>
+<tr><td><code>hasExchOrdId</code> · <code>hasPriority</code></td><td><span class="vi">Sàn có cấp id lệnh + queue priority không (cần cho queue + iceberg/spoof Phase 2).</span><span class="en">Whether the exchange supplies per-order id + queue priority (needed for queue + Phase-2).</span></td></tr>
+<tr><td><code>sample[]</code></td><td><span class="vi">40 event đầu: <code>[type, side, price, size, exchOrdId, priority, tsMs]</code>.</span><span class="en">First 40 events: <code>[type, side, price, size, exchOrdId, priority, tsMs]</code>.</span></td></tr>
+</table>
+
+<h2 id="parity"><span class="vi">Đối chiếu ATAS MBO DOM</span><span class="en">ATAS MBO DOM parity</span></h2>
+<table>
+<tr><th>ATAS "MBO DOM"</th><th>Status</th></tr>
+<tr><td><span class="vi">Block từng lệnh (rộng ∝ size, theo queue)</span><span class="en">Per-order blocks (width ∝ size, queue order)</span></td><td><span class="st ok">✓</span></td></tr>
+<tr><td><span class="vi">Mỗi mức: <b>V</b> (tổng) + <b>C</b> (số lệnh)</span><span class="en">Per-level <b>V</b> (total) + <b>C</b> (count)</span></td><td><span class="st ok">✓</span></td></tr>
+<tr><td><span class="vi">Số size trong ô</span><span class="en">Order-size number inside the block</span></td><td><span class="st ok">✓</span></td></tr>
+<tr><td><span class="vi">Tô đậm lệnh lớn / ẩn lệnh nhỏ</span><span class="en">Highlight large / hide tiny</span></td><td><span class="st ok">✓</span></td></tr>
+<tr><td><span class="vi"><b>Full-book per-order (cả ladder, không phải dải ±)</b></span><span class="en"><b>Full-book per-order (whole ladder, not a ±band)</b></span></td><td><span class="st ok">✓ <span style="color:var(--sub)">Độ sâu MBO = 0</span></span></td></tr>
+<tr><td><span class="vi">Tooltip Ctrl-hover từng lệnh (giá/vol/time/id/priority)</span><span class="en">Per-order Ctrl-hover tooltip</span></td><td><span class="st td">○</span></td></tr>
+<tr><td><span class="vi">MBO Heatmap — thanh theo đời lệnh (lane + cỡ, trên chart)</span><span class="en">MBO Heatmap — per-order lifetime bars (lanes + size, on the chart)</span></td><td><span class="st ok">✓ <a class="h" href="heatmap.html#mbo">Heatmap §MBO</a></span></td></tr>
+<tr><td><span class="vi">MBO Heatmap — per-order đối soát khớp DOM (không trôi)</span><span class="en">MBO Heatmap — per-order reconciled to the DOM (no drift)</span></td><td><span class="st ok">✓ <span style="color:var(--sub)">gateway DOM↔MBO audit + targeted repair</span></span></td></tr>
+<tr><td><span class="vi">MBO Heatmap — EMA thời gian + trừ spoof</span><span class="en">MBO Heatmap — time-weighted EMA + spoof subtraction</span></td><td><span class="st td">○ Phase 2</span></td></tr>
+<tr><td><span class="vi">Bắt iceberg / spoof</span><span class="en">Iceberg / spoof detector</span></td><td><span class="st td">○ Phase 2</span></td></tr>
+</table>
+
+<h2 id="roadmap"><span class="vi">Lộ trình (Phase 2)</span><span class="en">Roadmap (Phase 2)</span></h2>
+<p><span class="vi">Book engine đã lưu <b>vòng đời</b> mỗi lệnh (<code>firstMs</code>/<code>lastMs</code>) — đầu vào cho:</span>
+<span class="en">The book engine already keeps each order's <b>lifetime</b> (<code>firstMs</code>/<code>lastMs</code>) — the input for:</span></p>
+<ul>
+<li><b>MBO Heatmap</b> — <span class="vi">✅ <b>đã dựng</b> (dạng thanh đời lệnh): <code>@mboraw</code> vẽ mỗi lệnh thành một thanh đời lệnh; live parity do gateway bảo đảm bằng DOM↔MBO audit + rebuild đúng mức giá, không trì hoãn event sau cửa ảnh 300 ms — xem <a class="h" href="heatmap.html#mbo">Heatmap §MBO</a>. Còn lại: EMA theo thời gian + trừ spoof.</span><span class="en">✅ <b>built</b> (lifetime-bar form): <code>@mboraw</code> draws one lifetime bar per order; live parity is enforced by gateway DOM↔MBO audit plus targeted price repair, without delaying events behind a 300 ms image window — see <a class="h" href="heatmap.html#mbo">Heatmap §MBO</a>. Still roadmap: time-weighted EMA + spoof subtraction.</span></li>
+<li><b><span class="vi">Bắt iceberg / spoof</span><span class="en">Iceberg / spoof detection</span></b> — <span class="vi">theo <code>ExchOrdId</code>: refill cùng giá (iceberg), lệnh to chưa khớp bị pull nhanh xa BBO (spoof) → highlight + alert.</span><span class="en">track each <code>ExchOrdId</code>: refills at one price (iceberg), big unfilled orders pulled fast far from BBO (spoof) → highlight + alert.</span></li>
+</ul>
+
+<hr>
+<p style="color:var(--sub)"><span class="vi">Xem thêm: </span><span class="en">See also: </span>
+<a class="h" href="dom.html">DOM</a> ·
+<a class="h" href="heatmap.html">Heatmap</a> ·
+<a class="h" href="api.html"><span class="vi">WebSocket API</span><span class="en">WebSocket API</span></a> ·
+<a class="h" href="mbo.md" target="_blank">mbo.md</a></p>
+
+</main>
+</div>
+<script>
+  function setLang(l){ document.body.className='lang-'+l; try{localStorage.setItem('rlang',l)}catch(e){}
+    document.querySelectorAll('.langsw button').forEach(b=>b.classList.toggle('on', b.dataset.l===l)); }
+  document.querySelectorAll('.langsw button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+  setLang((function(){try{return localStorage.getItem('rlang')}catch(e){return null}})() || 'vi');
+</script>
+</body>
+</html>

@@ -1,12 +1,4 @@
 {
-    "US500|v2_flip|🔄 US500 · BIAS ĐỔI · 00:15\nTĂNG → GIẢM · tin cậy trung bình · đã xác nhận giữ 15 phút\nLý do: giá dưới VWAP\nKhông có lệnh ngược bias đang mở\nChưa có ⭐ cùng chiều\nTay: không mở lệnh mới chỉ vì bias đổi · chỉ vào tại ⭐ hoặc DCA khi M5 xác nhận\n🤖 BIAS|US500|SHORT|trung_bình|since=00:15":  1796836520.74297,
-    "XAU|v2_follow|⚪ XAU · HỦY · X0912-29 · 00:40\nBÁN · X0912-29 hết hiệu lực: giá thủng SL khi chưa có M5 xác nhận\nTay: bỏ vùng 3781.1, không vào\n🤖 X0912-29|CANCEL|XAU|SELL|-|-|-|-|-|CFD":  1796838057.022843,
-    "watch|XAU|long|1513":  1796838782.574419,
-    "XAU|v2_follow|⚪ XAU · HỦY · X0912-28 · 01:31\nBÁN · X0912-28 hết hiệu lực: giá thủng SL khi chưa có M5 xác nhận\nTay: bỏ vùng 3775.6, không vào\n🤖 X0912-28|CANCEL|XAU|SELL|-|-|-|-|-|CFD":  1796841084.252167,
-    "XAU|v2_follow|⚪ XAU · HỦY · X1012-02 · 02:04\nMUA · X1012-02 hết hiệu lực: giá thủng SL khi chưa có M5 xác nhận\nTay: bỏ vùng 3753.6, không vào\n🤖 X1012-02|CANCEL|XAU|BUY|-|-|-|-|-|CFD":  1796843055.949468,
-    "XAU|v2_follow|🔴 XAU · ĐÓNG · X0912-31 · 02:05\nBÁN · chạm TP 3747.5 · chốt lời · +1.0R · giá 3742.3\nTay: đóng toàn bộ X0912-31\n🤖 X0912-31|CLOSE|XAU|SELL|-|-|-|-|TP|CFD":  1796843117.722502,
-    "watch|XAU|short|1510":  1796843148.422936,
-    "XAU|v2_flip|🔄 XAU · BIAS ĐỔI · 02:15\nTĂNG → GIẢM · tin cậy thấp · đã xác nhận giữ 15 phút\nLý do: giá dưới VWAP+POC\nLệnh ngược bias đang mở:\n• X0912-26 MUA 3765.2: đóng, đang -10.0R\nChưa có ⭐ cùng chiều\nTay: không mở lệnh mới chỉ vì bias đổi · chỉ vào tại ⭐ hoặc DCA khi M5 xác nhận\n🤖 BIAS|XAU|SHORT|thấp|since=02:15\n🤖 X0912-26|CLOSE|XAU|BUY|-|-|-|-|BIAS|CFD":  1796843754.064859,
-    "watch|XAU|short|1500":  1796844950.154761,
-    "XAU|v2_follow|⚪ XAU · HỦY · X0912-26 · 02:48\nMUA · X0912-26 hết hiệu lực: giá thủng SL khi chưa có M5 xác nhận\nTay: bỏ vùng 3765, không vào\n🤖 X0912-26|CANCEL|XAU|BUY|-|-|-|-|-|CFD":  1796845734.990513
+    "sys|⚠️ Feed GC mất từ #/# #:# · đã #p — hệ thống đang mù, kiểm t":  1797438831.906013,
+    "watch|XAU|short|1460":  1797429000.736547
 }

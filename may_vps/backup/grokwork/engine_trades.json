@@ -1,5 +1,5 @@
 {
-    "updated_local":  "2026-12-08 21:49:08",
+    "updated_local":  "2026-12-16 16:21:55",
     "tz":  "UTC+7",
     "price_units":  "GC futures",
     "open":  0,
@@ -252,6 +252,57 @@
 
                                     },
                        "dup_keys":  "E_SCORE4|4|BIG_TRADE_BUY,STACKED_IMB_BUY|không có bằng chứng mới"
+                   },
+                   {
+                       "id":  "20261216161409_short_E_SCORE4",
+                       "alert_type":  "E_SCORE4",
+                       "dir":  "short",
+                       "sg":  -1,
+                       "entry_t":  36817,
+                       "sl_t":  36881,
+                       "tp_t":  36689,
+                       "risk_t":  64,
+                       "ref_t":  36828,
+                       "entry_us":  4006574049847658,
+                       "entry_local":  "2026-12-16 16:14:09",
+                       "levels":  "VWAP-2SD|IB_LONDON_L",
+                       "status":  "CLOSED",
+                       "last_us":  4006574509329421,
+                       "last_t":  36687,
+                       "mfe_t":  130,
+                       "mae_t":  7,
+                       "keys":  "be",
+                       "big_against":  {
+
+                                       },
+                       "last_nf_us":  4006574506988576,
+                       "pending":  {
+
+                                   },
+                       "events":  [
+                                      [
+                                          "2026-12-16 16:21:46",
+                                          "BE",
+                                          6.7
+                                      ],
+                                      [
+                                          "2026-12-16 16:21:49",
+                                          "TP",
+                                          13.0
+                                      ]
+                                  ],
+                       "result":  "TP",
+                       "closed_local":  "2026-12-16 16:21:49",
+                       "signals":  [
+                                       "BIG_TRADE_SELL",
+                                       "IB_BREAK_DOWN"
+                                   ],
+                       "score":  4,
+                       "parent":  null,
+                       "children":  {
+
+                                    },
+                       "dup_keys":  "E_SCORE4|4|BIG_TRADE_SELL,IB_BREAK_DOWN|không có bằng chứng mới"
                    }
                ]
 }

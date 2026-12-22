@@ -1,0 +1,6 @@
+XAUUSDm contract 100.0 tick_value 0.1 tick_value_profit 0.1 tick_size 0.001 point 0.001 digits 3 stops_level 0
+US500m contract 1.0 tick_value 0.01 tick_value_profit 0.01 tick_size 0.01 point 0.01 digits 2 stops_level 0
+u13 5208193399 vol 3.34 usd/pt 3.34 order_calc_profit contract*vol 3.34 arm pts 23.952095808383234 giveback pts 2.9940119760479043 float profit -1059.92
+u13 5208598879 vol 3.34 usd/pt 3.34 order_calc_profit contract*vol 3.34 arm pts 23.952095808383234 giveback pts 2.9940119760479043 float profit -860.75
+u13 5261907725 vol 3.34 usd/pt 3.34 order_calc_profit contract*vol 3.34 arm pts 23.952095808383234 giveback pts 2.9940119760479043 float profit -25.18
+ticks 120 err_n 0

@@ -1,5 +1,5 @@
 {
-    "updated_local":  "2026-12-08 17:40:19",
+    "updated_local":  "2026-12-16 16:21:51",
     "tz":  "UTC+7",
     "price_units":  "GC futures",
     "open":  0,
@@ -310,6 +310,221 @@
                        "dup_keys":  {
 
                                     }
+                   },
+                   {
+                       "id":  "20261210180647_long_E_SCORE4",
+                       "alert_type":  "E_SCORE4",
+                       "dir":  "long",
+                       "sg":  1,
+                       "entry_t":  38000,
+                       "sl_t":  37970,
+                       "tp_t":  38060,
+                       "risk_t":  30,
+                       "ref_t":  37990,
+                       "entry_us":  4006062407402599,
+                       "entry_local":  "2026-12-10 18:06:47",
+                       "levels":  "POC|IB_LONDON_H",
+                       "status":  "CLOSED",
+                       "last_us":  4006062730137069,
+                       "last_t":  38060,
+                       "mfe_t":  60,
+                       "mae_t":  22,
+                       "keys":  "be",
+                       "big_against":  {
+
+                                       },
+                       "last_nf_us":  4006062670990394,
+                       "pending":  {
+
+                                   },
+                       "events":  [
+                                      [
+                                          "2026-12-10 18:11:10",
+                                          "BE",
+                                          3.2
+                                      ],
+                                      [
+                                          "2026-12-10 18:12:10",
+                                          "TP",
+                                          6.0
+                                      ]
+                                  ],
+                       "result":  "TP",
+                       "closed_local":  "2026-12-10 18:12:10",
+                       "signals":  [
+                                       "BIG_TRADE_BUY",
+                                       "IB_BREAK_UP"
+                                   ],
+                       "score":  4,
+                       "parent":  null,
+                       "children":  {
+
+                                    },
+                       "dup_keys":  "E_SCORE4|4|BIG_TRADE_BUY,IB_BREAK_UP|không có bằng chứng mới"
+                   },
+                   {
+                       "id":  "20261214173514_long_E_SCORE4",
+                       "alert_type":  "E_SCORE4",
+                       "dir":  "long",
+                       "sg":  1,
+                       "entry_t":  36989,
+                       "sl_t":  36959,
+                       "tp_t":  37049,
+                       "risk_t":  30,
+                       "ref_t":  36989,
+                       "entry_us":  4006406114359240,
+                       "entry_local":  "2026-12-14 17:35:14",
+                       "levels":  "VWAP-2SD|OTL_PUTWALL",
+                       "status":  "CLOSED",
+                       "last_us":  4006406696737407,
+                       "last_t":  37050,
+                       "mfe_t":  61,
+                       "mae_t":  23,
+                       "keys":  "be",
+                       "big_against":  {
+
+                                       },
+                       "last_nf_us":  4006406429166102,
+                       "pending":  {
+
+                                   },
+                       "events":  [
+                                      [
+                                          "2026-12-14 17:40:29",
+                                          "BE",
+                                          3.1
+                                      ],
+                                      [
+                                          "2026-12-14 17:44:56",
+                                          "TP",
+                                          6.1
+                                      ]
+                                  ],
+                       "result":  "TP",
+                       "closed_local":  "2026-12-14 17:44:56",
+                       "signals":  [
+                                       "BIG_TRADE_BUY",
+                                       "DELTA_DIV_BULL"
+                                   ],
+                       "score":  4,
+                       "parent":  null,
+                       "children":  {
+
+                                    },
+                       "dup_keys":  "E_SCORE4|4|BIG_TRADE_BUY,DELTA_DIV_BULL|không có bằng chứng mới"
+                   },
+                   {
+                       "id":  "20261216160844_long_E_SCORE4",
+                       "alert_type":  "E_SCORE4",
+                       "dir":  "long",
+                       "sg":  1,
+                       "entry_t":  36828,
+                       "sl_t":  36798,
+                       "tp_t":  36888,
+                       "risk_t":  30,
+                       "ref_t":  36828,
+                       "entry_us":  4006573724106387,
+                       "entry_local":  "2026-12-16 16:08:44",
+                       "levels":  "VWAP-2SD|IB_LONDON_L",
+                       "status":  "CLOSED",
+                       "last_us":  4006574506858008,
+                       "last_t":  36770,
+                       "mfe_t":  8,
+                       "mae_t":  58,
+                       "keys":  [
+                                    "big",
+                                    "delta",
+                                    "reclaim"
+                                ],
+                       "big_against":  [
+                                           4006574049417261,
+                                           4006574312330249,
+                                           4006574506857145
+                                       ],
+                       "last_nf_us":  4006574350129898,
+                       "pending":  {
+
+                                   },
+                       "events":  [
+                                      [
+                                          "2026-12-16 16:14:09",
+                                          "WARN",
+                                          -2.8
+                                      ],
+                                      [
+                                          "2026-12-16 16:19:10",
+                                          "WARN",
+                                          -1.6
+                                      ],
+                                      [
+                                          "2026-12-16 16:21:46",
+                                          "SL",
+                                          -5.8
+                                      ]
+                                  ],
+                       "result":  "SL",
+                       "closed_local":  "2026-12-16 16:21:46",
+                       "signals":  [
+                                       "DELTA_DIV_BULL",
+                                       "STACKED_IMB_BUY"
+                                   ],
+                       "score":  4,
+                       "parent":  null,
+                       "children":  {
+
+                                    },
+                       "dup_keys":  "E_SCORE4|4|DELTA_DIV_BULL,STACKED_IMB_BUY|không có bằng chứng mới"
+                   },
+                   {
+                       "id":  "20261216161409_short_E_SCORE4",
+                       "alert_type":  "E_SCORE4",
+                       "dir":  "short",
+                       "sg":  -1,
+                       "entry_t":  36817,
+                       "sl_t":  36847,
+                       "tp_t":  36757,
+                       "risk_t":  30,
+                       "ref_t":  36828,
+                       "entry_us":  4006574049847658,
+                       "entry_local":  "2026-12-16 16:14:09",
+                       "levels":  "VWAP-2SD|IB_LONDON_L",
+                       "status":  "CLOSED",
+                       "last_us":  4006574506979122,
+                       "last_t":  36757,
+                       "mfe_t":  60,
+                       "mae_t":  7,
+                       "keys":  "be",
+                       "big_against":  {
+
+                                       },
+                       "last_nf_us":  4006574506858008,
+                       "pending":  {
+
+                                   },
+                       "events":  [
+                                      [
+                                          "2026-12-16 16:21:46",
+                                          "BE",
+                                          4.7
+                                      ],
+                                      [
+                                          "2026-12-16 16:21:46",
+                                          "TP",
+                                          6.0
+                                      ]
+                                  ],
+                       "result":  "TP",
+                       "closed_local":  "2026-12-16 16:21:46",
+                       "signals":  [
+                                       "BIG_TRADE_SELL",
+                                       "IB_BREAK_DOWN"
+                                   ],
+                       "score":  4,
+                       "parent":  null,
+                       "children":  {
+
+                                    },
+                       "dup_keys":  "E_SCORE4|4|BIG_TRADE_SELL,IB_BREAK_DOWN|không có bằng chứng mới"
                    }
                ]
 }

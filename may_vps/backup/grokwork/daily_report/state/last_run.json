@@ -1,27 +1,27 @@
 {
-    "ts":  "2026-12-09 07:30:02",
+    "ts":  "2026-12-22 10:30:09",
     "tz":  "UTC+7",
     "dry":  false,
     "test":  false,
-    "free_mb":  491,
-    "commit_pct":  71.9,
+    "free_mb":  1222,
+    "commit_pct":  36.1,
     "ok":  true,
     "results":  {
                     "XAU":  {
-                                "path":  "C:\\GrokWork\\daily_report\\out\\20261209_073004_live_xau.txt",
+                                "path":  "C:\\GrokWork\\daily_report\\out\\20261222_103014_live_xau.txt",
                                 "sent":  true,
-                                "info":  "262",
-                                "basis":  23.95,
-                                "nchar":  302
+                                "info":  "470",
+                                "basis":  null,
+                                "nchar":  98
                             },
                     "US500":  {
-                                  "path":  "C:\\GrokWork\\daily_report\\out\\20261209_073008_live_us500.txt",
+                                  "path":  "C:\\GrokWork\\daily_report\\out\\20261222_103016_live_us500.txt",
                                   "sent":  true,
-                                  "info":  "81",
-                                  "basis":  -2.65,
-                                  "nchar":  279
+                                  "info":  "144",
+                                  "basis":  null,
+                                  "nchar":  99
                               }
                 },
-    "demo_balance":  13512.88,
+    "demo_balance":  13700.66,
     "kind":  "live"
 }

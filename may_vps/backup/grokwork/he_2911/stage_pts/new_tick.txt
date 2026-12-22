@@ -1,0 +1,129 @@
+﻿def sysconf(cf, magic):
+    """Tra dict tham so cua mot he: {'mode': 'atr'|'points'|'usd', ...}. Khong co 'systems' -> kieu ATR toan cuc (cu)."""
+    sy = cf.get("systems")
+    if isinstance(sy, dict) and sy:
+        x = sy.get(str(int(magic)))
+        if not isinstance(x, dict): return None
+        d = dict(x); d["mode"] = str(d.get("mode", "atr")).lower(); return d
+    return dict(mode="atr")
+
+def usd_per_unit(m, si, p):
+    """USD (tien tai khoan) moi 1 don vi GIA cho vi the p (theo volume). Uu tien order_calc_profit, du phong tick_value/tick_size."""
+    v = float(p.volume)
+    try:
+        a = float(p.price_open); typ = m.ORDER_TYPE_BUY if p.type == 0 else m.ORDER_TYPE_SELL
+        pr = m.order_calc_profit(typ, p.symbol, v, a, a + 1.0 if p.type == 0 else a - 1.0)
+        if pr is not None and abs(pr) > 0: return abs(float(pr)), "order_calc_profit"
+    except Exception: pass
+    tv = float(getattr(si, "trade_tick_value_profit", 0) or 0) or float(si.trade_tick_value); ts = float(si.trade_tick_size)
+    return (v * tv / ts if ts > 0 else 0.0), "tick_value"
+
+def distances(cf, sc, m, si, p, rec):
+    """(arm_d, back_d, step_d, info) theo don vi GIA. None neu khong tinh duoc."""
+    mode = sc["mode"]
+    if mode == "points":
+        arm = float(sc["arm_pts"]); back = float(sc["dist_pts"]); step = float(sc.get("min_step_pts", 0.25 * back))
+        return arm, back, step, dict(arm_pts=arm, dist_pts=back)
+    if mode == "usd":
+        upp, src = usd_per_unit(m, si, p)
+        if not upp or upp <= 0: return None
+        au = float(sc["arm_usd"]); gb = float(sc["giveback_usd"]); arm = au / upp; back = gb / upp
+        step = float(sc.get("min_step_pts", 0.25 * back))
+        return arm, back, step, dict(arm_usd=au, giveback_usd=gb, usd_per_pt=round(upp, 4), upp_src=src, arm_pts=round(arm, 3), dist_pts=round(back, 3))
+    atr = rec.get("atr0") if rec else None
+    if not atr: return None
+    a = float(sc.get("arm_atr", cf["arm_atr"])); b = float(sc.get("back_atr", cf["back_atr"])); st = float(sc.get("min_step_atr", cf["min_step_atr"]))
+    return a * atr, b * atr, st * atr, dict(arm_atr=a, back_atr=b, atr0=round(atr, 3), arm_pts=round(a * atr, 3), dist_pts=round(b * atr, 3))
+
+def tick(c, m, LY):
+    cf = conf()
+    if _S["t_start"] is None:
+        try:
+            tk0 = m.symbol_info_tick(list(c["symbols"].values())[0]) if m is not None else None
+            if tk0 is not None and tk0.time > 0: _S["t_start"] = int(tk0.time)
+        except Exception: pass
+        if _S["t_start"] is None: return
+    if cf["mode"] not in ("shadow", "live") or m is None: return
+    if not _S["loaded"]: _load_state()
+    t = time.time()
+    if t - _S["last"] < float(cf["period_s"]): return
+    _S["last"] = t
+    live = cf["mode"] == "live"; rx = re.compile(cf["comment_re"]); mags = set(int(x) for x in cf["magics"])
+    try: ps = m.positions_get() or ()
+    except Exception: return
+    cand = [p for p in ps if int(p.magic) in mags and p.symbol in c["symbols"].values() and rx.match(p.comment or "")]
+    seen = set(); rows = []
+    for p in cand:
+        try:
+            seen.add(p.ticket); si = m.symbol_info(p.symbol); tk = m.symbol_info_tick(p.symbol)
+            if si is None or tk is None: continue
+            sc = sysconf(cf, p.magic)
+            if sc is None or sc["mode"] not in ("atr", "points", "usd"): continue
+            sysn = NAMES.get(int(p.magic), str(p.magic)); mode = sc["mode"]
+            side = 1 if p.type == 0 else -1; pt = float(si.point)
+            a0 = None; back0 = 0.0
+            if p.ticket not in _S["pk"]:        # lan dau thay lenh
+                if mode == "atr":               # dong bang ATR luc mo lenh (khong tinh lai nua)
+                    atr_now = LY.atr_h1(m, p.symbol, int(cf["atr_n"]))
+                    if not atr_now: continue
+                    a0 = atr_at_open(m, p.symbol, int(p.time), int(tk.time), int(cf["atr_n"]))
+                    src = "open" if a0 else "now"; a0 = a0 or atr_now
+                    _jl(dict(ev="atr_freeze", ticket=int(p.ticket), sys=sysn, atr0=round(a0, 3), atr_now=round(atr_now, 3), src=src))
+                    back0 = float(sc.get("back_atr", cf["back_atr"])) * a0
+                else:
+                    d0 = distances(cf, sc, m, si, p, None)
+                    if d0 is None: continue
+                    back0 = d0[1]
+            pk = _peak(m, p, si, side, int(tk.time), pt, a0, back0)
+            rec = _S["pk"].get(p.ticket)
+            if pk is None or rec is None: continue
+            dd = distances(cf, sc, m, si, p, rec)
+            if dd is None: continue
+            arm_d, back_d, step_d, info = dd
+            if arm_d <= 0 or back_d <= 0: continue
+            cur = float(tk.bid) if side > 0 else float(tk.ask)
+            cur_fav = (cur - float(p.price_open)) if side > 0 else (float(p.price_open) - cur)
+            if not rec.get("armed") and cur_fav >= arm_d:    # kich hoat chi khi loi HIEN TAI dat nguong, theo thoi gian thuc
+                rec["armed"] = True; _S["dirty"] = True; _save_state(True)
+                _jl(dict(ev="armed", ticket=int(p.ticket), sys=sysn, mode_sys=mode, open=float(p.price_open), cur=cur, peak=round(pk, 3), mode=cf["mode"], **info))
+            # decide() dung atr=1.0: arm/back/step da la khoang cach GIA
+            armed, tgt, act = decide(side, float(p.price_open), pk, 1.0, float(tk.bid), float(tk.ask), float(p.sl), arm_d, back_d, step_d, armed=bool(rec.get("armed")))
+            best = ((pk - p.price_open) if side > 0 else (p.price_open - pk))
+            row = dict(ticket=int(p.ticket), sys=sysn, mode_sys=mode, sym=p.symbol, side="BUY" if side > 0 else "SELL", vol=float(p.volume), open=float(p.price_open),
+                       peak=round(pk, 3), cur=cur, prof_pts=round(cur_fav, 3), best_pts=round(best, 3), arm_pts=round(arm_d, 3), dist_pts=round(back_d, 3), armed=armed, sl=float(p.sl))
+            if mode == "usd": row["usd_per_pt"] = info.get("usd_per_pt"); row["prof_usd"] = round(cur_fav * info.get("usd_per_pt", 0), 2)
+            rows.append(row)
+            if not armed or act is None: continue
+            buf = float(cf.get("sl_buf_pts", 2)) * pt
+            if (side > 0 and tgt <= float(p.price_open) + buf) or (side < 0 and tgt >= float(p.price_open) - buf): continue   # khong bao gio dong/dat SL o muc lo / sat gia vao
+            tgt_r = round(tgt, int(si.digits))
+            if act == "set":
+                lvl = float(si.trade_stops_level) * pt; dist = (float(tk.bid) - tgt_r) if side > 0 else (tgt_r - float(tk.ask))
+                if dist < lvl + 2 * pt: _jl(dict(ev="skip_stops_level", **row, sl_new=tgt_r, dist=round(dist, 3), level=round(lvl, 3))); continue
+                if p.sl and float(p.sl) > 0 and ((side > 0 and tgt_r <= float(p.sl)) or (side < 0 and tgt_r >= float(p.sl))): continue   # chi siet, khong noi long
+            key = (p.ticket, act)
+            if t - _S["errt"].get(key, 0) < float(cf["err_backoff_s"]): continue
+            if not live:
+                if _S["lastlog"].get(p.ticket) != (act, tgt_r): _S["lastlog"][p.ticket] = (act, tgt_r); _jl(dict(ev="shadow_" + act, **row, sl_new=tgt_r))
+                continue
+            if act == "set":
+                r, why = _send_sl(c, m, p, si, tgt_r, LY)
+                ok = r is not None and r.retcode in (m.TRADE_RETCODE_DONE, m.TRADE_RETCODE_PLACED)
+                _jl(dict(ev="set_sl", ok=ok, **row, sl_new=tgt_r, retcode=getattr(r, "retcode", why), comment=getattr(r, "comment", "")))
+                if not ok: _S["errt"][key] = t
+            else:
+                n = _close(c, m, p, LY); _jl(dict(ev="close_at_trail", n=n, **row, sl_new=tgt_r))
+                if not n: _S["errt"][key] = t
+        except Exception as e:
+            _S["err_n"] += 1
+            if t - _S["errt"].get("exc", 0) > 60: _S["errt"]["exc"] = t; _jl(dict(ev="loi", err=repr(e)[:300], ticket=int(getattr(p, "ticket", 0))))
+    for k in list(_S["pk"]):
+        rec = _S["pk"][k]
+        if k in seen:
+            if rec.pop("gone", None) is not None: _S["dirty"] = True
+        else:
+            g = rec.setdefault("gone", t)                     # giu them 10 phut phong positions_get tra rong tam thoi
+            if t - g > 600: _S["pk"].pop(k, None); _S["lastlog"].pop(k, None); _S["dirty"] = True
+    _save_state()
+    if t - _S["laststatus"] >= float(cf["status_every_s"]):
+        _S["laststatus"] = t; _jl(dict(ev="status", mode=cf["mode"], n=len(cand), positions=rows, err_n=_S["err_n"]))

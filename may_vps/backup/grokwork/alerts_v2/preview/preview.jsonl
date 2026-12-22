@@ -5734,3 +5734,4431 @@
     "legacy":  null,
     "v2":  "⚪ XAU · HỦY · X0912-26 · 02:48\nMUA · X0912-26 hết hiệu lực: giá thủng SL khi chưa có M5 xác nhận\nTay: bỏ vùng 3765, không vào\n🤖 X0912-26|CANCEL|XAU|BUY|-|-|-|-|-|CFD"
 }
+{
+    "ts":  "2026-12-10 03:04:21",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1012-08",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Canh · TB · 03:04\nVào 3764.9–3726.3 · SL 3723.3 · TP —\n💬 mức options dịch lên; cụm lệnh mua lớn · chờ M5 xác nhận",
+    "v2":  "🟢 XAU · CANH LONG · X1012-08 · 03:04\nMUA · chờ lùi 3726.3–3764.9 giữ được · SL 3723.3\nĐộ mạnh TB · Nguồn options + dòng lệnh\n⚠️ NGƯỢC BIAS GIẢM · giảm size lot x0.35 · TP nhanh\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1012-08|WATCH|XAU|BUY|3745.6|3723.3|-|0.35|-|CFD"
+}
+{
+    "ts":  "2026-12-10 03:11:36",
+    "sym":  "XAU",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🟢 XAU · ĐỔI BIAS: GIẢM → TĂNG · thấp · 03:11\n👉 MUA 3780.6 · SL 3777.6 · TP 3787.8\n💬 giá trên VWAP+POC",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-10 03:14:41",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ XAU · HỦY · X1012-05 · 03:14\nMUA · X1012-05 hết hiệu lực: giá thủng SL khi chưa có M5 xác nhận\nTay: bỏ vùng 3782.1, không vào\n🤖 X1012-05|CANCEL|XAU|BUY|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-10 03:14:42",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ XAU · HỦY · X1012-06 · 03:14\nBÁN · X1012-06 hết hiệu lực: giá đã chạy hết tới TP khi chưa có M5 xác nhận\nTay: bỏ vùng 3782.4, không vào\n🤖 X1012-06|CANCEL|XAU|SELL|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-10 03:45:51",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1012-09",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Canh · Yếu · 03:45\nVào 3788.2–3742.8 · SL 3739.8 · TP —\n💬 mua dồn dập; mua áp đảo dai dẳng; M5 đóng vượt đỉnh gần nhất kèm mua; cụm lệnh mua lớn · chờ M5 xác nhận",
+    "v2":  "🟢 XAU · CANH LONG · X1012-09 · 03:45\nMUA · chờ lùi 3742.8–3788.2 giữ được · SL 3739.8\nĐộ mạnh Yếu · Nguồn dòng lệnh\n⚠️ NGƯỢC BIAS GIẢM · giảm size lot x0.25 · TP nhanh\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1012-09|WATCH|XAU|BUY|3765.5|3739.8|-|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-10 04:00:05",
+    "sym":  "US500",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🟢 US500 · ĐỔI BIAS: GIẢM → TĂNG · trung bình · 04:00\n👉 MUA 7206.5 · SL 7201.5 · TP 7216.5\n💬 giá trên VWAP; 2 nến M5 liên tiếp đóng trên VWAP, delta mua",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-10 04:16:37",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1012-10",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Canh · Yếu · 04:16\nVào 3825.1–3815.2 · SL 3812.2 · TP —\n💬 mức options dịch lên; giá trên VWAP xa, chưa quay lại · thiếu dòng lệnh · chờ M5 xác nhận",
+    "v2":  "🟢 XAU · CANH LONG · X1012-10 · 04:16\nMUA · chờ lùi 3815.2–3825.1 giữ được · SL 3812.2\nĐộ mạnh Yếu · Nguồn options + VWAP/profile\n⚠️ NGƯỢC BIAS GIẢM · giảm size lot x0.25 · TP nhanh\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1012-10|WATCH|XAU|BUY|3820.2|3812.2|-|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-10 04:30:13",
+    "sym":  "US500",
+    "family":  "v2_daemon",
+    "type":  "v2_flip",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔄 US500 · BIAS ĐỔI · 04:30\nGIẢM → TĂNG · tin cậy trung bình · đã xác nhận giữ 30 phút\nLý do: giá trên VWAP\nKhông có lệnh ngược bias đang mở\nChưa có ⭐ cùng chiều\nTay: không mở lệnh mới chỉ vì bias đổi · chỉ vào tại ⭐ hoặc DCA khi M5 xác nhận\n🤖 BIAS|US500|LONG|trung_bình|since=04:30"
+}
+{
+    "ts":  "2026-12-10 04:30:45",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_flip",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔄 XAU · BIAS ĐỔI · 04:30\nGIẢM → TĂNG · tin cậy thấp · đã xác nhận giữ 44 phút\nLý do: giá trên VWAP+POC\nLệnh ngược bias đang mở:\n• X1012-07 BÁN 3771.7: đóng, đang -10.0R\nChưa có ⭐ cùng chiều\nTay: không mở lệnh mới chỉ vì bias đổi · chỉ vào tại ⭐ hoặc DCA khi M5 xác nhận\n🤖 BIAS|XAU|LONG|thấp|since=04:30\n🤖 X1012-07|CLOSE|XAU|SELL|-|-|-|-|BIAS|CFD"
+}
+{
+    "ts":  "2026-12-10 06:10:07",
+    "sym":  "XAU",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🔴 XAU · ĐỔI BIAS: TĂNG → GIẢM · 06:10\n👉 BÁN 3819 · SL 3822 · TP 3796.8\n💬 giá dưới VWAP+POC; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán\n⚠️ Lệnh MUA 3825.1–3815.2 (04:16) đang ngược bias mới → cân nhắc hedge/thoát",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-10 06:30:03",
+    "sym":  "US500",
+    "family":  "session_bias",
+    "type":  "bias_session",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 US500 · BIAS PHIÊN Á: GIẢM · 06:30 · giá 7285.6\n💬 tin cậy trung bình · giá dưới VWAP+POC",
+    "v2":  "🧭 US500 · BIAS PHIÊN Á · 06:30\nTĂNG · giá 7285.6 · tin cậy trung bình\nBias giữ TĂNG từ 04:30 · tín hiệu thô lúc này GIẢM, chưa đủ 30 phút xác nhận\nLý do: giá dưới VWAP+POC\nTay: ưu tiên MUA tại ⭐ · ngược bias chỉ nửa size\n🤖 BIAS|US500|LONG|trung_bình|session=Á"
+}
+{
+    "ts":  "2026-12-10 06:30:03",
+    "sym":  "US500",
+    "family":  "session_plan",
+    "type":  "plan",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 US500 · KẾ HOẠCH PHIÊN Á · 06:30\n⭐ MUA 7284.4 · SL 7279.4 · TP 7291.5 · Yếu\nDCA: MUA 7268.9 / 7220.9 ⚠️ · BÁN 7288.6 / 7291.5\n⚡ Phá 7291.6 đuổi LONG ⚠️ · Thủng 7268.9 đuổi SHORT",
+    "v2":  "📊 US500 · KẾ HOẠCH Á · 06:30\n⭐ S1012-01 MUA · Vào 7284.4 · SL 7280.7 · TP 7290 · Yếu\nSớm/DCA MUA: S1012-02 7268.9 · S1012-03 7220.9\nSớm/DCA BÁN: S1012-04 7288.6 · S1012-04 7291.5\nPhá S1012-05 LONG trên 7291.6 · Thủng S1012-06 SHORT dưới 7268.9\nNguồn engine · fxa · Bias TĂNG từ 04:30\nTay: chỉ vào tại tường có M5 xác nhận · SL ngoài tường · không bình quân xuống khi chưa có vùng 2 rõ\n🤖 PLAN|US500|CFD|S1012-01:BUY:7284.4:7280.7:7290|S1012-02:BUY:7268.9:-:-|S1012-03:BUY:7220.9:-:-|S1012-04:SELL:7288.6:-:-|S1012-04:SELL:7288.6:-:-|S1012-05:BUY:7291.6:-:-|S1012-06:SELL:7268.9:-:-"
+}
+{
+    "ts":  "2026-12-10 06:30:06",
+    "sym":  "XAU",
+    "family":  "session_bias",
+    "type":  "bias_session",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · BIAS PHIÊN Á: TĂNG · 06:30 · giá 3826.4\n💬 tin cậy thấp · giá trên VWAP+POC",
+    "v2":  "🧭 XAU · BIAS PHIÊN Á · 06:30\nTĂNG · giá 3826.4 · tin cậy thấp\nGiữ từ 04:30\nLý do: giá trên VWAP+POC\nTay: ưu tiên MUA tại ⭐ · ngược bias chỉ nửa size\n🤖 BIAS|XAU|LONG|thấp|session=Á"
+}
+{
+    "ts":  "2026-12-10 06:30:07",
+    "sym":  "XAU",
+    "family":  "session_plan",
+    "type":  "plan",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · KẾ HOẠCH PHIÊN Á · 06:30\n⭐ MUA 3825.3 · SL 3822.8 · TP 3835.4 · Yếu\nDCA: MUA 3820.8 / 3797.8 · BÁN 3835.4 / 3875.8 ⚠️\n⚡ Phá 3835.4 đuổi LONG · Thủng 3820.8 đuổi SHORT ⚠️",
+    "v2":  "📊 XAU · KẾ HOẠCH Á · 06:30\n⭐ X1012-11 MUA · Vào 3825.3 · SL 3822.8 · TP 3835.4 · Yếu\nSớm/DCA MUA: X1012-12 3820.8 · X1012-13 3797.8\nSớm/DCA BÁN: X1012-14 3835.4 · X1012-15 3875.8\nPhá X1012-16 LONG trên 3835.4 · Thủng X1012-17 SHORT dưới 3820.8\nNguồn engine · fxa · OTL · Bias TĂNG từ 04:30\nTay: chỉ vào tại tường có M5 xác nhận · SL ngoài tường · không bình quân xuống khi chưa có vùng 2 rõ\n🤖 PLAN|XAU|CFD|X1012-11:BUY:3825.3:3822.8:3835.4|X1012-12:BUY:3820.8:-:-|X1012-13:BUY:3797.8:-:-|X1012-14:SELL:3835.4:-:-|X1012-15:SELL:3875.8:-:-|X1012-16:BUY:3835.4:-:-|X1012-17:SELL:3820.8:-:-"
+}
+{
+    "ts":  "2026-12-10 06:35:59",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ XAU · HỦY · X1012-11 · 06:35\nMUA · X1012-11 hết hiệu lực: giá đã chạy hết tới TP khi chưa có M5 xác nhận\nTay: bỏ vùng 3825.3, không vào\n🤖 X1012-11|CANCEL|XAU|BUY|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-10 06:40:07",
+    "sym":  "XAU",
+    "family":  "break",
+    "type":  "break",
+    "id":  "X1012-16",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Phá 3835.3 · TB · 06:40\nVào 3838.3 · SL 3832.3 · TP 3875.7\n💬 VWAP/profile + dòng lệnh",
+    "v2":  "🟢 XAU · PHÁ MỨC · X1012-16 · 06:40\nMUA đuổi · phá 3835.3 · Vào 3838.3 · SL 3835.3 · TP 3841.3\nĐộ mạnh TB · Nguồn VWAP/profile + dòng lệnh\nBias TĂNG cùng chiều\nTay: đuổi sau khi M5 đã đóng ngoài mức · SL 3835.3 · không đuổi lần 2 · lot x0.7\n🤖 X1012-16|ENTER|XAU|BUY|3838.3|3835.3|3841.3|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-10 06:43:46",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🟢 XAU · ĐÓNG · X1012-16 · 06:43\nMUA · chạm SL 3835.3 · cắt lỗ · -1.0R · giá 3835.1\nTay: đóng toàn bộ X1012-16 nếu chưa tự đóng · không vào lại cùng vùng ngay\n🤖 X1012-16|CLOSE|XAU|BUY|-|-|-|-|SL|CFD"
+}
+{
+    "ts":  "2026-12-10 07:10:07",
+    "sym":  "XAU",
+    "family":  "break",
+    "type":  "break",
+    "id":  "X1012-17",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Phá 3820.9 · TB · 07:10\nVào 3819.2 · SL 3823.9 · TP 3797.9\n💬 VWAP/profile + dòng lệnh",
+    "v2":  "🔴 XAU · PHÁ MỨC · X1012-17 · 07:10\nBÁN đuổi · phá 3820.9 · Vào 3819.2 · SL 3821.6 · TP 3816.9\nĐộ mạnh TB · Nguồn VWAP/profile + dòng lệnh\n⚠️ NGƯỢC BIAS TĂNG · giảm size lot x0.35 · TP nhanh\nTay: đuổi sau khi M5 đã đóng ngoài mức · SL 3821.6 · không đuổi lần 2 · lot x0.35\n🤖 X1012-17|ENTER|XAU|SELL|3819.2|3821.6|3816.9|0.35|-|CFD"
+}
+{
+    "ts":  "2026-12-10 07:11:05",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔴 XAU · ĐÓNG · X1012-17 · 07:11\nBÁN · chạm SL 3821.6 · cắt lỗ · -1.0R · giá 3821.7\nTay: đóng toàn bộ X1012-17 nếu chưa tự đóng · không vào lại cùng vùng ngay\n🤖 X1012-17|CLOSE|XAU|SELL|-|-|-|-|SL|CFD"
+}
+{
+    "ts":  "2026-12-10 07:30:05",
+    "sym":  "US500",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🔴 US500 · ĐỔI BIAS: TĂNG → GIẢM · trung bình · 07:30\n👉 BÁN 7343.6–7344.1 · SL 7348.6 · TP 7334.4\n💬 giá dưới VWAP; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-10 07:30:52",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_flip",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔄 XAU · BIAS ĐỔI · 07:30\nTĂNG → GIẢM · tin cậy trung bình · đã xác nhận giữ 30 phút\nLý do: giá dưới VWAP+POC; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán\nKhông có lệnh ngược bias đang mở\nChưa có ⭐ cùng chiều\nTay: không mở lệnh mới chỉ vì bias đổi · chỉ vào tại ⭐ hoặc DCA khi M5 xác nhận\n🤖 BIAS|XAU|SHORT|TB|since=07:30"
+}
+{
+    "ts":  "2026-12-10 07:43:56",
+    "sym":  "US500",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ US500 · HỦY · S1012-01 · 07:43\nMUA · S1012-01 hết hiệu lực: giá thủng SL khi chưa có M5 xác nhận\nTay: bỏ vùng 7284.4, không vào\n🤖 S1012-01|CANCEL|US500|BUY|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-10 08:00:14",
+    "sym":  "US500",
+    "family":  "v2_daemon",
+    "type":  "v2_flip",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔄 US500 · BIAS ĐỔI · 08:00\nTĂNG → GIẢM · tin cậy trung bình · đã xác nhận giữ 30 phút\nLý do: giá dưới VWAP\nKhông có lệnh ngược bias đang mở\nChưa có ⭐ cùng chiều\nTay: không mở lệnh mới chỉ vì bias đổi · chỉ vào tại ⭐ hoặc DCA khi M5 xác nhận\n🤖 BIAS|US500|SHORT|trung_bình|since=08:00"
+}
+{
+    "ts":  "2026-12-10 08:42:50",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ XAU · HỦY · X1012-07 · 08:42\nBÁN · X1012-07 hết hiệu lực: giá đã chạy hết tới TP khi chưa có M5 xác nhận\nTay: bỏ vùng 3771.7, không vào\n🤖 X1012-07|CANCEL|XAU|SELL|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-10 08:45:53",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1012-18",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · Yếu · 08:45\nVào 3775–3795.6 · SL 3798.6 · TP —\n💬 mức options dịch xuống; giá dưới VWAP xa, chưa hồi lại · thiếu dòng lệnh · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1012-18 · 08:45\nBÁN · chờ hồi 3775–3795.6 bị từ chối · SL 3798.6\nĐộ mạnh Yếu · Nguồn options + VWAP/profile\nBias GIẢM cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1012-18|WATCH|XAU|SELL|3785.3|3798.6|-|0.5|-|CFD"
+}
+{
+    "ts":  "2026-12-10 12:15:41",
+    "sym":  "XAU",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🟢 XAU · ĐỔI BIAS: GIẢM → TĂNG · thấp · 12:15\n👉 MUA 3792.2 · SL 3789.2 · TP 3799.1\n💬 giá trên VWAP+POC\n⚠️ Lệnh BÁN 3775–3795.6 (08:45) đang ngược bias mới → cân nhắc hedge/thoát",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-10 12:30:49",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_flip",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔄 XAU · BIAS ĐỔI · 12:30\nGIẢM → TĂNG · tin cậy trung bình · đã xác nhận giữ 30 phút\nLý do: giá trên VWAP+POC; 2 nến M5 liên tiếp đóng trên VWAP, delta mua\nKhông có lệnh ngược bias đang mở\nChưa có ⭐ cùng chiều\nTay: không mở lệnh mới chỉ vì bias đổi · chỉ vào tại ⭐ hoặc DCA khi M5 xác nhận\n🤖 BIAS|XAU|LONG|TB|since=12:30"
+}
+{
+    "ts":  "2026-12-10 14:00:03",
+    "sym":  "US500",
+    "family":  "session_bias",
+    "type":  "bias_session",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 US500 · BIAS PHIÊN ÂU: TĂNG · 14:00 · giá 7233.4\n💬 tin cậy trung bình · giá trên VWAP+POC",
+    "v2":  "🧭 US500 · BIAS PHIÊN ÂU · 14:00\nGIẢM · giá 7233.4 · tin cậy trung bình\nBias giữ GIẢM từ 08:00 · tín hiệu thô lúc này TĂNG, chưa đủ 30 phút xác nhận\nLý do: giá trên VWAP+POC\nTay: ưu tiên BÁN tại ⭐ · ngược bias chỉ nửa size\n🤖 BIAS|US500|SHORT|trung_bình|session=ÂU"
+}
+{
+    "ts":  "2026-12-10 14:00:03",
+    "sym":  "US500",
+    "family":  "session_plan",
+    "type":  "plan",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 US500 · KẾ HOẠCH PHIÊN ÂU · 14:00\n⭐ BÁN 7254.1 · SL 7259.1 · TP 7245.9 · Yếu\nDCA: MUA 7231.2 / 7222.9 · BÁN 7267.9 / 7283.4 ⚠️\n⚡ Phá 7254.1 đuổi LONG · Thủng 7222.9 đuổi SHORT ⚠️",
+    "v2":  "📊 US500 · KẾ HOẠCH ÂU · 14:00\n⭐ S1012-07 BÁN · Vào 7254.1 · SL 7257.9 · TP 7248.5 · Yếu\nSớm/DCA MUA: S1012-08 7231.2 · S1012-09 7222.9\nSớm/DCA BÁN: S1012-10 7267.9 · S1012-11 7283.4\nPhá S1012-12 LONG trên 7254.1 · Thủng S1012-13 SHORT dưới 7222.9\nNguồn engine · fxa · Bias GIẢM từ 08:00\nTay: chỉ vào tại tường có M5 xác nhận · SL ngoài tường · không bình quân xuống khi chưa có vùng 2 rõ\n🤖 PLAN|US500|CFD|S1012-07:SELL:7254.1:7257.9:7248.5|S1012-08:BUY:7231.2:-:-|S1012-09:BUY:7222.9:-:-|S1012-10:SELL:7267.9:-:-|S1012-11:SELL:7283.4:-:-|S1012-12:BUY:7254.1:-:-|S1012-13:SELL:7222.9:-:-"
+}
+{
+    "ts":  "2026-12-10 14:00:09",
+    "sym":  "XAU",
+    "family":  "session_plan",
+    "type":  "plan",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · KẾ HOẠCH PHIÊN ÂU · 14:00\n⭐ MUA 3782.2–3784.2 · SL 3781.2 · TP 3791 · Yếu\nDCA: MUA 3760 / 3754.6 · BÁN 3791 / 3799.2\n⚡ Phá 3799.2 đuổi LONG · Thủng 3782.2 đuổi SHORT",
+    "v2":  "📊 XAU · KẾ HOẠCH ÂU · 14:00\n⭐ X1012-19 MUA · Vào 3782.2–3784.2 · SL 3781.2 · TP 3791 · Yếu\nSớm/DCA MUA: X1012-20 3760 · X1012-21 3754.6\nSớm/DCA BÁN: X1012-22 3791 · X1012-23 3799.2\nPhá X1012-24 LONG trên 3799.2 · Thủng X1012-25 SHORT dưới 3782.2\nNguồn engine · fxa · OTL · Bias TĂNG từ 12:30\nTay: chỉ vào tại tường có M5 xác nhận · SL ngoài tường · không bình quân xuống khi chưa có vùng 2 rõ\n🤖 PLAN|XAU|CFD|X1012-19:BUY:3783.2:3781.2:3791|X1012-20:BUY:3760:-:-|X1012-21:BUY:3754.6:-:-|X1012-22:SELL:3791:-:-|X1012-23:SELL:3799.2:-:-|X1012-24:BUY:3799.2:-:-|X1012-25:SELL:3782.2:-:-"
+}
+{
+    "ts":  "2026-12-10 14:01:44",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ XAU · HỦY · X1012-19 · 14:01\nMUA · X1012-19 hết hiệu lực: giá thủng SL khi chưa có M5 xác nhận\nTay: bỏ vùng 3783.2, không vào\n🤖 X1012-19|CANCEL|XAU|BUY|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-10 14:05:11",
+    "sym":  "XAU",
+    "family":  "break",
+    "type":  "break",
+    "id":  "X1012-25",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Phá 3780.5 · TB · 14:05\nVào 3777.7 · SL 3783.5 · TP 3758.3\n💬 VWAP/profile + dòng lệnh",
+    "v2":  "🔴 XAU · PHÁ MỨC · X1012-25 · 14:05\nBÁN đuổi · phá 3780.5 · Vào 3777.7 · SL 3780.6 · TP 3774.8\nĐộ mạnh TB · Nguồn VWAP/profile + dòng lệnh\n⚠️ NGƯỢC BIAS TĂNG · giảm size lot x0.35 · TP nhanh\nTay: đuổi sau khi M5 đã đóng ngoài mức · SL 3780.6 · không đuổi lần 2 · lot x0.35\n🤖 X1012-25|ENTER|XAU|SELL|3777.7|3780.6|3774.8|0.35|-|CFD"
+}
+{
+    "ts":  "2026-12-10 14:09:46",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔴 XAU · ĐÓNG · X1012-25 · 14:09\nBÁN · chạm SL 3780.6 · cắt lỗ · -1.0R · giá 3780.7\nTay: đóng toàn bộ X1012-25 nếu chưa tự đóng · không vào lại cùng vùng ngay\n🤖 X1012-25|CLOSE|XAU|SELL|-|-|-|-|SL|CFD"
+}
+{
+    "ts":  "2026-12-10 15:00:12",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1012-26",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · Yếu · 15:00\nVào 3774.7–3783.1 · SL 3786.1 · TP —\n💬 bán dồn dập; bán áp đảo dai dẳng; cụm lệnh bán lớn · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1012-26 · 15:00\nBÁN · chờ hồi 3774.7–3783.1 bị từ chối · SL 3786.1\nĐộ mạnh Yếu · Nguồn dòng lệnh\n⚠️ NGƯỢC BIAS TĂNG · giảm size lot x0.25 · TP nhanh\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1012-26|WATCH|XAU|SELL|3778.9|3786.1|-|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-10 15:15:38",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_flip",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔄 XAU · BIAS ĐỔI · 15:15\nTĂNG → GIẢM · tin cậy thấp · đã xác nhận giữ 16 phút\nLý do: giá dưới VWAP+POC\nKhông có lệnh ngược bias đang mở\nChưa có ⭐ cùng chiều\nTay: không mở lệnh mới chỉ vì bias đổi · chỉ vào tại ⭐ hoặc DCA khi M5 xác nhận\n🤖 BIAS|XAU|SHORT|thấp|since=15:15"
+}
+{
+    "ts":  "2026-12-10 16:55:27",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1012-27",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · Yếu · 16:55\nVào 3764.9–3769.1 · SL 3772.1 · TP —\n💬 bán dồn dập; cụm lệnh bán lớn · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1012-27 · 16:55\nBÁN · chờ hồi 3764.9–3769.1 bị từ chối · SL 3772.1\nĐộ mạnh Yếu · Nguồn dòng lệnh\nBias GIẢM cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1012-27|WATCH|XAU|SELL|3767|3772.1|-|0.5|-|CFD"
+}
+{
+    "ts":  "2026-12-10 18:09:12",
+    "sym":  "US500",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🟢 US500 · ĐỔI BIAS: GIẢM → TĂNG · trung bình · 18:09\n👉 MUA 7201.9 · SL 7196.9 · TP 7211.9\n💬 giá trên VWAP",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-10 18:30:12",
+    "sym":  "US500",
+    "family":  "v2_daemon",
+    "type":  "v2_flip",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔄 US500 · BIAS ĐỔI · 18:30\nGIẢM → TĂNG · tin cậy trung bình · đã xác nhận giữ 15 phút\nLý do: giá trên VWAP ; 2 nến M5 liên tiếp đóng trên VWAP, delta mua\nKhông có lệnh ngược bias đang mở\nChưa có ⭐ cùng chiều\nTay: không mở lệnh mới chỉ vì bias đổi · chỉ vào tại ⭐ hoặc DCA khi M5 xác nhận\n🤖 BIAS|US500|LONG|trung_bình|since=18:30"
+}
+{
+    "ts":  "2026-12-10 19:00:12",
+    "sym":  "US500",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🔴 US500 · ĐỔI BIAS: TĂNG → GIẢM · trung bình · 19:00\n👉 BÁN 7252.1 · SL 7257.1 · TP 7242.1\n💬 giá dưới VWAP; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-10 19:30:02",
+    "sym":  "US500",
+    "family":  "session_plan",
+    "type":  "plan",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 US500 · KẾ HOẠCH PHIÊN MỸ · 19:30\n⭐ MUA 7202 · SL 7197 · TP 7212 · Yếu\nDCA: MUA 7219 / 7199 · BÁN 7226 / 7234.5\n⚡ Phá 7234.5 đuổi LONG · Thủng 7219 đuổi SHORT",
+    "v2":  "📊 US500 · KẾ HOẠCH MỸ · 19:30\n⭐ S1012-14 MUA · Vào 7202 · SL 7198.3 · TP 7207.6 · Yếu\nSớm/DCA MUA: S1012-15 7219\nSớm/DCA BÁN: S1012-16 7226 · S1012-17 7234.5\nPhá S1012-18 LONG trên 7234.5 · Thủng S1012-19 SHORT dưới 7219\nNguồn engine · fxa · Bias TĂNG từ 18:30\nTay: chỉ vào tại tường có M5 xác nhận · SL ngoài tường · không bình quân xuống khi chưa có vùng 2 rõ\n🤖 PLAN|US500|CFD|S1012-14:BUY:7202:7198.3:7207.6|S1012-15:BUY:7219:-:-|S1012-16:SELL:7226:-:-|S1012-17:SELL:7234.5:-:-|S1012-18:BUY:7234.5:-:-|S1012-19:SELL:7219:-:-"
+}
+{
+    "ts":  "2026-12-10 19:30:07",
+    "sym":  "XAU",
+    "family":  "session_bias",
+    "type":  "bias_session",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · BIAS PHIÊN MỸ: TĂNG · 19:30 · giá 3787.7\n💬 tin cậy TB · giá trên VWAP+POC; 2 nến M5 liên tiếp đóng trên VWAP, delta mua",
+    "v2":  "🧭 XAU · BIAS PHIÊN MỸ · 19:30\nGIẢM · giá 3787.7 · tin cậy TB\nBias giữ GIẢM từ 15:15 · tín hiệu thô lúc này TĂNG, chưa đủ 30 phút xác nhận\nLý do: giá trên VWAP+POC; 2 nến M5 liên tiếp đóng trên VWAP, delta mua\nTay: ưu tiên BÁN tại ⭐ · ngược bias chỉ nửa size\n🤖 BIAS|XAU|SHORT|TB|session=MỸ"
+}
+{
+    "ts":  "2026-12-10 19:30:08",
+    "sym":  "XAU",
+    "family":  "session_plan",
+    "type":  "plan",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · KẾ HOẠCH PHIÊN MỸ · 19:30\n⭐ MUA 3783–3785 · SL 3782 · TP 3790.6 · TB\nDCA: MUA 3778 / 3760.2 · BÁN 3790.6 / 3800 ⚠️\n⚡ Phá 3800 đuổi LONG · Thủng 3778 đuổi SHORT ⚠️",
+    "v2":  "📊 XAU · KẾ HOẠCH MỸ · 19:30\n⭐ X1012-28 MUA · Vào 3783–3785 · SL 3782 · TP 3790.6 · TB · ⚠️ ngược bias\nSớm/DCA MUA: X1012-29 3778 · X1012-30 3760.2\nSớm/DCA BÁN: X1012-31 3790.6 · X1012-32 3800\nPhá X1012-33 LONG trên 3800 · Thủng X1012-34 SHORT dưới 3778\nNguồn engine · fxa · OTL · Bias GIẢM từ 15:15\nTay: chỉ vào tại tường có M5 xác nhận · SL ngoài tường · không bình quân xuống khi chưa có vùng 2 rõ\n🤖 PLAN|XAU|CFD|X1012-28:BUY:3784:3782:3790.6|X1012-29:BUY:3778:-:-|X1012-30:BUY:3760.2:-:-|X1012-31:SELL:3790.6:-:-|X1012-32:SELL:3800:-:-|X1012-33:BUY:3800:-:-|X1012-34:SELL:3778:-:-"
+}
+{
+    "ts":  "2026-12-10 19:30:18",
+    "sym":  "US500",
+    "family":  "v2_daemon",
+    "type":  "v2_flip",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔄 US500 · BIAS ĐỔI · 19:30\nTĂNG → GIẢM · tin cậy trung bình · đã xác nhận giữ 45 phút\nLý do: giá dưới VWAP\nKhông có lệnh ngược bias đang mở\nChờ ⭐ S1012-07 BÁN 7254.1\nTay: không mở lệnh mới chỉ vì bias đổi · chỉ vào tại ⭐ hoặc DCA khi M5 xác nhận\n🤖 BIAS|US500|SHORT|trung_bình|since=19:30"
+}
+{
+    "ts":  "2026-12-10 19:33:20",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ XAU · HỦY · X1012-28 · 19:33\nMUA · X1012-28 hết hiệu lực: giá thủng SL khi chưa có M5 xác nhận\nTay: bỏ vùng 3784, không vào\n🤖 X1012-28|CANCEL|XAU|BUY|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-10 20:06:12",
+    "sym":  "US500",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🟢 US500 · ĐỔI BIAS: GIẢM → TĂNG · trung bình · 20:06\n👉 MUA 7201.4 · SL 7196.4 · TP 7211.4\n💬 giá trên VWAP",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-10 20:30:26",
+    "sym":  "US500",
+    "family":  "v2_daemon",
+    "type":  "v2_neutral",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🟡 US500 · ĐỨNG NGOÀI · 20:30\nBias đảo liên tục, chưa có hướng rõ · đã đổi hướng 2 lần trong 4 giờ\nGiữ nguyên trạng thái này tới khi một chiều ổn định đủ 60 phút, sớm nhất 20:44\nKhông có lệnh đang mở\nTay: không mở lệnh mới · ⭐ chỉ vào nửa size khi M5 xác nhận rõ · không DCA\n🤖 BIAS|US500|NEUTRAL|flips|until=20:44"
+}
+{
+    "ts":  "2026-12-10 20:30:29",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1012-35",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Canh · TB · 20:30\nVào 3793.9–3769.9 · SL 3766.9 · TP —\n💬 mức options dịch lên; M5 đóng vượt đỉnh gần nhất kèm mua · chờ M5 xác nhận",
+    "v2":  "🟢 XAU · CANH LONG · X1012-35 · 20:30\nMUA · chờ lùi 3769.9–3793.9 giữ được · SL 3766.9\nĐộ mạnh TB · Nguồn options + dòng lệnh\n⚠️ NGƯỢC BIAS GIẢM · giảm size lot x0.35 · TP nhanh\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1012-35|WATCH|XAU|BUY|3781.9|3766.9|-|0.35|-|CFD"
+}
+{
+    "ts":  "2026-12-10 20:30:43",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_flip",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔄 XAU · BIAS ĐỔI · 20:30\nGIẢM → TĂNG · tin cậy thấp · đã xác nhận giữ 14 phút\nLý do: giá trên VWAP+POC\nKhông có lệnh ngược bias đang mở\nChưa có ⭐ cùng chiều\nTay: không mở lệnh mới chỉ vì bias đổi · chỉ vào tại ⭐ hoặc DCA khi M5 xác nhận\n🤖 BIAS|XAU|LONG|thấp|since=20:30"
+}
+{
+    "ts":  "2026-12-10 20:34:30",
+    "sym":  "US500",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ US500 · HỦY · S1012-14 · 20:34\nMUA · S1012-14 hết hiệu lực: giá đã chạy hết tới TP khi chưa có M5 xác nhận\nTay: bỏ vùng 7202, không vào\n🤖 S1012-14|CANCEL|US500|BUY|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-10 20:55:13",
+    "sym":  "US500",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🔴 US500 · ĐỔI BIAS: TĂNG → GIẢM · cao · 20:55\n👉 BÁN 7201.6 · SL 7206.6 · TP 7191.6\n💬 giá dưới VWAP; thủng vùng đỡ options ~7200 · gamma âm; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-10 21:00:22",
+    "sym":  "US500",
+    "family":  "v2_daemon",
+    "type":  "v2_resume",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔄 US500 · BIAS RÕ LẠI · 21:00\nGIẢM ổn định đủ 60 phút, thoát trạng thái đứng ngoài\nChờ ⭐ S1012-07 BÁN 7254.1\nTay: vào lại tại ⭐ khi M5 xác nhận · lot bình thường\n🤖 BIAS|US500|SHORT|resume|since=21:00"
+}
+{
+    "ts":  "2026-12-10 21:40:13",
+    "sym":  "US500",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🟢 US500 · ĐỔI BIAS: GIẢM → TĂNG · trung bình · 21:40\n👉 MUA 7255.1 · SL 7250.1 · TP 7265.1\n💬 giá trên VWAP; 2 nến M5 liên tiếp đóng trên VWAP, delta mua",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-10 22:00:20",
+    "sym":  "US500",
+    "family":  "v2_daemon",
+    "type":  "v2_neutral",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🟡 US500 · ĐỨNG NGOÀI · 22:00\nBias đảo liên tục, chưa có hướng rõ · đã đổi hướng 2 lần trong 4 giờ\nGiữ nguyên trạng thái này tới khi một chiều ổn định đủ 60 phút, sớm nhất 22:14\nKhông có lệnh đang mở\nTay: không mở lệnh mới · ⭐ chỉ vào nửa size khi M5 xác nhận rõ · không DCA\n🤖 BIAS|US500|NEUTRAL|flips|until=22:14"
+}
+{
+    "ts":  "2026-12-10 22:00:53",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_neutral",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🟡 XAU · ĐỨNG NGOÀI · 22:00\nBias đảo liên tục, chưa có hướng rõ · đã đủ 6 lần đổi hướng hôm nay\nGiữ nguyên trạng thái này tới khi một chiều ổn định đủ 60 phút, sớm nhất 22:14\nKhông có lệnh đang mở\nTay: không mở lệnh mới · ⭐ chỉ vào nửa size khi M5 xác nhận rõ · không DCA\n🤖 BIAS|XAU|NEUTRAL|cap|until=22:14"
+}
+{
+    "ts":  "2026-12-10 22:10:13",
+    "sym":  "US500",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🔴 US500 · ĐỔI BIAS: TĂNG → GIẢM · trung bình · 22:10\n👉 BÁN 7253.5 · SL 7258.5 · TP 7243.6\n💬 giá dưới VWAP; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-10 22:30:16",
+    "sym":  "US500",
+    "family":  "v2_daemon",
+    "type":  "v2_resume",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔄 US500 · BIAS RÕ LẠI · 22:30\nGIẢM ổn định đủ 60 phút, thoát trạng thái đứng ngoài\nChưa có ⭐ cùng chiều\nTay: vào lại tại ⭐ khi M5 xác nhận · lot bình thường\n🤖 BIAS|US500|SHORT|resume|since=22:30"
+}
+{
+    "ts":  "2026-12-10 22:31:03",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_resume",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔄 XAU · BIAS RÕ LẠI · 22:30\nGIẢM ổn định đủ 60 phút, thoát trạng thái đứng ngoài · đổi hướng so với trước khi đứng ngoài\nChưa có ⭐ cùng chiều\nTay: vào lại tại ⭐ khi M5 xác nhận · lot bình thường\n🤖 BIAS|XAU|SHORT|resume|since=22:30"
+}
+{
+    "ts":  "2026-12-11 00:15:00",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1112-01",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · TB · 00:15\nVào 3734.2–3739.4 · SL 3742.4 · TP —\n💬 mức options dịch xuống; mua mạnh nhưng giá vẫn tụt · bị hấp thụ · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1112-01 · 00:15\nBÁN · chờ hồi 3734.2–3739.4 bị từ chối · SL 3742.4\nĐộ mạnh TB · Nguồn options + dòng lệnh\nBias GIẢM cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1112-01|WATCH|XAU|SELL|3736.8|3742.4|-|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-11 00:45:45",
+    "sym":  "XAU",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🔴 XAU · ĐỔI BIAS: TĂNG → GIẢM · thấp · 00:45\n👉 BÁN 3741 · SL 3744 · TP 3728\n💬 giá dưới VWAP+POC",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-11 02:05:46",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1112-02",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · TB · 02:05\nVào 3716.8–3727.8 · SL 3730.8 · TP —\n💬 giá dưới VWAP xa, chưa hồi lại; M5 đóng thủng đáy gần nhất kèm bán · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1112-02 · 02:05\nBÁN · chờ hồi 3716.8–3727.8 bị từ chối · SL 3730.8\nĐộ mạnh TB · Nguồn VWAP/profile + dòng lệnh\nBias GIẢM cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1112-02|WATCH|XAU|SELL|3722.3|3730.8|-|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-11 04:30:02",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1112-03",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · TB · 04:30\nVào 3691.7–3697.2 · SL 3700.2 · TP —\n💬 giá dưới VWAP xa, chưa hồi lại; M5 đóng thủng đáy gần nhất kèm bán · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1112-03 · 04:30\nBÁN · chờ hồi 3691.7–3697.2 bị từ chối · SL 3700.2\nĐộ mạnh TB · Nguồn VWAP/profile + dòng lệnh\nBias GIẢM cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1112-03|WATCH|XAU|SELL|3694.5|3700.2|-|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-11 06:30:02",
+    "sym":  "US500",
+    "family":  "session_bias",
+    "type":  "bias_session",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 US500 · BIAS PHIÊN Á: GIẢM · 06:30 · giá 7045.1\n💬 tin cậy trung bình · giá dưới VWAP+POC",
+    "v2":  "🧭 US500 · BIAS PHIÊN Á · 06:30\nGIẢM · giá 7045.1 · tin cậy trung bình\nGiữ từ 22:30\nLý do: giá dưới VWAP+POC\nTay: ưu tiên BÁN tại ⭐ · ngược bias chỉ nửa size\n🤖 BIAS|US500|SHORT|trung_bình|session=Á"
+}
+{
+    "ts":  "2026-12-11 06:30:02",
+    "sym":  "US500",
+    "family":  "session_plan",
+    "type":  "plan",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 US500 · KẾ HOẠCH PHIÊN Á · 06:30\n⭐ MUA 7037.6 · SL 7032.6 · TP 7047.6 · Yếu\nDCA: BÁN 7049.8 / 7052.2\n⚡ Phá 7052.2 đuổi LONG ⚠️ · Thủng 7037.6 đuổi SHORT",
+    "v2":  "📊 US500 · KẾ HOẠCH Á · 06:30\n⭐ S1112-01 MUA · Vào 7037.6 · SL 7033.9 · TP 7043.2 · Yếu · ⚠️ ngược bias\nSớm/DCA BÁN: S1112-02 7049.8 · S1112-02 7052.2\nPhá S1112-03 LONG trên 7052.2 · Thủng S1112-04 SHORT dưới 7037.6\nNguồn engine · fxa · Bias GIẢM từ 22:30\nTay: chỉ vào tại tường có M5 xác nhận · SL ngoài tường · không bình quân xuống khi chưa có vùng 2 rõ\n🤖 PLAN|US500|CFD|S1112-01:BUY:7037.6:7033.9:7043.2|S1112-02:SELL:7049.8:-:-|S1112-02:SELL:7049.8:-:-|S1112-03:BUY:7052.2:-:-|S1112-04:SELL:7037.6:-:-"
+}
+{
+    "ts":  "2026-12-11 06:30:18",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1112-04",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Vùng ⭐ · TB · 06:30\nVào 3684.3–3685.3 · SL 3687.3 · TP 3678.3\n💬 VWAP/profile + dòng lệnh",
+    "v2":  "🔴 XAU · VÀO VÙNG ⭐ · X1112-04 · 06:30\nBÁN · Vào 3684.3–3685.3 · SL 3687.9 · TP 3681.7\nĐộ mạnh TB · Nguồn VWAP/profile + dòng lệnh\nBias GIẢM cùng chiều\nTay: chờ M5 đóng xác nhận trong vùng rồi vào · SL ngoài tường · lot x0.7\n🤖 X1112-04|ARM|XAU|SELL|3684.8|3687.9|3681.7|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-11 06:30:19",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1112-05",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Vùng DCA · Yếu · 06:30\nVào 3681.3 · SL 3678.3 · TP 3687.3\n💬 thiếu dòng lệnh · ⚠️ ngược bias",
+    "v2":  "🟢 XAU · VÀO VÙNG DCA · X1112-05 · 06:30\nMUA · Vào 3681.3 · SL 3677.6 · TP 3685.1\nĐộ mạnh Yếu · Nguồn VWAP/profile\n⚠️ NGƯỢC BIAS GIẢM · giảm size lot x0.25 · TP nhanh\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1112-05|ARM|XAU|BUY|3681.3|3677.6|3685.1|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-11 06:32:17",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1112-05",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Vùng DCA · Yếu · 06:32\nVào 3680.2 · SL 3677.2 · TP 3686.2\n💬 thiếu dòng lệnh · ⚠️ ngược bias",
+    "v2":  "🟢 XAU · VÀO VÙNG DCA · X1112-05 · 06:32\nMUA · Vào 3680.2 · SL 3676.5 · TP 3684\nĐộ mạnh Yếu · Nguồn options\n⚠️ NGƯỢC BIAS GIẢM · giảm size lot x0.25 · TP nhanh\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1112-05|ARM|XAU|BUY|3680.2|3676.5|3684|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-11 06:33:12",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ XAU · HỦY · X1112-05 · 06:33\nMUA · X1112-05 hết hiệu lực: giá thủng SL khi chưa có M5 xác nhận\nTay: bỏ vùng 3680.2, không vào\n🤖 X1112-05|CANCEL|XAU|BUY|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-11 06:35:32",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1112-06",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · TB · 06:35\nVào 3684.5–3691.2 · SL 3694.2 · TP —\n💬 thủng vùng đỡ options ~3700; bán dồn dập; bán áp đảo dai dẳng; M5 đóng thủng đáy gần nhất kèm bán · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1112-06 · 06:35\nBÁN · chờ hồi 3684.5–3691.2 bị từ chối · SL 3694.2\nĐộ mạnh TB · Nguồn options + dòng lệnh\nBias GIẢM cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1112-06|WATCH|XAU|SELL|3687.9|3694.2|-|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-11 07:05:19",
+    "sym":  "US500",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ US500 · HỦY · S1112-01 · 07:05\nMUA · S1112-01 hết hiệu lực: giá đã chạy hết tới TP khi chưa có M5 xác nhận\nTay: bỏ vùng 7037.6, không vào\n🤖 S1112-01|CANCEL|US500|BUY|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-11 07:05:48",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1112-07",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · Yếu · 07:05\nVào 3672.9–3680.1 · SL 3683.1 · TP —\n💬 thủng vùng đỡ options ~3700; mức options dịch xuống · thiếu dòng lệnh · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1112-07 · 07:05\nBÁN · chờ hồi 3672.9–3680.1 bị từ chối · SL 3683.1\nĐộ mạnh Yếu · Nguồn options\nBias GIẢM cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1112-07|WATCH|XAU|SELL|3676.5|3683.1|-|0.5|-|CFD"
+}
+{
+    "ts":  "2026-12-11 07:54:03",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1112-08",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Vùng DCA · TB · 07:54\nVào 3678.9 · SL 3675.9 · TP 3684.9\n💬 options + dòng lệnh",
+    "v2":  "🟢 XAU · VÀO VÙNG DCA · X1112-08 · 07:54\nMUA · Vào 3678.9 · SL 3675.2 · TP 3682.7\nĐộ mạnh TB · Nguồn options + dòng lệnh\n⚠️ NGƯỢC BIAS GIẢM · giảm size lot x0.25 · TP nhanh\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1112-08|ARM|XAU|BUY|3678.9|3675.2|3682.7|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-11 07:55:03",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1112-09",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Canh · Yếu · 07:55\nVào 3664.1–3655 · SL 3652 · TP —\n💬 mua dồn dập; mua áp đảo dai dẳng · chờ M5 xác nhận",
+    "v2":  "🟢 XAU · CANH LONG · X1112-09 · 07:55\nMUA · chờ lùi 3655–3664.1 giữ được · SL 3652\nĐộ mạnh Yếu · Nguồn dòng lệnh\n⚠️ NGƯỢC BIAS GIẢM · giảm size lot x0.25 · TP nhanh\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1112-09|WATCH|XAU|BUY|3659.6|3652|-|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-11 07:56:18",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1112-10",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Vùng DCA · TB · 07:56\nVào 3682.1 · SL 3679.1 · TP 3688.1\n💬 VWAP/profile + dòng lệnh",
+    "v2":  "🟢 XAU · VÀO VÙNG DCA · X1112-10 · 07:56\nMUA · Vào 3682.1 · SL 3678.4 · TP 3685.9\nĐộ mạnh TB · Nguồn VWAP/profile + dòng lệnh\n⚠️ NGƯỢC BIAS GIẢM · giảm size lot x0.25 · TP nhanh\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1112-10|ARM|XAU|BUY|3682.1|3678.4|3685.9|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-11 07:58:48",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1112-04",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Vùng ⭐ · Yếu · 07:58\nVào 3684.2–3685.1 · SL 3687.2 · TP 3678.2\n💬 thiếu dòng lệnh · ⚠️ ngược bias",
+    "v2":  "🔴 XAU · VÀO VÙNG ⭐ · X1112-04 · 07:58\nBÁN · Vào 3684.2–3685.1 · SL 3687.8 · TP 3681.5\nĐộ mạnh Yếu · Nguồn VWAP/profile\nBias GIẢM cùng chiều\nTay: chờ M5 đóng xác nhận trong vùng rồi vào · SL ngoài tường · lot x0.5\n🤖 X1112-04|ARM|XAU|SELL|3684.7|3687.8|3681.5|0.5|-|CFD"
+}
+{
+    "ts":  "2026-12-11 07:59:27",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ XAU · HỦY · X1112-10 · 07:59\nMUA · X1112-10 hết hiệu lực: giá thủng SL khi chưa có M5 xác nhận\nTay: bỏ vùng 3682.1, không vào\n🤖 X1112-10|CANCEL|XAU|BUY|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-11 09:10:18",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1112-11",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · TB · 09:10\nVào 3659.7–3669.2 · SL 3672.2 · TP —\n💬 giá dưới VWAP xa, chưa hồi lại; M5 đóng thủng đáy gần nhất kèm bán · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1112-11 · 09:10\nBÁN · chờ hồi 3659.7–3669.2 bị từ chối · SL 3672.2\nĐộ mạnh TB · Nguồn VWAP/profile + dòng lệnh\nBias GIẢM cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1112-11|WATCH|XAU|SELL|3664.5|3672.2|-|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-11 10:41:34",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1112-12",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Canh · TB · 10:41\nVào 3648.7–3644.9 · SL 3641.9 · TP —\n💬 mức options dịch lên; bán mạnh nhưng giá vẫn lên · bị hấp thụ · ⚠️ ngược bias · chờ M5 xác nhận",
+    "v2":  "🟢 XAU · CANH LONG · X1112-12 · 10:41\nMUA · chờ lùi 3644.9–3648.7 giữ được · SL 3641.9\nĐộ mạnh TB · Nguồn options + dòng lệnh\n⚠️ NGƯỢC BIAS GIẢM · giảm size lot x0.35 · TP nhanh\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1112-12|WATCH|XAU|BUY|3646.8|3641.9|-|0.35|-|CFD"
+}
+{
+    "ts":  "2026-12-11 11:12:49",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1112-13",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · TB · 11:12\nVào 3650.9–3654.7 · SL 3657.7 · TP —\n💬 mức options dịch xuống; M5 đóng thủng đáy gần nhất kèm bán · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1112-13 · 11:12\nBÁN · chờ hồi 3650.9–3654.7 bị từ chối · SL 3657.7\nĐộ mạnh TB · Nguồn options + dòng lệnh\nBias GIẢM cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1112-13|WATCH|XAU|SELL|3652.8|3657.7|-|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-11 13:45:35",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1112-14",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Canh · Yếu · 13:45\nVào 3657.5–3648.7 · SL 3645.7 · TP —\n💬 mua dồn dập; mua áp đảo dai dẳng · chờ M5 xác nhận",
+    "v2":  "🟢 XAU · CANH LONG · X1112-14 · 13:45\nMUA · chờ lùi 3648.7–3657.5 giữ được · SL 3645.7\nĐộ mạnh Yếu · Nguồn dòng lệnh\n⚠️ NGƯỢC BIAS GIẢM · giảm size lot x0.25 · TP nhanh\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1112-14|WATCH|XAU|BUY|3653.1|3645.7|-|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-11 14:00:03",
+    "sym":  "US500",
+    "family":  "session_bias",
+    "type":  "bias_session",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟡 US500 · BIAS PHIÊN ÂU: TRUNG LẬP · 14:00 · giá 7025.5\n💬 tin cậy thấp · VWAP và POC ngược nhau ; vượt vùng cản options ~7065 ; 2 nến M5 liên tiếp đóng dưới VWAP, delta",
+    "v2":  "🧭 US500 · BIAS PHIÊN ÂU · 14:00\nGIẢM · giá 7025.5 · tin cậy thấp\nBias giữ GIẢM từ 22:30 · tín hiệu thô lúc này TRUNG TÍNH, chưa đủ 30 phút xác nhận\nLý do: VWAP và POC ngược nhau ; vượt vùng cản options ~7065 ; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán\nTay: ưu tiên BÁN tại ⭐ · ngược bias chỉ nửa size\n🤖 BIAS|US500|SHORT|thấp|session=ÂU"
+}
+{
+    "ts":  "2026-12-11 14:00:03",
+    "sym":  "US500",
+    "family":  "session_plan",
+    "type":  "plan",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 US500 · KẾ HOẠCH PHIÊN ÂU · 14:00\n⭐ MUA 7004.2 · SL 6999.2 · TP 7014.2 · Yếu\nDCA: BÁN 7035.8 / 7041.2\n⚡ Phá 7041.2 đuổi LONG · Thủng 7004.2 đuổi SHORT",
+    "v2":  "📊 US500 · KẾ HOẠCH ÂU · 14:00\n⭐ S1112-05 MUA · Vào 7004.2 · SL 7000.5 · TP 7009.8 · Yếu · ⚠️ ngược bias\nSớm/DCA BÁN: S1112-06 7035.8 · S1112-07 7041.2\nPhá S1112-08 LONG trên 7041.2 · Thủng S1112-09 SHORT dưới 7004.2\nNguồn engine · fxa · Bias GIẢM từ 22:30\nTay: chỉ vào tại tường có M5 xác nhận · SL ngoài tường · không bình quân xuống khi chưa có vùng 2 rõ\n🤖 PLAN|US500|CFD|S1112-05:BUY:7004.2:7000.5:7009.8|S1112-06:SELL:7035.8:-:-|S1112-07:SELL:7041.2:-:-|S1112-08:BUY:7041.2:-:-|S1112-09:SELL:7004.2:-:-"
+}
+{
+    "ts":  "2026-12-11 14:00:05",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1112-15",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Vùng DCA · Yếu · 14:00\nVào 3662.7 · SL 3659.7 · TP 3677.3\n💬 thiếu dòng lệnh",
+    "v2":  "🟢 XAU · VÀO VÙNG DCA · X1112-15 · 14:00\nMUA · Vào 3662.7 · SL 3659 · TP 3666.5\nĐộ mạnh Yếu · Nguồn VWAP/profile\n⚠️ NGƯỢC BIAS GIẢM · giảm size lot x0.25 · TP nhanh\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1112-15|ARM|XAU|BUY|3662.7|3659|3666.5|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-11 14:00:35",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1112-15",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Vùng DCA · Yếu · 14:00\nVào 3662.5 · SL 3659.5 · TP 3679.4\n💬 thiếu dòng lệnh",
+    "v2":  "🟢 XAU · VÀO VÙNG DCA · X1112-15 · 14:00\nMUA · Vào 3662.5 · SL 3658.8 · TP 3666.3\nĐộ mạnh Yếu · Nguồn VWAP/profile\n⚠️ NGƯỢC BIAS GIẢM · giảm size lot x0.25 · TP nhanh\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1112-15|ARM|XAU|BUY|3662.5|3658.8|3666.3|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-11 14:33:57",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ XAU · HỦY · X1112-08 · 14:33\nMUA · X1112-08 hết hiệu lực: giá đã chạy hết tới TP khi chưa có M5 xác nhận\nTay: bỏ vùng 3678.9, không vào\n🤖 X1112-08|CANCEL|XAU|BUY|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-11 14:35:05",
+    "sym":  "XAU",
+    "family":  "break",
+    "type":  "break",
+    "id":  "X1112-16",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Phá 3679.5 · Mạnh · 14:35\nVào 3681.5 · SL 3676.5 · TP 3729.5\n💬 options + VWAP/profile + dòng lệnh",
+    "v2":  "🟢 XAU · PHÁ MỨC · X1112-16 · 14:35\nMUA đuổi · phá 3679.5 · Vào 3681.5 · SL 3679 · TP 3684\nĐộ mạnh Mạnh · Nguồn options + VWAP/profile + dòng lệnh\n⚠️ NGƯỢC BIAS GIẢM · giảm size lot x0.5 · TP nhanh\nTay: đuổi sau khi M5 đã đóng ngoài mức · SL 3679 · không đuổi lần 2 · lot x0.5\n🤖 X1112-16|ENTER|XAU|BUY|3681.5|3679|3684|0.5|-|CFD"
+}
+{
+    "ts":  "2026-12-11 14:38:44",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🟢 XAU · ĐÓNG · X1112-16 · 14:38\nMUA · chạm TP 3684 · chốt lời · +1.0R · giá 3687.4\nTay: đóng toàn bộ X1112-16\n🤖 X1112-16|CLOSE|XAU|BUY|-|-|-|-|TP|CFD"
+}
+{
+    "ts":  "2026-12-11 14:40:35",
+    "sym":  "XAU",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🟢 XAU · ĐỔI BIAS: GIẢM → TĂNG · 14:40\n✅ Xác nhận lệnh MUA 3681.5 (14:35): giữ lệnh, KHÔNG phải lệnh mới\n💬 giá trên VWAP+POC; 2 nến M5 liên tiếp đóng trên VWAP, delta mua",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-11 14:43:31",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ XAU · HỦY · X1112-04 · 14:43\nBÁN · X1112-04 hết hiệu lực: giá thủng SL khi chưa có M5 xác nhận\nTay: bỏ vùng 3684.7, không vào\n🤖 X1112-04|CANCEL|XAU|SELL|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-11 15:15:36",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_flip",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔄 XAU · BIAS ĐỔI · 15:15\nGIẢM → TĂNG · tin cậy trung bình · đã xác nhận giữ 15 phút\nLý do: giá trên VWAP+POC; 2 nến M5 liên tiếp đóng trên VWAP, delta mua\nKhông có lệnh ngược bias đang mở\nChưa có ⭐ cùng chiều\nTay: không mở lệnh mới chỉ vì bias đổi · chỉ vào tại ⭐ hoặc DCA khi M5 xác nhận\n🤖 BIAS|XAU|LONG|TB|since=15:15"
+}
+{
+    "ts":  "2026-12-11 15:24:08",
+    "sym":  "US500",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ US500 · HỦY · S1112-05 · 15:24\nMUA · S1112-05 hết hiệu lực: giá thủng SL khi chưa có M5 xác nhận\nTay: bỏ vùng 7004.2, không vào\n🤖 S1112-05|CANCEL|US500|BUY|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-11 19:30:02",
+    "sym":  "US500",
+    "family":  "session_bias",
+    "type":  "bias_session",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 US500 · BIAS PHIÊN MỸ: TĂNG · 19:30 · giá 7068.5\n💬 tin cậy cao · giá trên VWAP+POC ; vượt vùng cản options ~7065",
+    "v2":  "🧭 US500 · BIAS PHIÊN MỸ · 19:30\nGIẢM · giá 7068.5 · tin cậy cao\nBias giữ GIẢM từ 22:30 · tín hiệu thô lúc này TĂNG, chưa đủ 30 phút xác nhận\nLý do: giá trên VWAP+POC ; vượt vùng cản options ~7065\nTay: ưu tiên BÁN tại ⭐ · ngược bias chỉ nửa size\n🤖 BIAS|US500|SHORT|cao|session=MỸ"
+}
+{
+    "ts":  "2026-12-11 19:30:02",
+    "sym":  "US500",
+    "family":  "session_plan",
+    "type":  "plan",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 US500 · KẾ HOẠCH PHIÊN MỸ · 19:30\n⭐ BÁN 7150.7 · SL 7155.7 · TP 7140.7 · Yếu\nDCA: MUA 7056.2 / 7036.5–7037.2\n⚡ Phá 7075.7 đuổi LONG · Thủng 7056.2 đuổi SHORT ⚠️",
+    "v2":  "📊 US500 · KẾ HOẠCH MỸ · 19:30\n⭐ S1112-10 BÁN · Vào 7150.7 · SL 7154.5 · TP 7145.1 · Yếu\nSớm/DCA MUA: S1112-11 7056.2 · S1112-12 7036.5–7037.2\nPhá S1112-13 LONG trên 7075.7 · Thủng S1112-14 SHORT dưới 7056.2\nNguồn engine · fxa · Bias GIẢM từ 22:30\nTay: chỉ vào tại tường có M5 xác nhận · SL ngoài tường · không bình quân xuống khi chưa có vùng 2 rõ\n🤖 PLAN|US500|CFD|S1112-10:SELL:7150.7:7154.5:7145.1|S1112-11:BUY:7056.2:-:-|S1112-12:BUY:7036.9:-:-|S1112-13:BUY:7075.7:-:-|S1112-14:SELL:7056.2:-:-"
+}
+{
+    "ts":  "2026-12-11 20:35:07",
+    "sym":  "XAU",
+    "family":  "break",
+    "type":  "break",
+    "id":  "X1112-17",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Phá 3730 · TB · 20:35\nVào 3731.2 · SL 3727 · TP 3744.1\n💬 VWAP/profile + dòng lệnh",
+    "v2":  "🟢 XAU · PHÁ MỨC · X1112-17 · 20:35\nMUA đuổi · phá 3730 · Vào 3731.2 · SL 3729.1 · TP 3733.3\nĐộ mạnh TB · Nguồn VWAP/profile + dòng lệnh\nBias TĂNG cùng chiều\nTay: đuổi sau khi M5 đã đóng ngoài mức · SL 3729.1 · không đuổi lần 2 · lot x0.7\n🤖 X1112-17|ENTER|XAU|BUY|3731.2|3729.1|3733.3|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-11 20:38:27",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🟢 XAU · ĐÓNG · X1112-17 · 20:38\nMUA · chạm SL 3729.1 · cắt lỗ · -1.0R · giá 3728.1\nTay: đóng toàn bộ X1112-17 nếu chưa tự đóng · không vào lại cùng vùng ngay\n🤖 X1112-17|CLOSE|XAU|BUY|-|-|-|-|SL|CFD"
+}
+{
+    "ts":  "2026-12-11 21:50:08",
+    "sym":  "XAU",
+    "family":  "break",
+    "type":  "break",
+    "id":  "X1112-18",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Phá 3712.6 · TB · 21:50\nVào 3705.2 · SL 3715.6 · TP 3686.8\n💬 VWAP/profile + dòng lệnh · ⚠️ ngược bias",
+    "v2":  "🔴 XAU · PHÁ MỨC · X1112-18 · 21:50\nBÁN đuổi · phá 3712.6 · Vào 3705.2 · SL 3710.4 · TP 3700\nĐộ mạnh TB · Nguồn VWAP/profile + dòng lệnh\n⚠️ NGƯỢC BIAS TĂNG · giảm size lot x0.35 · TP nhanh\nTay: đuổi sau khi M5 đã đóng ngoài mức · SL 3710.4 · không đuổi lần 2 · lot x0.35\n🤖 X1112-18|ENTER|XAU|SELL|3705.2|3710.4|3700|0.35|-|CFD"
+}
+{
+    "ts":  "2026-12-11 21:53:26",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔴 XAU · ĐÓNG · X1112-18 · 21:53\nBÁN · chạm TP 3700 · chốt lời · +1.0R · giá 3698.9\nTay: đóng toàn bộ X1112-18\n🤖 X1112-18|CLOSE|XAU|SELL|-|-|-|-|TP|CFD"
+}
+{
+    "ts":  "2026-12-12 00:06:00",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1212-01",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Vùng ⭐ · Yếu · 00:05\nVào 3713.1 · SL 3710.1 · TP 3727.7\n💬 thiếu dòng lệnh",
+    "v2":  "🟢 XAU · VÀO VÙNG ⭐ · X1212-01 · 00:05\nMUA · Vào 3713.1 · SL 3709.4 · TP 3716.9\nĐộ mạnh Yếu · Nguồn VWAP/profile\nBias TĂNG cùng chiều\nTay: chờ M5 đóng xác nhận trong vùng rồi vào · SL ngoài tường · lot x0.5\n🤖 X1212-01|ARM|XAU|BUY|3713.1|3709.4|3716.9|0.5|-|CFD"
+}
+{
+    "ts":  "2026-12-12 00:25:45",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1212-02",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · TB · 00:25\nVào 3717.9–3722.4 · SL 3725.4 · TP —\n💬 mức options dịch xuống; mua mạnh nhưng giá vẫn tụt · bị hấp thụ · ⚠️ ngược bias · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1212-02 · 00:25\nBÁN · chờ hồi 3717.9–3722.4 bị từ chối · SL 3725.4\nĐộ mạnh TB · Nguồn options + dòng lệnh\n⚠️ NGƯỢC BIAS TĂNG · giảm size lot x0.35 · TP nhanh\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1212-02|WATCH|XAU|SELL|3720.2|3725.4|-|0.35|-|CFD"
+}
+{
+    "ts":  "2026-12-12 00:36:18",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1212-01",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Vùng ⭐ · TB · 00:36\nVào 3713.6 · SL 3710.6 · TP 3728.2\n💬 VWAP/profile + dòng lệnh",
+    "v2":  "🟢 XAU · VÀO VÙNG ⭐ · X1212-01 · 00:36\nMUA · Vào 3713.6 · SL 3709.9 · TP 3717.4\nĐộ mạnh TB · Nguồn VWAP/profile + dòng lệnh\nBias TĂNG cùng chiều\nTay: chờ M5 đóng xác nhận trong vùng rồi vào · SL ngoài tường · lot x0.7\n🤖 X1212-01|ARM|XAU|BUY|3713.1|3709.9|3717.4|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-12 00:42:25",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🟢 XAU · ĐÓNG · X1212-01 · 00:42\nMUA · chạm SL 3709.9 · cắt lỗ · -0.9R · giá 3709.8\nTay: đóng toàn bộ X1212-01 nếu chưa tự đóng · không vào lại cùng vùng ngay\n🤖 X1212-01|CLOSE|XAU|BUY|-|-|-|-|SL|CFD"
+}
+{
+    "ts":  "2026-12-12 01:03:33",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1212-03",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Vùng DCA · Yếu · 01:03\nVào 3727.8 · SL 3730.8 · TP 3713.2\n💬 thiếu dòng lệnh · ⚠️ ngược bias",
+    "v2":  "🔴 XAU · VÀO VÙNG DCA · X1212-03 · 01:03\nBÁN · Vào 3727.8 · SL 3731.6 · TP 3724.1\nĐộ mạnh Yếu · Nguồn options\n⚠️ NGƯỢC BIAS TĂNG · giảm size lot x0.25 · TP nhanh\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1212-03|ARM|XAU|SELL|3727.8|3731.6|3724.1|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-12 04:12:20",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1212-03",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Vùng DCA · Yếu · 04:12\nVào 3727.7 · SL 3730.7 · TP 3713.1\n💬 thiếu dòng lệnh · ⚠️ ngược bias",
+    "v2":  "🔴 XAU · VÀO VÙNG DCA · X1212-03 · 04:12\nBÁN · Vào 3727.7 · SL 3731.5 · TP 3724\nĐộ mạnh Yếu · Nguồn options\n⚠️ NGƯỢC BIAS TĂNG · giảm size lot x0.25 · TP nhanh\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1212-03|ARM|XAU|SELL|3727.7|3731.5|3724|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-12 04:28:19",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1212-03",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Vùng DCA · Yếu · 04:28\nVào 3729.7 · SL 3732.7 · TP 3712.9\n💬 thiếu dòng lệnh · ⚠️ ngược bias",
+    "v2":  "🔴 XAU · VÀO VÙNG DCA · X1212-03 · 04:28\nBÁN · Vào 3729.7 · SL 3733.5 · TP 3726\nĐộ mạnh Yếu · Nguồn VWAP/profile\n⚠️ NGƯỢC BIAS TĂNG · giảm size lot x0.25 · TP nhanh\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1212-03|ARM|XAU|SELL|3729.7|3733.5|3726|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-14 06:30:02",
+    "sym":  "US500",
+    "family":  "session_bias",
+    "type":  "bias_session",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 US500 · BIAS PHIÊN Á: TĂNG · 06:30 · giá 7105.6\n💬 tin cậy trung bình · giá trên VWAP+POC ; 2 nến M5 liên tiếp đóng trên VWAP, delta mua",
+    "v2":  "🧭 US500 · BIAS PHIÊN Á · 06:30\nGIẢM · giá 7105.6 · tin cậy trung bình\nBias giữ GIẢM từ 22:30 · tín hiệu thô lúc này TĂNG, chưa đủ 30 phút xác nhận\nLý do: giá trên VWAP+POC ; 2 nến M5 liên tiếp đóng trên VWAP, delta mua\nTay: ưu tiên BÁN tại ⭐ · ngược bias chỉ nửa size\n🤖 BIAS|US500|SHORT|trung_bình|session=Á"
+}
+{
+    "ts":  "2026-12-14 06:30:02",
+    "sym":  "US500",
+    "family":  "session_plan",
+    "type":  "plan",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 US500 · KẾ HOẠCH PHIÊN Á · 06:30\n⭐ BÁN 7110.3 · SL 7115.3 · TP 7102.5 · Yếu\nDCA: MUA 7105.3 / 7102.5 · BÁN 7140.3 ⚠️\n⚡ Phá 7110.3 đuổi LONG · Thủng 7102.5 đuổi SHORT ⚠️",
+    "v2":  "📊 US500 · KẾ HOẠCH Á · 06:30\n⭐ S1412-01 BÁN · Vào 7110.3 · SL 7114.1 · TP 7104.7 · Yếu\nSớm/DCA MUA: S1412-02 7105.3 · S1412-02 7102.5\nSớm/DCA BÁN: S1412-03 7140.3\nPhá S1412-04 LONG trên 7110.3 · Thủng S1412-05 SHORT dưới 7102.5\nNguồn engine · fxa · Bias GIẢM từ 22:30\nTay: chỉ vào tại tường có M5 xác nhận · SL ngoài tường · không bình quân xuống khi chưa có vùng 2 rõ\n🤖 PLAN|US500|CFD|S1412-01:SELL:7110.3:7114.1:7104.7|S1412-02:BUY:7105.3:-:-|S1412-02:BUY:7105.3:-:-|S1412-03:SELL:7140.3:-:-|S1412-04:BUY:7110.3:-:-|S1412-05:SELL:7102.5:-:-"
+}
+{
+    "ts":  "2026-12-14 06:30:05",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1412-01",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Vùng DCA · TB · 06:30\nVào 3734.7–3735.5 · SL 3732.5 · TP 3827.9\n💬 VWAP/profile + dòng lệnh",
+    "v2":  "🟢 XAU · VÀO VÙNG DCA · X1412-01 · 06:30\nMUA · Vào 3734.7–3735.5 · SL 3731.9 · TP 3738.4\nĐộ mạnh TB · Nguồn VWAP/profile + dòng lệnh\nBias TĂNG cùng chiều\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1412-01|ARM|XAU|BUY|3735.1|3731.9|3738.4|0.35|-|CFD"
+}
+{
+    "ts":  "2026-12-14 06:31:20",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1412-01",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Vùng DCA · TB · 06:31\nVào 3732.7 · SL 3729.7 · TP 3827.5\n💬 VWAP/profile + dòng lệnh",
+    "v2":  "🟢 XAU · VÀO VÙNG DCA · X1412-01 · 06:31\nMUA · Vào 3732.7 · SL 3729 · TP 3736.5\nĐộ mạnh TB · Nguồn VWAP/profile + dòng lệnh\nBias TĂNG cùng chiều\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1412-01|ARM|XAU|BUY|3732.7|3729|3736.5|0.35|-|CFD"
+}
+{
+    "ts":  "2026-12-14 06:31:46",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ XAU · HỦY · X1412-01 · 06:31\nMUA · X1412-01 hết hiệu lực: giá đã chạy hết tới TP khi chưa có M5 xác nhận\nTay: bỏ vùng 3732.7, không vào\n🤖 X1412-01|CANCEL|XAU|BUY|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-14 07:23:52",
+    "sym":  "US500",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ US500 · HỦY · S1412-01 · 07:23\nBÁN · S1412-01 hết hiệu lực: giá đã chạy hết tới TP khi chưa có M5 xác nhận\nTay: bỏ vùng 7110.3, không vào\n🤖 S1412-01|CANCEL|US500|SELL|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-14 07:31:05",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1412-02",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Vùng DCA · Yếu · 07:31\nVào 3734–3734.8 · SL 3731.8 · TP 3827.2\n💬 thiếu dòng lệnh",
+    "v2":  "🟢 XAU · VÀO VÙNG DCA · X1412-02 · 07:31\nMUA · Vào 3734–3734.8 · SL 3731.2 · TP 3737.7\nĐộ mạnh Yếu · Nguồn VWAP/profile\nBias TĂNG cùng chiều\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1412-02|ARM|XAU|BUY|3734.4|3731.2|3737.7|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-14 07:40:05",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1412-02",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Vùng DCA · Yếu · 07:40\nVào 3732.8 · SL 3729.8 · TP 3827.7\n💬 thiếu dòng lệnh · ⚠️ ngược bias",
+    "v2":  "🟢 XAU · VÀO VÙNG DCA · X1412-02 · 07:40\nMUA · Vào 3732.8 · SL 3729.1 · TP 3736.6\nĐộ mạnh Yếu · Nguồn VWAP/profile\nBias TĂNG cùng chiều\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1412-02|ARM|XAU|BUY|3732.8|3729.1|3736.6|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-14 07:45:35",
+    "sym":  "XAU",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🔴 XAU · ĐỔI BIAS: TĂNG → GIẢM · 07:45\n👉 BÁN 3737.5 · SL 3740.5 · TP 3728.5\n💬 giá dưới VWAP+POC; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán\n⚠️ Lệnh MUA 3732.8 (07:40) đang ngược bias mới → cân nhắc hedge/thoát",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 07:45:39",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ XAU · HỦY · X1412-02 · 07:45\nMUA · X1412-02 hết hiệu lực: giá đã chạy hết tới TP khi chưa có M5 xác nhận\nTay: bỏ vùng 3732.8, không vào\n🤖 X1412-02|CANCEL|XAU|BUY|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-14 08:00:06",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1412-03",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Vùng ⭐ · Yếu · 08:00\nVào 3727.2–3729.2 · SL 3726.2 · TP 3732.4\n💬 thiếu dòng lệnh · ⚠️ ngược bias",
+    "v2":  "🟢 XAU · VÀO VÙNG ⭐ · X1412-03 · 08:00\nMUA · Vào 3727.2–3729.2 · SL 3725.7 · TP 3730.7\nĐộ mạnh Yếu · Nguồn options + VWAP/profile\nBias TĂNG cùng chiều\nTay: chờ M5 đóng xác nhận trong vùng rồi vào · SL ngoài tường · lot x0.5\n🤖 X1412-03|ARM|XAU|BUY|3728.2|3725.7|3730.7|0.5|-|CFD"
+}
+{
+    "ts":  "2026-12-14 08:00:42",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ XAU · HỦY · X1412-03 · 08:00\nMUA · X1412-03 hết hiệu lực: giá đã chạy hết tới TP khi chưa có M5 xác nhận\nTay: bỏ vùng 3728.2, không vào\n🤖 X1412-03|CANCEL|XAU|BUY|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-14 08:01:21",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1412-04",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Vùng DCA · Yếu · 08:01\nVào 3734.1–3734.9 · SL 3731.9 · TP 3827.3\n💬 thiếu dòng lệnh · ⚠️ ngược bias",
+    "v2":  "🟢 XAU · VÀO VÙNG DCA · X1412-04 · 08:01\nMUA · Vào 3734.1–3734.9 · SL 3731.3 · TP 3737.8\nĐộ mạnh Yếu · Nguồn VWAP/profile\nBias TĂNG cùng chiều\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1412-04|ARM|XAU|BUY|3734.5|3731.3|3737.8|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-14 08:02:43",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ XAU · HỦY · X1412-04 · 08:02\nMUA · X1412-04 hết hiệu lực: giá đã chạy hết tới TP khi chưa có M5 xác nhận\nTay: bỏ vùng 3734.5, không vào\n🤖 X1412-04|CANCEL|XAU|BUY|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-14 08:10:21",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1412-05",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Vùng DCA · Yếu · 08:10\nVào 3732.4 · SL 3729.4 · TP 3827.3\n💬 thiếu dòng lệnh · ⚠️ ngược bias",
+    "v2":  "🟢 XAU · VÀO VÙNG DCA · X1412-05 · 08:10\nMUA · Vào 3732.4 · SL 3728.7 · TP 3736.2\nĐộ mạnh Yếu · Nguồn VWAP/profile\nBias TĂNG cùng chiều\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1412-05|ARM|XAU|BUY|3732.4|3728.7|3736.2|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-14 08:15:06",
+    "sym":  "XAU",
+    "family":  "break",
+    "type":  "break",
+    "id":  "X1412-06",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Phá 3731.6 · TB · 08:15\nVào 3729.8 · SL 3734.6 · TP 3720.5\n💬 VWAP/profile + dòng lệnh",
+    "v2":  "🔴 XAU · PHÁ MỨC · X1412-06 · 08:15\nBÁN đuổi · phá 3731.6 · Vào 3729.8 · SL 3732.2 · TP 3727.4\nĐộ mạnh TB · Nguồn VWAP/profile + dòng lệnh\n⚠️ NGƯỢC BIAS TĂNG · giảm size lot x0.35 · TP nhanh\nTay: đuổi sau khi M5 đã đóng ngoài mức · SL 3732.2 · không đuổi lần 2 · lot x0.35\n🤖 X1412-06|ENTER|XAU|SELL|3729.8|3732.2|3727.4|0.35|-|CFD"
+}
+{
+    "ts":  "2026-12-14 08:17:47",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🟢 XAU · ĐÓNG · X1412-05 · 08:17\nMUA · chạm SL 3728.7 · cắt lỗ · -1.0R · giá 3725.2\nTay: đóng toàn bộ X1412-05 nếu chưa tự đóng · không vào lại cùng vùng ngay\n🤖 X1412-05|CLOSE|XAU|BUY|-|-|-|-|SL|CFD"
+}
+{
+    "ts":  "2026-12-14 08:17:48",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔴 XAU · ĐÓNG · X1412-06 · 08:17\nBÁN · chạm TP 3727.4 · chốt lời · +1.0R · giá 3725.2\nTay: đóng toàn bộ X1412-06\n🤖 X1412-06|CLOSE|XAU|SELL|-|-|-|-|TP|CFD"
+}
+{
+    "ts":  "2026-12-14 08:20:36",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1412-07",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · Yếu · 08:20\nVào 3736.5–3745.3 · SL 3748.3 · TP —\n💬 bán dồn dập; bán áp đảo dai dẳng · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1412-07 · 08:20\nBÁN · chờ hồi 3736.5–3745.3 bị từ chối · SL 3748.3\nĐộ mạnh Yếu · Nguồn dòng lệnh\n⚠️ NGƯỢC BIAS TĂNG · giảm size lot x0.25 · TP nhanh\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1412-07|WATCH|XAU|SELL|3740.9|3748.3|-|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-14 08:30:21",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1412-08",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Vùng ⭐ · Yếu · 08:30\nVào 3728.3–3730.3 · SL 3727.3 · TP 3733.4\n💬 thiếu dòng lệnh · ⚠️ ngược bias",
+    "v2":  "🟢 XAU · VÀO VÙNG ⭐ · X1412-08 · 08:30\nMUA · Vào 3728.3–3730.3 · SL 3726.8 · TP 3731.8\nĐộ mạnh Yếu · Nguồn options + VWAP/profile\nBias TĂNG cùng chiều\nTay: chờ M5 đóng xác nhận trong vùng rồi vào · SL ngoài tường · lot x0.5\n🤖 X1412-08|ARM|XAU|BUY|3729.3|3726.8|3731.8|0.5|-|CFD"
+}
+{
+    "ts":  "2026-12-14 08:30:20",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_flip",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔄 XAU · BIAS ĐỔI · 08:30\nTĂNG → GIẢM · tin cậy thấp · đã xác nhận giữ 30 phút\nLý do: giá dưới VWAP+POC\nKhông có lệnh ngược bias đang mở\nChưa có ⭐ cùng chiều\nTay: không mở lệnh mới chỉ vì bias đổi · chỉ vào tại ⭐ hoặc DCA khi M5 xác nhận\n🤖 BIAS|XAU|SHORT|thấp|since=08:30"
+}
+{
+    "ts":  "2026-12-14 08:51:06",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1412-09",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · TB · 08:51\nVào 3723.2–3733.2 · SL 3736.2 · TP —\n💬 giá dưới VWAP xa, chưa hồi lại; M5 đóng thủng đáy gần nhất kèm bán · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1412-09 · 08:51\nBÁN · chờ hồi 3723.2–3733.2 bị từ chối · SL 3736.2\nĐộ mạnh TB · Nguồn VWAP/profile + dòng lệnh\nBias GIẢM cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1412-09|WATCH|XAU|SELL|3728.2|3736.2|-|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-14 12:20:22",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1412-10",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Canh · Yếu · 12:20\nVào 3706.1–3700.3 · SL 3697.3 · TP —\n💬 mua dồn dập; mua áp đảo dai dẳng · ⚠️ ngược bias · chờ M5 xác nhận",
+    "v2":  "🟢 XAU · CANH LONG · X1412-10 · 12:20\nMUA · chờ lùi 3700.3–3706.1 giữ được · SL 3697.3\nĐộ mạnh Yếu · Nguồn dòng lệnh\n⚠️ NGƯỢC BIAS GIẢM · giảm size lot x0.25 · TP nhanh\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1412-10|WATCH|XAU|BUY|3703.2|3697.3|-|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-14 14:00:04",
+    "sym":  "US500",
+    "family":  "session_bias",
+    "type":  "bias_session",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 US500 · BIAS PHIÊN ÂU: TĂNG · 14:00 · giá 7121.3\n💬 tin cậy trung bình · giá trên VWAP+POC",
+    "v2":  "🧭 US500 · BIAS PHIÊN ÂU · 14:00\nGIẢM · giá 7121.3 · tin cậy trung bình\nBias giữ GIẢM từ 22:30 · tín hiệu thô lúc này TĂNG, chưa đủ 30 phút xác nhận\nLý do: giá trên VWAP+POC\nTay: ưu tiên BÁN tại ⭐ · ngược bias chỉ nửa size\n🤖 BIAS|US500|SHORT|trung_bình|session=ÂU"
+}
+{
+    "ts":  "2026-12-14 14:00:04",
+    "sym":  "US500",
+    "family":  "session_plan",
+    "type":  "plan",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 US500 · KẾ HOẠCH PHIÊN ÂU · 14:00\n⭐ MUA 7115.3 · SL 7110.3 · TP 7125.3 · Yếu\nDCA: MUA 7111.2 / 7108.3 · BÁN 7140.3 ⚠️\n⚡ Phá 7140.3 đuổi LONG · Thủng 7115.3 đuổi SHORT ⚠️",
+    "v2":  "📊 US500 · KẾ HOẠCH ÂU · 14:00\n⭐ S1412-01 MUA · Vào 7115.3 · SL 7111.6 · TP 7120.9 · Yếu · ⚠️ ngược bias\nSớm/DCA MUA: S1412-01 7111.2 · S1412-01 7108.3\nSớm/DCA BÁN: S1412-01 7140.3\nPhá S1412-01 LONG trên 7140.3 · Thủng S1412-01 SHORT dưới 7115.3\nNguồn engine · fxa · Bias GIẢM từ 22:30\nTay: chỉ vào tại tường có M5 xác nhận · SL ngoài tường · không bình quân xuống khi chưa có vùng 2 rõ\n🤖 PLAN|US500|CFD|S1412-01:BUY:7115.3:7111.6:7120.9|S1412-01:BUY:7111.2:-:-|S1412-01:BUY:7111.2:-:-|S1412-01:SELL:7140.3:-:-|S1412-01:BUY:7140.3:-:-|S1412-01:SELL:7115.3:-:-"
+}
+{
+    "ts":  "2026-12-14 15:10:08",
+    "sym":  "XAU",
+    "family":  "break",
+    "type":  "break",
+    "id":  "X1412-11",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Phá 3701 · TB · 15:10\nVào 3695.3 · SL 3704 · TP 3687.2\n💬 VWAP/profile + dòng lệnh",
+    "v2":  "🔴 XAU · PHÁ MỨC · X1412-11 · 15:10\nBÁN đuổi · phá 3701 · Vào 3695.3 · SL 3699.7 · TP 3691\nĐộ mạnh TB · Nguồn VWAP/profile + dòng lệnh\nBias GIẢM cùng chiều\nTay: đuổi sau khi M5 đã đóng ngoài mức · SL 3699.7 · không đuổi lần 2 · lot x0.7\n🤖 X1412-11|ENTER|XAU|SELL|3695.3|3699.7|3691|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-14 15:17:58",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔴 XAU · ĐÓNG · X1412-11 · 15:17\nBÁN · chạm TP 3691 · chốt lời · +1.0R · giá 3690.1\nTay: đóng toàn bộ X1412-11\n🤖 X1412-11|CLOSE|XAU|SELL|-|-|-|-|TP|CFD"
+}
+{
+    "ts":  "2026-12-14 16:30:35",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ XAU · HỦY · X1412-08 · 16:30\nMUA · X1412-08 hết hiệu lực: quá 8 giờ chưa có xác nhận\nTay: bỏ vùng 3729.3, không vào\n🤖 X1412-08|CANCEL|XAU|BUY|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-14 17:20:08",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1412-12",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · Yếu · 17:20\nVào 3689.6–3695.4 · SL 3698.4 · TP —\n💬 bán dồn dập; M5 đóng thủng đáy gần nhất kèm bán · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1412-12 · 17:20\nBÁN · chờ hồi 3689.6–3695.4 bị từ chối · SL 3698.4\nĐộ mạnh Yếu · Nguồn dòng lệnh\nBias GIẢM cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1412-12|WATCH|XAU|SELL|3692.5|3698.4|-|0.5|-|CFD"
+}
+{
+    "ts":  "2026-12-14 19:30:02",
+    "sym":  "US500",
+    "family":  "session_bias",
+    "type":  "bias_session",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 US500 · BIAS PHIÊN MỸ: GIẢM · 19:30 · giá 7089.4\n💬 tin cậy trung bình · giá dưới VWAP+POC",
+    "v2":  "🧭 US500 · BIAS PHIÊN MỸ · 19:30\nGIẢM · giá 7089.4 · tin cậy trung bình\nGiữ từ 22:30\nLý do: giá dưới VWAP+POC\nTay: ưu tiên BÁN tại ⭐ · ngược bias chỉ nửa size\n🤖 BIAS|US500|SHORT|trung_bình|session=MỸ"
+}
+{
+    "ts":  "2026-12-14 19:30:02",
+    "sym":  "US500",
+    "family":  "session_plan",
+    "type":  "plan",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 US500 · KẾ HOẠCH PHIÊN MỸ · 19:30\n⭐ BÁN 7114.2–7115.7 · SL 7119.2 · TP 7108.8 · Yếu\nDCA: MUA 7082.5 / 7074.2 ⚠️ · BÁN 7108.8 / 7126.7\n⚡ Phá 7108.8 đuổi LONG ⚠️ · Thủng 7074.2 đuổi SHORT",
+    "v2":  "📊 US500 · KẾ HOẠCH MỸ · 19:30\n⭐ S1412-01 BÁN · Vào 7114.2–7115.7 · SL 7118.1 · TP 7110.2 · Yếu\nSớm/DCA MUA: S1412-01 7082.5 · S1412-01 7074.2\nSớm/DCA BÁN: S1412-01 7108.8 · S1412-01 7126.7\nPhá S1412-01 LONG trên 7108.8 · Thủng S1412-01 SHORT dưới 7074.2\nNguồn engine · fxa · Bias GIẢM từ 22:30\nTay: chỉ vào tại tường có M5 xác nhận · SL ngoài tường · không bình quân xuống khi chưa có vùng 2 rõ\n🤖 PLAN|US500|CFD|S1412-01:SELL:7115:7118.1:7110.2|S1412-01:BUY:7082.5:-:-|S1412-01:BUY:7074.2:-:-|S1412-01:SELL:7108.8:-:-|S1412-01:SELL:7126.7:-:-|S1412-01:BUY:7108.8:-:-|S1412-01:SELL:7074.2:-:-"
+}
+{
+    "ts":  "2026-12-14 19:55:09",
+    "sym":  "XAU",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🟢 XAU · ĐỔI BIAS: GIẢM → TĂNG · 19:55\n👉 MUA 3708.6–3709.8 · SL 3706.8 · TP 3722.6\n💬 giá trên VWAP+POC; 2 nến M5 liên tiếp đóng trên VWAP, delta mua\n⚠️ Lệnh BÁN 3689.6–3695.4 (17:20) đang ngược bias mới → cân nhắc hedge/thoát",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:05:24",
+    "sym":  "XAU",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🔴 XAU · ĐỔI BIAS: TĂNG → GIẢM · 21:05\n✅ Xác nhận lệnh BÁN 3695.3 (15:10): giữ lệnh, KHÔNG phải lệnh mới\n💬 giá dưới VWAP+POC; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:43:11",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:33 · đã 10p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3715.7 · GC.\nNguồn: watchdog",
+    "v2":  "🛠️ HỆ THỐNG · FEED · 21:33\nFeed GC mất từ 14/12 21:33 · đã 10p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3715.7 · GC.\nNguồn watchdog · Độ mạnh Mạnh\nTay: không tin các tín hiệu mới cho tới khi feed hồi phục\n🤖 SYS|FEED|DOWN"
+}
+{
+    "ts":  "2026-12-14 21:44:10",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:33 · đã 10p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3716.1 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:44:55",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:33 · đã 11p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3716 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:46:25",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:33 · đã 13p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3716.1 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:46:42",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:33 · đã 13p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3715.8 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:47:10",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:33 · đã 13p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3715.2 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:47:25",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:33 · đã 14p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3715.8 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:47:40",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:33 · đã 14p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3715 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:47:55",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:33 · đã 14p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3714 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:48:10",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:33 · đã 14p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3713.7 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:48:25",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:33 · đã 14p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3713.5 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:48:40",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:33 · đã 14p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3713.7 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:48:55",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:33 · đã 14p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3713.6 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:49:10",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:33 · đã 15p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3714.2 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:49:25",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:34 · đã 15p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3713.8 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:49:40",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:34 · đã 15p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3714.1 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:49:55",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:34 · đã 15p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3714.3 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:50:10",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:34 · đã 16p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3714.6 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:50:55",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:34 · đã 16p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3714.7 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:51:10",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:34 · đã 17p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3714.5 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:51:40",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:34 · đã 17p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3714.2 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:52:10",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:34 · đã 17p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3713.8 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:52:56",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:34 · đã 18p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3714.2 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:53:10",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:34 · đã 18p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3714.3 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:53:40",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:34 · đã 19p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3713.9 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:53:55",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:34 · đã 19p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3714.2 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:54:49",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:34 · đã 20p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3713.8 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:55:01",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:34 · đã 20p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3713.8 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:55:19",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:34 · đã 20p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3713.5 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:55:39",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:34 · đã 21p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3713.5 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:56:12",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:34 · đã 21p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3713.9 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:56:23",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:34 · đã 21p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3713.9 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:57:10",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:34 · đã 22p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3714.2 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-14 21:57:27",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 14/12 21:34 · đã 23p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3714.6 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-15 00:04:46",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "⚠️ Feed GC mất từ 14/12 23:04 · đã 1h00p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3697.8 · GC.\nNguồn: watchdog",
+    "v2":  "🛠️ HỆ THỐNG · FEED · 23:04\nFeed GC mất từ 14/12 23:04 · đã 1h00p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3697.8 · GC.\nNguồn watchdog · Độ mạnh Mạnh\nTay: không tin các tín hiệu mới cho tới khi feed hồi phục\n🤖 SYS|FEED|DOWN"
+}
+{
+    "ts":  "2026-12-15 04:00:47",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1512-01",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · Yếu · 04:00\nVào 3664.8–3668.3 · SL 3671.3 · TP —\n💬 bán dồn dập; bán áp đảo dai dẳng · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1512-01 · 04:00\nBÁN · chờ hồi 3664.8–3668.3 bị từ chối · SL 3671.3\nĐộ mạnh Yếu · Nguồn dòng lệnh\nBias GIẢM cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1512-01|WATCH|XAU|SELL|3666.6|3671.3|-|0.5|-|CFD"
+}
+{
+    "ts":  "2026-12-15 06:30:02",
+    "sym":  "US500",
+    "family":  "session_bias",
+    "type":  "bias_session",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 US500 · BIAS PHIÊN Á: TĂNG · 06:30 · giá 7020.1\n💬 tin cậy trung bình · giá trên VWAP+POC ; 2 nến M5 liên tiếp đóng trên VWAP, delta mua",
+    "v2":  "🧭 US500 · BIAS PHIÊN Á · 06:30\nGIẢM · giá 7020.1 · tin cậy trung bình\nBias giữ GIẢM từ 22:30 · tín hiệu thô lúc này TĂNG, chưa đủ 30 phút xác nhận\nLý do: giá trên VWAP+POC ; 2 nến M5 liên tiếp đóng trên VWAP, delta mua\nTay: ưu tiên BÁN tại ⭐ · ngược bias chỉ nửa size\n🤖 BIAS|US500|SHORT|trung_bình|session=Á"
+}
+{
+    "ts":  "2026-12-15 06:30:02",
+    "sym":  "US500",
+    "family":  "session_plan",
+    "type":  "plan",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 US500 · KẾ HOẠCH PHIÊN Á · 06:30\n⭐ BÁN 7080.1 · SL 7085.1 · TP 7070.1 · Yếu\nDCA: MUA 7019.1 / 7014.1–7014.9 · BÁN 7090.1 / 7099.6 ⚠️\n⚡ Phá 7023.1 đuổi LONG · Thủng 7014.1 đuổi SHORT ⚠️",
+    "v2":  "📊 US500 · KẾ HOẠCH Á · 06:30\n⭐ S1512-01 BÁN · Vào 7080.1 · SL 7083.9 · TP 7074.5 · Yếu\nSớm/DCA MUA: S1512-01 7019.1 · S1512-01 7014.1–7014.9\nSớm/DCA BÁN: S1512-01 7090.1 · S1512-01 7099.6\nPhá S1512-01 LONG trên 7023.1 · Thủng S1512-01 SHORT dưới 7014.1\nNguồn engine · fxa · Bias GIẢM từ 22:30\nTay: chỉ vào tại tường có M5 xác nhận · SL ngoài tường · không bình quân xuống khi chưa có vùng 2 rõ\n🤖 PLAN|US500|CFD|S1512-01:SELL:7080.1:7083.9:7074.5|S1512-01:BUY:7019.1:-:-|S1512-01:BUY:7014.5:-:-|S1512-01:SELL:7090.1:-:-|S1512-01:SELL:7099.6:-:-|S1512-01:BUY:7023.1:-:-|S1512-01:SELL:7014.1:-:-"
+}
+{
+    "ts":  "2026-12-15 06:30:05",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1512-02",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Vùng DCA · Yếu · 06:30\nVào 3658.5–3659.7 · SL 3656.7 · TP 3679.1\n💬 thiếu dòng lệnh · ⚠️ ngược bias",
+    "v2":  "🟢 XAU · VÀO VÙNG DCA · X1512-02 · 06:30\nMUA · Vào 3658.5–3659.7 · SL 3656.1 · TP 3662.1\nĐộ mạnh Yếu · Nguồn VWAP/profile\n⚠️ NGƯỢC BIAS GIẢM · giảm size lot x0.25 · TP nhanh\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1512-02|ARM|XAU|BUY|3659.1|3656.1|3662.1|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-15 06:32:32",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ XAU · HỦY · X1512-02 · 06:32\nMUA · X1512-02 hết hiệu lực: giá thủng SL khi chưa có M5 xác nhận\nTay: bỏ vùng 3659.1, không vào\n🤖 X1512-02|CANCEL|XAU|BUY|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-15 06:35:48",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1512-03",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · Yếu · 06:35\nVào 3660.6–3664.6 · SL 3667.6 · TP —\n💬 bán áp đảo dai dẳng; M5 đóng thủng đáy gần nhất kèm bán · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1512-03 · 06:35\nBÁN · chờ hồi 3660.6–3664.6 bị từ chối · SL 3667.6\nĐộ mạnh Yếu · Nguồn dòng lệnh\nBias GIẢM cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1512-03|WATCH|XAU|SELL|3662.6|3667.6|-|0.5|-|CFD"
+}
+{
+    "ts":  "2026-12-15 06:55:03",
+    "sym":  "XAU",
+    "family":  "break",
+    "type":  "break",
+    "id":  "X1512-04",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Phá 3662.8 · TB · 06:55\nVào 3663.7 · SL 3659.8 · TP 3678.8\n💬 VWAP/profile + dòng lệnh",
+    "v2":  "🟢 XAU · PHÁ MỨC · X1512-04 · 06:55\nMUA đuổi · phá 3662.8 · Vào 3663.7 · SL 3661.8 · TP 3665.7\nĐộ mạnh TB · Nguồn VWAP/profile + dòng lệnh\n⚠️ NGƯỢC BIAS GIẢM · giảm size lot x0.35 · TP nhanh\nTay: đuổi sau khi M5 đã đóng ngoài mức · SL 3661.8 · không đuổi lần 2 · lot x0.35\n🤖 X1512-04|ENTER|XAU|BUY|3663.7|3661.8|3665.7|0.35|-|CFD"
+}
+{
+    "ts":  "2026-12-15 07:01:20",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🟢 XAU · ĐÓNG · X1512-04 · 07:01\nMUA · chạm SL 3661.8 · cắt lỗ · -1.0R · giá 3661.2\nTay: đóng toàn bộ X1512-04 nếu chưa tự đóng · không vào lại cùng vùng ngay\n🤖 X1512-04|CLOSE|XAU|BUY|-|-|-|-|SL|CFD"
+}
+{
+    "ts":  "2026-12-15 07:22:48",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1512-05",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Vùng DCA · Yếu · 07:22\nVào 3679.3 · SL 3682.3 · TP 3661.6\n💬 thiếu dòng lệnh",
+    "v2":  "🔴 XAU · VÀO VÙNG DCA · X1512-05 · 07:22\nBÁN · Vào 3679.3 · SL 3683.1 · TP 3675.6\nĐộ mạnh Yếu · Nguồn options\nBias GIẢM cùng chiều\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1512-05|ARM|XAU|SELL|3679.3|3683.1|3675.6|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-15 07:30:39",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔴 XAU · ĐÓNG · X1512-05 · 07:30\nBÁN · chạm SL 3683.1 · cắt lỗ · -1.0R · giá 3684.5\nTay: đóng toàn bộ X1512-05 nếu chưa tự đóng · không vào lại cùng vùng ngay\n🤖 X1512-05|CLOSE|XAU|SELL|-|-|-|-|SL|CFD"
+}
+{
+    "ts":  "2026-12-15 07:32:48",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1512-06",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Canh · TB · 07:32\nVào 3668.8–3657.5 · SL 3654.5 · TP —\n💬 mức options dịch lên; M5 đóng vượt đỉnh gần nhất kèm mua · chờ M5 xác nhận",
+    "v2":  "🟢 XAU · CANH LONG · X1512-06 · 07:32\nMUA · chờ lùi 3657.5–3668.8 giữ được · SL 3654.5\nĐộ mạnh TB · Nguồn options + dòng lệnh\n⚠️ NGƯỢC BIAS GIẢM · giảm size lot x0.35 · TP nhanh\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1512-06|WATCH|XAU|BUY|3663.2|3654.5|-|0.35|-|CFD"
+}
+{
+    "ts":  "2026-12-15 07:50:48",
+    "sym":  "XAU",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🟢 XAU · ĐỔI BIAS: GIẢM → TĂNG · 07:50\n👉 MUA 3679.3 · SL 3676.3 · TP 3704.3\n💬 giá trên VWAP+POC; 2 nến M5 liên tiếp đóng trên VWAP, delta mua",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-15 08:08:19",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1512-07",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Vùng DCA · TB · 08:08\nVào 3678.9 · SL 3681.9 · TP 3661.2\n💬 options + dòng lệnh",
+    "v2":  "🔴 XAU · VÀO VÙNG DCA · X1512-07 · 08:08\nBÁN · Vào 3678.9 · SL 3682.7 · TP 3675.2\nĐộ mạnh TB · Nguồn options + dòng lệnh\nBias GIẢM cùng chiều\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1512-07|ARM|XAU|SELL|3678.9|3682.7|3675.2|0.35|-|CFD"
+}
+{
+    "ts":  "2026-12-15 08:35:04",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1512-08",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · Yếu · 08:35\nVào 3679.3–3682.1 · SL 3685.1 · TP —\n💬 thủng vùng đỡ options ~3700; mức options dịch xuống · thiếu dòng lệnh · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1512-08 · 08:35\nBÁN · chờ hồi 3679.3–3682.1 bị từ chối · SL 3685.1\nĐộ mạnh Yếu · Nguồn options\nBias GIẢM cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1512-08|WATCH|XAU|SELL|3680.7|3685.1|-|0.5|-|CFD"
+}
+{
+    "ts":  "2026-12-15 08:49:04",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1512-07",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Vùng DCA · Yếu · 08:49\nVào 3680.8 · SL 3683.8 · TP 3663.1\n💬 thiếu dòng lệnh",
+    "v2":  "🔴 XAU · VÀO VÙNG DCA · X1512-07 · 08:49\nBÁN · Vào 3680.8 · SL 3684.6 · TP 3677.1\nĐộ mạnh Yếu · Nguồn options\nBias GIẢM cùng chiều\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1512-07|ARM|XAU|SELL|3680.8|3684.6|3677.1|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-15 09:24:19",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1512-07",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Vùng DCA · TB · 09:24\nVào 3679.5 · SL 3682.5 · TP 3661.8\n💬 options + dòng lệnh",
+    "v2":  "🔴 XAU · VÀO VÙNG DCA · X1512-07 · 09:24\nBÁN · Vào 3679.5 · SL 3683.3 · TP 3675.8\nĐộ mạnh TB · Nguồn options + dòng lệnh\nBias GIẢM cùng chiều\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1512-07|ARM|XAU|SELL|3679.5|3683.3|3675.8|0.35|-|CFD"
+}
+{
+    "ts":  "2026-12-15 09:26:39",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "⚪ XAU · HỦY · X1512-07 · 09:26\nBÁN · X1512-07 hết hiệu lực: giá thủng SL khi chưa có M5 xác nhận\nTay: bỏ vùng 3679.5, không vào\n🤖 X1512-07|CANCEL|XAU|SELL|-|-|-|-|-|CFD"
+}
+{
+    "ts":  "2026-12-15 09:30:19",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1512-09",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Canh · Yếu · 09:30\nVào 3678.2–3671.4 · SL 3668.4 · TP —\n💬 mua dồn dập; mua áp đảo dai dẳng · chờ M5 xác nhận",
+    "v2":  "🟢 XAU · CANH LONG · X1512-09 · 09:30\nMUA · chờ lùi 3671.4–3678.2 giữ được · SL 3668.4\nĐộ mạnh Yếu · Nguồn dòng lệnh\n⚠️ NGƯỢC BIAS GIẢM · giảm size lot x0.25 · TP nhanh\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1512-09|WATCH|XAU|BUY|3674.8|3668.4|-|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-15 10:00:29",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_flip",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔄 XAU · BIAS ĐỔI · 10:00\nGIẢM → TĂNG · tin cậy thấp · đã xác nhận giữ 30 phút\nLý do: giá trên VWAP+POC\nKhông có lệnh ngược bias đang mở\nChưa có ⭐ cùng chiều\nTay: không mở lệnh mới chỉ vì bias đổi · chỉ vào tại ⭐ hoặc DCA khi M5 xác nhận\n🤖 BIAS|XAU|LONG|thấp|since=10:00"
+}
+{
+    "ts":  "2026-12-15 11:58:50",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1512-10",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Vùng DCA · Yếu · 11:58\nVào 3703.5 · SL 3706.5 · TP 3678.5\n💬 thiếu dòng lệnh · ⚠️ ngược bias",
+    "v2":  "🔴 XAU · VÀO VÙNG DCA · X1512-10 · 11:58\nBÁN · Vào 3703.5 · SL 3707.3 · TP 3699.8\nĐộ mạnh Yếu · Nguồn options\n⚠️ NGƯỢC BIAS TĂNG · giảm size lot x0.25 · TP nhanh\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1512-10|ARM|XAU|SELL|3703.5|3707.3|3699.8|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-15 12:01:42",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔴 XAU · ĐÓNG · X1512-10 · 12:01\nBÁN · chạm SL 3707.3 · cắt lỗ · -1.0R · giá 3707.3\nTay: đóng toàn bộ X1512-10 nếu chưa tự đóng · không vào lại cùng vùng ngay\n🤖 X1512-10|CLOSE|XAU|SELL|-|-|-|-|SL|CFD"
+}
+{
+    "ts":  "2026-12-15 12:07:35",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1512-11",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Canh · TB · 12:07\nVào 3701.2–3695.9 · SL 3692.9 · TP —\n💬 vượt vùng cản options ~3725; M5 đóng vượt đỉnh gần nhất kèm mua · chờ M5 xác nhận",
+    "v2":  "🟢 XAU · CANH LONG · X1512-11 · 12:07\nMUA · chờ lùi 3695.9–3701.2 giữ được · SL 3692.9\nĐộ mạnh TB · Nguồn options + dòng lệnh\nBias TĂNG cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1512-11|WATCH|XAU|BUY|3698.6|3692.9|-|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-15 14:00:03",
+    "sym":  "US500",
+    "family":  "session_bias",
+    "type":  "bias_session",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 US500 · BIAS PHIÊN ÂU: TĂNG · 14:00 · giá 7045.5\n💬 tin cậy cao · giá trên VWAP+POC ; vượt vùng cản options ~7100",
+    "v2":  "🧭 US500 · BIAS PHIÊN ÂU · 14:00\nGIẢM · giá 7045.5 · tin cậy cao\nBias giữ GIẢM từ 22:30 · tín hiệu thô lúc này TĂNG, chưa đủ 30 phút xác nhận\nLý do: giá trên VWAP+POC ; vượt vùng cản options ~7100\nTay: ưu tiên BÁN tại ⭐ · ngược bias chỉ nửa size\n🤖 BIAS|US500|SHORT|cao|session=ÂU"
+}
+{
+    "ts":  "2026-12-15 14:00:03",
+    "sym":  "US500",
+    "family":  "session_plan",
+    "type":  "plan",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 US500 · KẾ HOẠCH PHIÊN ÂU · 14:00\n⭐ MUA 7041 · SL 7036 · TP 7051 · Yếu\nDCA: MUA 7037.5 / 7030.2 · BÁN 7058.5 / 7100.5 ⚠️\n⚡ Phá 7058.5 đuổi LONG · Thủng 7037.5 đuổi SHORT ⚠️",
+    "v2":  "📊 US500 · KẾ HOẠCH ÂU · 14:00\n⭐ S1512-01 MUA · Vào 7041 · SL 7037.3 · TP 7046.6 · Yếu · ⚠️ ngược bias\nSớm/DCA MUA: S1512-01 7030.2\nSớm/DCA BÁN: S1512-01 7058.5 · S1512-01 7100.5\nPhá S1512-01 LONG trên 7058.5 · Thủng S1512-01 SHORT dưới 7037.5\nNguồn engine · fxa · Bias GIẢM từ 22:30\nTay: chỉ vào tại tường có M5 xác nhận · SL ngoài tường · không bình quân xuống khi chưa có vùng 2 rõ\n🤖 PLAN|US500|CFD|S1512-01:BUY:7041:7037.3:7046.6|S1512-01:BUY:7030.2:-:-|S1512-01:SELL:7058.5:-:-|S1512-01:SELL:7100.5:-:-|S1512-01:BUY:7058.5:-:-|S1512-01:SELL:7037.5:-:-"
+}
+{
+    "ts":  "2026-12-15 14:00:05",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1512-12",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Vùng ⭐ · TB · 14:00\nVào 3696.1 · SL 3693.1 · TP 3702.1\n💬 VWAP/profile + dòng lệnh",
+    "v2":  "🟢 XAU · VÀO VÙNG ⭐ · X1512-12 · 14:00\nMUA · Vào 3696.1 · SL 3692.4 · TP 3699.9\nĐộ mạnh TB · Nguồn VWAP/profile + dòng lệnh\nBias TĂNG cùng chiều\nTay: chờ M5 đóng xác nhận trong vùng rồi vào · SL ngoài tường · lot x0.7\n🤖 X1512-12|ARM|XAU|BUY|3696.1|3692.4|3699.9|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-15 14:15:05",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1512-13",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Canh · TB · 14:15\nVào 3699.5–3693.7 · SL 3690.7 · TP —\n💬 vượt vùng cản options ~3725; mua áp đảo dai dẳng · chờ M5 xác nhận",
+    "v2":  "🟢 XAU · CANH LONG · X1512-13 · 14:15\nMUA · chờ lùi 3693.7–3699.5 giữ được · SL 3690.7\nĐộ mạnh TB · Nguồn options + dòng lệnh\nBias TĂNG cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1512-13|WATCH|XAU|BUY|3696.6|3690.7|-|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-15 14:45:20",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1512-14",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Canh · TB · 14:45\nVào 3705.4–3702.6 · SL 3699.6 · TP —\n💬 vượt vùng cản options ~3725; bán mạnh nhưng giá vẫn lên · bị hấp thụ · chờ M5 xác nhận",
+    "v2":  "🟢 XAU · CANH LONG · X1512-14 · 14:45\nMUA · chờ lùi 3702.6–3705.4 giữ được · SL 3699.6\nĐộ mạnh TB · Nguồn options + dòng lệnh\nBias TĂNG cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1512-14|WATCH|XAU|BUY|3704|3699.6|-|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-15 16:27:20",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🟢 XAU · ĐÓNG · X1512-12 · 16:27\nMUA · chạm TP 3699.9 · chốt lời · +1.0R · giá 3700\nTay: đóng toàn bộ X1512-12\n🤖 X1512-12|CLOSE|XAU|BUY|-|-|-|-|TP|CFD"
+}
+{
+    "ts":  "2026-12-15 19:30:02",
+    "sym":  "US500",
+    "family":  "session_bias",
+    "type":  "bias_session",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 US500 · BIAS PHIÊN MỸ: TĂNG · 19:30 · giá 7044.1\n💬 tin cậy trung bình · giá trên VWAP+POC",
+    "v2":  "🧭 US500 · BIAS PHIÊN MỸ · 19:30\nGIẢM · giá 7044.1 · tin cậy trung bình\nBias giữ GIẢM từ 22:30 · tín hiệu thô lúc này TĂNG, chưa đủ 30 phút xác nhận\nLý do: giá trên VWAP+POC\nTay: ưu tiên BÁN tại ⭐ · ngược bias chỉ nửa size\n🤖 BIAS|US500|SHORT|trung_bình|session=MỸ"
+}
+{
+    "ts":  "2026-12-15 19:30:02",
+    "sym":  "US500",
+    "family":  "session_plan",
+    "type":  "plan",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 US500 · KẾ HOẠCH PHIÊN MỸ · 19:30\n⭐ BÁN 7056.1–7057.1 · SL 7061.1 · TP 7047.6 · Yếu\nDCA: MUA 7037.6 / 7034.5 · BÁN 7066.1 / 7100.6 ⚠️\n⚡ Phá 7066.1 đuổi LONG · Thủng 7034.5 đuổi SHORT ⚠️",
+    "v2":  "📊 US500 · KẾ HOẠCH MỸ · 19:30\n⭐ S1512-01 BÁN · Vào 7056.1–7057.1 · SL 7060 · TP 7051.5 · Yếu\nSớm/DCA MUA: S1512-01 7037.6 · S1512-01 7034.5\nSớm/DCA BÁN: S1512-01 7066.1 · S1512-01 7100.6\nPhá S1512-01 LONG trên 7066.1 · Thủng S1512-01 SHORT dưới 7034.5\nNguồn engine · fxa · Bias GIẢM từ 22:30\nTay: chỉ vào tại tường có M5 xác nhận · SL ngoài tường · không bình quân xuống khi chưa có vùng 2 rõ\n🤖 PLAN|US500|CFD|S1512-01:SELL:7056.6:7060:7051.5|S1512-01:BUY:7037.6:-:-|S1512-01:BUY:7037.6:-:-|S1512-01:SELL:7066.1:-:-|S1512-01:SELL:7100.6:-:-|S1512-01:BUY:7066.1:-:-|S1512-01:SELL:7034.5:-:-"
+}
+{
+    "ts":  "2026-12-15 19:35:22",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1512-15",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Canh · TB · 19:35\nVào 3701–3695.7 · SL 3692.7 · TP —\n💬 vượt vùng cản options ~3725; mua áp đảo dai dẳng · chờ M5 xác nhận",
+    "v2":  "🟢 XAU · CANH LONG · X1512-15 · 19:35\nMUA · chờ lùi 3695.7–3701 giữ được · SL 3692.7\nĐộ mạnh TB · Nguồn options + dòng lệnh\nBias TĂNG cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1512-15|WATCH|XAU|BUY|3698.4|3692.7|-|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-15 20:40:37",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1512-16",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · Yếu · 20:40\nVào 3705–3713 · SL 3716 · TP —\n💬 bán dồn dập; bán áp đảo dai dẳng · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1512-16 · 20:40\nBÁN · chờ hồi 3705–3713 bị từ chối · SL 3716\nĐộ mạnh Yếu · Nguồn dòng lệnh\n⚠️ NGƯỢC BIAS TĂNG · giảm size lot x0.25 · TP nhanh\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1512-16|WATCH|XAU|SELL|3709|3716|-|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-15 20:50:37",
+    "sym":  "XAU",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🔴 XAU · ĐỔI BIAS: TĂNG → GIẢM · 20:50\n👉 BÁN 3703.9 · SL 3706.9 · TP 3693.9\n💬 giá dưới VWAP+POC; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-15 21:00:47",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_flip",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔄 XAU · BIAS ĐỔI · 21:00\nTĂNG → GIẢM · tin cậy trung bình · đã xác nhận giữ 15 phút\nLý do: giá dưới VWAP+POC; thủng vùng đỡ options ~3700 · gamma âm · ; 2 nến M5 liên tiếp đóng dưới VW\nKhông có lệnh ngược bias đang mở\nChưa có ⭐ cùng chiều\nTay: không mở lệnh mới chỉ vì bias đổi · chỉ vào tại ⭐ hoặc DCA khi M5 xác nhận\n🤖 BIAS|XAU|SHORT|TB|since=21:00"
+}
+{
+    "ts":  "2026-12-15 21:59:26",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "⚠️ Feed GC mất từ 15/12 21:49 · đã 10p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3714.2 · GC.\nNguồn: watchdog",
+    "v2":  "🛠️ HỆ THỐNG · FEED · 21:49\nFeed GC mất từ 15/12 21:49 · đã 10p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3714.2 · GC.\nNguồn watchdog · Độ mạnh Mạnh\nTay: không tin các tín hiệu mới cho tới khi feed hồi phục\n🤖 SYS|FEED|DOWN"
+}
+{
+    "ts":  "2026-12-15 21:59:40",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 15/12 21:49 · đã 10p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3714.9 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-15 21:59:55",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 15/12 21:49 · đã 10p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3715.6 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-15 22:00:10",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 15/12 21:49 · đã 10p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3715 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-15 22:00:26",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 15/12 21:49 · đã 11p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3715.2 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-15 22:00:56",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 15/12 21:49 · đã 11p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3715.5 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-15 22:01:11",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 15/12 21:49 · đã 11p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3715.9 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-15 22:02:36",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 15/12 21:49 · đã 12p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3715.4 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-15 22:03:31",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 15/12 21:49 · đã 13p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3715.4 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-15 22:03:55",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 15/12 21:49 · đã 14p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3714.4 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-15 22:04:45",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 15/12 21:49 · đã 14p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3715 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-15 22:05:40",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 15/12 21:49 · đã 15p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3716.3 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-15 22:05:52",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 15/12 21:49 · đã 16p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3715.6 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-15 22:06:39",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 15/12 21:49 · đã 16p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3715.5 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-15 22:07:51",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 15/12 21:49 · đã 18p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3714.6 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 00:00:51",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1612-01",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Vùng ⭐ · Yếu · 00:00\nVào 3704.2 · SL 3707.2 · TP 3692.2\n💬 thiếu dòng lệnh",
+    "v2":  "🔴 XAU · VÀO VÙNG ⭐ · X1612-01 · 00:00\nBÁN · Vào 3704.2 · SL 3708 · TP 3700.5\nĐộ mạnh Yếu · Nguồn options + VWAP/profile\nBias GIẢM cùng chiều\nTay: chờ M5 đóng xác nhận trong vùng rồi vào · SL ngoài tường · lot x0.5\n🤖 X1612-01|ARM|XAU|SELL|3704.2|3708|3700.5|0.5|-|CFD"
+}
+{
+    "ts":  "2026-12-16 00:04:20",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1612-02",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Vùng DCA · Yếu · 00:04\nVào 3707.6 · SL 3710.6 · TP 3704\n💬 thiếu dòng lệnh · ⚠️ ngược bias",
+    "v2":  "🔴 XAU · VÀO VÙNG DCA · X1612-02 · 00:04\nBÁN · Vào 3707.6 · SL 3711.4 · TP 3703.9\nĐộ mạnh Yếu · Nguồn VWAP/profile\nBias GIẢM cùng chiều\nTay: chỉ thêm nếu vùng 2 rõ và dùng chung SL của X1612-01 · không thêm lần 3\n🤖 X1612-02|ADD|XAU|SELL|3707.6|3711.4|3703.9|0.25|X1612-01|CFD"
+}
+{
+    "ts":  "2026-12-16 00:38:21",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1612-02",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Vùng DCA · Yếu · 00:38\nVào 3709.4–3710 · SL 3712.4 · TP 3702.8\n💬 thiếu dòng lệnh · ⚠️ ngược bias",
+    "v2":  "🔴 XAU · VÀO VÙNG DCA · X1612-02 · 00:38\nBÁN · Vào 3709.4–3710 · SL 3713.1 · TP 3706.3\nĐộ mạnh Yếu · Nguồn options + VWAP/profile\nBias GIẢM cùng chiều\nTay: chỉ thêm nếu vùng 2 rõ và dùng chung SL của X1612-01 · không thêm lần 3\n🤖 X1612-02|ADD|XAU|SELL|3709.7|3713.1|3706.3|0.25|X1612-01|CFD"
+}
+{
+    "ts":  "2026-12-16 00:38:25",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔴 XAU · ĐÓNG · X1612-01 · 00:38\nBÁN · chạm SL 3708 · cắt lỗ · -1.0R · giá 3708.6\nTay: đóng toàn bộ X1612-01 nếu chưa tự đóng · không vào lại cùng vùng ngay\n🤖 X1612-01|CLOSE|XAU|SELL|-|-|-|-|SL|CFD"
+}
+{
+    "ts":  "2026-12-16 00:40:21",
+    "sym":  "XAU",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🟢 XAU · ĐỔI BIAS: GIẢM → TĂNG · 00:40\n👉 MUA 3703.4 · SL 3700.4 · TP 3707\n💬 giá trên VWAP+POC; 2 nến M5 liên tiếp đóng trên VWAP, delta mua\n⚠️ Lệnh BÁN 3709.4–3710 (00:38) đang ngược bias mới → cân nhắc hedge/thoát",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 00:45:28",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_flip",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔄 XAU · BIAS ĐỔI · 00:45\nGIẢM → TĂNG · tin cậy thấp · đã xác nhận giữ 15 phút\nLý do: giá trên VWAP+POC\nLệnh ngược bias đang mở:\n• X1612-02 BÁN 3709.7: dời SL hòa vốn 3709.7, đang +0.6R\nChưa có ⭐ cùng chiều\nTay: không mở lệnh mới chỉ vì bias đổi · chỉ vào tại ⭐ hoặc DCA khi M5 xác nhận\n🤖 BIAS|XAU|LONG|thấp|since=00:45\n🤖 X1612-02|MOVE_SL|XAU|SELL|3709.7|3709.7|3706.3|-|BIAS|CFD"
+}
+{
+    "ts":  "2026-12-16 00:54:45",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔴 XAU · ĐÓNG · X1612-02 · 00:54\nBÁN · chạm SL 3713.1 · cắt lỗ · -1.0R · giá 3715.5\nTay: đóng toàn bộ X1612-02 nếu chưa tự đóng · không vào lại cùng vùng ngay\n🤖 X1612-02|CLOSE|XAU|SELL|-|-|-|-|SL|CFD"
+}
+{
+    "ts":  "2026-12-16 00:55:21",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1612-03",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Canh · Yếu · 00:55\nVào 3708.2–3702.2 · SL 3699.2 · TP —\n💬 mua dồn dập; mua áp đảo dai dẳng; M5 đóng vượt đỉnh gần nhất kèm mua · chờ M5 xác nhận",
+    "v2":  "🟢 XAU · CANH LONG · X1612-03 · 00:55\nMUA · chờ lùi 3702.2–3708.2 giữ được · SL 3699.2\nĐộ mạnh Yếu · Nguồn dòng lệnh\nBias TĂNG cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1612-03|WATCH|XAU|BUY|3705.2|3699.2|-|0.5|-|CFD"
+}
+{
+    "ts":  "2026-12-16 02:02:51",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1612-04",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Vùng DCA · Yếu · 02:02\nVào 3710.4–3711 · SL 3713.4 · TP 3703.8\n💬 thiếu dòng lệnh · ⚠️ ngược bias",
+    "v2":  "🔴 XAU · VÀO VÙNG DCA · X1612-04 · 02:02\nBÁN · Vào 3710.4–3711 · SL 3714.1 · TP 3707.3\nĐộ mạnh Yếu · Nguồn options + VWAP/profile\n⚠️ NGƯỢC BIAS TĂNG · giảm size lot x0.25 · TP nhanh\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1612-04|ARM|XAU|SELL|3710.7|3714.1|3707.3|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-16 03:22:22",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1612-04",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Vùng DCA · Mạnh · 03:22\nVào 3710.8–3711.4 · SL 3713.8 · TP 3704.2\n💬 options + VWAP/profile + dòng lệnh · ⚠️ ngược bias",
+    "v2":  "🔴 XAU · VÀO VÙNG DCA · X1612-04 · 03:22\nBÁN · Vào 3710.8–3711.4 · SL 3714.5 · TP 3707.7\nĐộ mạnh Mạnh · Nguồn options + VWAP/profile + dòng lệnh\n⚠️ NGƯỢC BIAS TĂNG · giảm size lot x0.25 · TP nhanh\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1612-04|ARM|XAU|SELL|3711.1|3714.5|3707.7|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-16 03:33:37",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1612-05",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Vùng DCA · TB · 03:33\nVào 3707.6 · SL 3710.6 · TP 3704\n💬 VWAP/profile + dòng lệnh · ⚠️ ngược bias",
+    "v2":  "🔴 XAU · VÀO VÙNG DCA · X1612-05 · 03:33\nBÁN · Vào 3707.6 · SL 3711.4 · TP 3703.9\nĐộ mạnh TB · Nguồn VWAP/profile + dòng lệnh\n⚠️ NGƯỢC BIAS TĂNG · giảm size lot x0.25 · TP nhanh\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1612-05|ARM|XAU|SELL|3707.6|3711.4|3703.9|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-16 03:51:52",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔴 XAU · ĐÓNG · X1612-04 · 03:51\nBÁN · chạm TP 3707.7 · chốt lời · +1.0R · giá 3707.6\nTay: đóng toàn bộ X1612-04\n🤖 X1612-04|CLOSE|XAU|SELL|-|-|-|-|TP|CFD"
+}
+{
+    "ts":  "2026-12-16 03:57:07",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1612-06",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Vùng ⭐ · Yếu · 03:57\nVào 3703.9 · SL 3706.9 · TP 3692\n💬 thiếu dòng lệnh · ⚠️ ngược bias",
+    "v2":  "🔴 XAU · VÀO VÙNG ⭐ · X1612-06 · 03:57\nBÁN · Vào 3703.9 · SL 3707.7 · TP 3700.2\nĐộ mạnh Yếu · Nguồn options + VWAP/profile\n⚠️ NGƯỢC BIAS TĂNG · giảm size lot x0.25 · TP nhanh\nTay: chờ M5 đóng xác nhận trong vùng rồi vào · SL ngoài tường · lot x0.25\n🤖 X1612-06|ARM|XAU|SELL|3703.9|3707.7|3700.2|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-16 03:58:26",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔴 XAU · ĐÓNG · X1612-05 · 03:58\nBÁN · chạm TP 3703.9 · chốt lời · +1.0R · giá 3703.8\nTay: đóng toàn bộ X1612-05\n🤖 X1612-05|CLOSE|XAU|SELL|-|-|-|-|TP|CFD"
+}
+{
+    "ts":  "2026-12-16 04:18:29",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔴 XAU · ĐÓNG · X1612-06 · 04:18\nBÁN · chạm SL 3707.7 · cắt lỗ · -1.0R · giá 3708.5\nTay: đóng toàn bộ X1612-06 nếu chưa tự đóng · không vào lại cùng vùng ngay\n🤖 X1612-06|CLOSE|XAU|SELL|-|-|-|-|SL|CFD"
+}
+{
+    "ts":  "2026-12-16 06:20:45",
+    "sym":  "XAU",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🔴 XAU · ĐỔI BIAS: TĂNG → GIẢM · 06:20\n✅ Xác nhận lệnh BÁN 3703.9 (03:57): giữ lệnh, KHÔNG phải lệnh mới\n💬 giá dưới VWAP+POC; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 06:26:00",
+    "sym":  "XAU",
+    "family":  "zone",
+    "type":  "zone",
+    "id":  "X1612-07",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Vùng DCA · Yếu · 06:26\nVào 3691.9 · SL 3688.9 · TP 3703.8\n💬 thiếu dòng lệnh · ⚠️ ngược bias",
+    "v2":  "🟢 XAU · VÀO VÙNG DCA · X1612-07 · 06:26\nMUA · Vào 3691.9 · SL 3688.2 · TP 3695.7\nĐộ mạnh Yếu · Nguồn VWAP/profile\nBias TĂNG cùng chiều\nTay: vùng sớm, chờ M5 xác nhận · không bình quân giá xuống khi chưa có vùng 2 rõ\n🤖 X1612-07|ARM|XAU|BUY|3691.9|3688.2|3695.7|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-16 06:30:02",
+    "sym":  "US500",
+    "family":  "session_bias",
+    "type":  "bias_session",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 US500 · BIAS PHIÊN Á: GIẢM · 06:30 · giá 6900.8\n💬 tin cậy cao · giá dưới VWAP+POC ; thủng vùng đỡ options ~7000 · gamma âm",
+    "v2":  "🧭 US500 · BIAS PHIÊN Á · 06:30\nGIẢM · giá 6900.8 · tin cậy cao\nGiữ từ 22:30\nLý do: giá dưới VWAP+POC ; thủng vùng đỡ options ~7000 · gamma âm\nTay: ưu tiên BÁN tại ⭐ · ngược bias chỉ nửa size\n🤖 BIAS|US500|SHORT|cao|session=Á"
+}
+{
+    "ts":  "2026-12-16 06:30:02",
+    "sym":  "US500",
+    "family":  "session_plan",
+    "type":  "plan",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 US500 · KẾ HOẠCH PHIÊN Á · 06:30\n⭐ BÁN 6907.5 · SL 6912.5 · TP 6900 · Yếu\nDCA: MUA 6900 ⚠️ · BÁN 6911.8 / 6917\n⚡ Phá 6911.8 đuổi LONG ⚠️ · Thủng 6900 đuổi SHORT",
+    "v2":  "📊 US500 · KẾ HOẠCH Á · 06:30\n⭐ S1612-01 BÁN · Vào 6907.5 · SL 6911.3 · TP 6901.9 · Yếu\nSớm/DCA MUA: S1612-01 6900\nSớm/DCA BÁN: S1612-01 6911.8 · S1612-01 6917\nPhá S1612-01 LONG trên 6911.8 · Thủng S1612-01 SHORT dưới 6900\nNguồn engine · fxa · Bias GIẢM từ 22:30\nTay: chỉ vào tại tường có M5 xác nhận · SL ngoài tường · không bình quân xuống khi chưa có vùng 2 rõ\n🤖 PLAN|US500|CFD|S1612-01:SELL:6907.5:6911.3:6901.9|S1612-01:BUY:6900:-:-|S1612-01:SELL:6911.8:-:-|S1612-01:SELL:6917:-:-|S1612-01:BUY:6911.8:-:-|S1612-01:SELL:6900:-:-"
+}
+{
+    "ts":  "2026-12-16 06:35:00",
+    "sym":  "XAU",
+    "family":  "break",
+    "type":  "break",
+    "id":  "X1612-08",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · MUA · Phá 3701.8 · TB · 06:35\nVào 3702.2 · SL 3698.8 · TP 3711.9\n💬 VWAP/profile + dòng lệnh",
+    "v2":  "🟢 XAU · PHÁ MỨC · X1612-08 · 06:35\nMUA đuổi · phá 3701.8 · Vào 3702.2 · SL 3700.5 · TP 3703.9\nĐộ mạnh TB · Nguồn VWAP/profile + dòng lệnh\nBias TĂNG cùng chiều\nTay: đuổi sau khi M5 đã đóng ngoài mức · SL 3700.5 · không đuổi lần 2 · lot x0.7\n🤖 X1612-08|ENTER|XAU|BUY|3702.2|3700.5|3703.9|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-16 06:37:25",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🟢 XAU · ĐÓNG · X1612-08 · 06:37\nMUA · chạm SL 3700.5 · cắt lỗ · -1.0R · giá 3700\nTay: đóng toàn bộ X1612-08 nếu chưa tự đóng · không vào lại cùng vùng ngay\n🤖 X1612-08|CLOSE|XAU|BUY|-|-|-|-|SL|CFD"
+}
+{
+    "ts":  "2026-12-16 07:09:16",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_follow",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🟢 XAU · ĐÓNG · X1612-07 · 07:09\nMUA · chạm SL 3688.2 · cắt lỗ · -1.0R · giá 3688.1\nTay: đóng toàn bộ X1612-07 nếu chưa tự đóng · không vào lại cùng vùng ngay\n🤖 X1612-07|CLOSE|XAU|BUY|-|-|-|-|SL|CFD"
+}
+{
+    "ts":  "2026-12-16 07:15:46",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1612-09",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · Yếu · 07:15\nVào 3694.3–3699.7 · SL 3702.7 · TP —\n💬 mua mạnh nhưng giá vẫn tụt · bị hấp thụ; M5 đóng thủng đáy gần nhất kèm bán · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1612-09 · 07:15\nBÁN · chờ hồi 3694.3–3699.7 bị từ chối · SL 3702.7\nĐộ mạnh Yếu · Nguồn dòng lệnh\n⚠️ NGƯỢC BIAS TĂNG · giảm size lot x0.25 · TP nhanh\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1612-09|WATCH|XAU|SELL|3697|3702.7|-|0.25|-|CFD"
+}
+{
+    "ts":  "2026-12-16 07:30:51",
+    "sym":  "XAU",
+    "family":  "v2_daemon",
+    "type":  "v2_flip",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  "ok",
+    "legacy":  null,
+    "v2":  "🔄 XAU · BIAS ĐỔI · 07:30\nTĂNG → GIẢM · tin cậy thấp · đã xác nhận giữ 30 phút\nLý do: giá dưới VWAP+POC\nKhông có lệnh ngược bias đang mở\nChưa có ⭐ cùng chiều\nTay: không mở lệnh mới chỉ vì bias đổi · chỉ vào tại ⭐ hoặc DCA khi M5 xác nhận\n🤖 BIAS|XAU|SHORT|thấp|since=07:30"
+}
+{
+    "ts":  "2026-12-16 08:00:46",
+    "sym":  "XAU",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🟢 XAU · ĐỔI BIAS: GIẢM → TĂNG · 08:00\n👉 MUA 3695.2–3696.6 · SL 3693.6 · TP 3701.8\n💬 giá trên VWAP+POC; 2 nến M5 liên tiếp đóng trên VWAP, delta mua\n⚠️ Lệnh BÁN 3694.3–3699.7 (07:15) đang ngược bias mới → cân nhắc hedge/thoát",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 09:01:02",
+    "sym":  "XAU",
+    "family":  "bias_change",
+    "type":  "bias_legacy",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "bias do av2 quan ly (tin cu bi bo)",
+    "legacy":  "🔴 XAU · ĐỔI BIAS: TĂNG → GIẢM · thấp · 09:01\n👉 BÁN 3703.7–3705.7 · SL 3706.7 · TP 3695.7\n💬 giá dưới VWAP+POC",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 09:10:03",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1612-10",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · Mạnh · 09:10\nVào 3684.5–3691.1 · SL 3694.1 · TP —\n💬 thủng vùng đỡ options ~3700; giá dưới VWAP xa, chưa hồi lại; bán dồn dập; M5 đóng thủng đáy gần nhất kèm bán · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1612-10 · 09:10\nBÁN · chờ hồi 3684.5–3691.1 bị từ chối · SL 3694.1\nĐộ mạnh Mạnh · Nguồn options + VWAP/profile + dòng lệnh\nBias GIẢM cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1612-10|WATCH|XAU|SELL|3687.8|3694.1|-|1|-|CFD"
+}
+{
+    "ts":  "2026-12-16 14:00:07",
+    "sym":  "US500",
+    "family":  "session_bias",
+    "type":  "bias_session",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟡 US500 · BIAS PHIÊN ÂU: TRUNG LẬP · 14:00 · giá 6942.5\n💬 tin cậy thấp · VWAP và POC ngược nhau ; thủng vùng đỡ options ~7000 · gamma âm",
+    "v2":  "🧭 US500 · BIAS PHIÊN ÂU · 14:00\nGIẢM · giá 6942.5 · tin cậy thấp\nBias giữ GIẢM từ 22:30 · tín hiệu thô lúc này TRUNG TÍNH, chưa đủ 30 phút xác nhận\nLý do: VWAP và POC ngược nhau ; thủng vùng đỡ options ~7000 · gamma âm\nTay: ưu tiên BÁN tại ⭐ · ngược bias chỉ nửa size\n🤖 BIAS|US500|SHORT|thấp|session=ÂU"
+}
+{
+    "ts":  "2026-12-16 14:00:07",
+    "sym":  "US500",
+    "family":  "session_plan",
+    "type":  "plan",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 US500 · KẾ HOẠCH PHIÊN ÂU · 14:00\n⭐ BÁN 6943.2 · SL 6948.2 · TP 6933.2 · Yếu\nDCA: MUA 6929.7 / 6911.4 · BÁN 6948.2 / 6953.2\n⚡ Phá 6948.2 đuổi LONG · Thủng 6929.7 đuổi SHORT",
+    "v2":  "📊 US500 · KẾ HOẠCH ÂU · 14:00\n⭐ S1612-01 BÁN · Vào 6943.2 · SL 6947 · TP 6937.6 · Yếu\nSớm/DCA MUA: S1612-01 6929.7 · S1612-01 6911.4\nSớm/DCA BÁN: S1612-01 6948.2 · S1612-01 6953.2\nPhá S1612-01 LONG trên 6948.2 · Thủng S1612-01 SHORT dưới 6929.7\nNguồn engine · fxa · Bias GIẢM từ 22:30\nTay: chỉ vào tại tường có M5 xác nhận · SL ngoài tường · không bình quân xuống khi chưa có vùng 2 rõ\n🤖 PLAN|US500|CFD|S1612-01:SELL:6943.2:6947:6937.6|S1612-01:BUY:6929.7:-:-|S1612-01:BUY:6911.4:-:-|S1612-01:SELL:6948.2:-:-|S1612-01:SELL:6953.2:-:-|S1612-01:BUY:6948.2:-:-|S1612-01:SELL:6929.7:-:-"
+}
+{
+    "ts":  "2026-12-16 14:15:42",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1612-11",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · TB · 14:15\nVào 3681.4–3684 · SL 3687 · TP —\n💬 thủng vùng đỡ options ~3700; mua mạnh nhưng giá vẫn tụt · bị hấp thụ · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1612-11 · 14:15\nBÁN · chờ hồi 3681.4–3684 bị từ chối · SL 3687\nĐộ mạnh TB · Nguồn options + dòng lệnh\nBias GIẢM cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1612-11|WATCH|XAU|SELL|3682.7|3687|-|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-16 15:15:27",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1612-12",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · TB · 15:15\nVào 3676.7–3681.9 · SL 3684.9 · TP —\n💬 thủng vùng đỡ options ~3700; bán dồn dập · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1612-12 · 15:15\nBÁN · chờ hồi 3676.7–3681.9 bị từ chối · SL 3684.9\nĐộ mạnh TB · Nguồn options + dòng lệnh\nBias GIẢM cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1612-12|WATCH|XAU|SELL|3679.3|3684.9|-|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-16 15:45:43",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1612-13",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · Mạnh · 15:45\nVào 3671.1–3675.9 · SL 3678.9 · TP —\n💬 thủng vùng đỡ options ~3700; giá dưới VWAP xa, chưa hồi lại; M5 đóng thủng đáy gần nhất kèm bán · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1612-13 · 15:45\nBÁN · chờ hồi 3671.1–3675.9 bị từ chối · SL 3678.9\nĐộ mạnh Mạnh · Nguồn options + VWAP/profile + dòng lệnh\nBias GIẢM cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1612-13|WATCH|XAU|SELL|3673.5|3678.9|-|1|-|CFD"
+}
+{
+    "ts":  "2026-12-16 16:22:13",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1612-14",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · TB · 16:22\nVào 3658.8–3668.5 · SL 3671.5 · TP —\n💬 giá dưới VWAP xa, chưa hồi lại; cụm lệnh bán lớn · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1612-14 · 16:22\nBÁN · chờ hồi 3658.8–3668.5 bị từ chối · SL 3671.5\nĐộ mạnh TB · Nguồn VWAP/profile + dòng lệnh\nBias GIẢM cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1612-14|WATCH|XAU|SELL|3663.7|3671.5|-|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-16 20:50:00",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "watch",
+    "id":  "X1612-15",
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · TB · 20:49\nVào 3647.3–3651.2 · SL 3654.2 · TP —\n💬 thủng vùng đỡ options ~3675; M5 đóng thủng đáy gần nhất kèm bán · chờ M5 xác nhận",
+    "v2":  "🔴 XAU · CANH SHORT · X1612-15 · 20:49\nBÁN · chờ hồi 3647.3–3651.2 bị từ chối · SL 3654.2\nĐộ mạnh TB · Nguồn options + dòng lệnh\nBias GIẢM cùng chiều\nTay: chưa phải lệnh · chỉ vào khi M5 xác nhận tại vùng · không đuổi\n🤖 X1612-15|WATCH|XAU|SELL|3649.3|3654.2|-|0.7|-|CFD"
+}
+{
+    "ts":  "2026-12-16 21:42:16",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "⚠️ Feed GC mất từ 16/12 21:32 · đã 10p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3666.6 · GC.\nNguồn: watchdog",
+    "v2":  "🛠️ HỆ THỐNG · FEED · 21:32\nFeed GC mất từ 16/12 21:32 · đã 10p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3666.6 · GC.\nNguồn watchdog · Độ mạnh Mạnh\nTay: không tin các tín hiệu mới cho tới khi feed hồi phục\n🤖 SYS|FEED|DOWN"
+}
+{
+    "ts":  "2026-12-16 22:12:17",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 10p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3659.3 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:12:47",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 10p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3659.2 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:13:02",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 10p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.1 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:13:17",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 11p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.5 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:13:32",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 11p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3657.9 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:14:02",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 11p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.2 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:14:17",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 11p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3657.8 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:14:32",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 12p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.3 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:14:47",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 12p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.7 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:15:02",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 12p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.9 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:15:18",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 12p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.9 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:15:32",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 13p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3659 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:15:47",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 13p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3659.5 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:16:02",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 13p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3659.1 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:16:18",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 13p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.9 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:16:33",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 14p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.8 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:17:02",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 14p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.8 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:17:18",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 14p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3659.8 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:17:32",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 14p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3660.5 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:17:47",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 15p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3660.2 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:18:02",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 15p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3659.9 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:18:18",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 15p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3659.9 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:18:32",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 15p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3660 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:18:48",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 16p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3660 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:19:03",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 16p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3660.4 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:19:20",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 16p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3660.1 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:19:48",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 17p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3659.5 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:20:03",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 17p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3659.7 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:20:18",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 17p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3659.9 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:20:48",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 17p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3659 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:21:03",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 18p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3659.1 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:21:48",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 18p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3659.2 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:22:03",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 19p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3659.6 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:22:18",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 19p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3659.1 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:22:33",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 19p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3659.3 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:23:03",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 20p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.7 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:23:18",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 20p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.9 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:23:34",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:02 · đã 20p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.5 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:23:48",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 20p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.2 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:24:03",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 21p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:24:18",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 21p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.1 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:24:33",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 21p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3657.8 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:24:49",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 21p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.2 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:25:03",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 21p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.8 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:25:19",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 22p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3659 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:25:34",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 22p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3659 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:26:19",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 23p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.8 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:26:50",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 23p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.9 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:27:05",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 23p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.8 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:27:20",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 24p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.9 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:28:05",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 24p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.6 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:28:20",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 25p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.8 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:28:35",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 25p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3659 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:28:50",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 25p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.7 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:29:06",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 25p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.3 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:29:20",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 26p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3657.9 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:29:36",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 26p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:29:50",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 26p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.3 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:30:08",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 26p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.5 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:30:35",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 27p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3658.3 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:30:51",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 27p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3657.8 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:31:21",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 28p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3657.5 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:31:51",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 28p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3657.4 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:32:20",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 28p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3657.8 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:32:36",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 29p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3657.4 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:32:52",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 29p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3657.3 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:33:44",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 30p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3657.2 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:33:51",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 30p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3657.1 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:34:09",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 30p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3657.2 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:34:36",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 31p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3656 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:34:51",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 31p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3655 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:35:09",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 31p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3655.2 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:35:27",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 31p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3655 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:35:41",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 32p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3655.2 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:35:56",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 32p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3655.3 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:36:10",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 32p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3655.1 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:36:25",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 32p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3654.6 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:36:43",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 33p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3654.7 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:36:54",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 33p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3654.2 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:37:13",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 33p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3653.5 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:37:32",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 33p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3654 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:37:43",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 34p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3654.1 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:38:00",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 34p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3653.8 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:38:14",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 34p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3654.6 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:38:30",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 34p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3654.7 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:38:45",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 35p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3654.5 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:39:05",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 35p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3654.3 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:39:18",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 35p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3654.2 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:39:28",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 35p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3654.8 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:39:46",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 36p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3654.5 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:40:16",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 36p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3654.7 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:40:32",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 36p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3653.7 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:40:46",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 37p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3653.9 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:41:24",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 37p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3654.1 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:41:39",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 37p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3654 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:42:00",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system_dup",
+    "id":  null,
+    "mode":  "live",
+    "action":  "block",
+    "reason":  "cảnh báo hệ thống trùng trong 60 phút",
+    "legacy":  "⚠️ Feed GC mất từ 16/12 22:03 · đã 38p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3654.1 · GC.\nNguồn: watchdog",
+    "v2":  null
+}
+{
+    "ts":  "2026-12-16 22:55:06",
+    "sym":  "XAU",
+    "family":  "watch",
+    "type":  "nocfd",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · BÁN · Canh · Yếu · 22:55\nKhớp: thủng vùng đỡ options ~3650; mức options dịch xuống\nChờ M5 xác nhận tại vùng\nDòng lệnh KHÔNG CÓ, chỉ dựa trên options",
+    "v2":  "🔴 XAU · CANH · 22:55\nKHÔNG CÓ giá CFD · Exness chưa trả giá · không vào lệnh theo tin này\nĐộ mạnh Yếu · Nguồn options"
+}
+{
+    "ts":  "2026-12-16 23:33:51",
+    "sym":  "system",
+    "family":  "passthrough",
+    "type":  "system",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "⚠️ Feed GC mất từ 16/12 23:23 · đã 10p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3635.6 · GC.\nNguồn: watchdog",
+    "v2":  "🛠️ HỆ THỐNG · FEED · 23:23\nFeed GC mất từ 16/12 23:23 · đã 10p — hệ thống đang mù, kiểm tra Sierra/Rithmic; giá cuối 3635.6 · GC.\nNguồn watchdog · Độ mạnh Mạnh\nTay: không tin các tín hiệu mới cho tới khi feed hồi phục\n🤖 SYS|FEED|DOWN"
+}
+{
+    "ts":  "2026-12-22 10:29:10",
+    "sym":  "XAU",
+    "family":  "event",
+    "type":  "nocfd",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · CẬP NHẬT  MUA · 17:47\nGiá 3668.4 · P/L +3.0 điểm · +1.0R · giá 3668.4",
+    "v2":  "🟢 XAU · SỰ KIỆN · 17:47\nKHÔNG CÓ giá CFD · Exness chưa trả giá · không vào lệnh theo tin này\nĐộ mạnh Yếu · Nguồn không rõ"
+}
+{
+    "ts":  "2026-12-22 10:29:10",
+    "sym":  "XAU",
+    "family":  "event",
+    "type":  "nocfd",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · CẬP NHẬT  BÁN · 16:21\nGiá 3675.0 · P/L +6.7 điểm · +1.05R · giá 3675.0",
+    "v2":  "🔴 XAU · SỰ KIỆN · 16:21\nKHÔNG CÓ giá CFD · Exness chưa trả giá · không vào lệnh theo tin này\nĐộ mạnh Yếu · Nguồn không rõ"
+}
+{
+    "ts":  "2026-12-22 10:29:22",
+    "sym":  "XAU",
+    "family":  "event",
+    "type":  "nocfd",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · CẬP NHẬT  MUA · 18:06\nGiá 3671.4 · P/L +6.0 điểm · +2.0R · đóng · giá 3671.4",
+    "v2":  "🟢 XAU · SỰ KIỆN · 18:06\nKHÔNG CÓ giá CFD · Exness chưa trả giá · không vào lệnh theo tin này\nĐộ mạnh Yếu · Nguồn không rõ"
+}
+{
+    "ts":  "2026-12-22 10:29:24",
+    "sym":  "XAU",
+    "family":  "event",
+    "type":  "nocfd",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · CẬP NHẬT  BÁN · 16:21\nGiá 3668.7 · P/L +13.0 điểm · +2.03R · đóng · giá 3668.7",
+    "v2":  "🔴 XAU · SỰ KIỆN · 16:21\nKHÔNG CÓ giá CFD · Exness chưa trả giá · không vào lệnh theo tin này\nĐộ mạnh Yếu · Nguồn không rõ"
+}
+{
+    "ts":  "2026-12-22 10:29:32",
+    "sym":  "XAU",
+    "family":  "event",
+    "type":  "nocfd",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · CẬP NHẬT  MUA · 17:30\nGiá 3809.4 · P/L +3.0 điểm · +1.0R · giá 3809.4",
+    "v2":  "🟢 XAU · SỰ KIỆN · 17:30\nKHÔNG CÓ giá CFD · Exness chưa trả giá · không vào lệnh theo tin này\nĐộ mạnh Yếu · Nguồn không rõ"
+}
+{
+    "ts":  "2026-12-22 10:29:43",
+    "sym":  "XAU",
+    "family":  "event",
+    "type":  "nocfd",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · CẬP NHẬT  MUA · 17:39\nGiá 3805.6 · P/L -0.8 điểm · -0.27R · giá 3805.6",
+    "v2":  "🟢 XAU · SỰ KIỆN · 17:39\nKHÔNG CÓ giá CFD · Exness chưa trả giá · không vào lệnh theo tin này\nĐộ mạnh Yếu · Nguồn không rõ"
+}
+{
+    "ts":  "2026-12-22 10:30:11",
+    "sym":  "XAU",
+    "family":  "event",
+    "type":  "nocfd",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · CẬP NHẬT  MUA · 17:40\nGiá 3803.3 · P/L -3.1 điểm · -1.03R · đóng · giá 3803.3",
+    "v2":  "🟢 XAU · SỰ KIỆN · 17:40\nKHÔNG CÓ giá CFD · Exness chưa trả giá · không vào lệnh theo tin này\nĐộ mạnh Yếu · Nguồn không rõ"
+}
+{
+    "ts":  "2026-12-22 10:30:19",
+    "sym":  "XAU",
+    "family":  "event",
+    "type":  "nocfd",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · CẬP NHẬT  MUA · 18:11\nGiá 3803.2 · P/L +3.2 điểm · +1.07R · giá 3803.2",
+    "v2":  "🟢 XAU · SỰ KIỆN · 18:11\nKHÔNG CÓ giá CFD · Exness chưa trả giá · không vào lệnh theo tin này\nĐộ mạnh Yếu · Nguồn không rõ"
+}
+{
+    "ts":  "2026-12-22 10:30:23",
+    "sym":  "XAU",
+    "family":  "event",
+    "type":  "nocfd",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · CẬP NHẬT  MUA · 18:12\nGiá 3806.0 · P/L +6.0 điểm · +2.0R · đóng · giá 3806.0",
+    "v2":  "🟢 XAU · SỰ KIỆN · 18:12\nKHÔNG CÓ giá CFD · Exness chưa trả giá · không vào lệnh theo tin này\nĐộ mạnh Yếu · Nguồn không rõ"
+}
+{
+    "ts":  "2026-12-22 10:30:29",
+    "sym":  "XAU",
+    "family":  "event",
+    "type":  "nocfd",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · CẬP NHẬT  MUA · 17:40\nGiá 3702.0 · P/L +3.1 điểm · +1.03R · giá 3702.0",
+    "v2":  "🟢 XAU · SỰ KIỆN · 17:40\nKHÔNG CÓ giá CFD · Exness chưa trả giá · không vào lệnh theo tin này\nĐộ mạnh Yếu · Nguồn không rõ"
+}
+{
+    "ts":  "2026-12-22 10:30:32",
+    "sym":  "XAU",
+    "family":  "event",
+    "type":  "nocfd",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · CẬP NHẬT  MUA · 17:44\nGiá 3705.0 · P/L +6.1 điểm · +2.03R · đóng · giá 3705.0",
+    "v2":  "🟢 XAU · SỰ KIỆN · 17:44\nKHÔNG CÓ giá CFD · Exness chưa trả giá · không vào lệnh theo tin này\nĐộ mạnh Yếu · Nguồn không rõ"
+}
+{
+    "ts":  "2026-12-22 10:30:36",
+    "sym":  "XAU",
+    "family":  "event",
+    "type":  "nocfd",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · CẬP NHẬT  MUA · 16:14\nGiá 3680.0 · P/L -2.8 điểm · -0.93R · giá 3680.0",
+    "v2":  "🟢 XAU · SỰ KIỆN · 16:14\nKHÔNG CÓ giá CFD · Exness chưa trả giá · không vào lệnh theo tin này\nĐộ mạnh Yếu · Nguồn không rõ"
+}
+{
+    "ts":  "2026-12-22 10:30:39",
+    "sym":  "XAU",
+    "family":  "event",
+    "type":  "nocfd",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · CẬP NHẬT  MUA · 16:19\nGiá 3681.2 · P/L -1.6 điểm · -0.53R · giá 3681.2",
+    "v2":  "🟢 XAU · SỰ KIỆN · 16:19\nKHÔNG CÓ giá CFD · Exness chưa trả giá · không vào lệnh theo tin này\nĐộ mạnh Yếu · Nguồn không rõ"
+}
+{
+    "ts":  "2026-12-22 10:30:42",
+    "sym":  "XAU",
+    "family":  "event",
+    "type":  "nocfd",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🟢 XAU · CẬP NHẬT  MUA · 16:21\nGiá 3677.0 · P/L -5.8 điểm · -1.93R · đóng · giá 3677.0",
+    "v2":  "🟢 XAU · SỰ KIỆN · 16:21\nKHÔNG CÓ giá CFD · Exness chưa trả giá · không vào lệnh theo tin này\nĐộ mạnh Yếu · Nguồn không rõ"
+}
+{
+    "ts":  "2026-12-22 10:30:47",
+    "sym":  "XAU",
+    "family":  "event",
+    "type":  "nocfd",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · CẬP NHẬT  BÁN · 16:21\nGiá 3677.0 · P/L +4.7 điểm · +1.57R · giá 3677.0",
+    "v2":  "🔴 XAU · SỰ KIỆN · 16:21\nKHÔNG CÓ giá CFD · Exness chưa trả giá · không vào lệnh theo tin này\nĐộ mạnh Yếu · Nguồn không rõ"
+}
+{
+    "ts":  "2026-12-22 10:30:59",
+    "sym":  "XAU",
+    "family":  "event",
+    "type":  "nocfd",
+    "id":  null,
+    "mode":  "live",
+    "action":  "send",
+    "reason":  null,
+    "legacy":  "🔴 XAU · CẬP NHẬT  BÁN · 16:21\nGiá 3675.7 · P/L +6.0 điểm · +2.0R · đóng · giá 3675.7",
+    "v2":  "🔴 XAU · SỰ KIỆN · 16:21\nKHÔNG CÓ giá CFD · Exness chưa trả giá · không vào lệnh theo tin này\nĐộ mạnh Yếu · Nguồn không rõ"
+}

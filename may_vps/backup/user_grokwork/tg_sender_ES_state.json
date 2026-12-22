@@ -1,7 +1,20 @@
 {
-    "day":  "2026-11-30",
-    "sent_ids":  {
-
-                 },
+    "day":  "2026-12-22",
+    "sent_ids":  [
+                     "20261204193011_long_E_SCORE4",
+                     "20261207161922_long_E_SCORE4",
+                     "20261207225319_short_E_SCORE4",
+                     "20261207225840_short_E_SCORE4_DUP",
+                     "20261208224748_short_E_SCORE4",
+                     "20261208224758_short_E_SCORE4_DUP",
+                     "20261208225959_short_C_BREAKOUT",
+                     "20261209221514_short_E_SCORE4",
+                     "20261210075500_long_E_SCORE4",
+                     "20261214150110_short_E_SCORE4",
+                     "20261215073828_short_E_SCORE4",
+                     "20261215164644_short_E_SCORE4",
+                     "20261215230047_short_E_SCORE4",
+                     "20261216105002_short_E_SCORE4"
+                 ],
     "initialized":  true
 }

@@ -1,1 +1,1 @@
-running ARMED trigger=3801.5 sl0=3795.5 bid=3787.154 spread=0.20 entries=0 | last_check 2026-12-10 03:00:12 UTC+7
+DONE position closed close=3795.5 pnl=-35.0 (entries=1) | last_check 2026-12-10 03:07:12 UTC+7

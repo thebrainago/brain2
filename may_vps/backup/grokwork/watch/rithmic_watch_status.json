@@ -1,18 +1,26 @@
 {
-    "t":  "2026-12-10 02:59:17",
+    "t":  "2026-12-22 10:57:17",
     "market_open":  true,
-    "problems":  "mbo_rec_not_recording",
-    "actions":  "hold mbo_rec_wedged cho 5 phut",
+    "problems":  [
+                     "sockets\u003c5 (0)",
+                     "port9001_down",
+                     "flow_GC_stale",
+                     "flow_ES_stale",
+                     "mbo_rec_not_recording"
+                 ],
+    "actions":  {
+
+                },
     "api_alive":  true,
-    "api_pids":  11460,
-    "sockets":  5,
-    "port9001":  true,
+    "api_pids":  9212,
+    "sockets":  0,
+    "port9001":  false,
     "flow_age_s":  {
-                       "GC":  0,
-                       "ES":  1
+                       "GC":  null,
+                       "ES":  null
                    },
-    "mbo_status_age_s":  3,
-    "mbo_state":  "paused_disk",
+    "mbo_status_age_s":  9999,
+    "mbo_state":  "recording",
     "mbo_md":  true,
     "ok":  false
 }

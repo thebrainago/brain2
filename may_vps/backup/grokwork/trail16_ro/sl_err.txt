@@ -1,0 +1,2 @@
+C:\GrokWork\trail16_ro\sl_exp.py:32: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+  tk = mt5.symbol_info_tick(s); print(s, "bid", tk.bid, "ask", tk.ask, "ticktime", dt.datetime.utcfromtimestamp(tk.time))

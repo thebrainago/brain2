@@ -1,0 +1,7 @@
+demo ok Exness-MT5Trial7 11909.03 8789.45
+srv_offset_s 1
+XAUUSDm m1 0
+XAUUSDm point 0.001 swapL -477.8 swapS 0.0 spread 200
+US500m m1 0
+US500m point 0.01 swapL -151.6 swapS 0.0 spread 40
+deals 313 orders 305 pos 5

@@ -1,0 +1,249 @@
+{
+    "ts":  "2026-12-11 21:55:58",
+    "ev":  "config",
+    "mode":  "shadow",
+    "magics":  [
+                   2026112901,
+                   2026112902,
+                   2026112908,
+                   2026112909,
+                   2026112910,
+                   2026112911,
+                   2026112912
+               ],
+    "arm_atr":  1.0,
+    "back_atr":  0.2,
+    "systems":  {
+                    "2026112901":  {
+                                       "name":  "g2",
+                                       "mode":  "points",
+                                       "arm_pts":  5,
+                                       "dist_pts":  1
+                                   },
+                    "2026112902":  {
+                                       "name":  "x1",
+                                       "mode":  "points",
+                                       "arm_pts":  5,
+                                       "dist_pts":  1
+                                   },
+                    "2026112908":  {
+                                       "name":  "u13",
+                                       "mode":  "usd",
+                                       "arm_usd":  80,
+                                       "giveback_usd":  10
+                                   },
+                    "2026112909":  {
+                                       "name":  "u12",
+                                       "mode":  "points",
+                                       "arm_pts":  25,
+                                       "dist_pts":  2
+                                   },
+                    "2026112910":  {
+                                       "name":  "u2",
+                                       "mode":  "points",
+                                       "arm_pts":  30,
+                                       "dist_pts":  2
+                                   },
+                    "2026112911":  {
+                                       "name":  "up1",
+                                       "mode":  "points",
+                                       "arm_pts":  30,
+                                       "dist_pts":  2
+                                   },
+                    "2026112912":  {
+                                       "name":  "up2",
+                                       "mode":  "points",
+                                       "arm_pts":  30,
+                                       "dist_pts":  2
+                                   }
+                }
+}
+{
+    "ts":  "2026-12-11 21:55:58",
+    "ev":  "status",
+    "mode":  "shadow",
+    "n":  3,
+    "positions":  [
+                      {
+                          "ticket":  1,
+                          "sys":  "u13",
+                          "mode_sys":  "usd",
+                          "sym":  "US500m",
+                          "side":  "BUY",
+                          "vol":  3.34,
+                          "open":  7000.0,
+                          "peak":  7023.0,
+                          "cur":  7023.0,
+                          "prof_pts":  23.0,
+                          "best_pts":  23.0,
+                          "arm_pts":  23.952,
+                          "dist_pts":  2.994,
+                          "armed":  false,
+                          "sl":  0.0,
+                          "usd_per_pt":  3.34,
+                          "prof_usd":  76.82
+                      },
+                      {
+                          "ticket":  2,
+                          "sys":  "g2",
+                          "mode_sys":  "points",
+                          "sym":  "XAUUSDm",
+                          "side":  "BUY",
+                          "vol":  0.05,
+                          "open":  4000.0,
+                          "peak":  4004.9,
+                          "cur":  4004.9,
+                          "prof_pts":  4.9,
+                          "best_pts":  4.9,
+                          "arm_pts":  5.0,
+                          "dist_pts":  1.0,
+                          "armed":  false,
+                          "sl":  0.0
+                      },
+                      {
+                          "ticket":  3,
+                          "sys":  "up1",
+                          "mode_sys":  "points",
+                          "sym":  "US500m",
+                          "side":  "SELL",
+                          "vol":  2.0,
+                          "open":  7000.0,
+                          "peak":  7023.6,
+                          "cur":  7023.6,
+                          "prof_pts":  -23.6,
+                          "best_pts":  -23.6,
+                          "arm_pts":  30.0,
+                          "dist_pts":  2.0,
+                          "armed":  false,
+                          "sl":  0.0
+                      }
+                  ],
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-11 21:55:58",
+    "ev":  "armed",
+    "ticket":  1,
+    "sys":  "u13",
+    "mode_sys":  "usd",
+    "open":  7000.0,
+    "cur":  7040.0,
+    "peak":  7040.0,
+    "mode":  "shadow",
+    "arm_usd":  80.0,
+    "giveback_usd":  10.0,
+    "usd_per_pt":  3.34,
+    "upp_src":  "order_calc_profit",
+    "arm_pts":  23.952,
+    "dist_pts":  2.994
+}
+{
+    "ts":  "2026-12-11 21:55:58",
+    "ev":  "shadow_set",
+    "ticket":  1,
+    "sys":  "u13",
+    "mode_sys":  "usd",
+    "sym":  "US500m",
+    "side":  "BUY",
+    "vol":  3.34,
+    "open":  7000.0,
+    "peak":  7040.0,
+    "cur":  7040.0,
+    "prof_pts":  40.0,
+    "best_pts":  40.0,
+    "arm_pts":  23.952,
+    "dist_pts":  2.994,
+    "armed":  true,
+    "sl":  0.0,
+    "usd_per_pt":  3.34,
+    "prof_usd":  133.6,
+    "sl_new":  7037.01
+}
+{
+    "ts":  "2026-12-11 21:55:58",
+    "ev":  "armed",
+    "ticket":  2,
+    "sys":  "g2",
+    "mode_sys":  "points",
+    "open":  4000.0,
+    "cur":  4010.0,
+    "peak":  4010.0,
+    "mode":  "shadow",
+    "arm_pts":  5.0,
+    "dist_pts":  1.0
+}
+{
+    "ts":  "2026-12-11 21:55:58",
+    "ev":  "shadow_set",
+    "ticket":  2,
+    "sys":  "g2",
+    "mode_sys":  "points",
+    "sym":  "XAUUSDm",
+    "side":  "BUY",
+    "vol":  0.05,
+    "open":  4000.0,
+    "peak":  4010.0,
+    "cur":  4010.0,
+    "prof_pts":  10.0,
+    "best_pts":  10.0,
+    "arm_pts":  5.0,
+    "dist_pts":  1.0,
+    "armed":  true,
+    "sl":  0.0,
+    "sl_new":  4009.0
+}
+{
+    "ts":  "2026-12-11 21:55:58",
+    "ev":  "armed",
+    "ticket":  3,
+    "sys":  "up1",
+    "mode_sys":  "points",
+    "open":  7000.0,
+    "cur":  6960.0,
+    "peak":  6960.0,
+    "mode":  "shadow",
+    "arm_pts":  30.0,
+    "dist_pts":  2.0
+}
+{
+    "ts":  "2026-12-11 21:55:58",
+    "ev":  "shadow_set",
+    "ticket":  3,
+    "sys":  "up1",
+    "mode_sys":  "points",
+    "sym":  "US500m",
+    "side":  "SELL",
+    "vol":  2.0,
+    "open":  7000.0,
+    "peak":  6960.0,
+    "cur":  6960.0,
+    "prof_pts":  40.0,
+    "best_pts":  40.0,
+    "arm_pts":  30.0,
+    "dist_pts":  2.0,
+    "armed":  true,
+    "sl":  0.0,
+    "sl_new":  6962.0
+}
+{
+    "ts":  "2026-12-11 21:55:58",
+    "ev":  "shadow_close",
+    "ticket":  1,
+    "sys":  "u13",
+    "mode_sys":  "usd",
+    "sym":  "US500m",
+    "side":  "BUY",
+    "vol":  3.34,
+    "open":  7000.0,
+    "peak":  7040.0,
+    "cur":  7030.0,
+    "prof_pts":  30.0,
+    "best_pts":  40.0,
+    "arm_pts":  23.952,
+    "dist_pts":  2.994,
+    "armed":  true,
+    "sl":  0.0,
+    "usd_per_pt":  3.34,
+    "prof_usd":  100.2,
+    "sl_new":  7037.01
+}

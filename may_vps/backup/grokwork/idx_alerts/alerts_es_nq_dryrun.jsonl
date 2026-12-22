@@ -2983,3 +2983,649 @@
     "gate":  "thiếu nguồn độc lập",
     "ib_line":  "📐 Phá IB xuống lúc 02:01 · IB 7240.5–7298.3 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm"
 }
+{
+    "ts":  "2026-12-10 03:09:46",
+    "kind":  "plan_zone_skip",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 03:09\nVào 7225.3 · SL 7230.3 · TP 7218.3\nNguồn: VWAP/profile\nĐiểm 2/5 · 1 nguồn\n📐 Phá IB xuống lúc 02:01 · IB 7241.8–7299.5 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z2",
+    "zone_kind":  "dca",
+    "price_fut":  7222.25,
+    "score":  2,
+    "nsrc":  1,
+    "would_send":  false,
+    "gate":  "thiếu nguồn độc lập",
+    "ib_line":  "📐 Phá IB xuống lúc 02:01 · IB 7241.8–7299.5 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm"
+}
+{
+    "ts":  "2026-12-10 03:43:48",
+    "kind":  "plan_zone_skip",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 03:43\nVào 7224.3 · SL 7229.3 · TP 7217.3\nNguồn: VWAP/profile\nĐiểm 2/5 · 1 nguồn\n📐 Phá IB xuống lúc 02:01 · IB 7240.8–7298.5 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z2",
+    "zone_kind":  "dca",
+    "price_fut":  7222.5,
+    "score":  2,
+    "nsrc":  1,
+    "would_send":  false,
+    "gate":  "thiếu nguồn độc lập",
+    "ib_line":  "📐 Phá IB xuống lúc 02:01 · IB 7240.8–7298.5 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm"
+}
+{
+    "ts":  "2026-12-10 03:44:19",
+    "kind":  "plan_zone_skip",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📍 VÀO VÙNG DCA · 🟥 BÁN · Yếu · thiếu dòng lệnh · 03:44\nVào 7229.8 · SL 7234.8 · TP 7223.8\nNguồn: VWAP/profile\nĐiểm 2/5 · 1 nguồn\n📐 Phá IB xuống lúc 02:01 · IB 7240.3–7298 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "zone":  "Z3",
+    "zone_kind":  "dca",
+    "price_fut":  7226.25,
+    "score":  2,
+    "nsrc":  1,
+    "would_send":  false,
+    "gate":  "thiếu nguồn độc lập",
+    "ib_line":  "📐 Phá IB xuống lúc 02:01 · IB 7240.3–7298 · nghiêng BÁN, phá xuống yếu hơn · tham khảo, không tính điểm"
+}
+{
+    "ts":  "2026-12-10 04:00:04",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: SHORT→LONG · trung bình · 04:00\nLý do: giá trên VWAP ; 2 nến M5 liên tiếp đóng trên VWAP, delta mua\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 MUA vào 7206.5 · SL 7201.5 · TP 7216.5",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "kind":  "session_bias",
+    "session":  "asia",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN Á · 06:30 · giá 7285.6\nSHORT · tin cậy trung bình · giá dưới VWAP+POC\nGốc ES 7281.75 · basis -3.86 · Exness US500m 06:30:02 vs gateway trade\n🔎 Vĩ mô · SPX tuần +0 · DIX bán · VIX contango · biến động SPX cao · VIX cao 21,8 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-10 06:30:03",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_plan",
+    "session":  "asia",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📊 KẾ HOẠCH PHIÊN Á · 06:30\n⭐ MUA vào 7284.4 · SL 7279.4 · TP 7291.5 · Yếu · thiếu dòng lệnh\nVào sớm/DCA: MUA 7268.9 / 7220.9 ⚠️ ngược xu hướng · BÁN 7288.6 / 7291.5\nPhá 7291.6 đuổi LONG ⚠️ ngược xu hướng · Thủng 7268.9 đuổi SHORT\nNguồn: engine · fxa\n🔎 Vĩ mô · SPX tuần +0 · DIX bán · VIX contango · biến động SPX cao · VIX cao 21,8 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-10 06:30:03",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "ts":  "2026-12-10 07:30:05",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: LONG→SHORT · trung bình · 07:30\nLý do: giá dưới VWAP ; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 BÁN vào 7343.6–7344.1 · SL 7348.6 · TP 7334.4",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-10 08:15:05",
+    "kind":  "plan_break",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "SUPPRESS PHÁ MỨC: far: gia da qua muc 27.5 \u003e 15.0 diem",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "reason":  "far: gia da qua muc 27.5 \u003e 15.0 diem",
+    "id":  "B2",
+    "level":  7265.0,
+    "bar_t":  "2026-12-10 08:10",
+    "close_fut":  7237.5,
+    "plan_ts":  "2026-12-10 06:30:03",
+    "plan_session":  "asia"
+}
+{
+    "kind":  "session_bias",
+    "session":  "eu",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN ÂU · 14:00 · giá 7233.4\nLONG · tin cậy trung bình · giá trên VWAP+POC\nGốc ES 7230.5 · basis -2.86 · Exness US500m 14:00:02 vs gateway trade\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 21,8 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-10 14:00:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_plan",
+    "session":  "eu",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📊 KẾ HOẠCH PHIÊN ÂU · 14:00\n⭐ BÁN vào 7254.1 · SL 7259.1 · TP 7245.9 · Yếu · thiếu dòng lệnh\nVào sớm/DCA: MUA 7231.2 / 7222.9 · BÁN 7267.9 / 7283.4 ⚠️ ngược xu hướng\nPhá 7254.1 đuổi LONG · Thủng 7222.9 đuổi SHORT ⚠️ ngược xu hướng\nNguồn: engine · fxa\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 21,8 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-10 14:00:03",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "ts":  "2026-12-10 15:35:11",
+    "kind":  "plan_break",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "SUPPRESS PHÁ MỨC: far: gia da qua muc 16.5 \u003e 15.0 diem",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "reason":  "far: gia da qua muc 16.5 \u003e 15.0 diem",
+    "id":  "B2",
+    "level":  7220.0,
+    "bar_t":  "2026-12-10 15:30",
+    "close_fut":  7203.5,
+    "plan_ts":  "2026-12-10 14:00:02",
+    "plan_session":  "eu"
+}
+{
+    "ts":  "2026-12-10 18:09:12",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: SHORT→LONG · trung bình · 18:09\nLý do: giá trên VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 MUA vào 7201.9 · SL 7196.9 · TP 7211.9",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-10 19:00:12",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: LONG→SHORT · trung bình · 19:00\nLý do: giá dưới VWAP ; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 BÁN vào 7252.1 · SL 7257.1 · TP 7242.1",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "kind":  "session_bias",
+    "session":  "us",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN MỸ · 19:30 · giá 7223.2\nTRUNG LẬP · tin cậy thấp · KHÔNG CÓ đủ dữ liệu cùng hướng\nGốc ES 7221.25 · basis -2.0 · Exness US500m 19:30:02 vs gateway trade\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 21,8 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-10 19:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_plan",
+    "session":  "us",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📊 KẾ HOẠCH PHIÊN MỸ · 19:30\n⭐ MUA vào 7202 · SL 7197 · TP 7212 · Yếu · thiếu dòng lệnh\nVào sớm/DCA: MUA 7219 / 7199 · BÁN 7226 / 7234.5\nPhá 7234.5 đuổi LONG · Thủng 7219 đuổi SHORT\nNguồn: engine · fxa\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 21,8 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-10 19:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "ts":  "2026-12-10 20:06:12",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: SHORT→LONG · trung bình · 20:06\nLý do: giá trên VWAP\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 MUA vào 7201.4 · SL 7196.4 · TP 7211.4",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-10 20:50:12",
+    "kind":  "plan_break",
+    "direction":  "short",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "SUPPRESS PHÁ MỨC: far: gia da qua muc 25.5 \u003e 15.0 diem",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "reason":  "far: gia da qua muc 25.5 \u003e 15.0 diem",
+    "id":  "B2",
+    "level":  7217.0,
+    "bar_t":  "2026-12-10 20:45",
+    "close_fut":  7191.5,
+    "plan_ts":  "2026-12-10 19:30:02",
+    "plan_session":  "us"
+}
+{
+    "ts":  "2026-12-10 20:55:12",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: LONG→SHORT · cao · 20:55\nLý do: giá dưới VWAP ; thủng vùng đỡ options ~7200 · gamma âm ; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 BÁN vào 7201.6 · SL 7206.6 · TP 7191.6",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-10 21:40:13",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: SHORT→LONG · trung bình · 21:40\nLý do: giá trên VWAP ; 2 nến M5 liên tiếp đóng trên VWAP, delta mua\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 MUA vào 7255.1 · SL 7250.1 · TP 7265.1",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-10 21:40:13",
+    "kind":  "plan_break",
+    "direction":  "long",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "SUPPRESS PHÁ MỨC: far: gia da qua muc 19.0 \u003e 15.0 diem",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "reason":  "far: gia da qua muc 19.0 \u003e 15.0 diem",
+    "id":  "B1",
+    "level":  7232.5,
+    "bar_t":  "2026-12-10 21:35",
+    "close_fut":  7251.5,
+    "plan_ts":  "2026-12-10 19:30:02",
+    "plan_session":  "us"
+}
+{
+    "ts":  "2026-12-10 22:10:13",
+    "kind":  "bias_change",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🔄 BIAS ĐỔI: LONG→SHORT · trung bình · 22:10\nLý do: giá dưới VWAP ; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán\nNguồn: watchdog · VWAP/profile + options + dòng lệnh\n👉 BÁN vào 7253.5 · SL 7258.5 · TP 7243.6",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "would_send":  true,
+    "gate":  "ok",
+    "send_via":  "block: av2: bias do av2 quan ly (tin cu bi bo)"
+}
+{
+    "ts":  "2026-12-11 00:10:44",
+    "kind":  "feed_stale",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n⚠️ Feed US500 mất từ 11/12 00:00 — hệ thống đang mù, kiểm tra gateway Fxaurum / Sierra.",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "last_tick":  "2026-12-11 00:00:39.857070",
+    "would_send":  false,
+    "gate":  "stale",
+    "source":  "gateway"
+}
+{
+    "kind":  "session_bias",
+    "session":  "asia",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN Á · 06:30 · giá 7045.1\nSHORT · tin cậy trung bình · giá dưới VWAP+POC\nGốc ES 7104.0 · basis 58.95 · Exness US500m 06:30:02 vs gateway trade\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 20,7 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-11 06:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_plan",
+    "session":  "asia",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📊 KẾ HOẠCH PHIÊN Á · 06:30\n⭐ MUA vào 7037.6 · SL 7032.6 · TP 7047.6 · Yếu · thiếu dòng lệnh\nVào sớm/DCA: BÁN 7049.8 / 7052.2\nPhá 7052.2 đuổi LONG ⚠️ ngược xu hướng · Thủng 7037.6 đuổi SHORT\nNguồn: engine · fxa\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 20,7 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-11 06:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "eu",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN ÂU · 14:00 · giá 7025.5\nTRUNG LẬP · tin cậy thấp · VWAP và POC ngược nhau ; vượt vùng cản options ~7065 ; 2 nến M5 liên tiếp đóng dưới VWAP, delta bán\nGốc ES 7086.25 · basis 60.75 · Exness US500m 14:00:03 vs gateway trade\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 20,7 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-11 14:00:03",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_plan",
+    "session":  "eu",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📊 KẾ HOẠCH PHIÊN ÂU · 14:00\n⭐ MUA vào 7004.2 · SL 6999.2 · TP 7014.2 · Yếu · thiếu dòng lệnh\nVào sớm/DCA: BÁN 7035.8 / 7041.2\nPhá 7041.2 đuổi LONG · Thủng 7004.2 đuổi SHORT\nNguồn: engine · fxa\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 20,7 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-11 14:00:03",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "us",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN MỸ · 19:30 · giá 7068.5\nLONG · tin cậy cao · giá trên VWAP+POC ; vượt vùng cản options ~7065\nGốc ES 7127.75 · basis 59.27 · Exness US500m 19:30:01 vs gateway trade\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 20,7 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-11 19:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_plan",
+    "session":  "us",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📊 KẾ HOẠCH PHIÊN MỸ · 19:30\n⭐ BÁN vào 7150.7 · SL 7155.7 · TP 7140.7 · Yếu · thiếu dòng lệnh\nVào sớm/DCA: MUA 7056.2 / 7036.5–7037.2\nPhá 7075.7 đuổi LONG · Thủng 7056.2 đuổi SHORT ⚠️ ngược xu hướng\nNguồn: engine · fxa\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 20,7 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-11 19:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "asia",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN Á · 06:30 · giá 7105.6\nLONG · tin cậy trung bình · giá trên VWAP+POC ; 2 nến M5 liên tiếp đóng trên VWAP, delta mua\nGốc ES 7165.25 · basis 59.69 · Exness US500m 06:30:01 vs gateway trade\n🔎 Vĩ mô · SPX tuần +0 · DIX mua · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 26,2 · VIX đảo kỳ hạn · GEX âm · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-14 06:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_plan",
+    "session":  "asia",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📊 KẾ HOẠCH PHIÊN Á · 06:30\n⭐ BÁN vào 7110.3 · SL 7115.3 · TP 7102.5 · Yếu · thiếu dòng lệnh\nVào sớm/DCA: MUA 7105.3 / 7102.5 · BÁN 7140.3 ⚠️ ngược xu hướng\nPhá 7110.3 đuổi LONG · Thủng 7102.5 đuổi SHORT ⚠️ ngược xu hướng\nNguồn: engine · fxa\n🔎 Vĩ mô · SPX tuần +0 · DIX mua · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 26,2 · VIX đảo kỳ hạn · GEX âm · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-14 06:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "eu",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN ÂU · 14:00 · giá 7121.3\nLONG · tin cậy trung bình · giá trên VWAP+POC\nGốc ES 7181.0 · basis 59.7 · Exness US500m 14:00:02 vs gateway trade\n🔎 Vĩ mô · SPX tuần +0 · DIX mua · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 26,2 · VIX đảo kỳ hạn · GEX âm · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-14 14:00:04",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_plan",
+    "session":  "eu",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📊 KẾ HOẠCH PHIÊN ÂU · 14:00\n⭐ MUA vào 7115.3 · SL 7110.3 · TP 7125.3 · Yếu · thiếu dòng lệnh\nVào sớm/DCA: MUA 7111.2 / 7108.3 · BÁN 7140.3 ⚠️ ngược xu hướng\nPhá 7140.3 đuổi LONG · Thủng 7115.3 đuổi SHORT ⚠️ ngược xu hướng\nNguồn: engine · fxa\n🔎 Vĩ mô · SPX tuần +0 · DIX mua · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 26,2 · VIX đảo kỳ hạn · GEX âm · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-14 14:00:04",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "us",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN MỸ · 19:30 · giá 7089.4\nSHORT · tin cậy trung bình · giá dưới VWAP+POC\nGốc ES 7148.75 · basis 59.33 · Exness US500m 19:30:02 vs gateway trade\n🔎 Vĩ mô · SPX tuần +0 · DIX mua · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 26,2 · VIX đảo kỳ hạn · GEX âm · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-14 19:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_plan",
+    "session":  "us",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📊 KẾ HOẠCH PHIÊN MỸ · 19:30\n⭐ BÁN vào 7114.2–7115.7 · SL 7119.2 · TP 7108.8 · Yếu · thiếu dòng lệnh\nVào sớm/DCA: MUA 7082.5 / 7074.2 ⚠️ ngược xu hướng · BÁN 7108.8 / 7126.7\nPhá 7108.8 đuổi LONG ⚠️ ngược xu hướng · Thủng 7074.2 đuổi SHORT\nNguồn: engine · fxa\n🔎 Vĩ mô · SPX tuần +0 · DIX mua · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 26,2 · VIX đảo kỳ hạn · GEX âm · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-14 19:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "asia",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN Á · 06:30 · giá 7020.1\nLONG · tin cậy trung bình · giá trên VWAP+POC ; 2 nến M5 liên tiếp đóng trên VWAP, delta mua\nGốc ES 7080.0 · basis 59.9 · Exness US500m 06:30:02 vs gateway trade\n🔎 Vĩ mô · SPX tuần +2 · DIX mua · VIX contango · biến động SPX cao · VIX cao 23,2 · GEX âm · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-15 06:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_plan",
+    "session":  "asia",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📊 KẾ HOẠCH PHIÊN Á · 06:30\n⭐ BÁN vào 7080.1 · SL 7085.1 · TP 7070.1 · Yếu · thiếu dòng lệnh\nVào sớm/DCA: MUA 7019.1 / 7014.1–7014.9 · BÁN 7090.1 / 7099.6 ⚠️ ngược xu hướng\nPhá 7023.1 đuổi LONG · Thủng 7014.1 đuổi SHORT ⚠️ ngược xu hướng\nNguồn: engine · fxa\n🔎 Vĩ mô · SPX tuần +2 · DIX mua · VIX contango · biến động SPX cao · VIX cao 23,2 · GEX âm · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-15 06:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "eu",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN ÂU · 14:00 · giá 7045.5\nLONG · tin cậy cao · giá trên VWAP+POC ; vượt vùng cản options ~7100\nGốc ES 7104.5 · basis 59.0 · Exness US500m 14:00:01 vs gateway trade\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 23,2 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-15 14:00:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_plan",
+    "session":  "eu",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📊 KẾ HOẠCH PHIÊN ÂU · 14:00\n⭐ MUA vào 7041 · SL 7036 · TP 7051 · Yếu · thiếu dòng lệnh\nVào sớm/DCA: MUA 7037.5 / 7030.2 · BÁN 7058.5 / 7100.5 ⚠️ ngược xu hướng\nPhá 7058.5 đuổi LONG · Thủng 7037.5 đuổi SHORT ⚠️ ngược xu hướng\nNguồn: engine · fxa\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 23,2 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-15 14:00:03",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "us",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN MỸ · 19:30 · giá 7044.1\nLONG · tin cậy trung bình · giá trên VWAP+POC\nGốc ES 7103.0 · basis 58.88 · Exness US500m 19:30:02 vs gateway trade\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 23,2 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-15 19:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_plan",
+    "session":  "us",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📊 KẾ HOẠCH PHIÊN MỸ · 19:30\n⭐ BÁN vào 7056.1–7057.1 · SL 7061.1 · TP 7047.6 · Yếu · thiếu dòng lệnh\nVào sớm/DCA: MUA 7037.6 / 7034.5 · BÁN 7066.1 / 7100.6 ⚠️ ngược xu hướng\nPhá 7066.1 đuổi LONG · Thủng 7034.5 đuổi SHORT ⚠️ ngược xu hướng\nNguồn: engine · fxa\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 23,2 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-15 19:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "asia",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN Á · 06:30 · giá 6900.8\nSHORT · tin cậy cao · giá dưới VWAP+POC ; thủng vùng đỡ options ~7000 · gamma âm\nGốc ES 6958.25 · basis 57.49 · Exness US500m 06:30:00 vs gateway trade\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 24,6 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-16 06:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_plan",
+    "session":  "asia",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📊 KẾ HOẠCH PHIÊN Á · 06:30\n⭐ BÁN vào 6907.5 · SL 6912.5 · TP 6900 · Yếu · thiếu dòng lệnh\nVào sớm/DCA: MUA 6900 ⚠️ ngược xu hướng · BÁN 6911.8 / 6917\nPhá 6911.8 đuổi LONG ⚠️ ngược xu hướng · Thủng 6900 đuổi SHORT\nNguồn: engine · fxa\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 24,6 · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-16 06:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "eu",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN ÂU · 14:00 · giá 6942.5\nTRUNG LẬP · tin cậy thấp · VWAP và POC ngược nhau ; thủng vùng đỡ options ~7000 · gamma âm\nGốc ES 6999.25 · basis 56.76 · Exness US500m 14:00:03 vs gateway trade\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 24,6 · GEX âm · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-16 14:00:06",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_plan",
+    "session":  "eu",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n📊 KẾ HOẠCH PHIÊN ÂU · 14:00\n⭐ BÁN vào 6943.2 · SL 6948.2 · TP 6933.2 · Yếu · thiếu dòng lệnh\nVào sớm/DCA: MUA 6929.7 / 6911.4 · BÁN 6948.2 / 6953.2\nPhá 6948.2 đuổi LONG · Thủng 6929.7 đuổi SHORT\nNguồn: engine · fxa\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 24,6 · GEX âm · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-16 14:00:07",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "us",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN MỸ · 19:30\nKHÔNG CÓ: chưa có tick sống từ gateway / Sierra\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 24,6 · GEX âm · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-16 19:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "asia",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN Á · 06:30\nKHÔNG CÓ: chưa có tick sống từ gateway / Sierra\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 25,4 · GEX âm · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-17 06:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "eu",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN ÂU · 14:00\nKHÔNG CÓ: chưa có tick sống từ gateway / Sierra\n🔎 Vĩ mô · SPX tuần -1 · DIX trung tính · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 25,4 · VIX đảo kỳ hạn · GEX âm · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-17 14:00:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "us",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN MỸ · 19:30\nKHÔNG CÓ: chưa có tick sống từ gateway / Sierra\n🔎 Vĩ mô · SPX tuần -1 · DIX trung tính · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 25,4 · VIX đảo kỳ hạn · GEX âm · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-17 19:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "asia",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN Á · 06:30\nKHÔNG CÓ: chưa có tick sống từ gateway / Sierra\n🔎 Vĩ mô · SPX tuần +1 · DIX trung tính · VIX contango · biến động SPX cao · VIX cao 23,8 · GEX âm · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-18 06:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "eu",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN ÂU · 14:00\nKHÔNG CÓ: chưa có tick sống từ gateway / Sierra\n🔎 Vĩ mô · SPX tuần -2 · DIX bán · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 23,8 · VIX đảo kỳ hạn · GEX âm · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-18 14:00:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "ts":  "2026-12-22 10:31:57",
+    "kind":  "status_stale",
+    "direction":  null,
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n⚠️ Feed US500 mất từ ?, tick cuối ?. Chưa gửi lệnh. Đang chờ gateway Fxaurum hoặc chart ESZ6.CME.",
+    "sent":  false,
+    "dry_run":  false,
+    "stopped":  false,
+    "last_tick":  "None",
+    "last_price":  null,
+    "would_send":  false,
+    "gate":  "feed stale",
+    "source":  "gateway"
+}
