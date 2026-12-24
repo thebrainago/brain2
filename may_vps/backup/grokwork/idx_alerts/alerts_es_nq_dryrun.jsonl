@@ -3629,3 +3629,91 @@
     "gate":  "feed stale",
     "source":  "gateway"
 }
+{
+    "kind":  "session_bias",
+    "session":  "eu",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN ÂU · 14:00\nKHÔNG CÓ: chưa có tick sống từ gateway / Sierra\n🔎 Vĩ mô · SPX tuần +0 · DIX mua · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 25,4 · VIX đảo kỳ hạn · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-22 14:00:03",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "us",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN MỸ · 19:30\nKHÔNG CÓ: chưa có tick sống từ gateway / Sierra\n🔎 Vĩ mô · SPX tuần +0 · DIX mua · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 25,4 · VIX đảo kỳ hạn · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-22 19:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "asia",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN Á · 06:30\nKHÔNG CÓ: chưa có tick sống từ gateway / Sierra\n🔎 Vĩ mô · SPX tuần +0 · DIX mua · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 25,4 · VIX đảo kỳ hạn · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-23 06:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "eu",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN ÂU · 14:00\nKHÔNG CÓ: chưa có tick sống từ gateway / Sierra\n🔎 Vĩ mô · SPX tuần -1 · DIX trung tính · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 25,4 · VIX đảo kỳ hạn · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-23 14:00:03",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "us",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN MỸ · 19:30\nKHÔNG CÓ: chưa có tick sống từ gateway / Sierra\n🔎 Vĩ mô · SPX tuần -1 · DIX trung tính · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 25,4 · VIX đảo kỳ hạn · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-23 19:30:03",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "asia",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN Á · 06:30\nKHÔNG CÓ: chưa có tick sống từ gateway / Sierra\n🔎 Vĩ mô · SPX tuần -1 · DIX trung tính · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 25,4 · VIX đảo kỳ hạn · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-24 06:30:02",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "eu",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN ÂU · 14:00\nKHÔNG CÓ: chưa có tick sống từ gateway / Sierra\n🔎 Vĩ mô · SPX tuần -1 · DIX trung tính · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 25,4 · VIX đảo kỳ hạn · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-24 14:00:03",
+    "sent":  false,
+    "dry_run":  true
+}
+{
+    "kind":  "session_bias",
+    "session":  "us",
+    "cfd":  "US500",
+    "symbol":  "ES",
+    "text":  "US500\n🧭 BIAS TRƯỚC PHIÊN MỸ · 19:30\nKHÔNG CÓ: chưa có tick sống từ gateway / Sierra\n🔎 Vĩ mô · SPX tuần -1 · DIX trung tính · VIX đảo kỳ hạn · biến động SPX cao · VIX cao 25,4 · VIX đảo kỳ hạn · DCA US500 biến động cao · bước 38 · tối đa 5 tầng · TP 57 · dừng tổng trừ 190 · tham khảo, không tính điểm",
+    "would_send":  true,
+    "ts":  "2026-12-24 19:30:02",
+    "sent":  false,
+    "dry_run":  true
+}

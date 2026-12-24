@@ -4,18 +4,18 @@
     "assets":  [
                    {
                        "asset":  "XAU",
-                       "state":  "cho_tick_futures"
+                       "state":  "thieu_tickdb"
                    },
                    {
                        "asset":  "US500",
-                       "state":  "cho_tick_futures"
+                       "state":  "thieu_tickdb"
                    }
                ],
     "server_off_h":  0,
     "lots":  {
                  "g2":  0.05,
                  "x1":  0.03,
-                 "xs2":  0.17,
+                 "xs2":  0.09,
                  "xs4":  0.15,
                  "xs6":  0.15,
                  "xs7":  0.22,
@@ -31,8 +31,8 @@
                      "gc":  null,
                      "es":  null
                  },
-    "ts":  "2026-12-22 10:58:14",
-    "pid":  5996,
-    "free_mb":  1081,
-    "commit_pct":  51.7
+    "ts":  "2026-12-25 03:00:15",
+    "pid":  9532,
+    "free_mb":  1234,
+    "commit_pct":  56.3
 }

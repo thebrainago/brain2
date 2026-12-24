@@ -7,7 +7,7 @@
 \Regime-Shadow State=Ready
 \USOCoreWorkerHealth State=Ready
 \VPS-Av2Daemon State=Running
-\VPS-Backup State=Ready
+\VPS-Backup State=Running
 \VPS-CfdQuotes State=Ready
 \VPS-EsFeed State=Running
 \VPS-FlowDailyZip State=Ready

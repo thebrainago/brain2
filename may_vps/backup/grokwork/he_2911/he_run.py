@@ -163,6 +163,8 @@ def process_asset(S, asset, now, dry_from=None):
             elif fut_stale: ev["skip"] = "futures_cu"   # khong vao lenh khi tick futures cu hon fut_max_age_s (mac dinh 600 s)
             elif dry_from is None and (now - entry).total_seconds() > c["stale_s"]: ev["skip"] = "tre"
             elif lot <= 0: ev["skip"] = "chua_co_lot"
+            elif nm in (c.get("disabled_systems") or []): ev["skip"] = "he_tat"   # GB97 24/12/2026: he bi tat qua he_config.json disabled_systems
+            elif entry.hour in ((c.get("entry_block_utc_hours") or {}).get(nm) or []): ev["skip"] = "chan_gio"; log("CHAN GIO %s %s entry_utc=%s (chan gio UTC %s)" % (nm, "MUA" if d > 0 else "BAN", entry, (c.get("entry_block_utc_hours") or {}).get(nm)))   # GB97 24/12/2026
             elif dry_from is None:
                 ps = C.open_by_magic(m, sym, p["magic"])
                 if ps: ev["skip"] = "dang_co_vi_the"   # giong engine: 1 ro/he tai mot thoi diem
@@ -249,6 +251,7 @@ def main():
     S = dict(cfg=c, state=st, feeds=Feeds(c), info={}, lots={})
     C.FIXED_OFF = c.get("server_off_h", 0)   # None = tu do (chi nhan -1..3)
     log("START pid=%d mode=%s server_off_h=%s" % (os.getpid(), c["mode"], C.FIXED_OFF)); log("LAYER cau hinh %s" % json.dumps(LY.L(c)))
+    log("GB97 disabled_systems=%s entry_block_utc_hours=%s" % (json.dumps(c.get("disabled_systems")), json.dumps(c.get("entry_block_utc_hours"))))
     while True:
         try:
             r = cycle(S)

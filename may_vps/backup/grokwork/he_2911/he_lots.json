@@ -10,7 +10,7 @@
     "lots":  {
                  "g2":  0.05,
                  "x1":  0.03,
-                 "xs2":  0.17,
+                 "xs2":  0.09,
                  "xs4":  0.15,
                  "xs6":  0.15,
                  "xs7":  0.22,
@@ -52,7 +52,7 @@
                                  "symbol":  "XAUUSDm",
                                  "lot_cent":  0.06,
                                  "lot_tho":  0.17,
-                                 "lot":  0.17,
+                                 "lot":  0.09,
                                  "duoi_min":  false,
                                  "contract":  100.0,
                                  "step":  0.01,

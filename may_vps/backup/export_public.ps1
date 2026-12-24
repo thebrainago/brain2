@@ -1,4 +1,4 @@
-# export_public.ps1 — refresh secret-free staging. Safe to run daily at 03:00.
+﻿# export_public.ps1 — refresh secret-free staging. Safe to run daily at 03:00.
 # Never prints secret values. Skips if free RAM < 300 MB.
 # 2026-12-07: exclude BAN_GIAO_PRIVATE.md, Telegram jsonl logs, feeds/logs/zips;
 # mask chat_id in CSV; redact account numbers; scrub *.json.bak_*; fail if secrets remain.
@@ -239,14 +239,14 @@ $taskList | Set-Content -Encoding UTF8 (Join-Path $inv 'tasks_list.txt')
 # --- 3) GrokWork scripts/configs/state (no feeds, logs, secrets, private notes) ---
 $gwDest = Join-Path $Dest 'grokwork'
 $excludeDirs = @(
-    'feeds','vps_backup','__pycache__','.git','secrets','logs','sent','shots'
+    'feeds','vps_backup','__pycache__','.git','secrets','logs','sent','shots','tmp_b2'
 )
 $excludeFiles = @(
     '*.pyc','*.scid','*.pkl','*.zip','*.gz','*.dat','*.7z','*.rar',
     'tg_config.json','BAN_GIAO_PRIVATE.md','license.key','api.txt',
     'tg_sends.jsonl','tg_full.jsonl','tg_final.jsonl','tg_blocked.jsonl','tg_full_test.jsonl'
 )
-$nestedXd = @('__pycache__','feeds','logs','sent','fxa_raw','.git','secrets')
+$nestedXd = @('__pycache__','feeds','logs','sent','fxa_raw','.git','secrets','tmp_b2')
 
 Get-ChildItem 'C:\GrokWork' -Directory -ErrorAction SilentlyContinue | ForEach-Object {
     if ($excludeDirs -contains $_.Name) { return }

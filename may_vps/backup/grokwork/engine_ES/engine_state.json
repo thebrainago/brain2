@@ -1,5 +1,5 @@
 {
-    "updated_local":  "2026-12-22 10:58:15",
+    "updated_local":  "2026-12-25 03:00:14",
     "tz":  "UTC+7",
     "engine":  "1.4.1-idx",
     "alert_window":  [
@@ -42,7 +42,7 @@
     "symbol":  "ESZ6.CME",
     "price_units":  "ESZ6.CME futures",
     "last_tick_local":  "2026-12-16 23:23:38",
-    "data_age_sec":  473677.1,
+    "data_age_sec":  704196.1,
     "last_price":  6967.25,
     "session":  "NY",
     "trading_day":  "2026-12-16",

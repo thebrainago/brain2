@@ -1,4 +1,4 @@
-# XAU engine levels 2026-12-22 10:58 UTC+7
+# XAU engine levels 2026-12-25 03:00 UTC+7
 OTHER,6989.75,medium,POC
 OTHER,7007.25,medium,VAH
 OTHER,6965.75,medium,VAL

@@ -184,6 +184,23 @@ def distances(cf, sc, m, si, p, rec):
     a = float(sc.get("arm_atr", cf["arm_atr"])); b = float(sc.get("back_atr", cf["back_atr"])); st = float(sc.get("min_step_atr", cf["min_step_atr"]))
     return a * atr, b * atr, st * atr, dict(arm_atr=a, back_atr=b, atr0=round(atr, 3), arm_pts=round(a * atr, 3), dist_pts=round(b * atr, 3))
 
+BASKET_GUARD = (2026112902, 2026112908)   # x1, u13: ro nhieu tang (GB-81, Anh duyet "Sua" 22/12/2026)
+
+def basket_guard_ok(magic, n_basket, pnl_basket):
+    """Thuan tuy (test duoc). Voi tang ro XL_ cua x1/u13: chi trail TUNG tang khi ro con dung 1 lenh, hoac tong lai/lo tha noi cua ro > 0.
+    He khac: luon cho phep."""
+    if int(magic) not in BASKET_GUARD: return True
+    return int(n_basket) == 1 or float(pnl_basket) > 0
+
+def _basket_stats(ps):
+    """{magic: (so lenh mo cung magic+symbol, tong profit+swap)} tren TAT CA vi the (ke ca tang, hedge, khoa cuoi tuan)."""
+    out = {}
+    for q in ps:
+        k = (int(q.magic), q.symbol)
+        n, f = out.get(k, (0, 0.0))
+        out[k] = (n + 1, f + float(q.profit) + float(getattr(q, "swap", 0.0) or 0.0))
+    return out
+
 def dry_status(cf):
     return bool(cf.get("dry_run"))
 
@@ -204,6 +221,7 @@ def tick(c, m, LY):
     try: ps = m.positions_get() or ()
     except Exception: return
     cand = [p for p in ps if int(p.magic) in mags and p.symbol in c["symbols"].values() and rx.match(p.comment or "")]
+    bstat = _basket_stats(ps)
     seen = set(); rows = []
     for p in cand:
         try:
@@ -236,7 +254,8 @@ def tick(c, m, LY):
             cur = float(tk.bid) if side > 0 else float(tk.ask)
             cur_fav = (cur - float(p.price_open)) if side > 0 else (float(p.price_open) - cur)
             best0 = ((pk - float(p.price_open)) if side > 0 else (float(p.price_open) - pk))
-            fav_ref = best0 if str(cf.get("arm_source", "current")).lower() == "peak" else cur_fav   # peak: dinh loi tu luc mo (nen M1 + tick); current: loi hien tai (cu)
+            arm_src = str(sc.get("arm_source") or cf.get("arm_source", "current")).lower()   # GB-81: arm_source rieng tung he (neu co), khong thi dung chung
+            fav_ref = best0 if arm_src == "peak" else cur_fav   # peak: dinh loi tu luc mo (nen M1 + tick); current: loi hien tai (cu)
             if not rec.get("armed") and fav_ref >= arm_d:
                 rec["armed"] = True; _S["dirty"] = True; _save_state(True)
                 _jl(dict(ev="armed", ticket=int(p.ticket), sys=sysn, mode_sys=mode, open=float(p.price_open), cur=cur, peak=round(pk, 3), best_pts=round(best0, 3), arm_source=cf.get("arm_source"), dry_run=dry, mode=cf["mode"], **info))
@@ -246,7 +265,15 @@ def tick(c, m, LY):
             row = dict(ticket=int(p.ticket), sys=sysn, mode_sys=mode, sym=p.symbol, side="BUY" if side > 0 else "SELL", vol=float(p.volume), open=float(p.price_open),
                        peak=round(pk, 3), cur=cur, prof_pts=round(cur_fav, 3), best_pts=round(best, 3), arm_pts=round(arm_d, 3), dist_pts=round(back_d, 3), armed=armed, sl=float(p.sl))
             if mode == "usd": row["usd_per_pt"] = info.get("usd_per_pt"); row["prof_usd"] = round(cur_fav * info.get("usd_per_pt", 0), 2)
+            bn, bp = bstat.get((int(p.magic), p.symbol), (1, 0.0))
+            g_ok = basket_guard_ok(p.magic, bn, bp)
+            row["ro_n"] = bn; row["ro_pnl"] = round(bp, 2); row["guard_ok"] = g_ok
             rows.append(row)
+            if not g_ok:                                   # GB-81: ro >= 2 lenh va tong ro <= 0 -> khong trail/dong tung tang
+                if armed and act is not None and _S["lastlog"].get(("g", p.ticket)) != "skip":
+                    _S["lastlog"][("g", p.ticket)] = "skip"; _jl(dict(ev="skip_basket_guard", act_bo_qua=act, **row))
+                continue
+            _S["lastlog"].pop(("g", p.ticket), None)
             if not armed or act is None: continue
             buf = float(cf.get("sl_buf_pts", 2)) * pt
             if (side > 0 and tgt <= float(p.price_open) + buf) or (side < 0 and tgt >= float(p.price_open) - buf): continue   # khong bao gio dong/dat SL o muc lo / sat gia vao
@@ -318,4 +345,10 @@ if __name__ == "__main__":
     a, tg, ac = decide(1, entry, pkx, 1.0, 7090.5, 7090.9, 0, arm_d, back_d, 0.25 * back_d, armed=True, buf=buf); assert ac == "set"      # gia tren SL muc tieu -> dat SL
     a, tg, ac = decide(-1, 100, 75, 1.0, 90.0, 90.4, 0, 20, 4, 1, armed=True, buf=0.02); assert ac == "close"
     a, tg, ac = decide(-1, 100, 75, 1.0, 99.99, 100.4, 0, 20, 4, 1, armed=True, buf=0.02); assert ac is None
+    # --- bo test GB-81 23/12/2026: guard ro
+    assert basket_guard_ok(2026112908, 1, -200.0) is True       # ro con 1 lenh -> van trail
+    assert basket_guard_ok(2026112908, 3, -50.0) is False      # ro 3 lenh, tong am -> bo qua
+    assert basket_guard_ok(2026112908, 3, 0.0) is False
+    assert basket_guard_ok(2026112902, 2, 5.0) is True        # ro 2 lenh, tong duong -> trail
+    assert basket_guard_ok(2026112909, 3, -50.0) is True       # u12 khong thuoc guard
     print("he_trail logic OK")

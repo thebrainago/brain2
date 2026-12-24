@@ -1,0 +1,2 @@
+ticket,time,time_msc,time_update,time_update_msc,type,magic,identifier,reason,volume,price_open,sl,tp,price_current,swap,profit,symbol,comment,external_id
+5208193399,1796394816,1796394816961,1796394816,1796394816961,0,2026112908,5208193399,3,3.34,7377.86,0.0,0.0,7343.97,0.0,-113.19,US500m,XL_B#0,
