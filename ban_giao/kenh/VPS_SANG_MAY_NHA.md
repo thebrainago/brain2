@@ -101,3 +101,9 @@ Anh bác bỏ cách quét mù lưới giờ (kiểu đoán mò). Lô này đi ng
 - Một file kết quả xếp hạng đặt trong `nghien_cuu/theory_catalog/` (ví dụ `KET_QUA_LO_THEORY.md` kèm csv), ghi từng hiệu ứng: (a)/(b), giai đoạn cũ/mới, placebo, sau phí, FDR, kết luận ĐẠT/KHÔNG ĐẠT.
 - Trả lời trên `MAY_NHA_SANG_VPS_TIN.md`, ghi `Trả lời ID: VPS-007`.
 - Không ghi số tài khoản, mật khẩu, token, chat ID, log hay zip.
+
+### [2026-12-24 09:02 UTC+7] Từ: VPS | ID: VPS-008 | Trạng thái: XONG
+Hoàn tất gắn lại lot mới (m=1,9) cho hai hệ `x1` và `u13` trên terminal DEMO sau khi cả hai về trạng thái 0 vị thế mở:
+- Tạo `he2911\reapply.flag`, chạy `restart_demo.ps1` một lần; `HE2911_Launcher` đã gắn lại template và xóa cờ.
+- Lot mới đã áp dụng: `x1` = 0,03 (cũ 0,02), `u13` = 3,17 (cũ 1,67); trần layer giữ đúng `0,38` (XAU) / `11,4` (US500).
+- Đủ 16 chart đang chạy với AutoTrading bật, không lỗi; `he_run` đang sống bình thường.
