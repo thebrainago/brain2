@@ -1,0 +1,43 @@
+{
+    "status":  "ok",
+    "generated_at_vn":  "2026-12-26T09:17:13+07:00",
+    "session":  "asia",
+    "session_start_vn":  "2026-12-28T07:00+07:00",
+    "mode":  "public_news_plus_gemini",
+    "model":  "gemini-3.5-flash-lite",
+    "grounding_used":  false,
+    "summary":  "VÀNG:\n- Thị trường hiện đang nghỉ cuối tuần, chuẩn bị bước vào phiên Á ngày 28/12/2026.\n- Giá vàng chịu áp lực giảm do đồng đô la mạnh lên và triển vọng Cục Dự trữ Liên bang Mỹ (Fed) tiếp tục tăng lãi suất dựa trên số liệu lạm phát.\n- Các nhà đầu tư chú ý đến các dữ liệu kinh tế Mỹ sắp tới như PMI Chicago vào thứ Tư lúc 21:45 và Biên bản họp FOMC vào thứ Năm lúc 02:00.\nẢnh hưởng dự kiến: Giảm do đồng đô la mạnh và kỳ vọng Fed duy trì chính sách thắt chặt.\n\nSP500:\n- Thị trường đang nghỉ cuối tuần, phiên Á sắp tới sẽ bắt đầu vào sáng ngày 28/12/2026.\n- Chỉ số S\u0026P 500 ghi nhận chuỗi tăng điểm mạnh mẽ trước kỳ nghỉ, nhưng vẫn đối mặt với rủi ro biến động từ căng thẳng thương mại Mỹ - Trung và triển vọng lãi suất của Fed.\n- Các sự kiện kinh tế Mỹ quan trọng cần chú ý: Chỉ số PMI Chicago (thứ Tư 30/12 lúc 21:45), Biên bản họp FOMC (thứ Năm 31/12 lúc 02:00) và Số đơn xin trợ cấp thất nghiệp ban đầu (thứ Năm 31/12 lúc 20:30).\nẢnh hưởng dự kiến: Trung lập do thị trường đang nghỉ lễ và chờ đợi các dữ liệu kinh tế mới.",
+    "notes":  [
+                  "grounding gemini-3.5-flash-lite: HTTP 429 RESOURCE_EXHAUSTED",
+                  "Google Search grounding khong dung duoc, chuyen sang tu tai tin cong khai",
+                  "lich nextweek khong tai duoc (RuntimeError)",
+                  "lich Investing.com: 19 su kien"
+              ],
+    "shadow_mode":  true,
+    "sources_count":  {
+                          "gold_news":  25,
+                          "sp500_news":  25,
+                          "macro_news":  30,
+                          "week_ahead":  4,
+                          "fed_speeches":  0,
+                          "calendar":  19
+                      },
+    "gemini_meta":  {
+                        "model_version":  "gemini-3.5-flash-lite",
+                        "finish_reason":  "STOP",
+                        "usage":  {
+                                      "promptTokenCount":  7099,
+                                      "candidatesTokenCount":  342,
+                                      "totalTokenCount":  7441,
+                                      "promptTokensDetails":  {
+                                                                  "modality":  "TEXT",
+                                                                  "tokenCount":  7099
+                                                              },
+                                      "serviceTier":  "standard"
+                                  },
+                        "search_queries":  {
+
+                                           },
+                        "grounding_chunks":  0
+                    }
+}

@@ -1,0 +1,25 @@
+{
+    "score":  1,
+    "total":  2,
+    "answers_file":  "answers_before_extra.jsonl",
+    "items":  [
+                  {
+                      "id":  "q25",
+                      "auto_ok":  false,
+                      "missing":  "(3,17 / 3.17)",
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q26",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  }
+              ]
+}

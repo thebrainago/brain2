@@ -1,0 +1,144 @@
+{
+    "id":  "q01",
+    "q":  "Hệ xs6 được kích hoạt bởi tín hiệu nào? Mô tả ngắn điều kiện.",
+    "answer":  "Hệ xs6 được kích hoạt bởi tín hiệu **g3_60z_mom3.0**: đi theo chiều lệnh lớn cấp 3 (GC ≥ 25 hợp đồng) khi z-score delta 60 phút vượt ngưỡng 3,0.\n- Lọc ADX: không lọc.\n- Phiên: New York (20:00–03:00 VN).\n- Kiểu: scalp (SL 10, TP 13, giữ tối đa 90 nến M1).\n- Trạng thái: ĐÃ TẮT từ 24/12/2026.",
+    "error":  null
+}
+{
+    "id":  "q02",
+    "q":  "Những hệ nào cần dữ liệu tick futures (GC/ES) để có tín hiệu?",
+    "answer":  "Dạ, các hệ cần dữ liệu tick futures (GC/ES) để sinh tín hiệu gồm:\n- **12 hệ order-flow \"r5L\"** chạy trên tài khoản demo:\n  - **Vàng (XAU):** `g2`, `x1`, `xs2`, `xs4`, `xs6`, `xs7`, `xs10` (lấy tick futures GC từ COMEX).\n  - **US500:** `u13`, `u12`, `u2`, `up1`, `up2` (lấy tick futures ES từ CME).\n- Riêng các EA (`V19`, `IBS US500`, `IBS vàng`, `DOW`) chạy trực tiếp trên nến CFD và **không** cần dữ liệu tick futures.",
+    "error":  null
+}
+{
+    "id":  "q03",
+    "q":  "xs10 bị chặn vào lệnh mới trong khung giờ nào theo giờ Việt Nam?",
+    "answer":  "xs10 bị chặn vào lệnh mới từ **04:00 đến 06:59 giờ Việt Nam** (tương ứng các giờ UTC 21, 22, 23). Từ 07:00 giờ VN trở đi, hệ thống xs10 sẽ tự động vào lệnh lại bình thường. Log hệ thống sẽ ghi nhận trạng thái này là \"CHAN GIO\".",
+    "error":  null
+}
+{
+    "id":  "q04",
+    "q":  "Trailing từng lệnh của các hệ US500 hiện đang cài mức kích hoạt (arm) và khoảng cách (dist) bao nhiêu?",
+    "answer":  "Theo `he_config.json` hiện tại, trailing từng lệnh của các hệ US500 (`u13`, `u12`, `u2`, `up1`, `up2`) được cài đặt:\n- **Kích hoạt (arm):** +15 điểm lãi.\n- **Khoảng cách (dist):** 2 điểm.\n- Nguồn kích hoạt tính theo đỉnh lãi (`peak`).",
+    "error":  null
+}
+{
+    "id":  "q05",
+    "q":  "Khi mất dữ liệu tick futures, những hệ nào vẫn tiếp tục giao dịch được?",
+    "answer":  "Khi mất dữ liệu tick futures, 12 hệ r5L (trên vàng và US500) sẽ dừng vào lệnh mới do thiếu dữ liệu. \n\nCác hệ sau vẫn tiếp tục giao dịch bình thường vì chỉ sử dụng nến CFD:\n- **V19** (vàng)\n- **IBS US500**\n- **IBS vàng**\n- **DOW** (US500)",
+    "error":  null
+}
+{
+    "id":  "q06",
+    "q":  "Hệ xs6 hiện có đang chạy vào lệnh mới không? Vì sao?",
+    "answer":  "Không, hệ xs6 hiện **không** chạy vào lệnh mới.\nVì hệ xs6 đã được Anh duyệt tắt từ 24/12/2026 (`disabled_systems = [\"xs6\"]`).",
+    "error":  null
+}
+{
+    "id":  "q07",
+    "q":  "Hệ g2 vào lệnh theo tín hiệu gì?",
+    "answer":  "Hệ **g2** (hệ vàng dạng giỏ) vào lệnh theo tín hiệu **lnor_break_trend**:\n- **Điều kiện phá vỡ:** Giá đóng cửa phá đỉnh hoặc đáy của vùng mở cửa London (08:00–08:30 giờ London).\n- **Bộ lọc xu hướng:** Phá lên khi giá nằm trên EMA55 H1 (mua); phá xuống khi giá nằm dưới EMA55 H1 (bán).\n- **Bộ lọc phụ:** Yêu cầu ADX H1 \u003e 20 và tuân thủ các khung giờ hoạt động của hệ.",
+    "error":  null
+}
+{
+    "id":  "q08",
+    "q":  "xs7 dùng tín hiệu gì và SL/TP/thời gian giữ bao nhiêu?",
+    "answer":  "Hệ **xs7** (vàng) dùng tín hiệu `day_ext_fail`: phá đỉnh/đáy trong ngày nhưng thất bại (vượt đỉnh đóng cửa lại dưới đỉnh kèm delta 15 phút âm để bán, hoặc thủng đáy đóng lại trên đáy kèm delta dương để mua).\n- Điều kiện: ADX \u003e 20, phiên New York.\n- Quản lý: Cắt lỗ (SL) 8 USD, Chốt lời (TP) 18 USD.\n- Thời gian giữ tối đa: 30 nến M1.",
+    "error":  null
+}
+{
+    "id":  "q09",
+    "q":  "Hệ x1 chỉ được vào lệnh trong phiên nào (giờ VN)?",
+    "answer":  "Hệ x1 được giao dịch trong phiên **ldny** (London và New York). \nTheo giờ Việt Nam, phiên này diễn ra từ **14:00 đến 03:00** hôm sau.",
+    "error":  null
+}
+{
+    "id":  "q10",
+    "q":  "DOW vào lệnh vào ngày nào, giờ nào (giờ VN) và giữ bao lâu?",
+    "answer":  "Hệ thống DOW (US500) vào lệnh vào **Thứ Hai hàng tuần**, lúc **07:05 sáng giờ Việt Nam** (00:05 giờ server Exness). \nThời gian giữ lệnh là **24 giờ**, sau đó tự động đóng lệnh. Hệ thống này không sử dụng Cắt lỗ (SL) hay Chốt lời (TP) cố định.",
+    "error":  null
+}
+{
+    "id":  "q11",
+    "q":  "IBS US500 mua khi điều kiện nào và thoát khi nào?",
+    "answer":  "- Mua khi nến D1 vừa đóng có chỉ số IBS \u003c 0,2 (không dùng lọc MA200).\n- Thoát khi nến D1 đóng cửa cao hơn đóng cửa ngày trước đó (nến tăng đầu tiên) hoặc giữ tối đa 5 ngày.\n- Không dùng SL.",
+    "error":  null
+}
+{
+    "id":  "q12",
+    "q":  "V19 vào lệnh khi nào và SL/TP đặt theo gì?",
+    "answer":  "V19 (vàng, H1) vào lệnh khi nến H1 phá kênh Donchian 55 (mua khi đóng cửa cao hơn đỉnh 55 nến trước, bán khi thấp hơn đáy) và thỏa mãn lọc xu hướng D1 (giá đóng cửa D1 trên/dưới EMA200 D1) cùng bộ lọc Kaufman ER (ER ≥ 0,30, không có file block).\nSL đặt theo 1,5 ATR và TP đặt theo 3 ATR (tính theo ATR14 H1).",
+    "error":  null
+}
+{
+    "id":  "q13",
+    "q":  "Backtest 6 tháng 31/05–27/11/2026 của bộ hệ cho lãi ròng, DD và PF bao nhiêu?",
+    "answer":  "Dựa trên hệ thống:\n- Lãi ròng (net): 38.697,7\n- Sụt giảm tối đa (DD): 1.184,5\n- Profit Factor (PF): 2,74\n(Giai đoạn backtest: 31/05–27/11/2026).",
+    "error":  null
+}
+{
+    "id":  "q14",
+    "q":  "Các hệ giỏ (basket) có đặt SL không? Cách quản lý rổ thế nào?",
+    "answer":  "Các hệ giỏ (basket) **không đặt Stop Loss (SL)**. \nCách quản lý: Nếu giá đi ngược chiều, hệ thống sẽ nhồi thêm lệnh cùng chiều theo bước giá (gap, giãn dần ×1,4, lot đều, tối đa maxN tầng). Rổ sẽ được đóng chốt toàn bộ khi giá trung bình đạt mức lãi mục tiêu (btp).",
+    "error":  null
+}
+{
+    "id":  "q15",
+    "q":  "Những hệ nào được trailing từng lệnh quản lý, và những hệ nào không?",
+    "answer":  "- **Hệ được trailing từng lệnh quản lý** (7 hệ giỏ): g2, x1 (vàng) và u13, u12, u2, up1, up2 (US500).\n- **Hệ KHÔNG được quản lý**: 5 hệ scalp vàng (xs2, xs4, xs6, xs7, xs10), 4 EA riêng (V19, IBS US500, IBS vàng, DOW), và các lệnh tay.",
+    "error":  null
+}
+{
+    "id":  "q16",
+    "q":  "xs4 đánh theo tín hiệu gì, theo chiều hay ngược chiều?",
+    "answer":  "Hệ xs4 đánh theo **mất cân bằng footprint (imbalance)** của vàng với z-score 15 phút vượt 3,0. \nHành động: **ĐÁNH NGƯỢC** chiều mất cân bằng (fade).",
+    "error":  null
+}
+{
+    "id":  "q17",
+    "q":  "Hệ u2 dựa trên hiện tượng order flow nào?",
+    "answer":  "Hệ u2 (absorb_fade_5_1.5_1.0) dựa trên hiện tượng **hấp thụ (absorption)** của order flow. \n- Delta 5 phút cực đoan ($|z| \u003e 1,5$) nhưng giá gần như không đi (biến động $\u003c 1,0$ ATR) kèm khối lượng cao hơn trung bình. \n- Hệ thống đánh ngược chiều delta (fade) vì lệnh lớn đang bị hấp thụ và giá không phá được.",
+    "error":  null
+}
+{
+    "id":  "q18",
+    "q":  "Hệ ghép (pair) như xs2, xs10, up1, up2 chỉ có tín hiệu khi nào?",
+    "answer":  "Hệ ghép (pair) chỉ có tín hiệu khi:\n1. Thành phần thứ nhất xuất hiện.\n2. Thành phần thứ hai xuất hiện **cùng chiều** trong **30 nến gần nhất**.\n3. **Không có** tín hiệu ngược chiều nào của thành phần thứ hai trong 30 nến đó.",
+    "error":  null
+}
+{
+    "id":  "q19",
+    "q":  "Trần tổng lot của lớp chung he_layer cho vàng và US500 là bao nhiêu?",
+    "answer":  "Trần tổng lot của lớp chung `he_layer` theo hệ thống:\n- Vàng (XAU): tối đa **0,38 lot**.\n- SP500 (US500): tối đa **11,4 lot**.",
+    "error":  null
+}
+{
+    "id":  "q20",
+    "q":  "Khi Anh hỏi phân tích vàng, câu trả lời bắt buộc phải dùng những dữ liệu nào?",
+    "answer":  "Khi Anh hỏi phân tích vàng, câu trả lời bắt buộc phải dùng các dữ liệu sau:\n1. Tường quyền chọn mua/bán (call wall / put wall).\n2. Chỉ số GEX/gamma đã quy đổi sang giá CFD bằng basis hiện tại.\n3. Dữ liệu order flow (delta, hấp thụ, lệnh lớn, footprint).\n4. Vùng giá CFD cụ thể và hành động cụ thể (đứng ngoài / chờ giá về vùng X / mua vùng X–Y, cắt lỗ Z, chốt lời W...).",
+    "error":  null
+}
+{
+    "id":  "q21",
+    "q":  "Lúc 05:30 sáng giờ VN, xs10 có tín hiệu mua. Hệ có vào lệnh không? Giải thích.",
+    "answer":  "Lúc 05:30 sáng giờ VN, hệ xs10 **KHÔNG** vào lệnh mua. \n\nGiải thích: xs10 thuộc nhóm 12 hệ r5L, bị chặn vào lệnh mới từ 04:00 đến 06:59 giờ VN (`entry_block_utc_hours`, tương ứng 21:00–23:00 UTC). Log sẽ ghi \"CHAN GIO\".",
+    "error":  null
+}
+{
+    "id":  "q22",
+    "q":  "Nếu tick futures GC/ES ngừng cập nhật 20 phút, hệ nào còn có thể mở lệnh mới và hệ nào thì không?",
+    "answer":  "Khi tick futures GC/ES ngừng cập nhật 20 phút (vượt `fut_max_age_s = 600` giây):\n\n- **Hệ KHÔNG ĐƯỢC mở lệnh mới:** Toàn bộ **12 hệ r5L** (g2, x1, xs2, xs4, xs6, xs7, xs10 trên vàng; u13, u12, u2, up1, up2 trên US500) sẽ bị dừng mở lệnh mới do mất dữ liệu tick futures (ghi nhận lỗi `futures_cu`).\n- **Hệ VẪN CÒN ĐƯỢC mở lệnh mới:** Các **EA riêng (V19, IBS US500, IBS vàng, DOW)** vẫn giao dịch và mở lệnh bình thường vì chỉ sử dụng nến CFD, không phụ thuộc vào tick futures.",
+    "error":  null
+}
+{
+    "id":  "q23",
+    "q":  "Một báo cáo đề xuất 6 lệnh scalp vàng nhỏ trong phiên Á mà không nhắc tường quyền chọn hay GEX. Theo luật của Anh, báo cáo này thiếu gì và nên điều chỉnh thế nào?",
+    "answer":  "Theo luật của Anh, báo cáo đó thiếu: tường quyền chọn (call/put wall), GEX quy đổi sang giá CFD (Exness) và dữ liệu order flow. \n\nAnh ưu tiên ít lệnh, winrate cao và R:R tốt, không đánh nhiều lệnh scalp nhỏ lẻ phiên Á. Đề xuất điều chỉnh: đứng ngoài, chờ giá về vùng cân bằng theo order flow và tường quyền chọn mới xét lệnh.",
+    "error":  null
+}
+{
+    "id":  "q24",
+    "q":  "xs6 và xs4 khác nhau thế nào về chiều đánh (theo hay ngược tín hiệu order flow)?",
+    "answer":  "- **xs4** (imb15z_fade3.0): Đánh **NGƯỢC** chiều (fade) khi mất cân bằng footprint (imbalance z-score 15 phút \u003e 3,0).\n- **xs6** (g3_60z_mom3.0): Đi **THEO** chiều (mom) lệnh lớn cấp 3 (delta z-score 60 phút \u003e 3,0). (Lưu ý: xs6 đã tắt từ 24/12/2026).",
+    "error":  null
+}

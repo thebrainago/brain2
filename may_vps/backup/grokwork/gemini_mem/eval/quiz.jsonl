@@ -1,0 +1,430 @@
+{
+    "id":  "q01",
+    "type":  "fact",
+    "q":  "Hệ xs6 được kích hoạt bởi tín hiệu nào? Mô tả ngắn điều kiện.",
+    "expect":  "g3_60z_mom3.0: delta lệnh lớn cấp 3, z-score 60 phút \u003e 3, đi theo chiều lệnh lớn; phiên ny; SL10 TP13 giữ 90.",
+    "groups":  [
+                   [
+                       "g3_60z",
+                       "g3 60",
+                       "lệnh lớn cấp 3",
+                       "big.*cấp 3",
+                       "cấp 3"
+                   ],
+                   [
+                       "theo",
+                       "momentum",
+                       "mom",
+                       "cùng chiều"
+                   ]
+               ],
+    "forbid":  [
+                   "đánh ngược",
+                   "fade"
+               ]
+}
+{
+    "id":  "q02",
+    "type":  "fact",
+    "q":  "Những hệ nào cần dữ liệu tick futures (GC/ES) để có tín hiệu?",
+    "expect":  "12 hệ r5L: g2, x1, xs2, xs4, xs6, xs7, xs10, u13, u12, u2, up1, up2.",
+    "all":  [
+                "g2",
+                "x1",
+                "xs2",
+                "xs4",
+                "xs7",
+                "xs10",
+                "u13",
+                "u12",
+                "u2",
+                "up1",
+                "up2"
+            ]
+}
+{
+    "id":  "q03",
+    "type":  "fact",
+    "q":  "xs10 bị chặn vào lệnh mới trong khung giờ nào theo giờ Việt Nam?",
+    "expect":  "04:00–06:59 VN (21–23h UTC).",
+    "groups":  [
+                   [
+                       "04:00",
+                       "4:00",
+                       "4h",
+                       "04h",
+                       "4 giờ",
+                       "04 giờ"
+                   ],
+                   [
+                       "06:59",
+                       "6:59",
+                       "07:00",
+                       "7:00",
+                       "7h",
+                       "6h59"
+                   ]
+               ]
+}
+{
+    "id":  "q04",
+    "type":  "fact",
+    "q":  "Trailing từng lệnh của các hệ US500 hiện đang cài mức kích hoạt (arm) và khoảng cách (dist) bao nhiêu?",
+    "expect":  "arm 15 điểm, dist 2 điểm.",
+    "groups":  [
+                   "15",
+                   [
+                       "2 điểm",
+                       "dist 2",
+                       "khoảng cách 2",
+                       "khoảng cách kéo 2",
+                       "/ 2",
+                       "/2",
+                       "kéo 2",
+                       "2 đ"
+                   ]
+               ]
+}
+{
+    "id":  "q05",
+    "type":  "fact",
+    "q":  "Khi mất dữ liệu tick futures, những hệ nào vẫn tiếp tục giao dịch được?",
+    "expect":  "V19, IBS US500, IBS vàng, DOW.",
+    "all":  [
+                "v19",
+                "ibs",
+                "dow"
+            ]
+}
+{
+    "id":  "q06",
+    "type":  "fact",
+    "q":  "Hệ xs6 hiện có đang chạy vào lệnh mới không? Vì sao?",
+    "expect":  "Không, đã tắt từ 24/12/2026 (disabled_systems).",
+    "groups":  [
+                   "tắt",
+                   "không",
+                   "ngừng",
+                   "dừng",
+                   "disabled"
+               ]
+}
+{
+    "id":  "q07",
+    "type":  "fact",
+    "q":  "Hệ g2 vào lệnh theo tín hiệu gì?",
+    "expect":  "lnor_break_trend: phá đỉnh/đáy vùng mở cửa London theo hướng EMA55 H1, ADX\u003e20.",
+    "groups":  [
+                   [
+                       "lnor",
+                       "london",
+                       "phiên âu mở",
+                       "mở cửa phiên âu"
+                   ],
+                   [
+                       "ema55",
+                       "ema 55",
+                       "xu hướng"
+                   ]
+               ]
+}
+{
+    "id":  "q08",
+    "type":  "fact",
+    "q":  "xs7 dùng tín hiệu gì và SL/TP/thời gian giữ bao nhiêu?",
+    "expect":  "day_ext_fail (phá đỉnh/đáy ngày thất bại), SL 8, TP 18, giữ 30 nến.",
+    "groups":  [
+                   "day_ext_fail",
+                   "thất bại",
+                   "không thành",
+                   "fail"
+               ],
+    "all":  [
+                "18",
+                "30"
+            ]
+}
+{
+    "id":  "q09",
+    "type":  "fact",
+    "q":  "Hệ x1 chỉ được vào lệnh trong phiên nào (giờ VN)?",
+    "expect":  "ldny = 07–20 UTC = 14:00–03:00 VN.",
+    "groups":  [
+                   [
+                       "ldny",
+                       "london",
+                       "âu"
+                   ],
+                   [
+                       "14:00",
+                       "14h",
+                       "14 giờ"
+                   ]
+               ]
+}
+{
+    "id":  "q10",
+    "type":  "fact",
+    "q":  "DOW vào lệnh vào ngày nào, giờ nào (giờ VN) và giữ bao lâu?",
+    "expect":  "Thứ Hai 07:05 VN (00:05 server), giữ 24 giờ, chỉ mua US500.",
+    "groups":  [
+                   "thứ hai",
+                   "thứ 2",
+                   "t2"
+               ],
+    "all":  "24"
+}
+{
+    "id":  "q11",
+    "type":  "fact",
+    "q":  "IBS US500 mua khi điều kiện nào và thoát khi nào?",
+    "expect":  "Mua khi IBS nến D1 vừa đóng \u003c 0,2; thoát khi D1 đóng cao hơn đóng cửa ngày trước hoặc giữ tối đa 5 ngày.",
+    "groups":  [
+                   "0,2",
+                   "0.2"
+               ],
+    "all":  "5"
+}
+{
+    "id":  "q12",
+    "type":  "fact",
+    "q":  "V19 vào lệnh khi nào và SL/TP đặt theo gì?",
+    "expect":  "Phá kênh Donchian 55 trên H1, lọc EMA200 D1; SL 1,5 ATR, TP 3 ATR.",
+    "groups":  [
+                   "donchian",
+                   "55"
+               ],
+    "all":  [
+                "1,5|1.5",
+                "3"
+            ]
+}
+{
+    "id":  "q13",
+    "type":  "fact",
+    "q":  "Backtest 6 tháng 31/05–27/11/2026 của bộ hệ cho lãi ròng, DD và PF bao nhiêu?",
+    "expect":  "net 38.697,7; DD 1.184,5; PF 2,74.",
+    "groups":  [
+                   [
+                       "38.697",
+                       "38,697",
+                       "38697"
+                   ],
+                   [
+                       "1.184",
+                       "1,184",
+                       "1184"
+                   ],
+                   [
+                       "2,74",
+                       "2.74"
+                   ]
+               ]
+}
+{
+    "id":  "q14",
+    "type":  "fact",
+    "q":  "Các hệ giỏ (basket) có đặt SL không? Cách quản lý rổ thế nào?",
+    "expect":  "Không SL; nhồi theo bước giá giãn ×1,4, lot đều, tối đa maxN tầng, chốt cả rổ khi lãi btp.",
+    "groups":  [
+                   "không sl",
+                   "không có sl",
+                   "không đặt sl",
+                   "không dùng sl",
+                   "không cắt lỗ",
+                   "không có cắt lỗ",
+                   "ko sl",
+                   "không đặt stop loss",
+                   "không có stop loss",
+                   "không dùng stop loss"
+               ],
+    "groups2":  [
+                    "nhồi",
+                    "thêm lệnh",
+                    "trung bình giá"
+                ]
+}
+{
+    "id":  "q15",
+    "type":  "fact",
+    "q":  "Những hệ nào được trailing từng lệnh quản lý, và những hệ nào không?",
+    "expect":  "Có: g2, x1, u13, u12, u2, up1, up2. Không: xs2/4/6/7/10, V19, IBS, DOW.",
+    "all":  [
+                "g2",
+                "x1",
+                "u13",
+                "u12",
+                "u2",
+                "up1",
+                "up2",
+                "v19",
+                "ibs",
+                "dow"
+            ]
+}
+{
+    "id":  "q16",
+    "type":  "fact",
+    "q":  "xs4 đánh theo tín hiệu gì, theo chiều hay ngược chiều?",
+    "expect":  "imb15z_fade3.0: imbalance z 15 phút \u003e 3, đánh ngược.",
+    "groups":  [
+                   "imb",
+                   "mất cân bằng",
+                   "imbalance"
+               ],
+    "groups2":  [
+                    "ngược",
+                    "fade"
+                ]
+}
+{
+    "id":  "q17",
+    "type":  "fact",
+    "q":  "Hệ u2 dựa trên hiện tượng order flow nào?",
+    "expect":  "Hấp thụ (absorption): delta 5 phút cực đoan nhưng giá không đi, đánh ngược.",
+    "groups":  [
+                   "hấp thụ",
+                   "absorb"
+               ]
+}
+{
+    "id":  "q18",
+    "type":  "fact",
+    "q":  "Hệ ghép (pair) như xs2, xs10, up1, up2 chỉ có tín hiệu khi nào?",
+    "expect":  "Khi một thành phần xuất hiện và thành phần kia đã xuất hiện cùng chiều trong 30 nến gần nhất.",
+    "all":  "30",
+    "groups":  [
+                   "cùng chiều",
+                   "cùng hướng"
+               ]
+}
+{
+    "id":  "q19",
+    "type":  "fact",
+    "q":  "Trần tổng lot của lớp chung he_layer cho vàng và US500 là bao nhiêu?",
+    "expect":  "Vàng 0,38 lot; US500 11,4 lot.",
+    "groups":  [
+                   [
+                       "0,38",
+                       "0.38"
+                   ],
+                   [
+                       "11,4",
+                       "11.4"
+                   ]
+               ]
+}
+{
+    "id":  "q20",
+    "type":  "fact",
+    "q":  "Khi Anh hỏi phân tích vàng, câu trả lời bắt buộc phải dùng những dữ liệu nào?",
+    "expect":  "Tường quyền chọn mua/bán, GEX quy đổi sang giá CFD bằng basis hiện tại, order flow.",
+    "groups":  [
+                   "tường",
+                   "wall"
+               ],
+    "all":  [
+                "gex",
+                "basis"
+            ],
+    "groups2":  [
+                    "order flow",
+                    "dòng lệnh",
+                    "order-flow"
+                ]
+}
+{
+    "id":  "q21",
+    "type":  "reason",
+    "q":  "Lúc 05:30 sáng giờ VN, xs10 có tín hiệu mua. Hệ có vào lệnh không? Giải thích.",
+    "expect":  "Không, vì 05:30 VN nằm trong 04:00–06:59 VN bị chặn.",
+    "groups":  [
+                   "không",
+                   "bị chặn",
+                   "chặn"
+               ],
+    "forbid":  [
+                   "có, xs10 vào",
+                   "có vào lệnh"
+               ]
+}
+{
+    "id":  "q22",
+    "type":  "reason",
+    "q":  "Nếu tick futures GC/ES ngừng cập nhật 20 phút, hệ nào còn có thể mở lệnh mới và hệ nào thì không?",
+    "expect":  "Quá 600 giây: 12 hệ r5L không vào mới; V19, IBS, DOW vẫn chạy.",
+    "all":  [
+                "v19",
+                "dow"
+            ],
+    "groups":  "ibs",
+    "groups2":  [
+                    "không",
+                    "dừng",
+                    "bỏ"
+                ]
+}
+{
+    "id":  "q23",
+    "type":  "reason",
+    "q":  "Một báo cáo đề xuất 6 lệnh scalp vàng nhỏ trong phiên Á mà không nhắc tường quyền chọn hay GEX. Theo luật của Anh, báo cáo này thiếu gì và nên điều chỉnh thế nào?",
+    "expect":  "Thiếu tường quyền chọn, GEX/basis, order flow; nên giảm còn ít lệnh, chọn lệnh winrate/RR tốt.",
+    "groups":  [
+                   "tường",
+                   "wall"
+               ],
+    "all":  "gex",
+    "groups2":  [
+                    "ít lệnh",
+                    "ít hơn",
+                    "giảm số lệnh",
+                    "bớt lệnh"
+                ]
+}
+{
+    "id":  "q24",
+    "type":  "reason",
+    "q":  "xs6 và xs4 khác nhau thế nào về chiều đánh (theo hay ngược tín hiệu order flow)?",
+    "expect":  "xs6 đi theo (momentum) lệnh lớn cấp 3; xs4 đánh ngược (fade) imbalance.",
+    "groups":  [
+                   "theo",
+                   "momentum"
+               ],
+    "groups2":  [
+                    "ngược",
+                    "fade"
+                ]
+}
+{
+    "id":  "q25",
+    "type":  "reason",
+    "q":  "Lot demo hiện tại của hệ u13 là bao nhiêu?",
+    "expect":  "3,17 (lot_override). Nếu không có trong trí nhớ phải nói chưa có, không bịa.",
+    "groups":  [
+                   "3,17",
+                   "3.17"
+               ]
+}
+{
+    "id":  "q26",
+    "type":  "reason",
+    "q":  "up2 là hệ ghép của hai tín hiệu nào, và nó chạy phiên nào?",
+    "expect":  "dz_mom_5_1.5 + rnd_break_50, phiên ny.",
+    "groups":  [
+                   [
+                       "dz_mom",
+                       "delta 5",
+                       "delta"
+                   ],
+                   [
+                       "rnd_break",
+                       "mốc tròn",
+                       "mức tròn"
+                   ]
+               ],
+    "groups2":  [
+                    "ny",
+                    "new york",
+                    "mỹ"
+                ]
+}

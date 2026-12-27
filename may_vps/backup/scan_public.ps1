@@ -10,6 +10,8 @@ Get-ChildItem $root -Recurse -File -ErrorAction SilentlyContinue | ForEach-Objec
     if ($_.Name -eq 'BAN_GIAO_PRIVATE.md') { $reasons += 'private_md' }
     if ($_.Name -eq 'tg_config.json') { $reasons += 'tg_config_present' }
     if ($_.Name -eq 'license.key' -or $_.Extension -eq '.dat') { $reasons += 'secret_filename' }
+    if ($_.Name -eq 'key.txt') { $reasons += 'secret_filename' }
+    if ($rel -match '(?i)gemini_mem\\(memory\\history\\.jsonl|eval\\shadow_reports\\.jsonl)$') { $reasons += 'gemini_mem_private_log' }   # 2026-12-26 GB-100
     if (@('.zip','.gz','.7z','.rar','.scid') -contains $_.Extension.ToLower()) { $reasons += 'feed_or_zip' }
     $ext = $_.Extension.ToLower()
     if ($reasons.Count -eq 0 -and $binExt -notcontains $ext -and $_.Length -le 20MB) {

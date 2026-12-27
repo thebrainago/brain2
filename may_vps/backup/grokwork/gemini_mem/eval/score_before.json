@@ -1,0 +1,267 @@
+{
+    "score":  24,
+    "total":  26,
+    "answers_file":  "answers_before.jsonl",
+    "items":  [
+                  {
+                      "id":  "q01",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q02",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q03",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q04",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q05",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q06",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q07",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q08",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q09",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q10",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q11",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q12",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q13",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q14",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q15",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q16",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q17",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q18",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q19",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q20",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q21",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q22",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q23",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q24",
+                      "auto_ok":  true,
+                      "missing":  {
+
+                                  },
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q25",
+                      "auto_ok":  false,
+                      "missing":  "(3,17 / 3.17)",
+                      "forbid":  {
+
+                                 }
+                  },
+                  {
+                      "id":  "q26",
+                      "auto_ok":  false,
+                      "missing":  [
+                                      "(dz_mom / delta 5 / delta)",
+                                      "(rnd_break / mốc tròn / mức tròn)",
+                                      "(ny / new york / mỹ)"
+                                  ],
+                      "forbid":  {
+
+                                 }
+                  }
+              ]
+}

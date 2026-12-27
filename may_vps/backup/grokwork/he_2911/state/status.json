@@ -1,6 +1,6 @@
 {
     "state":  "chay",
-    "took_s":  0.1,
+    "took_s":  0.0,
     "assets":  [
                    {
                        "asset":  "XAU",
@@ -31,8 +31,8 @@
                      "gc":  null,
                      "es":  null
                  },
-    "ts":  "2026-12-25 03:00:15",
+    "ts":  "2026-12-28 03:00:13",
     "pid":  9532,
-    "free_mb":  1234,
-    "commit_pct":  56.3
+    "free_mb":  1161,
+    "commit_pct":  52.5
 }

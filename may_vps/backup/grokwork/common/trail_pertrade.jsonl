@@ -224929,3 +224929,10323 @@
                   },
     "err_n":  0
 }
+{
+    "ts":  "2026-12-25 03:01:10",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 03:06:12",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 03:11:14",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 03:16:15",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 03:21:17",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 03:26:19",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 03:31:20",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 03:36:22",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 03:41:23",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 03:46:25",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 03:51:27",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 03:56:28",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 04:01:31",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 04:06:32",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 04:11:34",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 04:16:36",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 04:21:37",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 04:26:39",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 04:31:41",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 04:36:42",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 04:41:44",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 04:46:46",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 04:51:47",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 04:56:49",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 05:01:51",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 05:06:52",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 05:11:54",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 05:16:56",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 05:21:58",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 05:26:59",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 05:32:01",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 05:37:02",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 05:42:04",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 05:47:05",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 05:52:07",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 05:57:09",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 06:02:10",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 06:07:12",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 06:12:14",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 06:17:15",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 06:22:17",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 06:27:19",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 06:32:21",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 06:37:22",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 06:42:24",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 06:47:26",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 06:52:28",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 06:57:30",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 07:02:31",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 07:07:33",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 07:12:35",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 07:17:37",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 07:22:38",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 07:27:40",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 07:32:42",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 07:37:44",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 07:42:46",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 07:47:47",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 07:52:49",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 07:57:51",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 08:02:52",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 08:07:54",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 08:12:56",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 08:17:58",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 08:22:59",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 08:28:01",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 08:33:03",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 08:38:05",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 08:43:06",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 08:48:08",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 08:53:10",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 08:58:11",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 09:03:13",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 09:08:15",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 09:13:16",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 09:18:18",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 09:23:20",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 09:28:21",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 09:33:23",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 09:38:25",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 09:43:26",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 09:48:28",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 09:53:30",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 09:58:31",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 10:03:33",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 10:08:35",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 10:13:37",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 10:18:38",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 10:23:40",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 10:28:42",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 10:33:43",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 10:38:46",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 10:43:47",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 10:48:49",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 10:53:51",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 10:58:53",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 11:03:55",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 11:08:57",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 11:13:58",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 11:19:00",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 11:24:02",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 11:29:04",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 11:34:06",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 11:39:08",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 11:44:10",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 11:49:11",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 11:54:13",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 11:59:14",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 12:04:16",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 12:09:18",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 12:14:20",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 12:19:22",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 12:24:24",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 12:29:26",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 12:34:28",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 12:39:30",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 12:44:33",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 12:49:35",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 12:54:37",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 12:59:39",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 13:04:41",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 13:09:43",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 13:14:45",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 13:19:47",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 13:24:49",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 13:29:51",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 13:34:53",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 13:39:54",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 13:44:56",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 13:49:58",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 13:55:00",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 14:00:02",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 14:05:04",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 14:10:06",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 14:15:08",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 14:20:11",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 14:25:13",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 14:30:14",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 14:35:16",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 14:40:18",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 14:45:20",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 14:50:22",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 14:55:24",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 15:00:26",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 15:05:29",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 15:10:30",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 15:15:32",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 15:20:34",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 15:25:37",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 15:30:39",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 15:35:41",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 15:40:42",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 15:45:44",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 15:50:46",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 15:55:48",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 16:00:49",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 16:05:51",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 16:10:53",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 16:15:54",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 16:20:56",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 16:25:58",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 16:31:00",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 16:36:02",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 16:41:04",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 16:46:06",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 16:51:08",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 16:56:09",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 17:01:11",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 17:06:13",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 17:11:15",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 17:16:17",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 17:21:19",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 17:26:20",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 17:31:22",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 17:36:24",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 17:41:26",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 17:46:27",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 17:51:29",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 17:56:31",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 18:01:32",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 18:06:34",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 18:11:36",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 18:16:38",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 18:21:40",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 18:26:41",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 18:31:43",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 18:36:45",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 18:41:47",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 18:46:49",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 18:51:51",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 18:56:53",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 19:01:55",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 19:06:56",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 19:11:58",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 19:17:00",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 19:22:02",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 19:27:04",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 19:32:06",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 19:37:08",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 19:42:10",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 19:47:12",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 19:52:13",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 19:57:15",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 20:02:17",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 20:07:19",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 20:12:21",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 20:17:23",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 20:22:24",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 20:27:26",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 20:32:28",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 20:37:30",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 20:42:32",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 20:47:33",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 20:52:35",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 20:57:37",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 21:02:39",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 21:07:40",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 21:12:42",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 21:17:44",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 21:22:46",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 21:27:49",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 21:32:51",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 21:37:53",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 21:42:54",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 21:47:56",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 21:52:58",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 21:58:00",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 22:03:02",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 22:08:04",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 22:13:05",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 22:18:07",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 22:23:09",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 22:28:11",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 22:33:12",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 22:38:14",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 22:43:16",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 22:48:17",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 22:53:19",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 22:58:20",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 23:03:22",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 23:08:24",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 23:13:25",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 23:18:27",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 23:23:29",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 23:28:30",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 23:33:32",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 23:38:34",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 23:43:35",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 23:48:37",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 23:53:39",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-25 23:58:41",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 00:03:42",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 00:08:44",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 00:13:45",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 00:18:47",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 00:23:48",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 00:28:50",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 00:33:52",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 00:38:53",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 00:43:55",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 00:48:56",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 00:53:58",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 00:59:00",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 01:04:01",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 01:09:03",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 01:14:05",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 01:19:07",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 01:24:08",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 01:29:10",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 01:34:12",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 01:39:13",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 01:44:15",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 01:49:16",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 01:54:18",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 01:59:20",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 02:04:21",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 02:09:23",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 02:14:24",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 02:19:26",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 02:24:27",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 02:29:29",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 02:34:30",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 02:39:32",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 02:44:33",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 02:49:35",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 02:54:36",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 02:59:38",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 03:04:40",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 03:09:41",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 03:14:43",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 03:19:44",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 03:24:46",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 03:29:48",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 03:34:49",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 03:39:51",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 03:44:52",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 03:49:54",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 03:54:55",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 03:59:56",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 04:04:58",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 04:09:59",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 04:15:01",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 04:20:03",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 04:25:04",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 04:30:06",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 04:35:07",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 04:40:09",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 04:45:11",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 04:50:12",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 04:55:13",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 05:00:15",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 05:05:17",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 05:10:18",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 05:15:20",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 05:20:21",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 05:25:23",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 05:30:24",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 05:35:26",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 05:40:27",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 05:45:29",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 05:50:30",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 05:55:32",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 06:00:33",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 06:05:35",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 06:10:36",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 06:15:38",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 06:20:39",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 06:25:41",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 06:30:43",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 06:35:44",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 06:40:46",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 06:45:47",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 06:50:49",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 06:55:50",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 07:00:52",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 07:05:53",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 07:10:55",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 07:15:56",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 07:20:58",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 07:25:59",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 07:31:01",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 07:36:02",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 07:41:03",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 07:46:05",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 07:51:06",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 07:56:08",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 08:01:09",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 08:06:10",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 08:11:11",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 08:16:13",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 08:21:14",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 08:26:15",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 08:31:17",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 08:36:18",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 08:41:19",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 08:46:21",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 08:51:22",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 08:56:23",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 09:01:24",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 09:06:25",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 09:11:27",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 09:16:28",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 09:21:29",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 09:26:31",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 09:31:32",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 09:36:33",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 09:41:34",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 09:46:36",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 09:51:37",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 09:56:39",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 10:01:40",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 10:06:41",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 10:11:43",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 10:16:44",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 10:21:45",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 10:26:47",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 10:31:48",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 10:36:49",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 10:41:51",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 10:46:52",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 10:51:53",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 10:56:55",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 11:01:56",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 11:06:58",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 11:11:59",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 11:17:00",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 11:22:02",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 11:27:03",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 11:32:04",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 11:37:06",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 11:42:07",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 11:47:08",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 11:52:09",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 11:57:11",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 12:02:12",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 12:07:13",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 12:12:15",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 12:17:16",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 12:22:17",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 12:27:18",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 12:32:20",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 12:37:22",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 12:42:23",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 12:47:24",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 12:52:25",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 12:57:27",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 13:02:28",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 13:07:29",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 13:12:30",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 13:17:32",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 13:22:33",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 13:27:34",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 13:32:35",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 13:37:37",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 13:42:38",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 13:47:39",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 13:52:41",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 13:57:42",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 14:02:43",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 14:07:45",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 14:12:46",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 14:17:47",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 14:22:49",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 14:27:50",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 14:32:51",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 14:37:53",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 14:42:54",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 14:47:55",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 14:52:57",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 14:57:58",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 15:02:59",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 15:08:01",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 15:13:02",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 15:18:04",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 15:23:05",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 15:28:07",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 15:33:08",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 15:38:09",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 15:43:11",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 15:48:12",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 15:53:14",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 15:58:15",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 16:03:17",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 16:08:18",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 16:13:20",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 16:18:21",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 16:23:23",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 16:28:24",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 16:33:26",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 16:38:27",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 16:43:29",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 16:48:30",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 16:53:31",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 16:58:33",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 17:03:35",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 17:08:36",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 17:13:38",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 17:18:39",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 17:23:40",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 17:28:43",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 17:33:44",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 17:38:45",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 17:43:47",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 17:48:48",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 17:53:49",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 17:58:50",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 18:03:52",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 18:08:53",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 18:13:54",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 18:18:56",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 18:23:57",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 18:28:58",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 18:34:00",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 18:39:01",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 18:44:02",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 18:49:04",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 18:54:05",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 18:59:06",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 19:04:08",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 19:09:09",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 19:14:10",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 19:19:11",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 19:24:13",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 19:29:15",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 19:34:17",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 19:39:18",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 19:44:20",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 19:49:21",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 19:54:23",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 19:59:24",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 20:04:25",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 20:09:27",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 20:14:28",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 20:19:30",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 20:24:31",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 20:29:33",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 20:34:34",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 20:39:35",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 20:44:37",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 20:49:40",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 20:54:41",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 20:59:43",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 21:04:44",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 21:09:46",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 21:14:47",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 21:19:49",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 21:24:51",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 21:29:52",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 21:34:53",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 21:39:55",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 21:44:56",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 21:49:58",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 21:54:59",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 22:00:01",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 22:05:02",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 22:10:04",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 22:15:05",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 22:20:07",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 22:25:08",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 22:30:09",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 22:35:11",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 22:40:12",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 22:45:13",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 22:50:14",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 22:55:16",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 23:00:17",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 23:05:18",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 23:10:20",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 23:15:21",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 23:20:23",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 23:25:24",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 23:30:25",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 23:35:27",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 23:40:28",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 23:45:29",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 23:50:31",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-26 23:55:32",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 00:00:34",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 00:05:35",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 00:10:37",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 00:15:38",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 00:20:40",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 00:25:41",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 00:30:42",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 00:35:44",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 00:40:45",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 00:45:47",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 00:50:48",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 00:55:49",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 01:00:51",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 01:05:52",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 01:10:53",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 01:15:55",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 01:20:56",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 01:25:58",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 01:30:59",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 01:36:01",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 01:41:02",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 01:46:03",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 01:51:05",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 01:56:06",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 02:01:08",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 02:06:09",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 02:11:11",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 02:16:12",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 02:21:14",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 02:26:15",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 02:31:17",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 02:36:18",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 02:41:19",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 02:46:21",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 02:51:22",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 02:56:23",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 03:01:26",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 03:06:27",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 03:11:29",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 03:16:30",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 03:21:31",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 03:26:33",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 03:31:34",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 03:36:36",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 03:41:37",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 03:46:38",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 03:51:40",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 03:56:41",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 04:01:42",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 04:06:43",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 04:11:45",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 04:16:46",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 04:21:48",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 04:26:49",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 04:31:50",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 04:36:52",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 04:41:53",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 04:46:54",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 04:51:56",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 04:56:57",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 05:01:58",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 05:07:00",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 05:12:01",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 05:17:03",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 05:22:04",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 05:27:05",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 05:32:07",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 05:37:08",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 05:42:09",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 05:47:10",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 05:52:12",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 05:57:13",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 06:02:14",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 06:07:16",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 06:12:17",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 06:17:18",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 06:22:20",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 06:27:21",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 06:32:22",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 06:37:24",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 06:42:25",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 06:47:26",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 06:52:28",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 06:57:29",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 07:02:30",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 07:07:32",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 07:12:33",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 07:17:34",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 07:22:36",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 07:27:37",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 07:32:38",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 07:37:40",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 07:42:41",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 07:47:42",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 07:52:44",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 07:57:45",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 08:02:46",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 08:07:48",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 08:12:49",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 08:17:51",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 08:22:52",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 08:27:53",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 08:32:54",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 08:37:56",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 08:42:57",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 08:47:59",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 08:53:00",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 08:58:01",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 09:03:02",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 09:08:04",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 09:13:05",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 09:18:06",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 09:23:08",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 09:28:09",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 09:33:11",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 09:38:12",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 09:43:14",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 09:48:15",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 09:53:16",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 09:58:18",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 10:03:19",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 10:08:20",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 10:13:22",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 10:18:23",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 10:23:24",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 10:28:26",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 10:33:27",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 10:38:29",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 10:43:30",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 10:48:31",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 10:53:33",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 10:58:34",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 11:03:35",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 11:08:37",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 11:13:38",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 11:18:40",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 11:23:41",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 11:28:43",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 11:33:44",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 11:38:45",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 11:43:47",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 11:48:48",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 11:53:50",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 11:58:51",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 12:03:52",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 12:08:54",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 12:13:55",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 12:18:57",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 12:23:58",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 12:28:59",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 12:34:01",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 12:39:02",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 12:44:03",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 12:49:05",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 12:54:06",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 12:59:07",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 13:04:09",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 13:09:10",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 13:14:12",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 13:19:13",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 13:24:14",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 13:29:15",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 13:34:17",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 13:39:18",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 13:44:20",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 13:49:21",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 13:54:22",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 13:59:24",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 14:04:25",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 14:09:27",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 14:14:28",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 14:19:29",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 14:24:31",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 14:29:32",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 14:34:34",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 14:39:35",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 14:44:37",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 14:49:38",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 14:54:39",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 14:59:41",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 15:04:42",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 15:09:44",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 15:14:45",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 15:19:46",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 15:24:48",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 15:29:49",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 15:34:51",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 15:39:52",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 15:44:53",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 15:49:54",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 15:54:56",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 15:59:57",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 16:04:59",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 16:10:00",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 16:15:02",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 16:20:03",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 16:25:04",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 16:30:06",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 16:35:07",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 16:40:09",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 16:45:10",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 16:50:11",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 16:55:13",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 17:00:14",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 17:05:15",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 17:10:17",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 17:15:18",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 17:20:20",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 17:25:21",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 17:30:23",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 17:35:24",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 17:40:25",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 17:45:27",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 17:50:28",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 17:55:30",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 18:00:31",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 18:05:32",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 18:10:34",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 18:15:35",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 18:20:37",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 18:25:38",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 18:30:39",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 18:35:41",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 18:40:42",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 18:45:43",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 18:50:45",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 18:55:46",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 19:00:48",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 19:05:49",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 19:10:50",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 19:15:52",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 19:20:53",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 19:25:54",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 19:30:56",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 19:35:57",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 19:40:59",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 19:46:00",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 19:51:02",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 19:56:03",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 20:01:05",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 20:06:06",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 20:11:08",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 20:16:10",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 20:21:12",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 20:26:13",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 20:31:15",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 20:36:16",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 20:41:18",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 20:46:19",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 20:51:20",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 20:56:21",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 21:01:23",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 21:06:24",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 21:11:25",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 21:16:26",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 21:21:28",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 21:26:29",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 21:31:31",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 21:36:32",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 21:41:33",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 21:46:35",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 21:51:36",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 21:56:37",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 22:01:38",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 22:06:40",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 22:11:41",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 22:16:42",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 22:21:43",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 22:26:45",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 22:31:46",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 22:36:47",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 22:41:49",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 22:46:50",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 22:51:51",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 22:56:52",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 23:01:54",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 23:06:55",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 23:11:56",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 23:16:58",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 23:21:59",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 23:27:00",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 23:32:02",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 23:37:03",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 23:42:04",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 23:47:05",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 23:52:07",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-27 23:57:08",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 00:02:09",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 00:07:11",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 00:12:13",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 00:17:14",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 00:22:15",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 00:27:16",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 00:32:18",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 00:37:19",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 00:42:20",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 00:47:21",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 00:52:23",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 00:57:24",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 01:02:25",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 01:07:27",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 01:12:28",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 01:17:29",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 01:22:31",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 01:27:32",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 01:32:33",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 01:37:34",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 01:42:36",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 01:47:37",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 01:52:38",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 01:57:40",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 02:02:41",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 02:07:42",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 02:12:44",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 02:17:45",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 02:22:46",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 02:27:49",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 02:32:50",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 02:37:52",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 02:42:53",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 02:47:54",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 02:52:56",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}
+{
+    "ts":  "2026-12-28 02:57:57",
+    "ev":  "status",
+    "mode":  "live",
+    "dry_run":  false,
+    "arm_source":  "peak",
+    "n":  0,
+    "positions":  {
+
+                  },
+    "err_n":  0
+}

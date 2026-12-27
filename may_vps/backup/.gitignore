@@ -7,6 +7,8 @@
 *.pkl
 *.pyc
 json_keys_only.txt
+key.txt
+**/key.txt
 tg_config.json
 **/tg_config.json
 secrets/

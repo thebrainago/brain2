@@ -1,2 +1,0 @@
-XAUUSDm m1 14000 (1, 'Success')
-US500m m1 14000 (1, 'Success')

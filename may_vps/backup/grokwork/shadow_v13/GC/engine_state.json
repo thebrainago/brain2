@@ -1,5 +1,5 @@
 {
-    "updated_local":  "2026-12-25 03:00:15",
+    "updated_local":  "2026-12-28 03:00:13",
     "tz":  "UTC+7",
     "engine":  "1.3-shadow",
     "alert_window":  [
@@ -7,72 +7,35 @@
                          "20:00"
                      ],
     "gc_1m_close":  {
-                        "2026-12-16 22:54":  3644.9,
-                        "2026-12-16 22:55":  3643.1,
-                        "2026-12-16 22:56":  3642.7,
-                        "2026-12-16 22:57":  3641.7,
-                        "2026-12-16 22:58":  3638.5,
-                        "2026-12-16 22:59":  3637.6,
-                        "2026-12-16 23:00":  3636.2,
-                        "2026-12-16 23:01":  3636.8,
-                        "2026-12-16 23:02":  3638.8,
-                        "2026-12-16 23:03":  3640.8,
-                        "2026-12-16 23:04":  3642.4,
-                        "2026-12-16 23:05":  3644.4,
-                        "2026-12-16 23:06":  3644.7,
-                        "2026-12-16 23:07":  3644.8,
-                        "2026-12-16 23:08":  3644.4,
-                        "2026-12-16 23:09":  3642.3,
-                        "2026-12-16 23:10":  3642.2,
-                        "2026-12-16 23:11":  3643.3,
-                        "2026-12-16 23:12":  3644.6,
-                        "2026-12-16 23:13":  3648.1,
-                        "2026-12-16 23:14":  3648.3,
-                        "2026-12-16 23:15":  3643.9,
-                        "2026-12-16 23:16":  3644.9,
-                        "2026-12-16 23:17":  3642.9,
-                        "2026-12-16 23:18":  3641.7,
-                        "2026-12-16 23:19":  3639.6,
-                        "2026-12-16 23:20":  3640.1,
-                        "2026-12-16 23:21":  3640.6,
-                        "2026-12-16 23:22":  3637.6,
                         "2026-12-16 23:23":  3635.6
                     },
     "status":  "STALE_DATA",
     "symbol":  "GCG7.COMEX",
     "price_units":  "GC futures",
     "last_tick_local":  "2026-12-16 23:23:37",
-    "data_age_sec":  704198.4,
+    "data_age_sec":  963395.8,
     "last_price":  3635.6,
     "session":  "NY",
     "trading_day":  "2026-12-16",
     "today":  {
-                  "open":  3725.0,
-                  "high":  3727.2,
-                  "low":  3635.1,
-                  "volume":  71779,
-                  "cvd":  -2017,
-                  "poc":  3680.0,
-                  "vah":  3697.4,
-                  "val":  3641.8,
-                  "vwap":  3677.93,
-                  "vwap_sd":  23.16,
+                  "open":  3635.6,
+                  "high":  3635.6,
+                  "low":  3635.6,
+                  "volume":  1,
+                  "cvd":  -1,
+                  "poc":  3635.6,
+                  "vah":  3635.6,
+                  "val":  3635.6,
+                  "vwap":  3635.6,
+                  "vwap_sd":  0.0,
                   "vwap_bands":  {
-                                     "+1":  3701.09,
-                                     "-1":  3654.77,
-                                     "+2":  3724.25,
-                                     "-2":  3631.61
+                                     "+1":  3635.6,
+                                     "-1":  3635.6,
+                                     "+2":  3635.6,
+                                     "-2":  3635.6
                                  }
               },
-    "prior_day":  {
-                      "trading_day":  "2026-12-15",
-                      "poc":  3725.0,
-                      "vah":  3733.4,
-                      "val":  3711.0,
-                      "high":  3748.2,
-                      "low":  3693.0,
-                      "close":  3724.9
-                  },
+    "prior_day":  null,
     "naked_pocs":  {
 
                    },
@@ -82,16 +45,16 @@
                                              "15:00",
                                              "16:00"
                                          ],
-                              "high":  3697.4,
-                              "low":  3682.8
+                              "high":  null,
+                              "low":  null
                           },
                "ny":  {
                           "window":  [
                                          "21:30",
                                          "22:30"
                                      ],
-                          "high":  3669.5,
-                          "low":  3644.8
+                          "high":  null,
+                          "low":  null
                       }
            },
     "unfinished_auctions":  {
@@ -131,275 +94,74 @@
               },
     "levels_above":  [
                          {
-                             "name":  "VAL",
-                             "price":  3641.8,
-                             "dist":  6.2
-                         },
-                         {
-                             "name":  "IB_NY_L",
-                             "price":  3644.8,
-                             "dist":  9.2
-                         },
-                         {
                              "name":  "OTL_PUTWALL",
                              "price":  3650.0,
                              "dist":  14.4
                          },
                          {
-                             "name":  "VWAP-1SD",
-                             "price":  3654.8,
-                             "dist":  19.2
+                             "name":  "OTL_MAXPAIN",
+                             "price":  3725.0,
+                             "dist":  89.4
                          },
                          {
-                             "name":  "IB_NY_H",
-                             "price":  3669.5,
-                             "dist":  33.9
+                             "name":  "OTL_CALLWALL",
+                             "price":  3750.0,
+                             "dist":  114.4
                          },
                          {
-                             "name":  "VWAP",
-                             "price":  3677.9,
-                             "dist":  42.3
+                             "name":  "OTL_GAMMAFLIP",
+                             "price":  3775.7,
+                             "dist":  140.1
                          }
                      ],
     "levels_below":  [
                          {
-                             "name":  "SESSION_LOW",
-                             "price":  3635.1,
-                             "dist":  -0.5
+                             "name":  "POC",
+                             "price":  3635.6,
+                             "dist":  0.0
                          },
                          {
-                             "name":  "VWAP-2SD",
-                             "price":  3631.6,
-                             "dist":  -4.0
+                             "name":  "VAH",
+                             "price":  3635.6,
+                             "dist":  0.0
+                         },
+                         {
+                             "name":  "VAL",
+                             "price":  3635.6,
+                             "dist":  0.0
+                         },
+                         {
+                             "name":  "VWAP",
+                             "price":  3635.6,
+                             "dist":  0.0
+                         },
+                         {
+                             "name":  "VWAP+1SD",
+                             "price":  3635.6,
+                             "dist":  0.0
+                         },
+                         {
+                             "name":  "VWAP-1SD",
+                             "price":  3635.6,
+                             "dist":  0.0
                          }
                      ],
-    "levels_at_price":  {
+    "levels_at_price":  [
+                            "POC",
+                            "VAH",
+                            "VAL",
+                            "VWAP",
+                            "VWAP+1SD",
+                            "VWAP-1SD",
+                            "VWAP+2SD",
+                            "VWAP-2SD"
+                        ],
+    "last_bars_5m":  {
 
-                        },
-    "last_bars_5m":  [
-                         {
-                             "t":  "2026-12-16 22:50:00",
-                             "o":  3646.4,
-                             "h":  3647.7,
-                             "l":  3644.9,
-                             "c":  3644.9,
-                             "vol":  256,
-                             "delta":  -26,
-                             "cvd":  -2245
-                         },
-                         {
-                             "t":  "2026-12-16 22:55:00",
-                             "o":  3645.2,
-                             "h":  3645.5,
-                             "l":  3636.5,
-                             "c":  3637.6,
-                             "vol":  1193,
-                             "delta":  121,
-                             "cvd":  -2124
-                         },
-                         {
-                             "t":  "2026-12-16 23:00:00",
-                             "o":  3637.9,
-                             "h":  3643.5,
-                             "l":  3635.7,
-                             "c":  3642.4,
-                             "vol":  870,
-                             "delta":  102,
-                             "cvd":  -2022
-                         },
-                         {
-                             "t":  "2026-12-16 23:05:00",
-                             "o":  3642.6,
-                             "h":  3645.6,
-                             "l":  3641.0,
-                             "c":  3642.3,
-                             "vol":  380,
-                             "delta":  -22,
-                             "cvd":  -2044
-                         },
-                         {
-                             "t":  "2026-12-16 23:10:00",
-                             "o":  3642.3,
-                             "h":  3648.7,
-                             "l":  3641.4,
-                             "c":  3648.3,
-                             "vol":  438,
-                             "delta":  50,
-                             "cvd":  -1994
-                         },
-                         {
-                             "t":  "2026-12-16 23:15:00",
-                             "o":  3648.0,
-                             "h":  3648.2,
-                             "l":  3638.7,
-                             "c":  3639.6,
-                             "vol":  458,
-                             "delta":  6,
-                             "cvd":  -1988
-                         }
-                     ],
-    "signals":  [
-                    {
-                        "time":  "2026-12-16 21:26:44",
-                        "type":  "BIG_TRADE_BUY",
-                        "dir":  "long",
-                        "price":  3661.0,
-                        "strength":  "medium",
-                        "detail":  "23 lots aggressive buy"
-                    },
-                    {
-                        "time":  "2026-12-16 21:37:44",
-                        "type":  "BIG_TRADE_SELL",
-                        "dir":  "short",
-                        "price":  3659.1,
-                        "strength":  "medium",
-                        "detail":  "24 lots aggressive sell"
-                    },
-                    {
-                        "time":  "2026-12-16 21:38:17",
-                        "type":  "BIG_TRADE_SELL",
-                        "dir":  "short",
-                        "price":  3657.4,
-                        "strength":  "medium",
-                        "detail":  "20 lots aggressive sell"
-                    },
-                    {
-                        "time":  "2026-12-16 21:45:00",
-                        "type":  "BIG_TRADE_BUY",
-                        "dir":  "long",
-                        "price":  3658.7,
-                        "strength":  "medium",
-                        "detail":  "26 lots aggressive buy"
-                    },
-                    {
-                        "time":  "2026-12-16 21:45:03",
-                        "type":  "BIG_TRADE_SELL",
-                        "dir":  "short",
-                        "price":  3662.0,
-                        "strength":  "medium",
-                        "detail":  "21 lots aggressive sell"
-                    },
-                    {
-                        "time":  "2026-12-16 21:45:15",
-                        "type":  "BIG_TRADE_SELL",
-                        "dir":  "short",
-                        "price":  3666.0,
-                        "strength":  "medium",
-                        "detail":  "30 lots aggressive sell"
-                    },
-                    {
-                        "time":  "2026-12-16 21:45:17",
-                        "type":  "BIG_TRADE_SELL",
-                        "dir":  "short",
-                        "price":  3665.6,
-                        "strength":  "medium",
-                        "detail":  "20 lots aggressive sell"
-                    },
-                    {
-                        "time":  "2026-12-16 21:45:47",
-                        "type":  "BIG_TRADE_SELL",
-                        "dir":  "short",
-                        "price":  3667.0,
-                        "strength":  "medium",
-                        "detail":  "21 lots aggressive sell"
-                    },
-                    {
-                        "time":  "2026-12-16 22:02:48",
-                        "type":  "BIG_TRADE_SELL",
-                        "dir":  "short",
-                        "price":  3659.2,
-                        "strength":  "medium",
-                        "detail":  "30 lots aggressive sell"
-                    },
-                    {
-                        "time":  "2026-12-16 22:12:59",
-                        "type":  "BIG_TRADE_SELL",
-                        "dir":  "short",
-                        "price":  3653.1,
-                        "strength":  "medium",
-                        "detail":  "39 lots aggressive sell"
-                    },
-                    {
-                        "time":  "2026-12-16 22:55:57",
-                        "type":  "BIG_TRADE_BUY",
-                        "dir":  "long",
-                        "price":  3643.0,
-                        "strength":  "medium",
-                        "detail":  "32 lots aggressive buy"
-                    },
-                    {
-                        "time":  "2026-12-16 22:57:05",
-                        "type":  "BIG_TRADE_BUY",
-                        "dir":  "long",
-                        "price":  3643.6,
-                        "strength":  "medium",
-                        "detail":  "31 lots aggressive buy"
-                    },
-                    {
-                        "time":  "2026-12-16 22:58:41",
-                        "type":  "BIG_TRADE_SELL",
-                        "dir":  "short",
-                        "price":  3640.0,
-                        "strength":  "medium",
-                        "detail":  "23 lots aggressive sell"
-                    },
-                    {
-                        "time":  "2026-12-16 22:58:46",
-                        "type":  "BIG_TRADE_BUY",
-                        "dir":  "long",
-                        "price":  3638.1,
-                        "strength":  "medium",
-                        "detail":  "36 lots aggressive buy"
-                    },
-                    {
-                        "time":  "2026-12-16 22:59:02",
-                        "type":  "BIG_TRADE_BUY",
-                        "dir":  "long",
-                        "price":  3637.8,
-                        "strength":  "medium",
-                        "detail":  "30 lots aggressive buy"
-                    },
-                    {
-                        "time":  "2026-12-16 22:59:08",
-                        "type":  "BIG_TRADE_BUY",
-                        "dir":  "long",
-                        "price":  3637.0,
-                        "strength":  "strong",
-                        "detail":  "55 lots aggressive buy"
-                    },
-                    {
-                        "time":  "2026-12-16 22:59:58",
-                        "type":  "DELTA_DIV_BULL",
-                        "dir":  "long",
-                        "price":  3636.5,
-                        "strength":  "medium",
-                        "detail":  "new session low, bar delta 121, cvd -2124 vs -1310"
-                    },
-                    {
-                        "time":  "2026-12-16 22:59:58",
-                        "type":  "IB_BREAK_DOWN",
-                        "dir":  "short",
-                        "price":  3637.6,
-                        "strength":  "medium",
-                        "detail":  "ny IB low 3644.8 broken, delta 121"
-                    },
-                    {
-                        "time":  "2026-12-16 23:03:08",
-                        "type":  "BIG_TRADE_BUY",
-                        "dir":  "long",
-                        "price":  3639.9,
-                        "strength":  "medium",
-                        "detail":  "21 lots aggressive buy"
-                    },
-                    {
-                        "time":  "2026-12-16 23:04:59",
-                        "type":  "DELTA_DIV_BULL",
-                        "dir":  "long",
-                        "price":  3635.7,
-                        "strength":  "strong",
-                        "detail":  "new session low, bar delta 102, cvd -2022 vs -2124"
-                    }
-                ],
+                     },
+    "signals":  {
+
+                },
     "alerts":  {
 
                },
@@ -408,22 +170,22 @@
                     },
     "last_alert_id":  null,
     "confluence":  {
-                       "state":  "WAIT_NO_LEVEL",
+                       "state":  "AT_LEVEL_NO_CONFIRMATION",
                        "long":  {
-                                    "score":  0,
+                                    "score":  2,
                                     "signals":  {
 
                                                 },
                                     "setup_recent":  false
                                 },
                        "short":  {
-                                     "score":  0,
+                                     "score":  2,
                                      "signals":  {
 
                                                  },
                                      "setup_recent":  false
                                  },
-                       "location_points":  0,
+                       "location_points":  2,
                        "rule":  "score = level points (max 2) + distinct same-direction signals near price in last 15m (max 3); CONFIRMED needs score\u003e=4 and a SETUP signal"
                    }
 }

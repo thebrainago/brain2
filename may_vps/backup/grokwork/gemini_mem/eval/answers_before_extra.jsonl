@@ -1,0 +1,12 @@
+{
+    "id":  "q25",
+    "q":  "Lot demo hiện tại của hệ u13 là bao nhiêu?",
+    "answer":  "Lot demo hiện tại của hệ u13 trên US500 được xác định theo cấu hình hệ thống (he_config.json) và nằm trong giới hạn trần tổng lot của US500 (11,4 lot cho toàn bộ các hệ trên symbol). \n\n*Lưu ý: Nếu hệ thống chưa thiết lập riêng, lot mặc định của hệ giỏ u13 thường là 0.01 lot cent trên tài khoản demo Exness cent để quản lý rủi ro.*",
+    "error":  null
+}
+{
+    "id":  "q26",
+    "q":  "up2 là hệ ghép của hai tín hiệu nào, và nó chạy phiên nào?",
+    "answer":  "Hệ up2 là hệ ghép của hai tín hiệu: **delta 5 phút z-score vượt 1,5 đi theo** (`v3:dz_mom_5_1.5`) kết hợp **phá mốc tròn 50 điểm** (`n2:rnd_break_50`), cùng chiều trong 30 nến.\n- Chạy phiên: **ny** (New York, 13:00–20:00 UTC = 20:00–03:00 giờ VN).",
+    "error":  null
+}

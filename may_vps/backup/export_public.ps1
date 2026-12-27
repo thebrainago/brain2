@@ -1,4 +1,4 @@
-﻿# export_public.ps1 — refresh secret-free staging. Safe to run daily at 03:00.
+# export_public.ps1 — refresh secret-free staging. Safe to run daily at 03:00.
 # Never prints secret values. Skips if free RAM < 300 MB.
 # 2026-12-07: exclude BAN_GIAO_PRIVATE.md, Telegram jsonl logs, feeds/logs/zips;
 # mask chat_id in CSV; redact account numbers; scrub *.json.bak_*; fail if secrets remain.
@@ -182,6 +182,7 @@ function Test-BlockedFileName([string]$name) {
     if ($n -eq 'tg_config.json') { return $true }
     if ($n -eq 'license.key') { return $true }
     if ($n -eq 'api.txt') { return $true }
+    if ($n -eq 'key.txt') { return $true }
     if ($n -match '^(tg_sends|tg_full|tg_final|tg_blocked|tg_full_test)\.jsonl$') { return $true }
     if ($n -match '(?i)^(basis_log|cfd_basis_log)\.jsonl$') { return $true }
     $ext = [System.IO.Path]::GetExtension($n).ToLower()
@@ -244,6 +245,7 @@ $excludeDirs = @(
 $excludeFiles = @(
     '*.pyc','*.scid','*.pkl','*.zip','*.gz','*.dat','*.7z','*.rar',
     'tg_config.json','BAN_GIAO_PRIVATE.md','license.key','api.txt',
+    'key.txt',   # 2026-12-26 GB-99: Gemini API key (gemini_macro key.txt)
     'tg_sends.jsonl','tg_full.jsonl','tg_final.jsonl','tg_blocked.jsonl','tg_full_test.jsonl'
 )
 $nestedXd = @('__pycache__','feeds','logs','sent','fxa_raw','.git','secrets','tmp_b2')
@@ -322,6 +324,7 @@ foreach ($n in @('restore.ps1','RESTORE.md','export_public.ps1','vps_backup_dail
 @(
     '*.zip','*.gz','*.7z','*.rar','*.dat','*.scid','*.pkl','*.pyc',
     'json_keys_only.txt',
+    'key.txt','**/key.txt',
     'tg_config.json','**/tg_config.json',
     'secrets/','**/secrets/',
     'BAN_GIAO_PRIVATE.md','**/BAN_GIAO_PRIVATE.md',
@@ -340,7 +343,9 @@ Get-ChildItem $Dest -Recurse -Directory -Force -ErrorAction SilentlyContinue | S
 foreach ($extra in @(
     (Join-Path $Dest 'grokwork\data'),
     (Join-Path $Dest 'grokwork\mbo_vps\data'),
-    (Join-Path $Dest 'grokwork\daily_report\out')
+    (Join-Path $Dest 'grokwork\daily_report\out'),
+    (Join-Path $Dest 'grokwork\gemini_mem\memory\history.jsonl'),   # 2026-12-26 GB-100: Gemini memory Q&A log
+    (Join-Path $Dest 'grokwork\gemini_mem\eval\shadow_reports.jsonl')   # 2026-12-26 GB-100: shadow reports (may quote tg_full)
 )) {
     if (Test-Path $extra) { Remove-Item $extra -Recurse -Force -ErrorAction SilentlyContinue }
 }
