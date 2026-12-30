@@ -4,6 +4,8 @@ Cập nhật: 14/12/2026 23:30 (UTC+7), phiên cuối của acc Grok cũ (acc th
 
 Chủ: **Phạm Việt Anh** (Vanh, Anh nagi; trong video thầy Đoàn đổi tên thành Lê Việt Anh), nam, sinh 01/07/1999 03:50 GMT+7, Hải Phòng (tài liệu ghi 03:55 là sai). Làm ở công ty xây dựng. GitHub `thebrainago`. Múi giờ Asia/Saigon (UTC+7). Anh viết tiếng Việt, thường không dấu. Bot trả lời tiếng Việt **có dấu**, gọi "anh", ngắn (báo cáo 3–8 dòng), chỉ số liệu thật, tiết kiệm token.
 
+> **MỚI NHẤT (30/12/2026): bàn giao đầy đủ về Muse Studio, kho thầy Đoàn và lá số của anh nằm ở repo riêng tư https://github.com/thebrainago/huyen-hoc, file `ban_giao/BAN_GIAO_PHIEN_2026-12-30.md` — xem [BAN_GIAO_2026-12-30.md](BAN_GIAO_2026-12-30.md).**
+>
 > **MỚI NHẤT (16/12/2026 ~04:45 UTC+7): đọc [`TRANG_THAI_2026-12-16.md`](TRANG_THAI_2026-12-16.md) mục 6 trước — J0115–J0124 đã gộp (`0285155`), muse06–09 đang làm J0125–J0131, job trống kế tiếp J0132, cổng G1–G4, việc chờ Anh.**
 >
 > **MỚI NHẤT (16/12/2026 ~01:50 UTC+7): đọc [`TRANG_THAI_2026-12-16.md`](TRANG_THAI_2026-12-16.md) trước — gộp 17 kết quả Muse đêm 16/12, cổng G1–G4, việc J0105–J0114 đã soạn chưa gửi.**
