@@ -138,3 +138,6 @@ Chỗ tốn ổ: `tmp_b2` ~825 MB (9.957 file), `vps_backup` ~722 MB (13.234 fil
   - Bộ cài Grok Bot updater cũ `Temp\2\sand-update-a7MCKe` (1.7.0, 123 MB), cache pip 26 MB, 29 file output terminal cũ 1,6 MB, 12 log MT5 cũ hơn 7 ngày 0,3 MB.
 - Xác nhận: `flow_daily.log` có `UPLOAD_OK 20261209` (msg 457). Ngày 20261209/20261210 của flow_archive và `mbo_vps\sent` (tự cắt còn 3 ngày) giữ nguyên.
 - Còn lớn, chờ Anh quyết: TickDb của Fxaurum API `AppData\Local\FxaurumRithmic\TickDb` ≈ 3,2 GB (ESZ6 2,9 GB, không đụng); trang file 3,8 GB; WinSxS sao lưu/tính năng tắt ≈ 3 GB (DISM báo nên dọn, chỉ 2 gói thu hồi được); Edge/WebView2 bản cũ 158.0.4370.45 ≈ 1,2 GB nhưng vẫn đang có tiến trình dùng; Cốc Cốc ≈ 1 GB (không chạy) gồm bộ cài 420 MB + cache updater 162 MB; cache Edge ≈ 0,4 GB; `feeds\*.scid` 219 MB (đang ghi).
+
+## 31/12/2026 ~11:45 UTC+7
+- GOLD4 chuyển LIVE demo, cap 0.06 lot, WithOV live_when_known. g2, x1, xs7, xs10 đã tắt qua disabled_systems. extra_trail loại magic 2026123101–04. Đã bật tự đăng nhập Administrator (chưa thử reboot). he_run pid 3996 đang chạy nhưng thieu_tickdb. Chi tiết: VPS_HE_THONG.md mục 8.
