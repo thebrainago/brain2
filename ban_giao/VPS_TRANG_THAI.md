@@ -141,3 +141,9 @@ Chỗ tốn ổ: `tmp_b2` ~825 MB (9.957 file), `vps_backup` ~722 MB (13.234 fil
 
 ## 31/12/2026 ~11:45 UTC+7
 - GOLD4 chuyển LIVE demo, cap 0.06 lot, WithOV live_when_known. g2, x1, xs7, xs10 đã tắt qua disabled_systems. extra_trail loại magic 2026123101–04. Đã bật tự đăng nhập Administrator (chưa thử reboot). he_run pid 3996 đang chạy nhưng thieu_tickdb. Chi tiết: VPS_HE_THONG.md mục 8.
+
+## 31/12/2026 ~13:10 UTC+7 — áp dụng phương án C trên demo
+- Anh duyệt 13:03. he_run disabled_systems = [xs6, g2, x1, xs7, xs10, xs4]; xs2 giữ nguyên.
+- Lot demo vàng: S03_NOM01 0.01, W05 0.01, W21 0.02, S07 0.01 (gold4 cap 0.06); V19 0.01 (InpRiskPct=0, InpLot=0.01, giữ ER30 + extra_trail); IBS_R6b XAU 0.01 (InpLotCoDinh=0.01). Tổng 0.07. Không đổi logic.
+- Demo terminal đã khởi động lại để nạp lot EA; he_run pid 1364, gold4 pid 5240. Backup: C:\GrokWork\backup_20261231_1303_optionC.
+- R7 và phân tích thêm danh mục đầy đủ có M01 (chỉ phân tích, chưa triển khai): D:\gc_bt\results\r7_20261231\; phân tích M01 ở các file 07_*.
