@@ -1,6 +1,16 @@
 # VPS — trạng thái đang đổi
 
-**Cập nhật lần cuối: 2026-12-15 00:15 UTC+7** (phiên VPS, kiểm kê chỉ đọc để bàn giao). Nếu ngày này đã cũ hơn 1–2 ngày, kiểm tra lại trên máy trước khi tin. Phiên nào sửa trạng thái thì cập nhật dòng này. Phần ổn định: [`VPS_HE_THONG.md`](VPS_HE_THONG.md). Bảng hệ thống: [`VPS_BANG_HE_THONG.md`](VPS_BANG_HE_THONG.md). Vận hành hằng ngày: [`VPS_VAN_HANH_HANG_NGAY.md`](VPS_VAN_HANH_HANG_NGAY.md). Dựng máy mới: [`VPS_DUNG_LAI_MAY_MOI.md`](VPS_DUNG_LAI_MAY_MOI.md). Chỉ mục: [`VPS_BAN_GIAO.md`](VPS_BAN_GIAO.md).
+**Cập nhật lần cuối: 2026-12-31 16:05 UTC+7** (phiên VPS, kiểm kê chỉ đọc để bàn giao). Nếu ngày này đã cũ hơn 1–2 ngày, kiểm tra lại trên máy trước khi tin. Phiên nào sửa trạng thái thì cập nhật dòng này. Phần ổn định: [`VPS_HE_THONG.md`](VPS_HE_THONG.md). Bảng hệ thống: [`VPS_BANG_HE_THONG.md`](VPS_BANG_HE_THONG.md). Vận hành hằng ngày: [`VPS_VAN_HANH_HANG_NGAY.md`](VPS_VAN_HANH_HANG_NGAY.md). Dựng máy mới: [`VPS_DUNG_LAI_MAY_MOI.md`](VPS_DUNG_LAI_MAY_MOI.md). Chỉ mục: [`VPS_BAN_GIAO.md`](VPS_BAN_GIAO.md).
+
+## R9 — Danh mục Vàng Core4 + US500 trên demo (áp dụng 31/12/2026 16:02 UTC+7)
+
+- Anh duyệt (31/12 15:53) tối ưu sau R8 và áp dụng trực tiếp phương án tốt nhất lên demo **434592421** (equity 12.135,55 USD). Backup tại `C:\GrokWork\backup_20261231_1605_r9_gold_us500\`.
+- **Tắt hệ mỏng/nhạy chi phí:** tắt `S07` (`gold4_config.json`, magic 2026123104), gỡ `V19_Risk` (`chart17.chr`, magic 20261219), thêm `xs2` vào `disabled_systems` trong `he_config.json` (tổng 7 hệ r5L vàng cũ đều tắt: `xs6, g2, x1, xs7, xs10, xs4, xs2`).
+- **6 hệ đang chạy LIVE trên demo (MC95 = $646 = 5,32% equity; stress chi phí 5,79%; Sharpe 1,98; PF 1,71; dương 5/5 năm 2022–2026):**
+  - Vàng (`XAUUSDm`, tổng 0,05 lot): `S03_NOM01` (2026123101) **0,01** | `W05` (2026123102) **0,01** | `W21` (2026123103) **0,02** | `IBS_R6b XAU MA50` (20261222) **0,01**. `gold4` `cap_lot = 0,05`, `dry_run = false`.
+  - US500 (`US500m`, tổng 0,80 lot, hạ từ 3,36 lot): `IBS_R6b US500` (20261220) **0,30** (hạ từ 1,90) | `BRAIN_DOW US500` (20261230) **0,50** (hạ từ ~1,46).
+- **Xác minh 16:02 UTC+7:** terminal demo PID 5768 kết nối + Algo Trading ON; `he_run.py` PID 5788 chạy; `gold4_run.py` PID 1384 chạy (`cap_lot=0.05`), không lỗi. Không đụng tài khoản thật 263646760 / magic 0 / Telegram filter.
+- Kết quả R9 & giải thích điểm vào: `D:\gc_bt\results\r9_20261231\GIAI_THICH_DIEM_VAO.md` (máy nhà) và `/workspace/gold4_deploy/GIAI_THICH_DIEM_VAO.md` (box).
 
 ## GOLD4 — danh mục 4 hệ vàng mới trên demo (ghi 31/12/2026 ~11:41 UTC+7)
 
