@@ -2,6 +2,17 @@
 
 **Cập nhật lần cuối: 2026-12-15 00:15 UTC+7** (phiên VPS, kiểm kê chỉ đọc để bàn giao). Nếu ngày này đã cũ hơn 1–2 ngày, kiểm tra lại trên máy trước khi tin. Phiên nào sửa trạng thái thì cập nhật dòng này. Phần ổn định: [`VPS_HE_THONG.md`](VPS_HE_THONG.md). Bảng hệ thống: [`VPS_BANG_HE_THONG.md`](VPS_BANG_HE_THONG.md). Vận hành hằng ngày: [`VPS_VAN_HANH_HANG_NGAY.md`](VPS_VAN_HANH_HANG_NGAY.md). Dựng máy mới: [`VPS_DUNG_LAI_MAY_MOI.md`](VPS_DUNG_LAI_MAY_MOI.md). Chỉ mục: [`VPS_BAN_GIAO.md`](VPS_BAN_GIAO.md).
 
+## GOLD4 — danh mục 4 hệ vàng mới trên demo (ghi 31/12/2026 ~11:41 UTC+7)
+
+- Thư mục `C:\GrokWork\gold4\`: `gold4_run.py`, `gold4_config.json`, `gold4_state.json`, `gold4_run.log`, `test_gold4.py`. Task `GOLD4-Run` (startup + logon + lặp mỗi 5 phút, IgnoreNew). Không sửa `he_run.py`.
+- **Đang DRY-RUN** (`dry_run: true`), chưa gửi lệnh. Magic 2026123101 S03_NOM01 0,01 | 2026123102 W05 0,02 | 2026123103 W21 0,02 | 2026123104 S07 0,01; trần rổ 0,06 lot. Chỉ tài khoản demo 434592421.
+- S03 chạy bản không M01 (không có OBI live), tỷ trọng giảm.
+- WithOV vòng 6 (chỉ đánh cùng chiều trôi 18:00→08:20 ET) cho W05 và S07: chế độ `live_when_known`. Kết quả nghiên cứu dùng giá 08:20 trong khi S07 vào lệnh trước 08:00 và phần lớn W05 vào trước 08:20, tức có nhìn trước. Bản live không dùng giá tương lai nên gần như không có lợi thế thêm.
+- `extra_trail` trong `he_config.json` đang `mode: all_nonzero`: mọi magic khác 0 ngoài 2026112901..99 đều bị dời SL (arm 1,5 ATR H1, giveback 1,0). Magic gold4 sẽ bị ảnh hưởng khi `he_run` chạy. `partial_d` chỉ 2026112901..12. Chưa sửa cấu hình này.
+- `he_run.py` không chạy: log cuối 30/12/2026 08:45, task HE2911-Run ở trạng thái Ready. Chưa khởi động lại.
+- Demo 31/12 11:36: balance/equity 12.135,55 USD, 0 vị thế, Algo Trading bật.
+
+
 ## 📌 Quan sát tín hiệu Telegram — ghi 15/12/2026 22:46 UTC+7 (theo dõi tiếp, CHƯA áp dụng)
 
 Kết quả backtest J0073 (Muse, chỉ dùng log demo/Telegram đã làm sạch, 01–15/12):

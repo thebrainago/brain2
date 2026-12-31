@@ -50,3 +50,7 @@ Dữ liệu này (iceberg, liquidity wall; sweeps/stops/absorption khi gateway c
 - **Lưu ý đĩa**: C: còn ≈ 7 GB lúc đặt; theo dõi.
 - **Sweeps/stops/absorption hiện không có**: stream đăng ký được nhưng recorder trong gateway (v1.13.5) không chạy từ 04/12 14:10, `flowRecs.cov` rỗng. Chưa sửa được nếu không khởi động lại API. Chi tiết: `nghien_cuu/iceberg_liquidity.md` mục 3.
 - Kết quả nghiên cứu và lịch sử API: [`../nghien_cuu/iceberg_liquidity.md`](../nghien_cuu/iceberg_liquidity.md).
+
+## 7. GOLD4 (31/12/2026)
+
+Runner riêng cho 4 hệ vàng mới: S03_NOM01, W05, W21, S07. Magic 2026123101–04. Cài bằng `C:\GrokWork\gold4\install_gold4_task.ps1`. Tắt: `Stop-ScheduledTask GOLD4-Run` rồi dừng tiến trình `gold4_run.py`. Đổi dry-run/live bằng `dry_run` trong `gold4_config.json`, rồi khởi động lại task.
